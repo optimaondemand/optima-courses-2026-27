@@ -4,9 +4,9 @@
  "code": "1001340",
  "title": "English 2 · A Midsummer Night's Dream (Sparkle)",
  "file": "cartridges/1001340-m3-sparkle.imscc",
- "bytes": 178334,
- "version": "2026.11.30",
- "built": "2026-11-30T22:11:41",
+ "bytes": 177837,
+ "version": "2026.12.01",
+ "built": "2026-12-01T11:47:01",
  "front_page": "wiki_content/course-home.html",
  "items": 44,
  "modules": [
@@ -94,24 +94,24 @@
  },
  "weights": [
   {
-   "title": "Assignments",
+   "title": "Homework and Completion",
    "weight": 0
   },
   {
-   "title": "Quizzes and projects",
+   "title": "Projects and Assessments",
    "weight": 0
   }
  ],
  "groups": [
   {
    "id": "g3fb8959b8b91fcf24e8e20d738f7c0cc",
-   "title": "Assignments",
+   "title": "Homework and Completion",
    "weight": 0.0,
    "position": 1
   },
   {
    "id": "gc1e58fffc31d32e0d6e4e7ae6dfd1fbe",
-   "title": "Quizzes and projects",
+   "title": "Projects and Assessments",
    "weight": 0.0,
    "position": 2
   }
@@ -156,7 +156,7 @@
   {
    "id": "mnd_a_w1_l3",
    "type": "assignment",
-   "title": "The Writer's Desk (Week 1)",
+   "title": "The Writer's Desk: Thou and You",
    "gid": "g8e5f6daeebb5ed027b8a92ed11d14712",
    "xml": "g8e5f6daeebb5ed027b8a92ed11d14712/assignment_settings.xml",
    "module": "mnd_m_w1",
@@ -228,7 +228,7 @@
   {
    "id": "mnd_a_w2_l3",
    "type": "assignment",
-   "title": "The Writer's Desk (Week 2)",
+   "title": "The Writer's Desk: Phrases That Add Detail",
    "gid": "g06fdb58f14ae85d680ce52e86b27283a",
    "xml": "g06fdb58f14ae85d680ce52e86b27283a/assignment_settings.xml",
    "module": "mnd_m_w2",
@@ -300,7 +300,7 @@
   {
    "id": "mnd_a_w3_l3",
    "type": "assignment",
-   "title": "The Writer's Desk (Week 3)",
+   "title": "The Writer's Desk: Clause Markers",
    "gid": "gdd0bb6c1781727ecbc2261c8cf257680",
    "xml": "gdd0bb6c1781727ecbc2261c8cf257680/assignment_settings.xml",
    "module": "mnd_m_w3",
@@ -372,7 +372,7 @@
   {
    "id": "mnd_a_w4_l3",
    "type": "assignment",
-   "title": "The Writer's Desk (Week 4)",
+   "title": "The Writer's Desk: A Series in Step",
    "gid": "gef36cd08ce241cdb9cf065b5a4bd1afa",
    "xml": "gef36cd08ce241cdb9cf065b5a4bd1afa/assignment_settings.xml",
    "module": "mnd_m_w4",
@@ -444,7 +444,7 @@
   {
    "id": "mnd_a_w5_l3",
    "type": "assignment",
-   "title": "The Writer's Desk (Week 5)",
+   "title": "The Writer's Desk: Commas or None",
    "gid": "g19aa482e8559fed1812760b93e284654",
    "xml": "g19aa482e8559fed1812760b93e284654/assignment_settings.xml",
    "module": "mnd_m_w5",
@@ -516,7 +516,7 @@
   {
    "id": "mnd_a_w6_l3",
    "type": "assignment",
-   "title": "The Writer's Desk (Week 6)",
+   "title": "The Writer's Desk: Colon and Dash",
    "gid": "g820852ade8466d90b02d7b701f6009f3",
    "xml": "g820852ade8466d90b02d7b701f6009f3/assignment_settings.xml",
    "module": "mnd_m_w6",
@@ -588,7 +588,7 @@
   {
    "id": "mnd_a_w7_l3",
    "type": "assignment",
-   "title": "The Writer's Desk (Week 7)",
+   "title": "The Writer's Desk: The Imperative and Precise Verbs",
    "gid": "g1e518a4a0cc26953c85f3b5974708e44",
    "xml": "g1e518a4a0cc26953c85f3b5974708e44/assignment_settings.xml",
    "module": "mnd_m_w7",
@@ -642,7 +642,7 @@
   {
    "id": "mnd_a_w8_l2",
    "type": "assignment",
-   "title": "The Writer's Desk (Week 8)",
+   "title": "The Writer's Desk: A Phrase Where a Word Would Do",
    "gid": "ge3561ab54235b6efba17b74f6612be51",
    "xml": "ge3561ab54235b6efba17b74f6612be51/assignment_settings.xml",
    "module": "mnd_m_w8",
@@ -705,7 +705,7 @@
    "points": 20.0,
    "points_editable": true,
    "graded": true,
-   "group": "g3fb8959b8b91fcf24e8e20d738f7c0cc",
+   "group": "gc1e58fffc31d32e0d6e4e7ae6dfd1fbe",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -723,7 +723,7 @@
    "points": 20.0,
    "points_editable": true,
    "graded": true,
-   "group": "g3fb8959b8b91fcf24e8e20d738f7c0cc",
+   "group": "gc1e58fffc31d32e0d6e4e7ae6dfd1fbe",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -958,6 +958,6 @@
   }
  },
  "status": "ready",
- "spec_sha": "4adfe289fd68eb224e0891bfc6ca48ca46cdc29469ce3d6a5e49a04a4d33ea4a",
+ "spec_sha": "ab4d6a0d02c1fcce36787264692fe63099e436c2be4faa20c14f5ba989c8bb53",
  "art_pack": null
 }
