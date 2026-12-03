@@ -1,0 +1,835 @@
+{
+ "course": {
+  "title": "M/J Language Arts 2 · Short Stories (Sparkle)",
+  "code": "1001040",
+  "default_view": "wiki",
+  "weighted": false
+ },
+ "assignment_groups": [
+  {
+   "id": "ss_ag_lessons",
+   "title": "Lessons",
+   "weight": 0
+  },
+  {
+   "id": "ss_ag_quizzes",
+   "title": "Quizzes",
+   "weight": 0
+  },
+  {
+   "id": "ss_ag_project",
+   "title": "Project",
+   "weight": 0
+  },
+  {
+   "id": "ss_ag_discussions",
+   "title": "Discussions",
+   "weight": 0
+  }
+ ],
+ "rubrics": [
+  {
+   "id": "ss_r_discussion",
+   "title": "Short Stories Discussion (optional) Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Claim, evidence and reply",
+     "long_description": "A clear claim about what creates suspense (told or not told), backed by a specific moment from the story, plus a substantive reply that engages a classmate's reasoning with a reference to the story.",
+     "points": 10.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "A clear claim about what creates suspense (told or not told), backed by a specific moment from the story, plus a substantive reply that engages a classmate's reasoning with a reference to the story.",
+       "points": 10.0
+      },
+      {
+       "description": "Partial credit",
+       "long_description": "A claim or a reply is present but thin: no moment from the story, or a reply that only says \"I agree\" without adding anything.",
+       "points": 5.0
+      },
+      {
+       "description": "Zero",
+       "long_description": "Missing post, or off topic.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ss_r_final_project",
+   "title": "Write Your Own Suspense Story Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Use of the craft techniques (irony, suspense, and twist)",
+     "long_description": "How well the story shows the student understands and can apply the craft focus of this module: building suspense, planting a clue, and landing an ironic twist ending.",
+     "points": 10.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "The story builds real suspense using at least two clear techniques (pacing, foreshadowing, or withheld information). The twist ending is genuinely ironic, and at least one planted clue makes it feel earned rather than arbitrary. The author’s note accurately names the irony type and at least one specific technique with its location in the story.",
+       "points": 10.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Suspense is present and the twist lands; one technique is clearly visible. The author’s note identifies the irony type and a technique, though the explanation may be brief.",
+       "points": 7.5
+      },
+      {
+       "description": "Developing",
+       "long_description": "Some suspense builds but the twist is weak, missing, or not ironic. The author’s note names a technique without pointing to a specific moment, or misidentifies the irony type.",
+       "points": 5.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Little or no suspense; the ending is abrupt or predictable rather than ironic. The author’s note is absent or does not engage with craft.",
+       "points": 2.5
+      }
+     ]
+    },
+    {
+     "description": "Quality of reasoning and evidence",
+     "long_description": "How well the story's choices are explained and supported: in the narrative itself (planted clues, deliberate structure) and in the author's note (specific reasoning about craft).",
+     "points": 10.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "The author’s note explains specific choices clearly: names the irony type, points to the twist moment, names one suspense technique, and says why it was placed where it was. Reasoning is easy to follow.",
+       "points": 10.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "The author’s note explains the main choices; reasoning is present but may be thin in one spot.",
+       "points": 7.5
+      },
+      {
+       "description": "Developing",
+       "long_description": "The author’s note mentions a technique or an irony type but does not explain the reasoning or point to a moment in the story.",
+       "points": 5.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "No author’s note, or it does not engage with specific craft choices.",
+       "points": 2.5
+      }
+     ]
+    },
+    {
+     "description": "Clarity and precision",
+     "long_description": "How clear, organized, and carefully made the story and the author's note are.",
+     "points": 10.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "The story is well organized and easy to follow; sentences are varied and clear. The author’s note is precise and free of vague language. The document is formatted in MLA style: double-spaced, with a name/course/date heading and a real title. Few errors.",
+       "points": 10.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Mostly clear and organized; a few errors, rough spots, or minor formatting slips (for example, single spacing in one section) that do not block understanding.",
+       "points": 7.5
+      },
+      {
+       "description": "Developing",
+       "long_description": "Hard to follow in places; errors or unclear sentences get in the way of the suspense or the author’s explanation; MLA formatting (spacing, heading, title) is missing or incomplete.",
+       "points": 5.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Unclear or disorganized; the story’s key moment or the author’s note is difficult to understand; no attempt at MLA formatting.",
+       "points": 2.5
+      }
+     ]
+    },
+    {
+     "description": "Intellectual honesty",
+     "long_description": "The classical formation lever. Rewards naming the limits of one's own reasoning and using evidence fairly.",
+     "points": 10.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "The author’s note is honest about the craft: names where a technique worked as planned and where it did not quite land. Acknowledges the planted clue and does not overclaim the story’s perfection.",
+       "points": 10.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Honest engagement with the craft; some self-awareness in the author’s note.",
+       "points": 7.5
+      },
+      {
+       "description": "Developing",
+       "long_description": "The author’s note claims more than the story shows, or does not reflect on what worked and what did not.",
+       "points": 5.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "The author’s note is not genuine, or claims techniques that are not visible in the story.",
+       "points": 2.5
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [],
+ "assignments": [
+  {
+   "id": "ss_a_w1_l1",
+   "title": "Ship-Trap Island",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-2/module-5-short-stories-sparkle/w1-lesson1-ship-trap-island.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#0E3A3C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9A5B00;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">Download this lesson's PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "ss_ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 15,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "ss_a_w1_l2",
+   "title": "Building Suspense",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-2/module-5-short-stories-sparkle/w1-lesson2-building-suspense.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#0E3A3C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9A5B00;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">Download this lesson's PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "ss_ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 15,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "ss_a_w1_l3",
+   "title": "The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-2/module-5-short-stories-sparkle/w1-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#0E3A3C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9A5B00;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">Download this lesson's PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "ss_ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 15,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "ss_a_w1_l4",
+   "title": "The Twist",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-2/module-5-short-stories-sparkle/w1-lesson4-the-twist.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#0E3A3C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9A5B00;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">Download this lesson's PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "ss_ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 15,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "ss_a_w1_l5",
+   "title": "Write Your Story",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-2/module-5-short-stories-sparkle/w1-lesson5-write-your-story.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#0E3A3C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9A5B00;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">Download this lesson's PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "ss_ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 15,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "ss_a_final_project",
+   "title": "Write Your Own Suspense Story",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0E3A3C;border-bottom:5px solid #9A5B00;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Write Your Own Suspense Story</span><div style=\"color:#F2A93B;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">7th Grade ELA &middot; Short Stories &middot; Final Project</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E3D9BE;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5A4B;background:#ffffff;\">40 points</span><span style=\"display:inline-block;border:1px solid #E3D9BE;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5A4B;background:#ffffff;\">File upload</span><span style=\"display:inline-block;border:1px solid #E3D9BE;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5A4B;background:#ffffff;\">Two files</span><span style=\"display:inline-block;border:1px solid #E3D9BE;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5A4B;background:#ffffff;\">Graded with a rubric</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#0E3A3C;line-height:1.25;\">The assignment</div><div style=\"width:52px;border-bottom:4px solid #9A5B00;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"background:#0E3A3C;border-left:9px solid #9A5B00;padding:30px 32px;margin:4px 0 16px 0;\"><div style=\"font-size:25px;color:#ffffff;line-height:1.45;\">Write a suspense short story with an ironic twist ending, plus a short author&rsquo;s note explaining your choices.</div></div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#0E3A3C;line-height:1.25;\">Write your story</div><div style=\"width:52px;border-bottom:4px solid #9A5B00;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">Plan the story: a character, a setting, and the hidden truth behind the twist.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">Draft the story, building suspense with at least two techniques: pacing, foreshadowing, or withheld information.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">Plant at least one clue so the twist ending feels earned.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">4</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">Write a short author's note that names the irony type, points to the twist moment, and names one suspense technique and where it appears.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">5</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">Format the document in MLA style and save it in Word.</div><div style=\"font-size:14px;color:#2B2620;line-height:1.65;margin-top:6px;\">The details are in Before you submit, below.</div></td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#0E3A3C;line-height:1.25;\">Done when</div><div style=\"width:52px;border-bottom:4px solid #9A5B00;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:30px;min-width:30px;color:#9A5B00;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#2B2620;line-height:1.55;padding:2px 0 13px 4px;\">The story builds suspense and ends with an ironic twist.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#9A5B00;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#2B2620;line-height:1.55;padding:2px 0 13px 4px;\">At least one planted clue supports the twist.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#9A5B00;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#2B2620;line-height:1.55;padding:2px 0 13px 4px;\">The author's note explains the craft choices and says what worked and what did not quite land.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#9A5B00;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#2B2620;line-height:1.55;padding:2px 0 13px 4px;\">MLA format: double-spaced, name/course/date heading, and a title.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#9A5B00;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#2B2620;line-height:1.55;padding:2px 0 13px 4px;\">The story is about 500 to 900 words.</td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#0E3A3C;line-height:1.25;\">Upload two files</div><div style=\"width:52px;border-bottom:4px solid #9A5B00;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">Your story.</div><div style=\"font-size:14px;color:#2B2620;line-height:1.65;margin-top:6px;\">A Word file named <strong>LastName_SS_Story.docx</strong>, with your author&rsquo;s note after the story, under the heading Author&rsquo;s Note.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A5B00;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#0E3A3C;line-height:1.35;\">The PDF from the Write Your Story lesson.</div><div style=\"font-size:14px;color:#2B2620;line-height:1.65;margin-top:6px;\">It shows how your story came together: your four story parts, your revision notes and your author&rsquo;s note.</div></td></tr></tbody></table><p style=\"font-size:15px;color:#2B2620;line-height:1.65;margin:0 0 14px 0;\">40 points, graded with the rubric below.</p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#0E3A3C;line-height:1.25;\">Before you submit</div><div style=\"width:52px;border-bottom:4px solid #9A5B00;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:30px;min-width:30px;color:#9A5B00;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#2B2620;line-height:1.55;padding:2px 0 13px 4px;\">Your story is written in Microsoft <strong>Word</strong>, opened from your school M365 account.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#9A5B00;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#2B2620;line-height:1.55;padding:2px 0 13px 4px;\">The file is named <strong>LastName_SS_Story.docx</strong> (for example, Garcia_SS_Story.docx).</td></tr><tr><td style=\"width:30px;min-width:30px;color:#9A5B00;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#2B2620;line-height:1.55;padding:2px 0 13px 4px;\">Line spacing is double throughout, in 12-point Times New Roman, with 1-inch margins.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#9A5B00;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#2B2620;line-height:1.55;padding:2px 0 13px 4px;\">Your name, your teacher&rsquo;s name, the course, and the date are at the upper left, each on its own line, with a real title, centered, above your story.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#9A5B00;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#2B2620;line-height:1.55;padding:2px 0 13px 4px;\">The title is set as a heading, and your author&rsquo;s note comes after the story under the heading Author&rsquo;s Note.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#9A5B00;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#2B2620;line-height:1.55;padding:2px 0 13px 4px;\">It is saved in your OneDrive, in Optima &gt; ELA &gt; your course folder, and you confirmed it is there.</td></tr></tbody></table><div style=\"font-size:13.5px;color:#5C5A4B;line-height:1.65;margin:0 0 18px 0;\">Skill you are practicing: creating and formatting a Word document; using digital tools to produce and share writing.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#0E3A3C;line-height:1.25;\">Rubric</div><div style=\"width:52px;border-bottom:4px solid #9A5B00;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div data-levels=\"1\" style=\"margin:0 0 6px 0;\"><div style=\"font-size:16px;color:#0E3A3C;line-height:1.35;margin:18px 0 6px 0;\">Use of the craft techniques (irony, suspense, and twist) <span style=\"font-size:13px;color:#9A5B00;\">(10 pts)</span></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:92px;min-width:92px;border-top:1px solid #E3D9BE;padding:7px 10px 7px 0;font-family:Consolas,'Courier New',monospace;font-size:11.5px;color:#9A5B00;vertical-align:top;line-height:1.5;\">Excellent (10)</td><td style=\"border-top:1px solid #E3D9BE;padding:7px 0;font-size:13px;color:#2B2620;vertical-align:top;line-height:1.5;\">The story builds real suspense using at least two clear techniques (pacing, foreshadowing, or withheld information). The twist ending is genuinely ironic, and at least one planted clue makes it feel earned rather than arbitrary. The author&rsquo;s note accurately names the irony type and at least one specific technique with its location in the story.</td></tr><tr><td style=\"width:92px;min-width:92px;border-top:1px solid #E3D9BE;padding:7px 10px 7px 0;font-family:Consolas,'Courier New',monospace;font-size:11.5px;color:#9A5B00;vertical-align:top;line-height:1.5;\">Proficient (7.5)</td><td style=\"border-top:1px solid #E3D9BE;padding:7px 0;font-size:13px;color:#2B2620;vertical-align:top;line-height:1.5;\">Suspense is present and the twist lands; one technique is clearly visible. The author&rsquo;s note identifies the irony type and a technique, though the explanation may be brief.</td></tr><tr><td style=\"width:92px;min-width:92px;border-top:1px solid #E3D9BE;padding:7px 10px 7px 0;font-family:Consolas,'Courier New',monospace;font-size:11.5px;color:#9A5B00;vertical-align:top;line-height:1.5;\">Developing (5)</td><td style=\"border-top:1px solid #E3D9BE;padding:7px 0;font-size:13px;color:#2B2620;vertical-align:top;line-height:1.5;\">Some suspense builds but the twist is weak, missing, or not ironic. The author&rsquo;s note names a technique without pointing to a specific moment, or misidentifies the irony type.</td></tr><tr><td style=\"width:92px;min-width:92px;border-top:1px solid #E3D9BE;padding:7px 10px 7px 0;font-family:Consolas,'Courier New',monospace;font-size:11.5px;color:#9A5B00;vertical-align:top;line-height:1.5;\">Beginning (2.5)</td><td style=\"border-top:1px solid #E3D9BE;padding:7px 0;font-size:13px;color:#2B2620;vertical-align:top;line-height:1.5;\">Little or no suspense; the ending is abrupt or predictable rather than ironic. The author&rsquo;s note is absent or does not engage with craft.</td></tr></tbody></table><div style=\"font-size:16px;color:#0E3A3C;line-height:1.35;margin:18px 0 6px 0;\">Quality of reasoning and evidence <span style=\"font-size:13px;color:#9A5B00;\">(10 pts)</span></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:92px;min-width:92px;border-top:1px solid #E3D9BE;padding:7px 10px 7px 0;font-family:Consolas,'Courier New',monospace;font-size:11.5px;color:#9A5B00;vertical-align:top;line-height:1.5;\">Excellent (10)</td><td style=\"border-top:1px solid #E3D9BE;padding:7px 0;font-size:13px;color:#2B2620;vertical-align:top;line-height:1.5;\">The author&rsquo;s note explains specific choices clearly: names the irony type, points to the twist moment, names one suspense technique, and says why it was placed where it was. Reasoning is easy to follow.</td></tr><tr><td style=\"width:92px;min-width:92px;border-top:1px solid #E3D9BE;padding:7px 10px 7px 0;font-family:Consolas,'Courier New',monospace;font-size:11.5px;color:#9A5B00;vertical-align:top;line-height:1.5;\">Proficient (7.5)</td><td style=\"border-top:1px solid #E3D9BE;padding:7px 0;font-size:13px;color:#2B2620;vertical-align:top;line-height:1.5;\">The author&rsquo;s note explains the main choices; reasoning is present but may be thin in one spot.</td></tr><tr><td style=\"width:92px;min-width:92px;border-top:1px solid #E3D9BE;padding:7px 10px 7px 0;font-family:Consolas,'Courier New',monospace;font-size:11.5px;color:#9A5B00;vertical-align:top;line-height:1.5;\">Developing (5)</td><td style=\"border-top:1px solid #E3D9BE;padding:7px 0;font-size:13px;color:#2B2620;vertical-align:top;line-height:1.5;\">The author&rsquo;s note mentions a technique or an irony type but does not explain the reasoning or point to a moment in the story.</td></tr><tr><td style=\"width:92px;min-width:92px;border-top:1px solid #E3D9BE;padding:7px 10px 7px 0;font-family:Consolas,'Courier New',monospace;font-size:11.5px;color:#9A5B00;vertical-align:top;line-height:1.5;\">Beginning (2.5)</td><td style=\"border-top:1px solid #E3D9BE;padding:7px 0;font-size:13px;color:#2B2620;vertical-align:top;line-height:1.5;\">No author&rsquo;s note, or it does not engage with specific craft choices.</td></tr></tbody></table><div style=\"font-size:16px;color:#0E3A3C;line-height:1.35;margin:18px 0 6px 0;\">Clarity and precision <span style=\"font-size:13px;color:#9A5B00;\">(10 pts)</span></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:92px;min-width:92px;border-top:1px solid #E3D9BE;padding:7px 10px 7px 0;font-family:Consolas,'Courier New',monospace;font-size:11.5px;color:#9A5B00;vertical-align:top;line-height:1.5;\">Excellent (10)</td><td style=\"border-top:1px solid #E3D9BE;padding:7px 0;font-size:13px;color:#2B2620;vertical-align:top;line-height:1.5;\">The story is well organized and easy to follow; sentences are varied and clear. The author&rsquo;s note is precise and free of vague language. The document is formatted in MLA style: double-spaced, with a name/course/date heading and a real title. Few errors.</td></tr><tr><td style=\"width:92px;min-width:92px;border-top:1px solid #E3D9BE;padding:7px 10px 7px 0;font-family:Consolas,'Courier New',monospace;font-size:11.5px;color:#9A5B00;vertical-align:top;line-height:1.5;\">Proficient (7.5)</td><td style=\"border-top:1px solid #E3D9BE;padding:7px 0;font-size:13px;color:#2B2620;vertical-align:top;line-height:1.5;\">Mostly clear and organized; a few errors, rough spots, or minor formatting slips (for example, single spacing in one section) that do not block understanding.</td></tr><tr><td style=\"width:92px;min-width:92px;border-top:1px solid #E3D9BE;padding:7px 10px 7px 0;font-family:Consolas,'Courier New',monospace;font-size:11.5px;color:#9A5B00;vertical-align:top;line-height:1.5;\">Developing (5)</td><td style=\"border-top:1px solid #E3D9BE;padding:7px 0;font-size:13px;color:#2B2620;vertical-align:top;line-height:1.5;\">Hard to follow in places; errors or unclear sentences get in the way of the suspense or the author&rsquo;s explanation; MLA formatting (spacing, heading, title) is missing or incomplete.</td></tr><tr><td style=\"width:92px;min-width:92px;border-top:1px solid #E3D9BE;padding:7px 10px 7px 0;font-family:Consolas,'Courier New',monospace;font-size:11.5px;color:#9A5B00;vertical-align:top;line-height:1.5;\">Beginning (2.5)</td><td style=\"border-top:1px solid #E3D9BE;padding:7px 0;font-size:13px;color:#2B2620;vertical-align:top;line-height:1.5;\">Unclear or disorganized; the story&rsquo;s key moment or the author&rsquo;s note is difficult to understand; no attempt at MLA formatting.</td></tr></tbody></table><div style=\"font-size:16px;color:#0E3A3C;line-height:1.35;margin:18px 0 6px 0;\">Intellectual honesty <span style=\"font-size:13px;color:#9A5B00;\">(10 pts)</span></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:92px;min-width:92px;border-top:1px solid #E3D9BE;padding:7px 10px 7px 0;font-family:Consolas,'Courier New',monospace;font-size:11.5px;color:#9A5B00;vertical-align:top;line-height:1.5;\">Excellent (10)</td><td style=\"border-top:1px solid #E3D9BE;padding:7px 0;font-size:13px;color:#2B2620;vertical-align:top;line-height:1.5;\">The author&rsquo;s note is honest about the craft: names where a technique worked as planned and where it did not quite land. Acknowledges the planted clue and does not overclaim the story&rsquo;s perfection.</td></tr><tr><td style=\"width:92px;min-width:92px;border-top:1px solid #E3D9BE;padding:7px 10px 7px 0;font-family:Consolas,'Courier New',monospace;font-size:11.5px;color:#9A5B00;vertical-align:top;line-height:1.5;\">Proficient (7.5)</td><td style=\"border-top:1px solid #E3D9BE;padding:7px 0;font-size:13px;color:#2B2620;vertical-align:top;line-height:1.5;\">Honest engagement with the craft; some self-awareness in the author&rsquo;s note.</td></tr><tr><td style=\"width:92px;min-width:92px;border-top:1px solid #E3D9BE;padding:7px 10px 7px 0;font-family:Consolas,'Courier New',monospace;font-size:11.5px;color:#9A5B00;vertical-align:top;line-height:1.5;\">Developing (5)</td><td style=\"border-top:1px solid #E3D9BE;padding:7px 0;font-size:13px;color:#2B2620;vertical-align:top;line-height:1.5;\">The author&rsquo;s note claims more than the story shows, or does not reflect on what worked and what did not.</td></tr><tr><td style=\"width:92px;min-width:92px;border-top:1px solid #E3D9BE;padding:7px 10px 7px 0;font-family:Consolas,'Courier New',monospace;font-size:11.5px;color:#9A5B00;vertical-align:top;line-height:1.5;\">Beginning (2.5)</td><td style=\"border-top:1px solid #E3D9BE;padding:7px 0;font-size:13px;color:#2B2620;vertical-align:top;line-height:1.5;\">The author&rsquo;s note is not genuine, or claims techniques that are not visible in the story.</td></tr></tbody></table></div><div style=\"margin:44px 0 0 0;border-top:1px solid #E3D9BE;padding:16px 0 0 0;font-size:12.5px;color:#5C5A4B;line-height:1.7;\">Optima Academy Online &middot; 7th Grade ELA &middot; Short Stories<br>Academic Design and Curriculum (AcDC) &middot; &copy; Optima Academy Online &middot; An Education Experience Company</div>",
+   "points": 40.0,
+   "group": "ss_ag_project",
+   "rubric": "ss_r_final_project",
+   "rubric_use_for_grading": true,
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "docx,pdf",
+   "published": true,
+   "week": 15,
+   "kind": "module-project"
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "ss_q_w1_quiz",
+   "title": "Week 1 Quiz",
+   "description": "<div data-ob=\"optima-brand-v2\" style=\"background:#0E3A3C;border-bottom:5px solid #9A5B00;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Week 1 Quiz</span><div style=\"color:#F2A93B;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">7th Grade ELA &middot; Short Stories &middot; Week 1</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E3D9BE;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5A4B;background:#ffffff;\">16 points</span><span style=\"display:inline-block;border:1px solid #E3D9BE;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5A4B;background:#ffffff;\">16 questions</span><span style=\"display:inline-block;border:1px solid #E3D9BE;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5A4B;background:#ffffff;\">2 attempts</span><span style=\"display:inline-block;border:1px solid #E3D9BE;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5A4B;background:#ffffff;\">About 15 minutes</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#0E3A3C;line-height:1.25;\">About this quiz</div><div style=\"width:52px;border-bottom:4px solid #9A5B00;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#9A5B00;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#2B2620;line-height:1.6;padding:0 0 11px 8px;\">16 questions, 1 point each</td></tr><tr><td style=\"width:20px;min-width:20px;color:#9A5B00;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#2B2620;line-height:1.6;padding:0 0 11px 8px;\">You may take it twice</td></tr><tr><td style=\"width:20px;min-width:20px;color:#9A5B00;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#2B2620;line-height:1.6;padding:0 0 11px 8px;\">Answers appear in a different order each time</td></tr></tbody></table>",
+   "quiz_type": "assignment",
+   "points": 16.0,
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "group": "ss_ag_quizzes",
+   "published": true,
+   "week": 15,
+   "kind": "week-quiz",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>“He did not have to wait long.” (Connell) Rainsford has just finished a job in the jungle and is hiding to wait. What does this short sentence do?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "It slows the moment so the reader can rest.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It speeds the moment up.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "It joins two ideas with a semicolon.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It introduces a new character to the scene.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Yes. Seven words, and the wait is over.",
+     "feedback_incorrect": "Count the words in the sentence. What does a very short sentence do to the pace?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>“Night found him leg-weary, with hands and face lashed by the branches, on a thickly wooded ridge.” (Connell) What do the commas do?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "They join two complete sentences.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "They mark items in a list of supplies.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "They set off a phrase that adds detail.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "They show that someone is speaking aloud here.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Yes. The phrase in the middle adds how he looks; the sentence works without it.",
+     "feedback_incorrect": "Look at the words between the commas. Could the sentence still work without them, and what do they add?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>“He examined the ground closely and found what he had hoped to find—the print of hunting boots.” (Connell) What does the dash do?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "It sets up a reveal at the end.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "It marks a word broken across two lines.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It shows that the speaker is interrupted.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It joins two separate complete sentences.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Yes. The dash makes you wait a beat for what he found.",
+     "feedback_incorrect": "Read what comes before the dash and what comes after it. What does the pause make you wait for?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>“Now, you mustn’t laugh when I tell you this—I did feel something like a sudden chill.” (Connell) Why does Whitney's sentence use a dash?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "To end the sentence early.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "To list the things that Whitney felt.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "To show a sudden break in his speech.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "To show that someone else's words are about to begin.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Yes. He stops himself, then says the hard part.",
+     "feedback_incorrect": "Say the sentence the way Whitney would. Where does his voice stop, and who is still talking afterward?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>“He was almost on the rocks before he saw them; on a night less calm he would have been shattered against them.” (Connell) Why the semicolon?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "It joins two complete, closely linked sentences.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "It separates the items in a long list.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It shows the reader that a quotation follows.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It replaces a comma after an introductory word or phrase.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Yes. Each half could stand alone, and they belong together.",
+     "feedback_incorrect": "Read the half before the semicolon and the half after it. Can each one stand alone as a sentence?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>“There was no sound in the night as Rainsford sat there but the muffled throb of the engine that drove the yacht swiftly through the darkness, and the swish and ripple of the wash of the propeller.” (Connell) Why might Connell use one long sentence here?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "To make the scene feel fast and frightening.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "To list the rules of sailing a yacht.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "To show that Rainsford is talking to Whitney.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "To stretch a calm, sleepy moment.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Yes. The long sentence rocks like the yacht, just before the shots.",
+     "feedback_incorrect": "Read the sentence aloud. Is it quick and sharp, or slow and drawn out, and what is happening on the yacht?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Example sentence: Rainsford heard the hounds, he ran toward the gap.</p><p>Which version fixes the comma splice?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Rainsford heard the hounds he ran toward the gap.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Rainsford heard the hounds, then, he ran toward the gap.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Rainsford, heard the hounds, he ran toward the gap.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Rainsford heard the hounds and ran toward the gap.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Yes. One subject, two verbs, joined by \"and\".",
+     "feedback_incorrect": "A comma splice is two complete sentences joined by only a comma. Which choice joins them correctly without making a new error?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>“No thrill left in tigers, no real danger.” (Connell) The general speaks in a fragment. What is missing?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "A capital letter at the start.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "A comma between the two parts.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "A main verb.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "An ending mark of punctuation.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Yes. \"Left\" here describes the thrill; no verb says what anything does. Writers use fragments on purpose in speech.",
+     "feedback_incorrect": "A complete sentence needs a subject and a main verb. Check the general's words for the capital, the comma and the ending mark first. What is left?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>What is the central situational irony of \"The Most Dangerous Game\"?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "A famous hunter becomes the hunted.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The general is friendly but secretly cruel.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The island turns out to be very beautiful.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Rainsford refuses to hunt with the general.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Yes. The man who said he was glad to be a hunter spends the hunt as the quarry.",
+     "feedback_incorrect": "Situational irony is the opposite of what you expect. Think about who Rainsford says he is at the start and what he becomes. What flips for him?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Why does the general say he began hunting people?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "He needed food for the people on his island.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The Tsar ordered him to train new soldiers.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Animals had become too easy for him.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "He wanted revenge on the sailors who wrecked his ship.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Yes. He says he always got his quarry, and that bored him.",
+     "feedback_incorrect": "Think back to the dinner. What does the general say stopped interesting him, and why?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Dramatic irony means:</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "The outcome is the opposite of what was expected.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Two characters argue loudly.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "A character says one thing but means another.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The reader knows something a character does not.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Yes. The gap between what you know and what the character knows.",
+     "feedback_incorrect": "Think about who knows what: the reader, the character, or both? One of these choices is a different kind of irony.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Rainsford sees that “He was in a picture with a frame of water” (Connell). Why does the island setting matter in the hunt?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "The sea makes the jungle cool at night.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "He cannot run far; the sea hems him in.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "He can swim to the mainland whenever he likes.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Ships pass often, so help is always nearby.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Yes. Running straight gets him nowhere, so he has to outthink the general.",
+     "feedback_incorrect": "Look at the line again. What does a frame of water do to a man who is trying to run?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>In \"The Landlady,\" which detail is a clue that something is wrong?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Billy has come to Bath for his job.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The pets in the room are perfectly still.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The house is on a street of tall, old houses.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Billy walks to the house from the station.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Yes. Too still. Billy learns why, and so do you.",
+     "feedback_incorrect": "Three of these only tell you where Billy is or how he got there. Which detail inside the house should make a careful reader uneasy?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>From what point of view is \"The Landlady\" told?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "First person, told by Billy.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Third person, moving into every character's mind.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "First person, told by the landlady years later.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Third person, close to Billy.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Yes. Third-person limited. We know what Billy notices, and no more.",
+     "feedback_incorrect": "Ask two questions: does the narrator say \"I\", and whose thoughts do we hear?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Foreshadowing means:</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "An early hint of what comes later.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "A summary of events at the end of a story.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "A moment when a character tells a lie.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "A scene that happens before the story begins.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Yes. Like the general's warning about the swamp.",
+     "feedback_incorrect": "Think of a shadow that falls before something arrives. When does the hint come, and what does it point to?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Both stories end without saying everything. What does each ending ask the reader to do?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Guess a new ending that the writer left out.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Read a sequel to find out what happened.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Work out what happened from the clues.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Accept that nothing more happens after it.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Yes. Both writers trust you to finish the thought.",
+     "feedback_incorrect": "Both endings stop short, but something did happen. What does each writer give you to work it out?",
+     "feedback_general": ""
+    }
+   ]
+  }
+ ],
+ "discussions": [
+  {
+   "id": "ss_d_discussion",
+   "title": "Short Stories Discussion (optional)",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0E3A3C;border-bottom:5px solid #9A5B00;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Short Stories Discussion (optional)</span><div style=\"color:#F2A93B;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">7th Grade ELA &middot; Short Stories &middot; Optional Discussion</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E3D9BE;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5A4B;background:#ffffff;\">10 points</span><span style=\"display:inline-block;border:1px solid #E3D9BE;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5A4B;background:#ffffff;\">Optional</span><span style=\"display:inline-block;border:1px solid #E3D9BE;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5A4B;background:#ffffff;\">Post, then reply</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"font-size:16px;color:#0E3A3C;line-height:1.4;margin:0 0 10px 0;\"><strong>What makes the suspense in “The Most Dangerous Game” work?</strong></div><p style=\"font-size:15px;color:#2B2620;line-height:1.65;margin:0 0 14px 0;\">Rainsford spends the hunt not knowing exactly where the general is, what is ahead, or whether his plans will hold. The reader knows more than Rainsford in some moments, and less in others.</p><div style=\"font-size:16px;color:#0E3A3C;line-height:1.4;margin:0 0 10px 0;\">Your post (one short paragraph, five to seven sentences)</div><p style=\"font-size:15px;color:#2B2620;line-height:1.65;margin:0 0 14px 0;\">Make one claim about what creates the most suspense in this story: is it what we are told, or what we are not told? Then explain your reasoning using one specific moment from the story, described in your own words. For example, a post might claim that the suspense comes from what the reader does not know, and point to the dawn when the general looks up into Rainsford’s tree, smiles, and walks away.</p><div style=\"font-size:16px;color:#0E3A3C;line-height:1.4;margin:0 0 10px 0;\">Your reply (two or three sentences, to one classmate)</div><p style=\"font-size:15px;color:#2B2620;line-height:1.65;margin:0 0 14px 0;\">Read one classmate’s claim and decide whether the reasoning holds. If you agree, add a second moment from the story that supports their point. If you disagree, explain respectfully where you think it falls short, using the story.</p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#0E3A3C;line-height:1.25;\">Posting rules</div><div style=\"width:52px;border-bottom:4px solid #9A5B00;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#9A5B00;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#2B2620;line-height:1.6;padding:0 0 11px 8px;\">Post your own claim first, before you can see classmates' posts.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#9A5B00;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#2B2620;line-height:1.6;padding:0 0 11px 8px;\">Use at least one specific moment from the story. A claim with no evidence is not finished.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#9A5B00;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#2B2620;line-height:1.6;padding:0 0 11px 8px;\">Be respectful in disagreement. Argue with the idea, not the person.</td></tr></tbody></table>",
+   "graded": true,
+   "points": 10.0,
+   "group": "ss_ag_discussions",
+   "rubric": "ss_r_discussion",
+   "rubric_use_for_grading": true,
+   "require_initial_post": true,
+   "discussion_type": "threaded",
+   "published": false,
+   "week": 15,
+   "kind": "module-discussion"
+  }
+ ],
+ "files": [],
+ "modules": [
+  {
+   "id": "ss_m_w1",
+   "title": "Short Stories · Week 1",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "ss_a_w1_l1",
+     "week": 15,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "ss_a_w1_l2",
+     "week": 15,
+     "completion": "must_submit"
+    },
+    {
+     "type": "discussion",
+     "ref": "ss_d_discussion",
+     "week": 15,
+     "published": false
+    },
+    {
+     "type": "assignment",
+     "ref": "ss_a_w1_l3",
+     "week": 15,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "ss_a_w1_l4",
+     "week": 15,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "ss_q_w1_quiz",
+     "week": 15
+    },
+    {
+     "type": "assignment",
+     "ref": "ss_a_w1_l5",
+     "week": 15,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "ss_a_final_project",
+     "week": 15,
+     "completion": "must_submit"
+    }
+   ]
+  }
+ ],
+ "source": {
+  "note": "Built 2026-12-03 by _src/canvas/make_kit_spec.py from OneDrive 7th Grade ELA 03 Development: 'Module 5 - Short Story Unit_Sparkle' (canvas-native/w1-lesson-assignments.md, w1-quiz.md, final-project.md + .html, module-discussion.md; _src/w1/week.json). Lessons are served from https://optimaondemand.github.io/mj-english-language-arts-2/module-5-short-stories-sparkle/ (TO CONFIRM at deploy). ONE Canvas module, 'Short Stories · Week 1': Lesson 1, Lesson 2, the optional discussion (unpublished), Lesson 3, Lesson 4, the Week 1 Quiz, Lesson 5, the Final Project. Every lesson is its own 10-pt PDF-upload assignment wrapping the GitHub lesson page (iframe with allowfullscreen); the quiz is 16 x 1; the Final Project (40, native rubric, four criteria x 10, levels 10 / 7.5 / 5 / 2.5) closes the week. 5 x 10 + 16 + 40 = 106 published points; the optional discussion (10) is unpublished (+10). Gradebook groups: Lessons, Quizzes, Project, Discussions (weights set by the teacher). Replaces Module 5 of 1001040-s2 (module m_5_w1, semester week 15)."
+ }
+}
