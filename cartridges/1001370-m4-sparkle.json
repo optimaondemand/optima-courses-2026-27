@@ -4,11 +4,11 @@
  "code": "1001370",
  "title": "English 3 · Fahrenheit 451 (Sparkle)",
  "file": "cartridges/1001370-m4-sparkle.imscc",
- "bytes": 90856,
+ "bytes": 92489,
  "version": "2026.12.03",
- "built": "2026-12-03T12:37:55",
+ "built": "2026-12-03T13:19:35",
  "front_page": "wiki_content/course-home.html",
- "items": 37,
+ "items": 38,
  "modules": [
   {
    "id": "f4_m_w1",
@@ -63,7 +63,7 @@
    "title": "Fahrenheit 451: Week 7",
    "gid": "gcaf6baefca09ecc5f9dabec67c15c5d1",
    "published": true,
-   "items": 5,
+   "items": 6,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -77,12 +77,12 @@
  ],
  "counts": {
   "pages": 1,
-  "assignments": 34,
+  "assignments": 35,
   "quizzes": 1,
   "discussions": 2,
   "files": 0,
   "modules": 8,
-  "items": 37
+  "items": 38
  },
  "weights": [
   {
@@ -722,6 +722,24 @@
    "lock_at": null
   },
   {
+   "id": "f4_a_timed_draft_page",
+   "type": "assignment",
+   "title": "Timed Draft: Governing Yourself (Timed Page)",
+   "gid": "gd37cf4516b886416335b4695e15e6322",
+   "xml": "gd37cf4516b886416335b4695e15e6322/assignment_settings.xml",
+   "module": "f4_m_w7",
+   "week": 7,
+   "kind": "timed-draft-page",
+   "points": 5.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gfc2a6f678967f6fd706aecdd934632ed",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "f4_q_timed_draft",
    "type": "quiz",
    "title": "Timed Draft: Governing Yourself",
@@ -789,18 +807,18 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 42,
+   "resources": 43,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 38,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 39,
     "webcontent": 1,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 1,
     "imsdt_xmlv1p1": 2
    },
-   "organization_items": 37,
+   "organization_items": 38,
    "modules": 8,
-   "module_items": 37,
+   "module_items": 38,
    "module_item_types": {
-    "Assignment": 34,
+    "Assignment": 35,
     "DiscussionTopic": 2,
     "Quizzes::Quiz": 1
    },
@@ -808,15 +826,15 @@
    "pages": 1,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 2,
-   "group_refs": 38,
+   "group_refs": 39,
    "quizzes": 1,
-   "assignments": 34,
+   "assignments": 35,
    "discussions": 2,
    "files": 0,
-   "points_listed": 450.0
+   "points_listed": 455.0
   }
  },
  "status": "ready",
- "spec_sha": "b7c573077d52bb4c7665c7773bd4d52e8fb81066b85ba0fd1deaf65568f1ae27",
+ "spec_sha": "11425e5d4d3260253a4108b61c8920d0e3d5ca747b18c9ce9697c7639a5f7ee3",
  "art_pack": null
 }

@@ -888,6 +888,19 @@
    "kind": "quarterly-reading-check",
    "grading_type": "points",
    "submission_types": "media_recording,online_upload"
+  },
+  {
+   "id": "f4_a_timed_draft_page",
+   "title": "Timed Draft: Governing Yourself (Timed Page)",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-4-fahrenheit-451-sparkle/w7-lesson4-timed-draft.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 5.0,
+   "group": "f4_ag_quizzes_projects",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": false,
+   "week": 7,
+   "kind": "timed-draft-page"
   }
  ],
  "quizzes": [
@@ -1180,6 +1193,11 @@
      "type": "quiz",
      "ref": "f4_q_timed_draft",
      "week": 7
+    },
+    {
+     "type": "assignment",
+     "ref": "f4_a_timed_draft_page",
+     "week": 7
     }
    ]
   },
@@ -1225,6 +1243,6 @@
   }
  ],
  "source": {
-  "note": "Built by _src/kit/make_kit_spec.py from OneDrive 11th Grade ELA / 03_Development / \"Module 4 - Fahrenheit 451_Sparkle\": logistics.json (29 lessons, order and weeks), week.json files (titles), and _src/canvas/ (setup notes and rendered pages). Lessons are served from https://optimaondemand.github.io/hs-english-3/module-4-fahrenheit-451-sparkle/ (deployed 2026-12-03). 29 lessons x 10 + Recorded Reading 25 + Forum 10 + Pitch 10 + Timed Draft 5 + Recitation 20 + Final 50 + Personal Essay 15 + Quarterly Reading Check 20 = 445 points. Middle rubric levels have no point values in the setup notes; the build assumes Partial/Developing = half and Proficient = 80% of the criterion. The store cartridge builder carries no quiz time_limit, so the Timed Draft’s 25 minutes are set by the teacher in Canvas."
+  "note": "Built by _src/kit/make_kit_spec.py from OneDrive 11th Grade ELA / 03_Development / \"Module 4 - Fahrenheit 451_Sparkle\": logistics.json (29 lessons, order and weeks), week.json files (titles), and _src/canvas/ (setup notes and rendered pages). Lessons are served from https://optimaondemand.github.io/hs-english-3/module-4-fahrenheit-451-sparkle/ (deployed 2026-12-03). 29 lessons x 10 + Recorded Reading 25 + Forum 10 + Pitch 10 + Timed Draft 5 (a Canvas quiz, published, or the same draft as a GitHub page with its own 25-minute timer, \"(Timed Page)\", unpublished: the teacher publishes one) + Recitation 20 + Final 50 + Personal Essay 15 + Quarterly Reading Check 20 = 445 points. Middle rubric levels have no point values in the setup notes; the build assumes Partial/Developing = half and Proficient = 80% of the criterion. The store cartridge builder carries no quiz time_limit, so the quiz’s 25 minutes are set by the teacher in Canvas; the Timed Page needs no setting."
  }
 }
