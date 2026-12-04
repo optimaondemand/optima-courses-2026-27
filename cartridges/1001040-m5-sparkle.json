@@ -4,9 +4,9 @@
  "code": "1001040",
  "title": "M/J Language Arts 2 · Short Stories (Sparkle)",
  "file": "cartridges/1001040-m5-sparkle.imscc",
- "bytes": 37926,
- "version": "2026.12.03",
- "built": "2026-12-03T16:02:00",
+ "bytes": 37892,
+ "version": "2026.12.04",
+ "built": "2026-12-04T13:49:13",
  "front_page": "wiki_content/course-home.html",
  "items": 8,
  "modules": [
@@ -30,46 +30,26 @@
  },
  "weights": [
   {
-   "title": "Lessons",
-   "weight": 0
+   "title": "Homework and Completion",
+   "weight": 60
   },
   {
-   "title": "Quizzes",
-   "weight": 0
-  },
-  {
-   "title": "Project",
-   "weight": 0
-  },
-  {
-   "title": "Discussions",
-   "weight": 0
+   "title": "Projects and Assessments",
+   "weight": 40
   }
  ],
  "groups": [
   {
-   "id": "g9d1b3cab113cf4fdb87867922057735f",
-   "title": "Lessons",
-   "weight": 0.0,
+   "id": "g97ca83e1d7c4e85fd7f7621f047cd1a8",
+   "title": "Homework and Completion",
+   "weight": 60.0,
    "position": 1
   },
   {
-   "id": "g0e38523b5280dfc1b9e55ce178c26187",
-   "title": "Quizzes",
-   "weight": 0.0,
+   "id": "gc905bf018d2f0531fcf078c5ca551e44",
+   "title": "Projects and Assessments",
+   "weight": 40.0,
    "position": 2
-  },
-  {
-   "id": "g9c716b21d81a24f10a77cbaa49f1fa66",
-   "title": "Project",
-   "weight": 0.0,
-   "position": 3
-  },
-  {
-   "id": "g0cd63ea8882cae1b097b9f02bf4622a7",
-   "title": "Discussions",
-   "weight": 0.0,
-   "position": 4
   }
  ],
  "graded_items": [
@@ -85,7 +65,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g9d1b3cab113cf4fdb87867922057735f",
+   "group": "g97ca83e1d7c4e85fd7f7621f047cd1a8",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -103,7 +83,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g9d1b3cab113cf4fdb87867922057735f",
+   "group": "g97ca83e1d7c4e85fd7f7621f047cd1a8",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -121,7 +101,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g9d1b3cab113cf4fdb87867922057735f",
+   "group": "g97ca83e1d7c4e85fd7f7621f047cd1a8",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -139,7 +119,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g9d1b3cab113cf4fdb87867922057735f",
+   "group": "g97ca83e1d7c4e85fd7f7621f047cd1a8",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -157,7 +137,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g9d1b3cab113cf4fdb87867922057735f",
+   "group": "g97ca83e1d7c4e85fd7f7621f047cd1a8",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -175,7 +155,7 @@
    "points": 40.0,
    "points_editable": true,
    "graded": true,
-   "group": "g9c716b21d81a24f10a77cbaa49f1fa66",
+   "group": "gc905bf018d2f0531fcf078c5ca551e44",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -194,7 +174,7 @@
    "points_editable": false,
    "quiz_type": "assignment",
    "graded": true,
-   "group": "g0e38523b5280dfc1b9e55ce178c26187",
+   "group": "gc905bf018d2f0531fcf078c5ca551e44",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -212,7 +192,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g0cd63ea8882cae1b097b9f02bf4622a7",
+   "group": "g97ca83e1d7c4e85fd7f7621f047cd1a8",
    "published": false,
    "due_at": null,
    "unlock_at": null,
@@ -225,7 +205,7 @@
   "module_meta": "course_settings/module_meta.xml",
   "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
  },
- "weighted": false,
+ "weighted": true,
  "source": "spec 1001040-m5-sparkle.spec.json",
  "verify": {
   "ok": true,
@@ -249,7 +229,7 @@
    "default_view": "wiki",
    "pages": 1,
    "front_page": "wiki_content/course-home.html",
-   "assignment_groups": 4,
+   "assignment_groups": 2,
    "group_refs": 9,
    "quizzes": 1,
    "assignments": 6,
@@ -259,6 +239,6 @@
   }
  },
  "status": "ready",
- "spec_sha": "406b965b2308862f3f1ef7b553dca01bb1c8184d3047846044577ba09bf2c220",
+ "spec_sha": "b040686129335bdcd32ce3da72152b6e081cd165606577d182df9677f754844d",
  "art_pack": null
 }

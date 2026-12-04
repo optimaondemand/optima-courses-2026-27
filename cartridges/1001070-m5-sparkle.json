@@ -4,9 +4,9 @@
  "code": "1001070",
  "title": "M/J Language Arts 3 · The Lottery (Sparkle)",
  "file": "cartridges/1001070-m5-sparkle.imscc",
- "bytes": 27738,
- "version": "2026.12.03",
- "built": "2026-12-03T16:55:17",
+ "bytes": 27730,
+ "version": "2026.12.04",
+ "built": "2026-12-04T13:49:15",
  "front_page": "wiki_content/course-home.html",
  "items": 10,
  "modules": [
@@ -38,36 +38,26 @@
  },
  "weights": [
   {
-   "title": "Lessons",
-   "weight": 0
+   "title": "Homework and Completion",
+   "weight": 60
   },
   {
-   "title": "Project",
-   "weight": 0
-  },
-  {
-   "title": "Discussions",
-   "weight": 0
+   "title": "Projects and Assessments",
+   "weight": 40
   }
  ],
  "groups": [
   {
-   "id": "g45013b7159d53897c4a558679a806387",
-   "title": "Lessons",
-   "weight": 0.0,
+   "id": "g963203e1f9cfaae6b1705fc1459c1954",
+   "title": "Homework and Completion",
+   "weight": 60.0,
    "position": 1
   },
   {
-   "id": "gb347c663a0f533b0928d3093f4e2537e",
-   "title": "Project",
-   "weight": 0.0,
+   "id": "ga6c3c6306e3910e51807e27489150ac0",
+   "title": "Projects and Assessments",
+   "weight": 40.0,
    "position": 2
-  },
-  {
-   "id": "g4684bc176917ca36f875e4955e49a8d3",
-   "title": "Discussions",
-   "weight": 0.0,
-   "position": 3
   }
  ],
  "graded_items": [
@@ -83,7 +73,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g45013b7159d53897c4a558679a806387",
+   "group": "g963203e1f9cfaae6b1705fc1459c1954",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -101,7 +91,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g45013b7159d53897c4a558679a806387",
+   "group": "g963203e1f9cfaae6b1705fc1459c1954",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -119,7 +109,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g45013b7159d53897c4a558679a806387",
+   "group": "g963203e1f9cfaae6b1705fc1459c1954",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -137,7 +127,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g45013b7159d53897c4a558679a806387",
+   "group": "g963203e1f9cfaae6b1705fc1459c1954",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -155,7 +145,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g45013b7159d53897c4a558679a806387",
+   "group": "g963203e1f9cfaae6b1705fc1459c1954",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -173,7 +163,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g45013b7159d53897c4a558679a806387",
+   "group": "g963203e1f9cfaae6b1705fc1459c1954",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -191,7 +181,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g45013b7159d53897c4a558679a806387",
+   "group": "g963203e1f9cfaae6b1705fc1459c1954",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -209,7 +199,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g45013b7159d53897c4a558679a806387",
+   "group": "g963203e1f9cfaae6b1705fc1459c1954",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -227,7 +217,7 @@
    "points": 100.0,
    "points_editable": true,
    "graded": true,
-   "group": "gb347c663a0f533b0928d3093f4e2537e",
+   "group": "ga6c3c6306e3910e51807e27489150ac0",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -245,7 +235,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g4684bc176917ca36f875e4955e49a8d3",
+   "group": "g963203e1f9cfaae6b1705fc1459c1954",
    "published": false,
    "due_at": null,
    "unlock_at": null,
@@ -258,7 +248,7 @@
   "module_meta": "course_settings/module_meta.xml",
   "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
  },
- "weighted": false,
+ "weighted": true,
  "source": "spec 1001070-m5-sparkle.spec.json",
  "verify": {
   "ok": true,
@@ -280,7 +270,7 @@
    "default_view": "wiki",
    "pages": 1,
    "front_page": "wiki_content/course-home.html",
-   "assignment_groups": 3,
+   "assignment_groups": 2,
    "group_refs": 10,
    "quizzes": 0,
    "assignments": 9,
@@ -290,6 +280,6 @@
   }
  },
  "status": "ready",
- "spec_sha": "e40f8bb3462f987cccb86d19d1c98a417c825c3793a61c4b85d9db07e0ff97c8",
+ "spec_sha": "7b5cd9239d9ae648bcdfe656fe0efd0987ce579498780d75bc79f6032fd41d28",
  "art_pack": null
 }
