@@ -4,29 +4,29 @@
  "code": "5010045",
  "title": "Language Arts - Grade Four · Number the Stars (Sparkle)",
  "file": "cartridges/5010045-m15-sparkle.imscc",
- "bytes": 85836,
+ "bytes": 104486,
  "version": "2026.12.04",
- "built": "2026-12-04T20:44:13",
+ "built": "2026-12-04T21:26:54",
  "front_page": "wiki_content/course-home.html",
- "items": 43,
+ "items": 45,
  "modules": [
   {
    "id": "m_nts",
    "title": "Number the Stars (Weeks 15-19)",
    "gid": "gd77ae8591bba7150ef3f08ac0826d77f",
    "published": true,
-   "items": 43,
+   "items": 45,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 7,
   "assignments": 29,
-  "quizzes": 3,
+  "quizzes": 5,
   "discussions": 0,
   "files": 0,
   "modules": 1,
-  "items": 43
+  "items": 45
  },
  "weights": [
   {
@@ -606,6 +606,44 @@
    "lock_at": null
   },
   {
+   "id": "q_w15_checkin",
+   "type": "quiz",
+   "title": "Week 15 Check-In: Bridge to Number the Stars",
+   "gid": "g4f26abe2dfdde461db7eb38ecc1299ba",
+   "xml": "g4f26abe2dfdde461db7eb38ecc1299ba/assessment_meta.xml",
+   "module": "m_nts",
+   "week": 15,
+   "kind": "check-in",
+   "points": 14.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g4f60d888ab23d16d6253b028c47cd10c",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w16_checkin",
+   "type": "quiz",
+   "title": "Week 16 Check-In: Number the Stars",
+   "gid": "g63b7abb5c441700217aaad8193210a3d",
+   "xml": "g63b7abb5c441700217aaad8193210a3d/assessment_meta.xml",
+   "module": "m_nts",
+   "week": 16,
+   "kind": "check-in",
+   "points": 14.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g4f60d888ab23d16d6253b028c47cd10c",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "q_w17_checkin",
    "type": "quiz",
    "title": "Week 17 Check-In: Number the Stars",
@@ -675,34 +713,34 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 43,
+   "resources": 47,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 33,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 35,
     "webcontent": 7,
-    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 5
    },
-   "organization_items": 38,
+   "organization_items": 40,
    "modules": 1,
-   "module_items": 43,
+   "module_items": 45,
    "module_item_types": {
     "WikiPage": 6,
     "ContextModuleSubHeader": 5,
     "Assignment": 29,
-    "Quizzes::Quiz": 3
+    "Quizzes::Quiz": 5
    },
    "default_view": "wiki",
    "pages": 7,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 5,
-   "group_refs": 35,
-   "quizzes": 3,
+   "group_refs": 39,
+   "quizzes": 5,
    "assignments": 29,
    "discussions": 0,
    "files": 0,
-   "points_listed": 384.0
+   "points_listed": 440.0
   }
  },
  "status": "ready",
- "spec_sha": "b94436098e4a622c83d9628cbfa4a7208fcc88f91a52c8a9bbe4e2e285025f7d",
+ "spec_sha": "d2a4b473a03b957af9f29ad088dbdfad5bba449e4bbaa513e80e612580f7d4f7",
  "art_pack": null
 }
