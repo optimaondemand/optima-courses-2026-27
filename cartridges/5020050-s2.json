@@ -4,18 +4,18 @@
  "code": "5020050",
  "title": "Grade 4 Science, Semester 2 (Weeks 16-30)",
  "file": "cartridges/5020050-s2.imscc",
- "bytes": 94157,
+ "bytes": 97042,
  "version": "2026.12.04",
- "built": "2026-12-04T21:01:00",
+ "built": "2026-12-04T21:08:05",
  "front_page": "wiki_content/course-home.html",
- "items": 49,
+ "items": 53,
  "modules": [
   {
    "id": "m_u04",
    "title": "Unit 4: Natural Forces & Safety Engineering",
    "gid": "gfc822fd74a796a2f85d31abd0337f745",
    "published": true,
-   "items": 7,
+   "items": 8,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -23,7 +23,7 @@
    "title": "Unit 5: Energy, Motion & Collisions",
    "gid": "g351c6833816e331bca66879918450cc4",
    "published": true,
-   "items": 22,
+   "items": 23,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -31,7 +31,7 @@
    "title": "Unit 6: Motion, Waves, Matter & Magnets",
    "gid": "g789d6302000b9c447846faa6255613ff",
    "published": true,
-   "items": 13,
+   "items": 14,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -39,18 +39,18 @@
    "title": "Unit 7: Properties & Changes of Matter",
    "gid": "g2635fdc963b3bd7b0d3d898ee350b604",
    "published": true,
-   "items": 7,
+   "items": 8,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
-  "pages": 1,
+  "pages": 5,
   "assignments": 30,
   "quizzes": 4,
   "discussions": 0,
   "files": 0,
   "modules": 4,
-  "items": 49
+  "items": 53
  },
  "weights": [
   {
@@ -706,22 +706,23 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 40,
+   "resources": 44,
    "resource_types": {
     "associatedcontent/imscc_xmlv1p1/learning-application-resource": 35,
-    "webcontent": 1,
+    "webcontent": 5,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 4
    },
-   "organization_items": 34,
+   "organization_items": 38,
    "modules": 4,
-   "module_items": 49,
+   "module_items": 53,
    "module_item_types": {
+    "WikiPage": 4,
     "ContextModuleSubHeader": 15,
     "Assignment": 30,
     "Quizzes::Quiz": 4
    },
    "default_view": "wiki",
-   "pages": 1,
+   "pages": 5,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 2,
    "group_refs": 38,
@@ -733,6 +734,6 @@
   }
  },
  "status": "ready",
- "spec_sha": "805141e7a93e7b1164af7cfd6ce0c3859e7a3d7531ca9273d177b29579f47a46",
+ "spec_sha": "bbca9b135893174d3219d997796859e608ab6fee4ff8300ce20d00bf6e1bc167",
  "art_pack": null
 }

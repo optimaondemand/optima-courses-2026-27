@@ -19,7 +19,44 @@
   }
  ],
  "rubrics": [],
- "pages": [],
+ "pages": [
+  {
+   "id": "p_u06_family_guide",
+   "title": "Family Guide: Unit 6 · Fossils & Earth History",
+   "published": true,
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/optima-3rd-science/parent-guide-unit-6.html\" style=\"width: 100%; height: 2200px; border: 0;\" title=\"Family Guide: Unit 6 · Fossils &amp; Earth History\" loading=\"lazy\"></iframe></p>"
+  },
+  {
+   "id": "p_u07_family_guide",
+   "title": "Family Guide: Unit 7 · Plants & Environmental Interactions",
+   "published": true,
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/optima-3rd-science/parent-guide-unit-7.html\" style=\"width: 100%; height: 2200px; border: 0;\" title=\"Family Guide: Unit 7 · Plants &amp; Environmental Interactions\" loading=\"lazy\"></iframe></p>"
+  },
+  {
+   "id": "p_u08_family_guide",
+   "title": "Family Guide: Unit 8 · Human Impact & Conservation",
+   "published": true,
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/optima-3rd-science/parent-guide-unit-8.html\" style=\"width: 100%; height: 2200px; border: 0;\" title=\"Family Guide: Unit 8 · Human Impact &amp; Conservation\" loading=\"lazy\"></iframe></p>"
+  },
+  {
+   "id": "p_u09_family_guide",
+   "title": "Family Guide: Unit 9 · Matter & Energy",
+   "published": true,
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/optima-3rd-science/parent-guide-unit-9.html\" style=\"width: 100%; height: 2200px; border: 0;\" title=\"Family Guide: Unit 9 · Matter &amp; Energy\" loading=\"lazy\"></iframe></p>"
+  },
+  {
+   "id": "p_u10_family_guide",
+   "title": "Family Guide: Unit 10 · Florida Ecosystems",
+   "published": true,
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/optima-3rd-science/parent-guide-unit-10.html\" style=\"width: 100%; height: 2200px; border: 0;\" title=\"Family Guide: Unit 10 · Florida Ecosystems\" loading=\"lazy\"></iframe></p>"
+  },
+  {
+   "id": "p_u11_family_guide",
+   "title": "Family Guide: Unit 11 · National Park Capstone",
+   "published": true,
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/optima-3rd-science/parent-guide-unit-11.html\" style=\"width: 100%; height: 2200px; border: 0;\" title=\"Family Guide: Unit 11 · National Park Capstone\" loading=\"lazy\"></iframe></p>"
+  }
+ ],
  "assignments": [
   {
    "id": "a_w17_l01",
@@ -1458,6 +1495,11 @@
    "sequential": false,
    "items": [
     {
+     "type": "page",
+     "ref": "p_u06_family_guide",
+     "completion": "must_view"
+    },
+    {
      "type": "header",
      "title": "Week 17"
     },
@@ -1487,6 +1529,11 @@
    "published": true,
    "sequential": false,
    "items": [
+    {
+     "type": "page",
+     "ref": "p_u07_family_guide",
+     "completion": "must_view"
+    },
     {
      "type": "header",
      "title": "Week 18"
@@ -1566,6 +1613,11 @@
    "sequential": false,
    "items": [
     {
+     "type": "page",
+     "ref": "p_u08_family_guide",
+     "completion": "must_view"
+    },
+    {
      "type": "header",
      "title": "Week 22"
     },
@@ -1644,6 +1696,11 @@
    "sequential": false,
    "items": [
     {
+     "type": "page",
+     "ref": "p_u09_family_guide",
+     "completion": "must_view"
+    },
+    {
      "type": "header",
      "title": "Week 26"
     },
@@ -1705,6 +1762,11 @@
    "published": true,
    "sequential": false,
    "items": [
+    {
+     "type": "page",
+     "ref": "p_u10_family_guide",
+     "completion": "must_view"
+    },
     {
      "type": "header",
      "title": "Week 29"
@@ -1768,6 +1830,11 @@
    "sequential": false,
    "items": [
     {
+     "type": "page",
+     "ref": "p_u11_family_guide",
+     "completion": "must_view"
+    },
+    {
      "type": "header",
      "title": "Week 32"
     },
@@ -1811,6 +1878,6 @@
  "source": {
   "folder": "optima-3rd-science (C:\\repos), main branch",
   "authority": "Unit titles and lesson ranges from assessments/g3-sci-u06..u11-quiz.json. Lesson titles from each page's <title>.",
-  "note": "Lessons are iframes to optimaondemand.github.io/optima-3rd-science, one submission assignment per lesson (2 per week). Unit quizzes from assessments/g3-sci-uNN-quiz.json (multiple choice only; true/false, multiple-answer and matching items dropped by the builder). Points and groups set by the builder: lessons 10 pts, quizzes 1 pt per question, Lessons 60% / Unit Quizzes 40%, 2 quiz attempts. VR activity pages are not in this kit."
+  "note": "Lessons are iframes to optimaondemand.github.io/optima-3rd-science, one submission assignment per lesson (2 per week). Unit quizzes from assessments/g3-sci-uNN-quiz.json (multiple choice only; true/false, multiple-answer and matching items dropped by the builder). Points and groups set by the builder: lessons 10 pts, quizzes 1 pt per question, Lessons 60% / Unit Quizzes 40%, 2 quiz attempts. Each unit module opens with its family guide page (parent-guide-unit-N.html, view to complete) where the repo has one. VR activity pages are not in this kit."
  }
 }

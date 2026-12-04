@@ -19,7 +19,32 @@
   }
  ],
  "rubrics": [],
- "pages": [],
+ "pages": [
+  {
+   "id": "p_u04_family_guide",
+   "title": "Family Guide: Unit 4 · Natural Forces & Safety Engineering",
+   "published": true,
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/optima-4th-science/parent-guide-unit-4.html\" style=\"width: 100%; height: 2200px; border: 0;\" title=\"Family Guide: Unit 4 · Natural Forces &amp; Safety Engineering\" loading=\"lazy\"></iframe></p>"
+  },
+  {
+   "id": "p_u05_family_guide",
+   "title": "Family Guide: Unit 5 · Energy, Motion & Collisions",
+   "published": true,
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/optima-4th-science/parent-guide-unit-5.html\" style=\"width: 100%; height: 2200px; border: 0;\" title=\"Family Guide: Unit 5 · Energy, Motion &amp; Collisions\" loading=\"lazy\"></iframe></p>"
+  },
+  {
+   "id": "p_u06_family_guide",
+   "title": "Family Guide: Unit 6 · Motion, Waves, Matter & Magnets",
+   "published": true,
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/optima-4th-science/parent-guide-unit-6.html\" style=\"width: 100%; height: 2200px; border: 0;\" title=\"Family Guide: Unit 6 · Motion, Waves, Matter &amp; Magnets\" loading=\"lazy\"></iframe></p>"
+  },
+  {
+   "id": "p_u07_family_guide",
+   "title": "Family Guide: Unit 7 · Properties & Changes of Matter",
+   "published": true,
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/optima-4th-science/parent-guide-unit-7.html\" style=\"width: 100%; height: 2200px; border: 0;\" title=\"Family Guide: Unit 7 · Properties &amp; Changes of Matter\" loading=\"lazy\"></iframe></p>"
+  }
+ ],
  "assignments": [
   {
    "id": "a_w16_l01",
@@ -772,6 +797,11 @@
    "sequential": false,
    "items": [
     {
+     "type": "page",
+     "ref": "p_u04_family_guide",
+     "completion": "must_view"
+    },
+    {
      "type": "header",
      "title": "Week 16"
     },
@@ -817,6 +847,11 @@
    "published": true,
    "sequential": false,
    "items": [
+    {
+     "type": "page",
+     "ref": "p_u05_family_guide",
+     "completion": "must_view"
+    },
     {
      "type": "header",
      "title": "Week 18"
@@ -944,6 +979,11 @@
    "sequential": false,
    "items": [
     {
+     "type": "page",
+     "ref": "p_u06_family_guide",
+     "completion": "must_view"
+    },
+    {
      "type": "header",
      "title": "Week 25"
     },
@@ -1022,6 +1062,11 @@
    "sequential": false,
    "items": [
     {
+     "type": "page",
+     "ref": "p_u07_family_guide",
+     "completion": "must_view"
+    },
+    {
      "type": "header",
      "title": "Week 29"
     },
@@ -1065,6 +1110,6 @@
  "source": {
   "folder": "optima-4th-science (C:\\repos), main branch",
   "authority": "Unit titles and lesson ranges from the module map in Claude outputs/G4-Science-Q2-Q4-v2.imscc. Lesson titles from each page's <title>.",
-  "note": "Lessons are iframes to optimaondemand.github.io/optima-4th-science, one submission assignment per lesson (2 per week). Unit summatives are the course's own essay assessments, taken unchanged from Claude outputs/G4-Science-Q2-Q4-v2.imscc (teacher-graded, 25 pts each, 1 attempt; the course has no multiple-choice unit quizzes). Builder's choice, 4 Dec 2026. Lessons 10 pts; Lessons 60% / Unit Quizzes 40%. VR activity pages are not in this kit."
+  "note": "Lessons are iframes to optimaondemand.github.io/optima-4th-science, one submission assignment per lesson (2 per week). Unit summatives are the course's own essay assessments, taken unchanged from Claude outputs/G4-Science-Q2-Q4-v2.imscc (teacher-graded, 25 pts each, 1 attempt; the course has no multiple-choice unit quizzes). Builder's choice, 4 Dec 2026. Lessons 10 pts; Lessons 60% / Unit Quizzes 40%. Each unit module opens with its family guide page (parent-guide-unit-N.html, view to complete) where the repo has one. VR activity pages are not in this kit."
  }
 }

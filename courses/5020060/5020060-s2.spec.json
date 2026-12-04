@@ -19,7 +19,14 @@
   }
  ],
  "rubrics": [],
- "pages": [],
+ "pages": [
+  {
+   "id": "p_u03_family_guide",
+   "title": "Family Guide: Unit 3 · Forces, Plants, and Body Systems",
+   "published": true,
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/optima-5th-science/parent-guide-unit-3.html\" style=\"width: 100%; height: 2200px; border: 0;\" title=\"Family Guide: Unit 3 · Forces, Plants, and Body Systems\" loading=\"lazy\"></iframe></p>"
+  }
+ ],
  "assignments": [
   {
    "id": "a_w16_l01",
@@ -1149,6 +1156,11 @@
    "sequential": false,
    "items": [
     {
+     "type": "page",
+     "ref": "p_u03_family_guide",
+     "completion": "must_view"
+    },
+    {
      "type": "header",
      "title": "Week 16"
     },
@@ -1428,6 +1440,6 @@
  "source": {
   "folder": "optima-5th-science (C:\\repos), main branch",
   "authority": "Unit titles and lesson ranges from canvas-quizzes/g5-sci-u03..u05/questions.json and coverage.md (Unit 3 runs past the semester line; this kit carries its weeks 16-19, the weeks its quiz covers). Lesson titles from each page's <title>.",
-  "note": "Lessons are iframes to optimaondemand.github.io/optima-5th-science, one submission assignment per lesson (2 per week). Unit quizzes from canvas-quizzes/g5-sci-u0N/questions.json (multiple choice only; true/false, multiple-answer and matching items dropped by the builder). Points and groups set by the builder: lessons 10 pts, quizzes 1 pt per question, Lessons 60% / Unit Quizzes 40%, 2 quiz attempts. VR activity pages are not in this kit."
+  "note": "Lessons are iframes to optimaondemand.github.io/optima-5th-science, one submission assignment per lesson (2 per week). Unit quizzes from canvas-quizzes/g5-sci-u0N/questions.json (multiple choice only; true/false, multiple-answer and matching items dropped by the builder). Points and groups set by the builder: lessons 10 pts, quizzes 1 pt per question, Lessons 60% / Unit Quizzes 40%, 2 quiz attempts. Each unit module opens with its family guide page (parent-guide-unit-N.html, view to complete) where the repo has one. VR activity pages are not in this kit."
  }
 }
