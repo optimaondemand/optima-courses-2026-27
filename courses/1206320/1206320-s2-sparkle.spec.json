@@ -909,8 +909,8 @@
   },
   {
    "id": "geo_p_lesson-11-02-rotations-of-2d-solids",
-   "title": "Lesson 11.02 Rotations of 2D Solids",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s2-sparkle/11-02-rotations-of-2d-solids.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson 11.02 Rotations of 2D Solids\" loading=\"lazy\"></iframe></p>",
+   "title": "Lesson 11.02 Rotations of 2D Figures",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s2-sparkle/11-02-rotations-of-2d-solids.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson 11.02 Rotations of 2D Figures\" loading=\"lazy\"></iframe></p>",
    "published": true
   },
   {
@@ -1667,25 +1667,6 @@
    "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
   },
   {
-   "id": "geo_a_review-of-transformations-2",
-   "title": "Review of Transformations",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s2/module-10/review-of-transformations-2.html\" style=\"width:100%;height:840px;border:none;\" allowfullscreen=\"\" title=\"Review of Transformations\" loading=\"lazy\"></iframe></p>",
-   "points": 10.0,
-   "group": "geo_ag_reviews",
-   "grading_type": "points",
-   "published": true,
-   "submission_types": "external_tool",
-   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
-   "external_tool_external_identifier": "800",
-   "external_tool_new_tab": false,
-   "external_tool_custom": {
-    "id": "7442"
-   },
-   "resource_link_lookup_uuid": "af462c34-3c00-45d5-b06e-81d5cef8807b",
-   "lti_title": "WirisQuizzes LTI 1.3",
-   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
-  },
-  {
    "id": "geo_a_lesson-10-01-independent-practice",
    "title": "Lesson 10.01 Independent Practice",
    "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s2/module-10/lesson-10-01-independent-practice.html\" style=\"width:100%;height:840px;border:none;\" allowfullscreen=\"\" title=\"Lesson 10.01 Independent Practice\" loading=\"lazy\"></iframe></p>",
@@ -2018,6 +1999,293 @@
    "resource_link_lookup_uuid": "d627267c-b2fc-4f0c-9e92-b9db48636380",
    "lti_title": "WirisQuizzes LTI 1.3",
    "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "geo_q_review-of-transformations",
+   "title": "Review of Transformations",
+   "quiz_type": "assignment",
+   "description": "<p>Ten questions on translations, reflections, rotations and dilations in the coordinate plane. Each question is worth 1 point. You have two attempts; your higher score counts.</p>",
+   "points": 10,
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "group": "geo_ag_reviews",
+   "published": true,
+   "kind": "quiz",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>Point A(&minus;3, 4) is translated 5 units right and 2 units down. What are the coordinates of A&prime;?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "(2, 2)",
+       "correct": true,
+       "feedback": "Right 5 adds 5 to x and down 2 subtracts 2 from y."
+      },
+      {
+       "text": "(&minus;8, 6)",
+       "correct": false,
+       "feedback": "That moves 5 left and 2 up. Right adds to x; down subtracts from y."
+      },
+      {
+       "text": "(2, 6)",
+       "correct": false,
+       "feedback": "Down means the y-coordinate goes down: subtract 2 from y."
+      },
+      {
+       "text": "(&minus;1, 9)",
+       "correct": false,
+       "feedback": "The 5 belongs to x (right) and the 2 to y (down)."
+      }
+     ]
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>A triangle slides 4 units left and 3 units up. Which rule describes this translation?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "(<i>x</i>, <i>y</i>) &rarr; (<i>x</i> &minus; 4, <i>y</i> + 3)",
+       "correct": true,
+       "feedback": "Left 4 subtracts 4 from every x; up 3 adds 3 to every y."
+      },
+      {
+       "text": "(<i>x</i>, <i>y</i>) &rarr; (<i>x</i> + 4, <i>y</i> &minus; 3)",
+       "correct": false,
+       "feedback": "That slides 4 right and 3 down. Left subtracts from x; up adds to y."
+      },
+      {
+       "text": "(<i>x</i>, <i>y</i>) &rarr; (<i>x</i> &minus; 3, <i>y</i> + 4)",
+       "correct": false,
+       "feedback": "The left-right move changes x and the up-down move changes y: 4 goes with x, 3 with y."
+      },
+      {
+       "text": "(<i>x</i>, <i>y</i>) &rarr; (<i>x</i> + 4, <i>y</i> + 3)",
+       "correct": false,
+       "feedback": "Up 3 is right, but left 4 subtracts 4 from x."
+      }
+     ]
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Point B(6, &minus;3) is reflected over the <i>x</i>-axis. What are the coordinates of B&prime;?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "(6, 3)",
+       "correct": true,
+       "feedback": "Over the x-axis the point keeps its x-coordinate and its y-coordinate changes sign: (x, y) &rarr; (x, &minus;y)."
+      },
+      {
+       "text": "(&minus;6, &minus;3)",
+       "correct": false,
+       "feedback": "That is a reflection over the y-axis. Over the x-axis, x stays and y changes sign."
+      },
+      {
+       "text": "(&minus;6, 3)",
+       "correct": false,
+       "feedback": "Both signs changed: that is a 180&deg; rotation about the origin, not a reflection over the x-axis."
+      },
+      {
+       "text": "(&minus;3, 6)",
+       "correct": false,
+       "feedback": "Swapping the coordinates reflects over the line y = x."
+      }
+     ]
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Point D(2, &minus;7) is reflected over the line <i>y</i> = <i>x</i>. What are the coordinates of D&prime;?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "(&minus;7, 2)",
+       "correct": true,
+       "feedback": "Over the line y = x the coordinates trade places: (x, y) &rarr; (y, x)."
+      },
+      {
+       "text": "(7, &minus;2)",
+       "correct": false,
+       "feedback": "Swapping and changing both signs reflects over y = &minus;x."
+      },
+      {
+       "text": "(2, 7)",
+       "correct": false,
+       "feedback": "That reflects over the x-axis. Over y = x the two coordinates trade places."
+      },
+      {
+       "text": "(7, 2)",
+       "correct": false,
+       "feedback": "That is a 90&deg; counterclockwise rotation, (x, y) &rarr; (&minus;y, x). Over y = x nothing changes sign."
+      }
+     ]
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Point E(3, 1) is rotated 90&deg; counterclockwise about the origin. What are the coordinates of E&prime;?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "(&minus;1, 3)",
+       "correct": true,
+       "feedback": "A 90&deg; counterclockwise turn about the origin is (x, y) &rarr; (&minus;y, x)."
+      },
+      {
+       "text": "(1, &minus;3)",
+       "correct": false,
+       "feedback": "That is a 90&deg; clockwise turn, (x, y) &rarr; (y, &minus;x)."
+      },
+      {
+       "text": "(&minus;3, &minus;1)",
+       "correct": false,
+       "feedback": "That is a half turn (180&deg;). A quarter turn counterclockwise is (x, y) &rarr; (&minus;y, x)."
+      },
+      {
+       "text": "(1, 3)",
+       "correct": false,
+       "feedback": "Swapping alone reflects over y = x. A quarter turn also changes the sign of the new x-coordinate."
+      }
+     ]
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Point F(&minus;4, 5) is rotated 180&deg; about the origin. What are the coordinates of F&prime;?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "(4, &minus;5)",
+       "correct": true,
+       "feedback": "A 180&deg; rotation about the origin changes the sign of both coordinates: (x, y) &rarr; (&minus;x, &minus;y)."
+      },
+      {
+       "text": "(&minus;5, &minus;4)",
+       "correct": false,
+       "feedback": "That is a 90&deg; counterclockwise turn. A 180&deg; turn changes the sign of both coordinates."
+      },
+      {
+       "text": "(5, 4)",
+       "correct": false,
+       "feedback": "That is a 90&deg; clockwise turn. A 180&deg; turn keeps the order and changes both signs."
+      },
+      {
+       "text": "(4, 5)",
+       "correct": false,
+       "feedback": "Only x changed sign: that reflects over the y-axis."
+      }
+     ]
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Point G(&minus;2, 4) is dilated by a scale factor of 3, centered at the origin. What are the coordinates of G&prime;?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "(&minus;6, 12)",
+       "correct": true,
+       "feedback": "About the origin, a dilation by k is (x, y) &rarr; (kx, ky), so multiply both coordinates by 3."
+      },
+      {
+       "text": "(1, 7)",
+       "correct": false,
+       "feedback": "Adding 3 slides the point. A dilation multiplies each coordinate by the scale factor."
+      },
+      {
+       "text": "(&minus;2/3, 4/3)",
+       "correct": false,
+       "feedback": "Dividing by 3 would shrink the figure. A scale factor of 3 multiplies each coordinate by 3."
+      },
+      {
+       "text": "(&minus;6, 4)",
+       "correct": false,
+       "feedback": "Both coordinates are multiplied by the scale factor, not just x."
+      }
+     ]
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>A pentagon is dilated by a scale factor of 1/2. Which statement is true about the image?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "It is similar to the pentagon: its sides are half as long and its angles are the same.",
+       "correct": true,
+       "feedback": "A dilation multiplies every length by the scale factor and keeps every angle, so the image is similar to the original."
+      },
+      {
+       "text": "It is congruent to the pentagon, because a dilation keeps the shape.",
+       "correct": false,
+       "feedback": "A dilation keeps the shape but changes the size (unless the scale factor is 1), so the image is similar, not congruent."
+      },
+      {
+       "text": "Its sides are half as long and its angles are half as large.",
+       "correct": false,
+       "feedback": "A dilation never changes angle measures; only lengths are scaled."
+      },
+      {
+       "text": "Its sides are twice as long, because 1/2 is the scale factor.",
+       "correct": false,
+       "feedback": "A scale factor between 0 and 1 is a reduction: lengths are multiplied by 1/2."
+      }
+     ]
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which transformation reverses the orientation of a figure (a vertex order that runs clockwise runs counterclockwise in the image)?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "A reflection",
+       "correct": true,
+       "feedback": "A reflection flips the figure, so its vertex order runs the other way. Translations, rotations and dilations keep the orientation."
+      },
+      {
+       "text": "A translation",
+       "correct": false,
+       "feedback": "A translation slides every point the same way, so the vertex order keeps its direction."
+      },
+      {
+       "text": "A rotation of 90&deg;",
+       "correct": false,
+       "feedback": "A rotation turns the figure but keeps the direction of its vertex order."
+      },
+      {
+       "text": "A dilation by a scale factor of 2",
+       "correct": false,
+       "feedback": "A dilation changes the size but keeps the direction of the vertex order."
+      }
+     ]
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Triangle PQR has vertices P(1, 2), Q(4, 2) and R(4, 6). Its image has vertices P&prime;(&minus;2, 1), Q&prime;(&minus;2, 4) and R&prime;(&minus;6, 4). Which single transformation maps PQR onto P&prime;Q&prime;R&prime;?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "A rotation of 90&deg; counterclockwise about the origin",
+       "correct": true,
+       "feedback": "Every vertex follows (x, y) &rarr; (&minus;y, x): for example P(1, 2) &rarr; P&prime;(&minus;2, 1). That is the rule for a 90&deg; counterclockwise rotation."
+      },
+      {
+       "text": "A reflection over the line <i>y</i> = <i>x</i>",
+       "correct": false,
+       "feedback": "Over y = x, P(1, 2) would go to (2, 1). Here the new x-coordinate is the opposite of the old y-coordinate."
+      },
+      {
+       "text": "A rotation of 90&deg; clockwise about the origin",
+       "correct": false,
+       "feedback": "Clockwise, P(1, 2) would go to (2, &minus;1)."
+      },
+      {
+       "text": "A reflection over the <i>y</i>-axis",
+       "correct": false,
+       "feedback": "Over the y-axis, P(1, 2) would go to (&minus;1, 2)."
+      }
+     ]
+    }
+   ]
   }
  ],
  "files": [
@@ -2705,8 +2973,8 @@
      "completion": "must_mark_done"
     },
     {
-     "type": "assignment",
-     "ref": "geo_a_review-of-transformations-2",
+     "type": "quiz",
+     "ref": "geo_q_review-of-transformations",
      "title": "Review of Transformations",
      "indent": 1,
      "completion": "must_submit"
@@ -2898,7 +3166,7 @@
     {
      "type": "page",
      "ref": "geo_p_lesson-11-02-rotations-of-2d-solids",
-     "title": "Lesson 11.02 Rotations of 2D Solids",
+     "title": "Lesson 11.02 Rotations of 2D Figures",
      "indent": 0,
      "completion": "must_mark_done"
     },
@@ -3028,6 +3296,6 @@
   }
  ],
  "source": {
-  "note": "Built 2026-12-04 by _src/kit/make_kit_spec.py (optima-kit-work/geo-s2-sparkle) from the original 1206320-s2 spec. Sparkle = the integrated redesign of Semester 2 (Modules 7-11); the original ships unchanged in 1206320-s2. Each of the 38 lesson pages frames its sparkle page at https://optimaondemand.github.io/hs-geometry-honors/s2-sparkle/ (the lesson, checked practice with feedback, three narrated teacher cards, Check Your Understanding). All 51 WirisQuizzes items and 8 other assignment(s) (constructions, worksheet, tessellation) are copied field for field with their rubrics, so grading is unchanged. The 15 Vocabulary, Postulates/Theorems and Lesson Maps pages keep their original frames. Gradebook group 'Reviews & VR' is renamed 'Reviews' (weight unchanged; the course has no VR items). Files are copied, plus Sparkle-Teacher-Notes.md. Only ids gain the geo_ prefix."
+  "note": "Built 2026-12-04 by _src/kit/make_kit_spec.py (optima-kit-work/geo-s2-sparkle) from the original 1206320-s2 spec. Sparkle = the integrated redesign of Semester 2 (Modules 7-11); the original ships unchanged in 1206320-s2. Each of the 38 lesson pages frames its sparkle page at https://optimaondemand.github.io/hs-geometry-honors/s2-sparkle/ (the lesson, checked practice with feedback, three narrated teacher cards, Check Your Understanding). All 50 WirisQuizzes items and 8 other assignment(s) (constructions, worksheet, tessellation) are copied field for field with their rubrics, so grading is unchanged, except the Review of Transformations: its Wiris link (quiz 7442) had an empty assignment page, so it is replaced by a 10-question auto-graded Canvas quiz (same title, 10 points, Reviews group; John, 2026-12-04). Lesson 11.02's page and module item are titled 'Rotations of 2D Figures'. The 15 Vocabulary, Postulates/Theorems and Lesson Maps pages keep their original frames. Gradebook group 'Reviews & VR' is renamed 'Reviews' (weight unchanged; the course has no VR items). Files are copied, plus Sparkle-Teacher-Notes.md. Only ids gain the geo_ prefix."
  }
 }

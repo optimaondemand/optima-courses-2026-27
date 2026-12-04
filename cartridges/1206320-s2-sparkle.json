@@ -4,9 +4,9 @@
  "code": "1206320",
  "title": "Geometry Honors · Semester 2 (Sparkle)",
  "file": "cartridges/1206320-s2-sparkle.imscc",
- "bytes": 564936,
+ "bytes": 573233,
  "version": "2026.12.04",
- "built": "2026-12-04T16:57:01",
+ "built": "2026-12-04T19:26:58",
  "front_page": "wiki_content/course-home.html",
  "items": 146,
  "modules": [
@@ -61,8 +61,8 @@
  ],
  "counts": {
   "pages": 54,
-  "assignments": 59,
-  "quizzes": 0,
+  "assignments": 58,
+  "quizzes": 1,
   "discussions": 0,
   "files": 3,
   "modules": 6,
@@ -824,24 +824,6 @@
    "lock_at": null
   },
   {
-   "id": "geo_a_review-of-transformations-2",
-   "type": "assignment",
-   "title": "Review of Transformations",
-   "gid": "g5924a8bc195f3ca56149f9d438abcb03",
-   "xml": "g5924a8bc195f3ca56149f9d438abcb03/assignment_settings.xml",
-   "module": "geo_m_10",
-   "week": null,
-   "kind": null,
-   "points": 10.0,
-   "points_editable": true,
-   "graded": true,
-   "group": "g75f8921a9190f44b741a7d0da0b68fd8",
-   "published": true,
-   "due_at": null,
-   "unlock_at": null,
-   "lock_at": null
-  },
-  {
    "id": "geo_a_lesson-10-01-independent-practice",
    "type": "assignment",
    "title": "Lesson 10.01 Independent Practice",
@@ -1164,6 +1146,25 @@
    "due_at": null,
    "unlock_at": null,
    "lock_at": null
+  },
+  {
+   "id": "geo_q_review-of-transformations",
+   "type": "quiz",
+   "title": "Review of Transformations",
+   "gid": "g8bbaffec3fc48c34cd7b2cf603ec7cd8",
+   "xml": "g8bbaffec3fc48c34cd7b2cf603ec7cd8/assessment_meta.xml",
+   "module": "geo_m_10",
+   "week": null,
+   "kind": "quiz",
+   "points": 10.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g75f8921a9190f44b741a7d0da0b68fd8",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
   }
  ],
  "settings": {
@@ -1182,7 +1183,8 @@
    "resource_types": {
     "associatedcontent/imscc_xmlv1p1/learning-application-resource": 60,
     "webcontent": 57,
-    "imsbasiclti_xmlv1p3": 51
+    "imsbasiclti_xmlv1p3": 50,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 1
    },
    "organization_items": 112,
    "modules": 6,
@@ -1190,21 +1192,22 @@
    "module_item_types": {
     "ContextModuleSubHeader": 34,
     "WikiPage": 53,
-    "Assignment": 59
+    "Assignment": 58,
+    "Quizzes::Quiz": 1
    },
    "default_view": "wiki",
    "pages": 54,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 3,
-   "group_refs": 59,
-   "quizzes": 0,
-   "assignments": 59,
+   "group_refs": 60,
+   "quizzes": 1,
+   "assignments": 58,
    "discussions": 0,
    "files": 3,
-   "points_listed": 710.0
+   "points_listed": 720.0
   }
  },
  "status": "ready",
- "spec_sha": "27073d5f3cd654b1dbf4d45464ab11863ca04ffadd1b85ec744afc77101f7758",
+ "spec_sha": "f123d3b0d23216451651f587671c4d1f033f45271fe69817ff08e70a3b92fd4e",
  "art_pack": null
 }

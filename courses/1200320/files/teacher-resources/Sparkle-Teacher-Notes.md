@@ -14,6 +14,9 @@
 - **Headset VR removed.** The 18 "VR Lesson Resources" pages are gone. Each lesson that had one now holds a hidden placeholder for a Canvas-3D activity, which will come in a later release. The gradebook group "Reviews & VR" is now called "Reviews". Its weight is unchanged.
 - **Honors.** The Honors kit adds four lessons: 9.02c, 10.03c, 11.03c and 11.03d.
 - **Lesson 11.01a was written new.** It was empty in the original course, so it was written from its standards (types of data and choosing displays; interpreting distributions). All of its data are made up and labeled that way.
+- **7.02b uses real gravity.** The original's thrown-ball and rocket numbers did not fit Earth's gravity. The page now uses h = −16t² + v₀t + h₀ in feet (ignoring air resistance), with clean launch values.
+- **8.01b Desmos.** The first graph now opens a corrected copy written in x, so the curve shows at once.
+- **Multiple choice.** On the lesson pages, the choices appear in a fixed scrambled order, so the right answer is not usually in the same position.
 - **Practice data.** Every context number that did not come from the original lessons is labeled "(made-up numbers)" or "(made-up data)". So are the survey data in Module 11.
 
 ## Corrections to the original lessons
@@ -53,7 +56,6 @@ The page wording also fixes definitions the original stated loosely or wrongly. 
 - f(kx) with k > 1 compresses the graph.
 - A segment of a segmented bar graph shows a conditional relative frequency.
 
-## Two pages to know about
+## A page to know about
 
-- **8.01b.** The first Desmos graph is saved in the letter t instead of x, so Desmos offers a slider and draws no curve. The card tells students to change t to x.
 - **10.03a.** Several saved Desmos graphs contain leftover expressions from other graphs. Each card names them and tells students which to ignore.

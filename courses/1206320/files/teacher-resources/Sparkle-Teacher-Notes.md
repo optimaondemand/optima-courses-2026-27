@@ -11,10 +11,14 @@
   - a Check Your Understanding tab with a short written reflection.
 
   Students can save their work as a PDF for their own notes. That PDF is not a submission.
-- **Grading is unchanged.** Every graded item is the original item, with the same points, groups and rubrics: the WirisQuizzes Independent Practice, mid-module checks, summative reviews and summative assessments; the six construction assignments; the 9.04 worksheet; the 10.07 tessellation. The page's own practice is ungraded.
+- **Grading is unchanged** (except the Review of Transformations, below). Every other graded item is the original item, with the same points, groups and rubrics: the WirisQuizzes Independent Practice, mid-module checks, summative reviews and summative assessments; the six construction assignments; the 9.04 worksheet; the 10.07 tessellation. The page's own practice is ungraded.
 - **Construction lessons** (7.03b, 7.06b, 7.07) teach each construction step by step, so a student who finishes the page can do the construction assignment.
 - **Reference pages unchanged.** The Vocabulary, Postulates and Theorems, and Lesson Maps pages are the originals.
 - **Gradebook.** The group "Reviews & VR" is now called "Reviews" (the course has no VR items). Its weight is unchanged.
+- **Review of Transformations.** Its graded item was a WirisQuizzes link with an empty assignment page. In this kit it is a 10-question, auto-graded Canvas quiz (same title, 10 points, Reviews group, two attempts) on translations, reflections, rotations and dilations in the coordinate plane.
+- **Lesson 11.02** is titled "Rotations of 2D Figures" (a flat figure is not a solid). Its Rectangle Rotation Desmos link now opens a corrected copy whose axis line stays on the axis.
+- **Assignment pages corrected.** The construction assignments (7.03b, 7.06b, 7.07) now list the right materials and checklists, and their grading text matches each construction and its rubric. The 9.04 worksheet says "Pythagorean inequalities", the 10.07 tessellation assignment says "repeating tessellation", and the Module 11 Vocabulary page's symmetry line is fixed. Points and rubrics are unchanged.
+- **Multiple choice.** On the lesson pages, the choices appear in a fixed scrambled order, so the right answer is not usually in the same position.
 - **Answer conventions on the pages.** Exact answers are written in simplest radical form and with π (for example 4√5, 24π); decimals are rounded only at the last step; centroids stay as fractions; lengths of fencing or material are rounded up. In transformations, counterclockwise is the positive direction, A′ is the image after one move and A″ after two, and a scale factor is image ÷ preimage. A circle's equation is never typed; students give the center, radius or r², or choose the equation.
 
 ## Corrections to the original lessons
@@ -51,7 +55,7 @@ The redesigned pages fix errors found in the original lesson text. The list belo
 | 10.05 | Example 1: scale factor by dividing x′ by x | compare distances from the origin: 6 ÷ 4 = 3/2 |
 | 10.06 | final images named A′B′C′ / A′B′C′D′ | A″B″C″ / A″B″C″D″ (A′ is the halfway figure) |
 | 10.07 | Example 3(b): garbled angle reasoning | neighboring lines 30° apart give a 60° turn |
-| 11.02 | title "Rotations of 2D Solids"; a disk "generates a sphere or cylinder" | "Rotations of 2D Figures" on the page; a disk makes a sphere or a torus |
+| 11.02 | title "Rotations of 2D Solids"; a disk "generates a sphere or cylinder" | "Rotations of 2D Figures"; a disk makes a sphere or a torus |
 | 11.04 | Example 2 key features: radius 5 | radius 6 (√36) |
 | 11.05 | Example 3: compare with the radius | compare with r² = 36 |
 
@@ -64,13 +68,5 @@ The page wording also fixes definitions the original stated loosely or wrongly. 
 
 ## Items to check in the graded work
 
-These are in the original graded items, which were copied unchanged. They were not edited.
-
-- **Construction assignments (7.03b, 7.06b, 7.07).** All six list "Printed PDF with the provided line segment"; 7.03b's PDF holds a circle and a point. The 7.06b and 7.07 grading text is copied from the tangent assignment. The 7.06b hexagon assignment says "regular hexagon triangle"; the quadrilateral steps say "triangle"; the triangle checklist says "every other arc mark" (it should start at the given point).
-- **9.04 worksheet.** It says "triangle inequalities"; the page calls the a² + b² vs c² test the Pythagorean inequalities. The Triangle Inequality is a different theorem.
-- **10.07 tessellation, Question 8.** It says every tessellation has translation symmetry; that is true only for repeating tessellations.
-- **Review of Transformations.** The graded item is an empty 10-point shell.
 - **WirisQuizzes rounding.** If an item keys an answer from a rounded apothem (8.01b, 8.04a, 8.05) or rounds fencing to the nearest unit (9.08), a student who follows the page may be a few hundredths, or one unit, off. Check those tolerances.
-- **11.02 Desmos graphs.** The five saved Desmos graphs could not be opened during the build; the trapezoid graph may spin about a parallel side, which would make a different solid than the page describes.
-- **Module 11 Vocabulary page.** It still says a circle is symmetric about the x- and y-axes (true only when the center is the origin).
 - **Source pictures.** The original Review of Transformations and 10.01 pages link to pictures that are missing from the course export; the redesigned pages redraw them.
