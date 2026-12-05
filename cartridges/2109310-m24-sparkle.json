@@ -4,29 +4,29 @@
  "code": "2109310",
  "title": "09 HS World Hist SP 2109310",
  "file": "cartridges/2109310-m24-sparkle.imscc",
- "bytes": 27102,
- "version": "2026.11.20",
- "built": "2026-11-20T21:32:25",
+ "bytes": 32272,
+ "version": "2026.12.04",
+ "built": "2026-12-04T21:02:06",
  "front_page": "wiki_content/course-home.html",
- "items": 9,
+ "items": 10,
  "modules": [
   {
    "id": "m_24",
    "title": "The Enlightenment",
    "gid": "g9acc584cfebe114a789e6e744e8253f7",
    "published": true,
-   "items": 9,
+   "items": 10,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
-  "assignments": 1,
+  "assignments": 2,
   "quizzes": 2,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 9
+  "items": 10
  },
  "weights": [
   {
@@ -112,6 +112,24 @@
    "lock_at": null
   },
   {
+   "id": "a_24_7",
+   "type": "assignment",
+   "title": "VR Activity: Salons, Coffeehouses, and Treatises",
+   "gid": "gadea91140a1923eeb150132dd0108757",
+   "xml": "gadea91140a1923eeb150132dd0108757/assignment_settings.xml",
+   "module": "m_24",
+   "week": 24,
+   "kind": "vr-activity",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g1daad3edb10362f5d0a996d2b452084d",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "q_24_0",
    "type": "quiz",
    "title": "Module Intro: The Enlightenment",
@@ -180,35 +198,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 14,
+   "resources": 15,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 5,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
     "webcontent": 6,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 9,
+   "organization_items": 10,
    "modules": 1,
-   "module_items": 9,
+   "module_items": 10,
    "module_item_types": {
     "Quizzes::Quiz": 2,
     "WikiPage": 5,
-    "Assignment": 1,
+    "Assignment": 2,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 6,
-   "group_refs": 2,
+   "group_refs": 3,
    "quizzes": 2,
-   "assignments": 1,
+   "assignments": 2,
    "discussions": 1,
    "files": 0,
-   "points_listed": 26.0
+   "points_listed": 36.0
   }
  },
  "status": "ready",
- "spec_sha": "fa5e112c4b372cd9caf5e78ebb3b9ce4aebd727551526a279169502ed96ed4b8",
+ "spec_sha": "c5fd1c19586e2844b52016d71f6e8f5c96295e8e29ca063032641a27ff279f16",
  "art_pack": null
 }

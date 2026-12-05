@@ -4,29 +4,29 @@
  "code": "2109310",
  "title": "09 HS World Hist SP 2109310",
  "file": "cartridges/2109310-m21-sparkle.imscc",
- "bytes": 27058,
- "version": "2026.11.20",
- "built": "2026-11-20T21:32:24",
+ "bytes": 32126,
+ "version": "2026.12.04",
+ "built": "2026-12-04T21:01:48",
  "front_page": "wiki_content/course-home.html",
- "items": 9,
+ "items": 10,
  "modules": [
   {
    "id": "m_21",
    "title": "Sugar, Slaves, and the Atlantic World",
    "gid": "g1e3b04e0b64dd24cf74c4f14c2edd1a3",
    "published": true,
-   "items": 9,
+   "items": 10,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
-  "assignments": 1,
+  "assignments": 2,
   "quizzes": 2,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 9
+  "items": 10
  },
  "weights": [
   {
@@ -112,6 +112,24 @@
    "lock_at": null
   },
   {
+   "id": "a_21_7",
+   "type": "assignment",
+   "title": "VR Activity: The Exchange and the Voyage",
+   "gid": "gbf82207f6db6aca3ee81b5e76c36aa3a",
+   "xml": "gbf82207f6db6aca3ee81b5e76c36aa3a/assignment_settings.xml",
+   "module": "m_21",
+   "week": 21,
+   "kind": "vr-activity",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g1daad3edb10362f5d0a996d2b452084d",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "q_21_0",
    "type": "quiz",
    "title": "Module Intro: Sugar, Slaves, and the Atlantic World",
@@ -180,35 +198,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 14,
+   "resources": 15,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 5,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
     "webcontent": 6,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 9,
+   "organization_items": 10,
    "modules": 1,
-   "module_items": 9,
+   "module_items": 10,
    "module_item_types": {
     "Quizzes::Quiz": 2,
     "WikiPage": 5,
-    "Assignment": 1,
+    "Assignment": 2,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 6,
-   "group_refs": 2,
+   "group_refs": 3,
    "quizzes": 2,
-   "assignments": 1,
+   "assignments": 2,
    "discussions": 1,
    "files": 0,
-   "points_listed": 26.0
+   "points_listed": 36.0
   }
  },
  "status": "ready",
- "spec_sha": "2404fd26e3d5e1e099efd11b4a820117a07748814035f8e2d9c3389dbe9a4281",
+ "spec_sha": "3accd24ee4912408c054d06b5777f8136a13f1af758843f984d4b9211fac7270",
  "art_pack": null
 }
