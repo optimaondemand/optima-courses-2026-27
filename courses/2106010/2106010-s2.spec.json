@@ -23,6 +23,12 @@
    "title": "Sync Activities",
    "weight": 10.0,
    "canvas_id": 747
+  },
+  {
+   "id": "ag960",
+   "title": "VR",
+   "weight": 0,
+   "canvas_id": 960
   }
  ],
  "rubrics": [
@@ -710,6 +716,101 @@
       {
        "description": "Missing",
        "long_description": "Not shown",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r2109",
+   "title": "VR Rubric",
+   "free_form_comments": false,
+   "criteria": [
+    {
+     "description": "Displays built and placed",
+     "long_description": "",
+     "points": 3.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "Both sets built, every label made and placed",
+       "points": 3.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "",
+       "points": 1.5
+      },
+      {
+       "description": "No marks",
+       "long_description": "Some labels missing or misplaced",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Spoken reasons use facts from the lessons",
+     "long_description": "",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "Gives a reason from the lessons at each station or stop",
+       "points": 4.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "No marks",
+       "long_description": "Reasons are missing or not from the lessons",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Recording and snapshot submitted",
+     "long_description": "",
+     "points": 1.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "Both submitted",
+       "points": 1.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "",
+       "points": 0.5
+      },
+      {
+       "description": "No marks",
+       "long_description": "One or both missing",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Reflection",
+     "long_description": "",
+     "points": 2.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "Names the hardest label and what settled it, and returns to the question",
+       "points": 2.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "",
+       "points": 1.0
+      },
+      {
+       "description": "No marks",
+       "long_description": "Reflection is partial",
        "points": 0.0
       }
      ]
@@ -1409,6 +1510,258 @@
    "rubric": "r1346",
    "rubric_use_for_grading": true,
    "published": true,
+   "allowed_extensions": "",
+   "omit_from_final_grade": false
+  },
+  {
+   "id": "a18408",
+   "title": "VR: Who Counts as a Citizen",
+   "html": "<p><em>Who Is a Citizen? · about 25 minutes in your headset · 10 points</em></p>\n<p><strong>What you're doing</strong> You will build two displays inside a VR room, using labels you make yourself. Set A is \"Doors closed and opened\" and Set B is \"Obligation or responsibility\". Then you will walk through the room, record yourself explaining each display, and take a snapshot. The recording is the work.</p>\n<p><strong>What you'll need</strong></p>\n<ul><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written out or copied somewhere you can see it</li><li>About 35 minutes in all</li></ul>\n<p><strong>How to join</strong></p>\n<ul><li><strong>Platform:</strong> Arthur</li><li><strong>Device:</strong> VR headset or desktop</li><li><strong>Room:</strong> Supreme Court</li><li><strong>Start:</strong> Wherever you arrive. The room has no signs, so everything you need is on this page.</li></ul>\n<p><strong>Part 1: Before you go in (5 minutes)</strong> Write each short label below on paper. You will make them in the room. The item labels are listed in mixed order on purpose.</p>\n<p><em>Set A: Doors closed and opened</em></p>\n<ul><li>Name labels: Closed the door, Opened the door</li><li>Item labels:<ol><li>Naturalization law of 1790</li><li>14th Amendment citizenship sentence</li><li>Dred Scott opinion</li><li>Puerto Rico law of 1917</li><li>Wong Kim Ark decision</li><li>Chinese Exclusion Act</li></ol></li></ul>\n<p><em>Set B: Obligation or responsibility</em></p>\n<ul><li>Name labels: Obligation, Responsibility</li><li>Item labels:<ol><li>Serving on a jury</li><li>Helping neighbors and volunteering</li><li>Paying taxes</li><li>Voting and staying informed</li></ol></li></ul>\n<p>Also write one question you still have about who counts as a citizen. You will use it in your reflection.</p>\n<p><strong>Part 2: Build your displays (about 14 minutes)</strong></p>\n<ol><li>Choose 2 stations in one part of the room for Set A. Make a label for each name and attach it to a station.</li><li>Make the 6 item labels and place each next to the name it belongs with.</li><li>Choose 2 stations in one part of the room for Set B. Make a label for each name and attach it to a station.</li><li>Make the 4 item labels and place each next to the name it belongs with.</li></ol>\n<p><strong>Part 3: Walk and explain (about 11 minutes)</strong></p>\n<ol><li>Start your walk-through recording.</li><li>Walk Set A. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Walk Set B. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Stop the recording, then take a snapshot of the finished room and save it as <code>LastName_FirstName_VRCitizen_CIV8_2627</code>.</li></ol>\n<p><strong>Part 4: After you take the headset off (5 minutes)</strong> In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it. Then add your question from Part 1 and say whether the lessons answered it.</p>\n<p><strong>What to submit</strong> Your recording, your snapshot, and your reflection in the text box.</p>\n<p><strong>If you get stuck</strong> Comfort comes first. If the headset feels wrong, or you need a break, stop and take one. Then submit what you have with a note about what stopped you.</p>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag960",
+   "rubric": "r2109",
+   "rubric_use_for_grading": true,
+   "published": false,
+   "allowed_extensions": "",
+   "omit_from_final_grade": false
+  },
+  {
+   "id": "a18409",
+   "title": "VR: Amendments That Widened the Republic",
+   "html": "<p><em>Widening the Republic · about 25 minutes in your headset · 10 points</em></p>\n<p><strong>What you're doing</strong> You will build two displays inside a VR room, using labels you make yourself. Set A is \"The road to three amendments\" and Set B is \"Problem to amendment\". Then you will walk through the room, record yourself explaining each display, and take a snapshot. The recording is the work.</p>\n<p><strong>What you'll need</strong></p>\n<ul><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written out or copied somewhere you can see it</li><li>About 37 minutes in all</li></ul>\n<p><strong>How to join</strong></p>\n<ul><li><strong>Platform:</strong> Arthur</li><li><strong>Device:</strong> VR headset or desktop</li><li><strong>Room:</strong> United States Capitol</li><li><strong>Start:</strong> Wherever you arrive. The room has no signs, so everything you need is on this page.</li></ul>\n<p><strong>Part 1: Before you go in (5 minutes)</strong> Write each short label below on paper. You will make them in the room. The item labels are listed in mixed order on purpose.</p>\n<p><em>Set A: The road to three amendments</em></p>\n<ul><li>Name labels: Stop 1, Stop 2, Stop 3, Stop 4, Stop 5</li><li>Item labels:<ol><li>14th Amendment ratified</li><li>House passes amendment ending slavery</li><li>Reconstruction ends; troops leave</li><li>13th Amendment ratified</li><li>15th Amendment ratified</li></ol></li></ul>\n<p><em>Set B: Problem to amendment</em></p>\n<ul><li>Name labels: The 19th Amendment, The 24th Amendment, The 26th Amendment</li><li>Item labels:<ol><li>Only a few states still charge</li><li>Women picket the White House</li><li>Court limits age-18 law to federal</li><li>Drafted at eighteen, no vote</li><li>Tennessee House votes 49 to 47</li><li>Fee to vote</li></ol></li></ul>\n<p>Also write one question you still have about how the Constitution gets amended. You will use it in your reflection.</p>\n<p><strong>Part 2: Build your displays (about 15 minutes)</strong></p>\n<ol><li>Choose 5 stations in a line for Set A. Make the labels Stop 1, Stop 2, Stop 3, Stop 4, Stop 5 and attach one to each station, in order.</li><li>Make the 5 item labels. Decide which event belongs at each stop, and place each label next to its stop.</li><li>Choose 3 stations in one part of the room for Set B. Make a label for each name and attach it to a station.</li><li>Make the 6 item labels and place each next to the name it belongs with.</li></ol>\n<p><strong>Part 3: Walk and explain (about 12 minutes)</strong></p>\n<ol><li>Start your walk-through recording.</li><li>Walk Set A from Stop 1 to the last stop. At each stop, say what happened and give one reason it comes before the next stop.</li><li>Walk Set B. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Stop the recording, then take a snapshot of the finished room and save it as <code>LastName_FirstName_VRAmendments_CIV8_2627</code>.</li></ol>\n<p><strong>Part 4: After you take the headset off (5 minutes)</strong> In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it. Then add your question from Part 1 and say whether the lessons answered it.</p>\n<p><strong>What to submit</strong> Your recording, your snapshot, and your reflection in the text box.</p>\n<p><strong>If you get stuck</strong> Comfort comes first. If the headset feels wrong, or you need a break, stop and take one. Then submit what you have with a note about what stopped you.</p>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag960",
+   "rubric": "r2109",
+   "rubric_use_for_grading": true,
+   "published": false,
+   "allowed_extensions": "",
+   "omit_from_final_grade": false
+  },
+  {
+   "id": "a18410",
+   "title": "VR: Who Votes for What",
+   "html": "<p><em>The Ballot · about 25 minutes in your headset · 10 points</em></p>\n<p><strong>What you're doing</strong> You will build two displays inside a VR room, using labels you make yourself. Set A is \"Three levels of voting\" and Set B is \"The election that ended in a tie\". Then you will walk through the room, record yourself explaining each display, and take a snapshot. The recording is the work.</p>\n<p><strong>What you'll need</strong></p>\n<ul><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written out or copied somewhere you can see it</li><li>About 37 minutes in all</li></ul>\n<p><strong>How to join</strong></p>\n<ul><li><strong>Platform:</strong> Arthur</li><li><strong>Device:</strong> VR headset or desktop</li><li><strong>Room:</strong> Old Town</li><li><strong>Start:</strong> Wherever you arrive. The room has no signs, so everything you need is on this page.</li></ul>\n<p><strong>Part 1: Before you go in (5 minutes)</strong> Write each short label below on paper. You will make them in the room. The item labels are listed in mixed order on purpose.</p>\n<p><em>Set A: Three levels of voting</em></p>\n<ul><li>Name labels: Local, State, National</li><li>Item labels:<ol><li>Mayor</li><li>President</li><li>State legislator</li><li>Senator</li><li>Governor</li><li>School board member</li></ol></li></ul>\n<p><em>Set B: The election that ended in a tie</em></p>\n<ul><li>Name labels: Stop 1, Stop 2, Stop 3, Stop 4, Stop 5</li><li>Item labels:<ol><li>Electors get separate ballots</li><li>Federalists leave votes blank</li><li>Republican electors vote Jefferson and Burr</li><li>House votes thirty-six times</li><li>Tie goes to the House</li></ol></li></ul>\n<p>Also write one question you still have about how electors choose a President. You will use it in your reflection.</p>\n<p><strong>Part 2: Build your displays (about 15 minutes)</strong></p>\n<ol><li>Choose 3 stations in one part of the room for Set A. Make a label for each name and attach it to a station.</li><li>Make the 6 item labels and place each next to the name it belongs with.</li><li>Choose 5 stations in a line for Set B. Make the labels Stop 1, Stop 2, Stop 3, Stop 4, Stop 5 and attach one to each station, in order.</li><li>Make the 5 item labels. Decide which event belongs at each stop, and place each label next to its stop.</li></ol>\n<p><strong>Part 3: Walk and explain (about 12 minutes)</strong></p>\n<ol><li>Start your walk-through recording.</li><li>Walk Set A. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Walk Set B from Stop 1 to the last stop. At each stop, say what happened and give one reason it comes before the next stop.</li><li>Stop the recording, then take a snapshot of the finished room and save it as <code>LastName_FirstName_VRBallot_CIV8_2627</code>.</li></ol>\n<p><strong>Part 4: After you take the headset off (5 minutes)</strong> In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it. Then add your question from Part 1 and say whether the lessons answered it.</p>\n<p><strong>What to submit</strong> Your recording, your snapshot, and your reflection in the text box.</p>\n<p><strong>If you get stuck</strong> Comfort comes first. If the headset feels wrong, or you need a break, stop and take one. Then submit what you have with a note about what stopped you.</p>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag960",
+   "rubric": "r2109",
+   "rubric_use_for_grading": true,
+   "published": false,
+   "allowed_extensions": "",
+   "omit_from_final_grade": false
+  },
+  {
+   "id": "a18411",
+   "title": "VR: The Jury and the Press",
+   "html": "<p><em>The Watchful Citizen · about 25 minutes in your headset · 10 points</em></p>\n<p><strong>What you're doing</strong> You will build two displays inside a VR room, using labels you make yourself. Set A is \"A criminal trial, step by step\" and Set B is \"Two sides in 1798\". Then you will walk through the room, record yourself explaining each display, and take a snapshot. The recording is the work.</p>\n<p><strong>What you'll need</strong></p>\n<ul><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written out or copied somewhere you can see it</li><li>About 37 minutes in all</li></ul>\n<p><strong>How to join</strong></p>\n<ul><li><strong>Platform:</strong> Arthur</li><li><strong>Device:</strong> VR headset or desktop</li><li><strong>Room:</strong> Colonial Williamsburg</li><li><strong>Start:</strong> Wherever you arrive. The room has no signs, so everything you need is on this page.</li></ul>\n<p><strong>Part 1: Before you go in (5 minutes)</strong> Write each short label below on paper. You will make them in the room. The item labels are listed in mixed order on purpose.</p>\n<p><em>Set A: A criminal trial, step by step</em></p>\n<ul><li>Name labels: Stop 1, Stop 2, Stop 3, Stop 4, Stop 5</li><li>Item labels:<ol><li>Trial jury hears both sides</li><li>Jury reaches a unanimous verdict</li><li>Grand jury weighs the evidence</li><li>Government charges a person</li><li>Government proves its case</li></ol></li></ul>\n<p><em>Set B: Two sides in 1798</em></p>\n<ul><li>Name labels: Adams and the Federalists, Jefferson and Madison</li><li>Item labels:<ol><li>Left out the Vice President</li><li>Passed the Sedition Act</li><li>Said it broke the First Amendment</li><li>Wrote Virginia and Kentucky Resolutions</li><li>Deportation law for foreigners</li><li>Pardoned those convicted</li></ol></li></ul>\n<p>Also write one question you still have about how a jury can check the government. You will use it in your reflection.</p>\n<p><strong>Part 2: Build your displays (about 15 minutes)</strong></p>\n<ol><li>Choose 5 stations in a line for Set A. Make the labels Stop 1, Stop 2, Stop 3, Stop 4, Stop 5 and attach one to each station, in order.</li><li>Make the 5 item labels. Decide which event belongs at each stop, and place each label next to its stop.</li><li>Choose 2 stations in one part of the room for Set B. Make a label for each name and attach it to a station.</li><li>Make the 6 item labels and place each next to the name it belongs with.</li></ol>\n<p><strong>Part 3: Walk and explain (about 12 minutes)</strong></p>\n<ol><li>Start your walk-through recording.</li><li>Walk Set A from Stop 1 to the last stop. At each stop, say what happened and give one reason it comes before the next stop.</li><li>Walk Set B. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Stop the recording, then take a snapshot of the finished room and save it as <code>LastName_FirstName_VRWatchful_CIV8_2627</code>.</li></ol>\n<p><strong>Part 4: After you take the headset off (5 minutes)</strong> In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it. Then add your question from Part 1 and say whether the lessons answered it.</p>\n<p><strong>What to submit</strong> Your recording, your snapshot, and your reflection in the text box.</p>\n<p><strong>If you get stuck</strong> Comfort comes first. If the headset feels wrong, or you need a break, stop and take one. Then submit what you have with a note about what stopped you.</p>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag960",
+   "rubric": "r2109",
+   "rubric_use_for_grading": true,
+   "published": false,
+   "allowed_extensions": "",
+   "omit_from_final_grade": false
+  },
+  {
+   "id": "a18412",
+   "title": "VR: Who Holds Which Power",
+   "html": "<p><em>The Republic at Home · about 25 minutes in your headset · 10 points</em></p>\n<p><strong>What you're doing</strong> You will build two displays inside a VR room, using labels you make yourself. Set A is \"Nation or state\" and Set B is \"Where law comes from\". Then you will walk through the room, record yourself explaining each display, and take a snapshot. The recording is the work.</p>\n<p><strong>What you'll need</strong></p>\n<ul><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written out or copied somewhere you can see it</li><li>About 37 minutes in all</li></ul>\n<p><strong>How to join</strong></p>\n<ul><li><strong>Platform:</strong> Arthur</li><li><strong>Device:</strong> VR headset or desktop</li><li><strong>Room:</strong> Historical City (Day)</li><li><strong>Start:</strong> Wherever you arrive. The room has no signs, so everything you need is on this page.</li></ul>\n<p><strong>Part 1: Before you go in (5 minutes)</strong> Write each short label below on paper. You will make them in the room. The item labels are listed in mixed order on purpose.</p>\n<p><em>Set A: Nation or state</em></p>\n<ul><li>Name labels: The national government, State governments</li><li>Item labels:<ol><li>Local crime</li><li>Roads</li><li>Defending the country</li><li>Foreign affairs</li><li>Money</li><li>Schools</li></ol></li></ul>\n<p><em>Set B: Where law comes from</em></p>\n<ul><li>Name labels: Constitution, Statute, Case law, Regulation</li><li>Item labels:<ol><li>Congress bill the President signs</li><li>A judge's reasons in a case</li><li>Body of decisions judges follow</li><li>Highest law every law obeys</li><li>Florida bill the governor signs</li><li>Agency's kitchen inspection rule</li></ol></li></ul>\n<p>Also write one question you still have about where Florida law comes from. You will use it in your reflection.</p>\n<p><strong>Part 2: Build your displays (about 15 minutes)</strong></p>\n<ol><li>Choose 2 stations in one part of the room for Set A. Make a label for each name and attach it to a station.</li><li>Make the 6 item labels and place each next to the name it belongs with.</li><li>Choose 4 stations in one part of the room for Set B. Make a label for each name and attach it to a station.</li><li>Make the 6 item labels and place each next to the name it belongs with.</li></ol>\n<p><strong>Part 3: Walk and explain (about 12 minutes)</strong></p>\n<ol><li>Start your walk-through recording.</li><li>Walk Set A. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Walk Set B. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Stop the recording, then take a snapshot of the finished room and save it as <code>LastName_FirstName_VRFederal_CIV8_2627</code>.</li></ol>\n<p><strong>Part 4: After you take the headset off (5 minutes)</strong> In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it. Then add your question from Part 1 and say whether the lessons answered it.</p>\n<p><strong>What to submit</strong> Your recording, your snapshot, and your reflection in the text box.</p>\n<p><strong>If you get stuck</strong> Comfort comes first. If the headset feels wrong, or you need a break, stop and take one. Then submit what you have with a note about what stopped you.</p>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag960",
+   "rubric": "r2109",
+   "rubric_use_for_grading": true,
+   "published": false,
+   "allowed_extensions": "",
+   "omit_from_final_grade": false
+  },
+  {
+   "id": "a18413",
+   "title": "VR: Hamilton's Plan and Who Pays",
+   "html": "<p><em>The Republic's Purse · about 25 minutes in your headset · 10 points</em></p>\n<p><strong>What you're doing</strong> You will build two displays inside a VR room, using labels you make yourself. Set A is \"The road to the First Bank\" and Set B is \"Who collects the tax\". Then you will walk through the room, record yourself explaining each display, and take a snapshot. The recording is the work.</p>\n<p><strong>What you'll need</strong></p>\n<ul><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written out or copied somewhere you can see it</li><li>About 37 minutes in all</li></ul>\n<p><strong>How to join</strong></p>\n<ul><li><strong>Platform:</strong> Arthur</li><li><strong>Device:</strong> VR headset or desktop</li><li><strong>Room:</strong> National Bank</li><li><strong>Start:</strong> Wherever you arrive. The room has no signs, so everything you need is on this page.</li></ul>\n<p><strong>Part 1: Before you go in (5 minutes)</strong> Write each short label below on paper. You will make them in the room. The item labels are listed in mixed order on purpose.</p>\n<p><em>Set A: The road to the First Bank</em></p>\n<ul><li>Name labels: Stop 1, Stop 2, Stop 3, Stop 4, Stop 5</li><li>Item labels:<ol><li>Assumption and the capital bargain</li><li>First Bank's charter runs out</li><li>Congress charters the First Bank</li><li>Republic owes fifty million dollars</li><li>Hamilton sends Report on Public Credit</li></ol></li></ul>\n<p><em>Set B: Who collects the tax</em></p>\n<ul><li>Name labels: National government, State governments, Local governments</li><li>Item labels:<ol><li>1791 whiskey excise tax</li><li>Sales tax on shoes</li><li>Property tax on buildings</li><li>Income tax</li><li>County tax for schools, police</li><li>Payroll tax for Social Security</li></ol></li></ul>\n<p>Also write one question you still have about why Hamilton wanted a national bank. You will use it in your reflection.</p>\n<p><strong>Part 2: Build your displays (about 15 minutes)</strong></p>\n<ol><li>Choose 5 stations in a line for Set A. Make the labels Stop 1, Stop 2, Stop 3, Stop 4, Stop 5 and attach one to each station, in order.</li><li>Make the 5 item labels. Decide which event belongs at each stop, and place each label next to its stop.</li><li>Choose 3 stations in one part of the room for Set B. Make a label for each name and attach it to a station.</li><li>Make the 6 item labels and place each next to the name it belongs with.</li></ol>\n<p><strong>Part 3: Walk and explain (about 12 minutes)</strong></p>\n<ol><li>Start your walk-through recording.</li><li>Walk Set A from Stop 1 to the last stop. At each stop, say what happened and give one reason it comes before the next stop.</li><li>Walk Set B. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Stop the recording, then take a snapshot of the finished room and save it as <code>LastName_FirstName_VRPurse_CIV8_2627</code>.</li></ol>\n<p><strong>Part 4: After you take the headset off (5 minutes)</strong> In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it. Then add your question from Part 1 and say whether the lessons answered it.</p>\n<p><strong>What to submit</strong> Your recording, your snapshot, and your reflection in the text box.</p>\n<p><strong>If you get stuck</strong> Comfort comes first. If the headset feels wrong, or you need a break, stop and take one. Then submit what you have with a note about what stopped you.</p>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag960",
+   "rubric": "r2109",
+   "rubric_use_for_grading": true,
+   "published": false,
+   "allowed_extensions": "",
+   "omit_from_final_grade": false
+  },
+  {
+   "id": "a18414",
+   "title": "VR: Markets, Monopolies, and Competition",
+   "html": "<p><em>Markets and the Republic · about 25 minutes in your headset · 10 points</em></p>\n<p><strong>What you're doing</strong> You will build two displays inside a VR room, using labels you make yourself. Set A is \"Three kinds of economy\" and Set B is \"Monopoly or competition\". Then you will walk through the room, record yourself explaining each display, and take a snapshot. The recording is the work.</p>\n<p><strong>What you'll need</strong></p>\n<ul><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written out or copied somewhere you can see it</li><li>About 35 minutes in all</li></ul>\n<p><strong>How to join</strong></p>\n<ul><li><strong>Platform:</strong> Arthur</li><li><strong>Device:</strong> VR headset or desktop</li><li><strong>Room:</strong> Factory Interior</li><li><strong>Start:</strong> Wherever you arrive. The room has no signs, so everything you need is on this page.</li></ul>\n<p><strong>Part 1: Before you go in (5 minutes)</strong> Write each short label below on paper. You will make them in the room. The item labels are listed in mixed order on purpose.</p>\n<p><em>Set A: Three kinds of economy</em></p>\n<ul><li>Name labels: A market economy, A mixed economy, A command economy</li><li>Item labels:<ol><li>Officials decide what is made</li><li>Millions set prices themselves</li><li>Private firms; government builds roads</li></ol></li></ul>\n<p><em>Set B: Monopoly or competition</em></p>\n<ul><li>Name labels: Monopoly, Competition</li><li>Item labels:<ol><li>Buyers have no real choice</li><li>Rival pushed out of business</li><li>Seller must improve to win customers</li><li>Customers can go elsewhere</li><li>Seller can set any price</li></ol></li></ul>\n<p>Also write one question you still have about why a republic might worry about very large businesses. You will use it in your reflection.</p>\n<p><strong>Part 2: Build your displays (about 14 minutes)</strong></p>\n<ol><li>Choose 3 stations in one part of the room for Set A. Make a label for each name and attach it to a station.</li><li>Make the 3 item labels and place each next to the name it belongs with.</li><li>Choose 2 stations in one part of the room for Set B. Make a label for each name and attach it to a station.</li><li>Make the 5 item labels and place each next to the name it belongs with.</li></ol>\n<p><strong>Part 3: Walk and explain (about 11 minutes)</strong></p>\n<ol><li>Start your walk-through recording.</li><li>Walk Set A. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Walk Set B. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Stop the recording, then take a snapshot of the finished room and save it as <code>LastName_FirstName_VRMarkets_CIV8_2627</code>.</li></ol>\n<p><strong>Part 4: After you take the headset off (5 minutes)</strong> In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it. Then add your question from Part 1 and say whether the lessons answered it.</p>\n<p><strong>What to submit</strong> Your recording, your snapshot, and your reflection in the text box.</p>\n<p><strong>If you get stuck</strong> Comfort comes first. If the headset feels wrong, or you need a break, stop and take one. Then submit what you have with a note about what stopped you.</p>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag960",
+   "rubric": "r2109",
+   "rubric_use_for_grading": true,
+   "published": false,
+   "allowed_extensions": "",
+   "omit_from_final_grade": false
+  },
+  {
+   "id": "a18415",
+   "title": "VR: Command and Market",
+   "html": "<p><em>Command and Market · about 25 minutes in your headset · 10 points</em></p>\n<p><strong>What you're doing</strong> You will build two displays inside a VR room, using labels you make yourself. Set A is \"The road of planned economies\" and Set B is \"Two nations, split in two\". Then you will walk through the room, record yourself explaining each display, and take a snapshot. The recording is the work.</p>\n<p><strong>What you'll need</strong></p>\n<ul><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written out or copied somewhere you can see it</li><li>About 37 minutes in all</li></ul>\n<p><strong>How to join</strong></p>\n<ul><li><strong>Platform:</strong> Arthur</li><li><strong>Device:</strong> VR headset or desktop</li><li><strong>Room:</strong> Factory Interior</li><li><strong>Start:</strong> Wherever you arrive. The room has no signs, so everything you need is on this page.</li></ul>\n<p><strong>Part 1: Before you go in (5 minutes)</strong> Write each short label below on paper. You will make them in the room. The item labels are listed in mixed order on purpose.</p>\n<p><em>Set A: The road of planned economies</em></p>\n<ul><li>Name labels: Stop 1, Stop 2, Stop 3, Stop 4, Stop 5</li><li>Item labels:<ol><li>China becomes Communist under Mao</li><li>Mao dies</li><li>First Soviet Five-Year Plan launched</li><li>Farm families may sell extra crops</li><li>Mao launches the Great Leap Forward</li></ol></li></ul>\n<p><em>Set B: Two nations, split in two</em></p>\n<ul><li>Name labels: Market economy, Command economy</li><li>Item labels:<ol><li>North Korea</li><li>A wall to keep people in</li><li>People could choose their jobs</li><li>West Germany</li><li>Ten-year wait for a small car</li><li>South Korea</li></ol></li></ul>\n<p>Also write one question you still have about why one economy produced more goods than another. You will use it in your reflection.</p>\n<p><strong>Part 2: Build your displays (about 15 minutes)</strong></p>\n<ol><li>Choose 5 stations in a line for Set A. Make the labels Stop 1, Stop 2, Stop 3, Stop 4, Stop 5 and attach one to each station, in order.</li><li>Make the 5 item labels. Decide which event belongs at each stop, and place each label next to its stop.</li><li>Choose 2 stations in one part of the room for Set B. Make a label for each name and attach it to a station.</li><li>Make the 6 item labels and place each next to the name it belongs with.</li></ol>\n<p><strong>Part 3: Walk and explain (about 12 minutes)</strong></p>\n<ol><li>Start your walk-through recording.</li><li>Walk Set A from Stop 1 to the last stop. At each stop, say what happened and give one reason it comes before the next stop.</li><li>Walk Set B. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Stop the recording, then take a snapshot of the finished room and save it as <code>LastName_FirstName_VRCommand_CIV8_2627</code>.</li></ol>\n<p><strong>Part 4: After you take the headset off (5 minutes)</strong> In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it. Then add your question from Part 1 and say whether the lessons answered it.</p>\n<p><strong>What to submit</strong> Your recording, your snapshot, and your reflection in the text box.</p>\n<p><strong>If you get stuck</strong> Comfort comes first. If the headset feels wrong, or you need a break, stop and take one. Then submit what you have with a note about what stopped you.</p>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag960",
+   "rubric": "r2109",
+   "rubric_use_for_grading": true,
+   "published": false,
+   "allowed_extensions": "",
+   "omit_from_final_grade": false
+  },
+  {
+   "id": "a18416",
+   "title": "VR: When the Republic Is Tested",
+   "html": "<p><em>When the Republic Is Tested · about 25 minutes in your headset · 10 points</em></p>\n<p><strong>What you're doing</strong> You will build two displays inside a VR room, using labels you make yourself. Set A is \"From law to catastrophe\" and Set B is \"The response to September 11\". Then you will walk through the room, record yourself explaining each display, and take a snapshot. The recording is the work.</p>\n<p><strong>What you'll need</strong></p>\n<ul><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written out or copied somewhere you can see it</li><li>About 37 minutes in all</li></ul>\n<p><strong>How to join</strong></p>\n<ul><li><strong>Platform:</strong> Arthur</li><li><strong>Device:</strong> VR headset or desktop</li><li><strong>Room:</strong> Optima Gallery</li><li><strong>Start:</strong> Wherever you arrive. The room has no signs, so everything you need is on this page.</li></ul>\n<p><strong>Part 1: Before you go in (5 minutes)</strong> Write each short label below on paper. You will make them in the room. The item labels are listed in mixed order on purpose.</p>\n<p><em>Set A: From law to catastrophe</em></p>\n<ul><li>Name labels: Stop 1, Stop 2, Stop 3, Stop 4, Stop 5</li><li>Item labels:<ol><li>World War II begins</li><li>Nuremberg trials of Nazi leaders</li><li>Officials meet at Wannsee</li><li>Nuremberg Laws define citizenship</li><li>Mobs burn synagogues across Germany</li></ol></li></ul>\n<p><em>Set B: The response to September 11</em></p>\n<ul><li>Name labels: Stop 1, Stop 2, Stop 3, Stop 4, Stop 5</li><li>Item labels:<ol><li>Congress authorizes use of force</li><li>Homeland Security Department created</li><li>Bush visits a mosque</li><li>Bush speaks to Congress</li><li>War in Afghanistan begins</li></ol></li></ul>\n<p>Also write one question you still have about how a free people keeps both its safety and its liberty. You will use it in your reflection.</p>\n<p><strong>Part 2: Build your displays (about 15 minutes)</strong></p>\n<ol><li>Choose 5 stations in a line for Set A. Make the labels Stop 1, Stop 2, Stop 3, Stop 4, Stop 5 and attach one to each station, in order.</li><li>Make the 5 item labels. Decide which event belongs at each stop, and place each label next to its stop.</li><li>Choose 5 stations in a line for Set B. Make the labels Stop 1, Stop 2, Stop 3, Stop 4, Stop 5 and attach one to each station, in order.</li><li>Make the 5 item labels. Decide which event belongs at each stop, and place each label next to its stop.</li></ol>\n<p><strong>Part 3: Walk and explain (about 12 minutes)</strong></p>\n<ol><li>Start your walk-through recording.</li><li>Walk Set A from Stop 1 to the last stop. At each stop, say what happened and give one reason it comes before the next stop.</li><li>Walk Set B from Stop 1 to the last stop. At each stop, say what happened and give one reason it comes before the next stop.</li><li>Stop the recording, then take a snapshot of the finished room and save it as <code>LastName_FirstName_VRTested_CIV8_2627</code>.</li></ol>\n<p><strong>Part 4: After you take the headset off (5 minutes)</strong> In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it. Then add your question from Part 1 and say whether the lessons answered it.</p>\n<p><strong>What to submit</strong> Your recording, your snapshot, and your reflection in the text box.</p>\n<p><strong>If you get stuck</strong> Comfort comes first. If the headset feels wrong, or you need a break, stop and take one. Then submit what you have with a note about what stopped you.</p>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag960",
+   "rubric": "r2109",
+   "rubric_use_for_grading": true,
+   "published": false,
+   "allowed_extensions": "",
+   "omit_from_final_grade": false
+  },
+  {
+   "id": "a18417",
+   "title": "VR: The Roots of the Republic",
+   "html": "<p><em>Roots · about 25 minutes in your headset · 10 points</em></p>\n<p><strong>What you're doing</strong> You will build two displays inside a VR room, using labels you make yourself. Set A is \"Three roots\" and Set B is \"Documents and the ideas they gave\". Then you will walk through the room, record yourself explaining each display, and take a snapshot. The recording is the work.</p>\n<p><strong>What you'll need</strong></p>\n<ul><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written out or copied somewhere you can see it</li><li>About 37 minutes in all</li></ul>\n<p><strong>How to join</strong></p>\n<ul><li><strong>Platform:</strong> Arthur</li><li><strong>Device:</strong> VR headset or desktop</li><li><strong>Room:</strong> National Library</li><li><strong>Start:</strong> Wherever you arrive. The room has no signs, so everything you need is on this page.</li></ul>\n<p><strong>Part 1: Before you go in (5 minutes)</strong> Write each short label below on paper. You will make them in the room. The item labels are listed in mixed order on purpose.</p>\n<p><em>Set A: Three roots</em></p>\n<ul><li>Name labels: Athens, Rome, Jerusalem</li><li>Item labels:<ol><li>Citizens take part in ruling</li><li>Elected representatives</li><li>The worth of every person</li><li>A Council chosen by lot</li><li>Laws written on Twelve Tables</li><li>Law above kings</li></ol></li></ul>\n<p><em>Set B: Documents and the ideas they gave</em></p>\n<ul><li>Name labels: Magna Carta, Mayflower Compact, English Bill of Rights, Common Sense</li><li>Item labels:<ol><li>No cruel and unusual punishments</li><li>A people may govern themselves</li><li>King needs leaders' consent for taxes</li><li>King must follow law first</li><li>No tax or army without Parliament</li><li>People make government by agreeing</li></ol></li></ul>\n<p>Also write one question you still have about what the Founders took from the past. You will use it in your reflection.</p>\n<p><strong>Part 2: Build your displays (about 15 minutes)</strong></p>\n<ol><li>Choose 3 stations in one part of the room for Set A. Make a label for each name and attach it to a station.</li><li>Make the 6 item labels and place each next to the name it belongs with.</li><li>Choose 4 stations in one part of the room for Set B. Make a label for each name and attach it to a station.</li><li>Make the 6 item labels and place each next to the name it belongs with.</li></ol>\n<p><strong>Part 3: Walk and explain (about 12 minutes)</strong></p>\n<ol><li>Start your walk-through recording.</li><li>Walk Set A. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Walk Set B. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Stop the recording, then take a snapshot of the finished room and save it as <code>LastName_FirstName_VRRoots_CIV8_2627</code>.</li></ol>\n<p><strong>Part 4: After you take the headset off (5 minutes)</strong> In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it. Then add your question from Part 1 and say whether the lessons answered it.</p>\n<p><strong>What to submit</strong> Your recording, your snapshot, and your reflection in the text box.</p>\n<p><strong>If you get stuck</strong> Comfort comes first. If the headset feels wrong, or you need a break, stop and take one. Then submit what you have with a note about what stopped you.</p>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag960",
+   "rubric": "r2109",
+   "rubric_use_for_grading": true,
+   "published": false,
+   "allowed_extensions": "",
+   "omit_from_final_grade": false
+  },
+  {
+   "id": "a18418",
+   "title": "VR: Natural Rights to the Declaration",
+   "html": "<p><em>Enlightenment and the Declaration · about 30 minutes in your headset · 10 points</em></p>\n<p><strong>What you're doing</strong> You will build two displays inside a VR room, using labels you make yourself. Set A is \"Two ideas about power\" and Set B is \"The road to independence\". Then you will walk through the room, record yourself explaining each display, and take a snapshot. The recording is the work.</p>\n<p><strong>What you'll need</strong></p>\n<ul><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written out or copied somewhere you can see it</li><li>About 42 minutes in all</li></ul>\n<p><strong>How to join</strong></p>\n<ul><li><strong>Platform:</strong> Arthur</li><li><strong>Device:</strong> VR headset or desktop</li><li><strong>Room:</strong> Philadelphia Independence Hall</li><li><strong>Start:</strong> Wherever you arrive. The room has no signs, so everything you need is on this page.</li></ul>\n<p><strong>Part 1: Before you go in (5 minutes)</strong> Write each short label below on paper. You will make them in the room. The item labels are listed in mixed order on purpose.</p>\n<p><em>Set A: Two ideas about power</em></p>\n<ul><li>Name labels: Separation of powers, Checks and balances</li><li>Item labels:<ol><li>Congress impeaches the President</li><li>President vetoes laws</li><li>Congress makes the laws</li><li>President carries out laws</li><li>Courts judge cases</li><li>Courts strike down laws</li></ol></li></ul>\n<p><em>Set B: The road to independence</em></p>\n<ul><li>Name labels: Stop 1, Stop 2, Stop 3, Stop 4, Stop 5, Stop 6, Stop 7</li><li>Item labels:<ol><li>Intolerable Acts</li><li>Lexington and Concord</li><li>Declaration approved</li><li>Boston Massacre</li><li>Olive Branch Petition</li><li>Townshend Acts and boycott</li><li>Stamp Act passed</li></ol></li></ul>\n<p>Also write one question you still have about how the colonists moved from protest to independence. You will use it in your reflection.</p>\n<p><strong>Part 2: Build your displays (about 18 minutes)</strong></p>\n<ol><li>Choose 2 stations in one part of the room for Set A. Make a label for each name and attach it to a station.</li><li>Make the 6 item labels and place each next to the name it belongs with.</li><li>Choose 7 stations in a line for Set B. Make the labels Stop 1, Stop 2, Stop 3, Stop 4, Stop 5, Stop 6, Stop 7 and attach one to each station, in order.</li><li>Make the 7 item labels. Decide which event belongs at each stop, and place each label next to its stop.</li></ol>\n<p><strong>Part 3: Walk and explain (about 14 minutes)</strong></p>\n<ol><li>Start your walk-through recording.</li><li>Walk Set A. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Walk Set B from Stop 1 to the last stop. At each stop, say what happened and give one reason it comes before the next stop.</li><li>Stop the recording, then take a snapshot of the finished room and save it as <code>LastName_FirstName_VRDeclaration_CIV8_2627</code>.</li></ol>\n<p><strong>Part 4: After you take the headset off (5 minutes)</strong> In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it. Then add your question from Part 1 and say whether the lessons answered it.</p>\n<p><strong>What to submit</strong> Your recording, your snapshot, and your reflection in the text box.</p>\n<p><strong>If you get stuck</strong> Comfort comes first. If the headset feels wrong, or you need a break, stop and take one. Then submit what you have with a note about what stopped you.</p>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag960",
+   "rubric": "r2109",
+   "rubric_use_for_grading": true,
+   "published": false,
+   "allowed_extensions": "",
+   "omit_from_final_grade": false
+  },
+  {
+   "id": "a18419",
+   "title": "VR: The Constitution Made and Ratified",
+   "html": "<p><em>Constitution Made and Ratified · about 25 minutes in your headset · 10 points</em></p>\n<p><strong>What you're doing</strong> You will build two displays inside a VR room, using labels you make yourself. Set A is \"A weakness and its remedy\" and Set B is \"Two sides of ratification\". Then you will walk through the room, record yourself explaining each display, and take a snapshot. The recording is the work.</p>\n<p><strong>What you'll need</strong></p>\n<ul><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written out or copied somewhere you can see it</li><li>About 37 minutes in all</li></ul>\n<p><strong>How to join</strong></p>\n<ul><li><strong>Platform:</strong> Arthur</li><li><strong>Device:</strong> VR headset or desktop</li><li><strong>Room:</strong> Philadelphia Independence Hall</li><li><strong>Start:</strong> Wherever you arrive. The room has no signs, so everything you need is on this page.</li></ul>\n<p><strong>Part 1: Before you go in (5 minutes)</strong> Write each short label below on paper. You will make them in the room. The item labels are listed in mixed order on purpose.</p>\n<p><em>Set A: A weakness and its remedy</em></p>\n<ul><li>Name labels: Article I, Article II, Article III, Article V</li><li>Item labels:<ol><li>All thirteen states must agree</li><li>No President to enforce laws</li><li>Congress could not tax</li><li>States taxed each other's goods</li><li>No national courts</li></ol></li></ul>\n<p><em>Set B: Two sides of ratification</em></p>\n<ul><li>Name labels: Federalists, Anti-Federalists</li><li>Item labels:<ol><li>Objected: no list of rights</li><li>Listed powers cannot touch rights</li><li>Said the Articles had failed</li><li>Feared a distant tyranny</li><li>Wrote as Publius</li><li>Wrote as Brutus</li></ol></li></ul>\n<p>Also write one question you still have about why the first national plan failed. You will use it in your reflection.</p>\n<p><strong>Part 2: Build your displays (about 15 minutes)</strong></p>\n<ol><li>Choose 4 stations in one part of the room for Set A. Make a label for each name and attach it to a station.</li><li>Make the 5 item labels and place each next to the name it belongs with.</li><li>Choose 2 stations in one part of the room for Set B. Make a label for each name and attach it to a station.</li><li>Make the 6 item labels and place each next to the name it belongs with.</li></ol>\n<p><strong>Part 3: Walk and explain (about 12 minutes)</strong></p>\n<ol><li>Start your walk-through recording.</li><li>Walk Set A. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Walk Set B. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Stop the recording, then take a snapshot of the finished room and save it as <code>LastName_FirstName_VRRatify_CIV8_2627</code>.</li></ol>\n<p><strong>Part 4: After you take the headset off (5 minutes)</strong> In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it. Then add your question from Part 1 and say whether the lessons answered it.</p>\n<p><strong>What to submit</strong> Your recording, your snapshot, and your reflection in the text box.</p>\n<p><strong>If you get stuck</strong> Comfort comes first. If the headset feels wrong, or you need a break, stop and take one. Then submit what you have with a note about what stopped you.</p>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag960",
+   "rubric": "r2109",
+   "rubric_use_for_grading": true,
+   "published": false,
+   "allowed_extensions": "",
+   "omit_from_final_grade": false
+  },
+  {
+   "id": "a18420",
+   "title": "VR: Three Branches and Their Checks",
+   "html": "<p><em>Three Branches, Checks and Balances · about 30 minutes in your headset · 10 points</em></p>\n<p><strong>What you're doing</strong> You will build two displays inside a VR room, using labels you make yourself. Set A is \"A bill becomes a law\" and Set B is \"Who holds which check\". Then you will walk through the room, record yourself explaining each display, and take a snapshot. The recording is the work.</p>\n<p><strong>What you'll need</strong></p>\n<ul><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written out or copied somewhere you can see it</li><li>About 42 minutes in all</li></ul>\n<p><strong>How to join</strong></p>\n<ul><li><strong>Platform:</strong> Arthur</li><li><strong>Device:</strong> VR headset or desktop</li><li><strong>Room:</strong> United States Capitol</li><li><strong>Start:</strong> Wherever you arrive. The room has no signs, so everything you need is on this page.</li></ul>\n<p><strong>Part 1: Before you go in (5 minutes)</strong> Write each short label below on paper. You will make them in the room. The item labels are listed in mixed order on purpose.</p>\n<p><em>Set A: A bill becomes a law</em></p>\n<ul><li>Name labels: Stop 1, Stop 2, Stop 3, Stop 4, Stop 5, Stop 6</li><li>Item labels:<ol><li>First house votes</li><li>Other house votes</li><li>President decides</li><li>Committee acts</li><li>Congress may override</li><li>Bill is introduced</li></ol></li></ul>\n<p><em>Set B: Who holds which check</em></p>\n<ul><li>Name labels: Congress, The President, The courts</li><li>Item labels:<ol><li>Overrides a veto</li><li>Vetoes a bill</li><li>Approves treaties by two-thirds</li><li>Chooses federal judges</li><li>Impeaches and removes officials</li><li>Declares a law unconstitutional</li><li>Rules a presidential action unconstitutional</li></ol></li></ul>\n<p>Also write one question you still have about how one branch can stop another. You will use it in your reflection.</p>\n<p><strong>Part 2: Build your displays (about 18 minutes)</strong></p>\n<ol><li>Choose 6 stations in a line for Set A. Make the labels Stop 1, Stop 2, Stop 3, Stop 4, Stop 5, Stop 6 and attach one to each station, in order.</li><li>Make the 6 item labels. Decide which event belongs at each stop, and place each label next to its stop.</li><li>Choose 3 stations in one part of the room for Set B. Make a label for each name and attach it to a station.</li><li>Make the 7 item labels and place each next to the name it belongs with.</li></ol>\n<p><strong>Part 3: Walk and explain (about 14 minutes)</strong></p>\n<ol><li>Start your walk-through recording.</li><li>Walk Set A from Stop 1 to the last stop. At each stop, say what happened and give one reason it comes before the next stop.</li><li>Walk Set B. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Stop the recording, then take a snapshot of the finished room and save it as <code>LastName_FirstName_VRBranches_CIV8_2627</code>.</li></ol>\n<p><strong>Part 4: After you take the headset off (5 minutes)</strong> In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it. Then add your question from Part 1 and say whether the lessons answered it.</p>\n<p><strong>What to submit</strong> Your recording, your snapshot, and your reflection in the text box.</p>\n<p><strong>If you get stuck</strong> Comfort comes first. If the headset feels wrong, or you need a break, stop and take one. Then submit what you have with a note about what stopped you.</p>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag960",
+   "rubric": "r2109",
+   "rubric_use_for_grading": true,
+   "published": false,
+   "allowed_extensions": "",
+   "omit_from_final_grade": false
+  },
+  {
+   "id": "a18421",
+   "title": "VR: Federalism and Amending the Constitution",
+   "html": "<p><em>Federalism, Amendment, Services · about 25 minutes in your headset · 10 points</em></p>\n<p><strong>What you're doing</strong> You will build two displays inside a VR room, using labels you make yourself. Set A is \"Whose power is it\" and Set B is \"The road to an amendment\". Then you will walk through the room, record yourself explaining each display, and take a snapshot. The recording is the work.</p>\n<p><strong>What you'll need</strong></p>\n<ul><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written out or copied somewhere you can see it</li><li>About 37 minutes in all</li></ul>\n<p><strong>How to join</strong></p>\n<ul><li><strong>Platform:</strong> Arthur</li><li><strong>Device:</strong> VR headset or desktop</li><li><strong>Room:</strong> Old Town</li><li><strong>Start:</strong> Wherever you arrive. The room has no signs, so everything you need is on this page.</li></ul>\n<p><strong>Part 1: Before you go in (5 minutes)</strong> Write each short label below on paper. You will make them in the room. The item labels are listed in mixed order on purpose.</p>\n<p><em>Set A: Whose power is it</em></p>\n<ul><li>Name labels: Delegated (the nation), Reserved (the states), Concurrent (shared)</li><li>Item labels:<ol><li>Coin money</li><li>Run local police</li><li>Build roads</li><li>Declare war</li><li>Tax</li><li>Run most schools</li></ol></li></ul>\n<p><em>Set B: The road to an amendment</em></p>\n<ul><li>Name labels: Stop 1, Stop 2, Stop 3, Stop 4, Stop 5</li><li>Item labels:<ol><li>Only twenty-seven amendments</li><li>Equal Rights Amendment falls short</li><li>Ratify: three-fourths of states</li><li>Propose: two-thirds of Congress</li><li>Hard on purpose</li></ol></li></ul>\n<p>Also write one question you still have about why the amendment door is hard to open. You will use it in your reflection.</p>\n<p><strong>Part 2: Build your displays (about 15 minutes)</strong></p>\n<ol><li>Choose 3 stations in one part of the room for Set A. Make a label for each name and attach it to a station.</li><li>Make the 6 item labels and place each next to the name it belongs with.</li><li>Choose 5 stations in a line for Set B. Make the labels Stop 1, Stop 2, Stop 3, Stop 4, Stop 5 and attach one to each station, in order.</li><li>Make the 5 item labels. Decide which event belongs at each stop, and place each label next to its stop.</li></ol>\n<p><strong>Part 3: Walk and explain (about 12 minutes)</strong></p>\n<ol><li>Start your walk-through recording.</li><li>Walk Set A. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Walk Set B from Stop 1 to the last stop. At each stop, say what happened and give one reason it comes before the next stop.</li><li>Stop the recording, then take a snapshot of the finished room and save it as <code>LastName_FirstName_VRFederalism_CIV8_2627</code>.</li></ol>\n<p><strong>Part 4: After you take the headset off (5 minutes)</strong> In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it. Then add your question from Part 1 and say whether the lessons answered it.</p>\n<p><strong>What to submit</strong> Your recording, your snapshot, and your reflection in the text box.</p>\n<p><strong>If you get stuck</strong> Comfort comes first. If the headset feels wrong, or you need a break, stop and take one. Then submit what you have with a note about what stopped you.</p>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag960",
+   "rubric": "r2109",
+   "rubric_use_for_grading": true,
+   "published": false,
+   "allowed_extensions": "",
+   "omit_from_final_grade": false
+  },
+  {
+   "id": "a18422",
+   "title": "VR: Rights and Landmark Cases",
+   "html": "<p><em>Rights, Cases, the Citizen · about 30 minutes in your headset · 10 points</em></p>\n<p><strong>What you're doing</strong> You will build two displays inside a VR room, using labels you make yourself. Set A is \"Groups of rights\" and Set B is \"Who gained a voice\". Then you will walk through the room, record yourself explaining each display, and take a snapshot. The recording is the work.</p>\n<p><strong>What you'll need</strong></p>\n<ul><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written out or copied somewhere you can see it</li><li>About 42 minutes in all</li></ul>\n<p><strong>How to join</strong></p>\n<ul><li><strong>Platform:</strong> Arthur</li><li><strong>Device:</strong> VR headset or desktop</li><li><strong>Room:</strong> Supreme Court</li><li><strong>Start:</strong> Wherever you arrive. The room has no signs, so everything you need is on this page.</li></ul>\n<p><strong>Part 1: Before you go in (5 minutes)</strong> Write each short label below on paper. You will make them in the room. The item labels are listed in mixed order on purpose.</p>\n<p><em>Set A: Groups of rights</em></p>\n<ul><li>Name labels: Freedom of mind and voice, Protections for the accused, Rights and powers kept</li><li>Item labels:<ol><li>Warrant to search</li><li>Unnamed rights kept by people</li><li>Freedom of speech and press</li><li>Right to gather and petition</li><li>No second trial</li><li>Unlisted powers: states or people</li></ol></li></ul>\n<p><em>Set B: Who gained a voice</em></p>\n<ul><li>Name labels: Stop 1, Stop 2, Stop 3, Stop 4, Stop 5, Stop 6</li><li>Item labels:<ol><li>24th ends federal poll tax</li><li>19th gives women the vote</li><li>26th sets age eighteen</li><li>14th promises equal protection</li><li>15th bars race-based voting limits</li><li>13th ends slavery</li></ol></li></ul>\n<p>Also write one question you still have about which right protects a person the most. You will use it in your reflection.</p>\n<p><strong>Part 2: Build your displays (about 18 minutes)</strong></p>\n<ol><li>Choose 3 stations in one part of the room for Set A. Make a label for each name and attach it to a station.</li><li>Make the 6 item labels and place each next to the name it belongs with.</li><li>Choose 6 stations in a line for Set B. Make the labels Stop 1, Stop 2, Stop 3, Stop 4, Stop 5, Stop 6 and attach one to each station, in order.</li><li>Make the 6 item labels. Decide which event belongs at each stop, and place each label next to its stop.</li></ol>\n<p><strong>Part 3: Walk and explain (about 14 minutes)</strong></p>\n<ol><li>Start your walk-through recording.</li><li>Walk Set A. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Walk Set B from Stop 1 to the last stop. At each stop, say what happened and give one reason it comes before the next stop.</li><li>Stop the recording, then take a snapshot of the finished room and save it as <code>LastName_FirstName_VRRights_CIV8_2627</code>.</li></ol>\n<p><strong>Part 4: After you take the headset off (5 minutes)</strong> In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it. Then add your question from Part 1 and say whether the lessons answered it.</p>\n<p><strong>What to submit</strong> Your recording, your snapshot, and your reflection in the text box.</p>\n<p><strong>If you get stuck</strong> Comfort comes first. If the headset feels wrong, or you need a break, stop and take one. Then submit what you have with a note about what stopped you.</p>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag960",
+   "rubric": "r2109",
+   "rubric_use_for_grading": true,
+   "published": false,
+   "allowed_extensions": "",
+   "omit_from_final_grade": false
+  },
+  {
+   "id": "a18423",
+   "title": "VR: Ballots, Press, and Local Action",
+   "html": "<p><em>Elections, Media, Local Action · about 25 minutes in your headset · 10 points</em></p>\n<p><strong>What you're doing</strong> You will build two displays inside a VR room, using labels you make yourself. Set A is \"One ballot, start to finish\" and Set B is \"Faction, interest group, or press\". Then you will walk through the room, record yourself explaining each display, and take a snapshot. The recording is the work.</p>\n<p><strong>What you'll need</strong></p>\n<ul><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written out or copied somewhere you can see it</li><li>About 37 minutes in all</li></ul>\n<p><strong>How to join</strong></p>\n<ul><li><strong>Platform:</strong> Arthur</li><li><strong>Device:</strong> VR headset or desktop</li><li><strong>Room:</strong> Optima News</li><li><strong>Start:</strong> Wherever you arrive. The room has no signs, so everything you need is on this page.</li></ul>\n<p><strong>Part 1: Before you go in (5 minutes)</strong> Write each short label below on paper. You will make them in the room. The item labels are listed in mixed order on purpose.</p>\n<p><em>Set A: One ballot, start to finish</em></p>\n<ul><li>Name labels: Stop 1, Stop 2, Stop 3, Stop 4</li><li>Item labels:<ol><li>The general election</li><li>Voter registration</li><li>The count</li><li>Primary elections</li></ol></li></ul>\n<p><em>Set B: Faction, interest group, or press</em></p>\n<ul><li>Name labels: A faction, An interest group, The press</li><li>Item labels:<ol><li>Collects petition signatures</li><li>Holds marches</li><li>Tells citizens what government does</li><li>Watches officials</li><li>Can be a majority or minority</li><li>Pushes own interest over others' rights</li></ol></li></ul>\n<p>Also write one question you still have about how a citizen can change a law. You will use it in your reflection.</p>\n<p><strong>Part 2: Build your displays (about 15 minutes)</strong></p>\n<ol><li>Choose 4 stations in a line for Set A. Make the labels Stop 1, Stop 2, Stop 3, Stop 4 and attach one to each station, in order.</li><li>Make the 4 item labels. Decide which event belongs at each stop, and place each label next to its stop.</li><li>Choose 3 stations in one part of the room for Set B. Make a label for each name and attach it to a station.</li><li>Make the 6 item labels and place each next to the name it belongs with.</li></ol>\n<p><strong>Part 3: Walk and explain (about 12 minutes)</strong></p>\n<ol><li>Start your walk-through recording.</li><li>Walk Set A from Stop 1 to the last stop. At each stop, say what happened and give one reason it comes before the next stop.</li><li>Walk Set B. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Stop the recording, then take a snapshot of the finished room and save it as <code>LastName_FirstName_VRLocal_CIV8_2627</code>.</li></ol>\n<p><strong>Part 4: After you take the headset off (5 minutes)</strong> In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it. Then add your question from Part 1 and say whether the lessons answered it.</p>\n<p><strong>What to submit</strong> Your recording, your snapshot, and your reflection in the text box.</p>\n<p><strong>If you get stuck</strong> Comfort comes first. If the headset feels wrong, or you need a break, stop and take one. Then submit what you have with a note about what stopped you.</p>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag960",
+   "rubric": "r2109",
+   "rubric_use_for_grading": true,
+   "published": false,
+   "allowed_extensions": "",
+   "omit_from_final_grade": false
+  },
+  {
+   "id": "a18424",
+   "title": "VR: America and the World",
+   "html": "<p><em>The Republic and the World · about 25 minutes in your headset · 10 points</em></p>\n<p><strong>What you're doing</strong> You will build two displays inside a VR room, using labels you make yourself. Set A is \"Three leaders, three statements\" and Set B is \"Three kinds of economy\". Then you will walk through the room, record yourself explaining each display, and take a snapshot. The recording is the work.</p>\n<p><strong>What you'll need</strong></p>\n<ul><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written out or copied somewhere you can see it</li><li>About 37 minutes in all</li></ul>\n<p><strong>How to join</strong></p>\n<ul><li><strong>Platform:</strong> Arthur</li><li><strong>Device:</strong> VR headset or desktop</li><li><strong>Room:</strong> Optima Gallery</li><li><strong>Start:</strong> Wherever you arrive. The room has no signs, so everything you need is on this page.</li></ul>\n<p><strong>Part 1: Before you go in (5 minutes)</strong> Write each short label below on paper. You will make them in the room. The item labels are listed in mixed order on purpose.</p>\n<p><em>Set A: Three leaders, three statements</em></p>\n<ul><li>Name labels: Washington, Monroe, Truman</li><li>Item labels:<ol><li>Stay out of Europe's wars</li><li>Avoid permanent alliances</li><li>Love or hatred clouds judgment</li><li>No new European colonies here</li><li>Aid for Greece and Turkey</li><li>Help free peoples resist communism</li></ol></li></ul>\n<p><em>Set B: Three kinds of economy</em></p>\n<ul><li>Name labels: Market economy, Command economy, Mixed economy</li><li>Item labels:<ol><li>Private owners compete, keep profit</li><li>Government regulates unfair competition</li><li>Government owns almost everything</li><li>Officials set what to make</li><li>Private economy, government schools, roads</li><li>Prices tell producers what to make</li></ol></li></ul>\n<p>Also write one question you still have about how America has taken part in world affairs. You will use it in your reflection.</p>\n<p><strong>Part 2: Build your displays (about 15 minutes)</strong></p>\n<ol><li>Choose 3 stations in one part of the room for Set A. Make a label for each name and attach it to a station.</li><li>Make the 6 item labels and place each next to the name it belongs with.</li><li>Choose 3 stations in one part of the room for Set B. Make a label for each name and attach it to a station.</li><li>Make the 6 item labels and place each next to the name it belongs with.</li></ol>\n<p><strong>Part 3: Walk and explain (about 12 minutes)</strong></p>\n<ol><li>Start your walk-through recording.</li><li>Walk Set A. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Walk Set B. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Stop the recording, then take a snapshot of the finished room and save it as <code>LastName_FirstName_VRWorld_CIV8_2627</code>.</li></ol>\n<p><strong>Part 4: After you take the headset off (5 minutes)</strong> In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it. Then add your question from Part 1 and say whether the lessons answered it.</p>\n<p><strong>What to submit</strong> Your recording, your snapshot, and your reflection in the text box.</p>\n<p><strong>If you get stuck</strong> Comfort comes first. If the headset feels wrong, or you need a break, stop and take one. Then submit what you have with a note about what stopped you.</p>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag960",
+   "rubric": "r2109",
+   "rubric_use_for_grading": true,
+   "published": false,
+   "allowed_extensions": "",
+   "omit_from_final_grade": false
+  },
+  {
+   "id": "a18425",
+   "title": "VR: Review Map for the Practice Exam",
+   "html": "<p><em>Practice EOC · about 25 minutes in your headset · 10 points</em></p>\n<p><strong>What you're doing</strong> You will build two displays inside a VR room, using labels you make yourself. Set A is \"Three levels of question\" and Set B is \"Fixing a missed question\". Then you will walk through the room, record yourself explaining each display, and take a snapshot. The recording is the work.</p>\n<p><strong>What you'll need</strong></p>\n<ul><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written out or copied somewhere you can see it</li><li>About 37 minutes in all</li></ul>\n<p><strong>How to join</strong></p>\n<ul><li><strong>Platform:</strong> Arthur</li><li><strong>Device:</strong> VR headset or desktop</li><li><strong>Room:</strong> National Library</li><li><strong>Start:</strong> Wherever you arrive. The room has no signs, so everything you need is on this page.</li></ul>\n<p><strong>Part 1: Before you go in (5 minutes)</strong> Write each short label below on paper. You will make them in the room. The item labels are listed in mixed order on purpose.</p>\n<p><em>Set A: Three levels of question</em></p>\n<ul><li>Name labels: Low question, Moderate question, High question</li><li>Item labels:<ol><li>Compare, explain, or judge</li><li>Remember a fact</li><li>Match a clause to its problem</li></ol></li></ul>\n<p><em>Set B: Fixing a missed question</em></p>\n<ul><li>Name labels: Stop 1, Stop 2, Stop 3, Stop 4, Stop 5</li><li>Item labels:<ol><li>Compare your two sections</li><li>Name why you missed each question</li><li>Explain the hardest topic aloud</li><li>Trace each miss to its lesson</li><li>Write a short plan of topics</li></ol></li></ul>\n<p>Also write one question you still have about which part of the course you want to study next. You will use it in your reflection.</p>\n<p><strong>Part 2: Build your displays (about 15 minutes)</strong></p>\n<ol><li>Choose 3 stations in one part of the room for Set A. Make a label for each name and attach it to a station.</li><li>Make the 3 item labels and place each next to the name it belongs with.</li><li>Choose 5 stations in a line for Set B. Make the labels Stop 1, Stop 2, Stop 3, Stop 4, Stop 5 and attach one to each station, in order.</li><li>Make the 5 item labels. Decide which event belongs at each stop, and place each label next to its stop.</li></ol>\n<p><strong>Part 3: Walk and explain (about 12 minutes)</strong></p>\n<ol><li>Start your walk-through recording.</li><li>Walk Set A. At each station, say the name, read each item label next to it, and give one reason from the lessons.</li><li>Walk Set B from Stop 1 to the last stop. At each stop, say what happened and give one reason it comes before the next stop.</li><li>Stop the recording, then take a snapshot of the finished room and save it as <code>LastName_FirstName_VRReview_CIV8_2627</code>.</li></ol>\n<p><strong>Part 4: After you take the headset off (5 minutes)</strong> In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it. Then add your question from Part 1 and say whether the lessons answered it.</p>\n<p><strong>What to submit</strong> Your recording, your snapshot, and your reflection in the text box.</p>\n<p><strong>If you get stuck</strong> Comfort comes first. If the headset feels wrong, or you need a break, stop and take one. Then submit what you have with a note about what stopped you.</p>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag960",
+   "rubric": "r2109",
+   "rubric_use_for_grading": true,
+   "published": false,
    "allowed_extensions": "",
    "omit_from_final_grade": false
   }
@@ -13882,6 +14235,46 @@
      "week": 23
     },
     {
+     "title": "VR: Who Counts as a Citizen",
+     "indent": 0,
+     "published": false,
+     "type": "assignment",
+     "ref": "a18408",
+     "week": 19
+    },
+    {
+     "title": "VR: Amendments That Widened the Republic",
+     "indent": 0,
+     "published": false,
+     "type": "assignment",
+     "ref": "a18409",
+     "week": 20
+    },
+    {
+     "title": "VR: Who Votes for What",
+     "indent": 0,
+     "published": false,
+     "type": "assignment",
+     "ref": "a18410",
+     "week": 21
+    },
+    {
+     "title": "VR: The Jury and the Press",
+     "indent": 0,
+     "published": false,
+     "type": "assignment",
+     "ref": "a18411",
+     "week": 22
+    },
+    {
+     "title": "VR: Who Holds Which Power",
+     "indent": 0,
+     "published": false,
+     "type": "assignment",
+     "ref": "a18412",
+     "week": 23
+    },
+    {
      "title": "Module 6 Outro: The Citizen",
      "indent": 0,
      "published": true,
@@ -14142,6 +14535,30 @@
      "week": 26
     },
     {
+     "title": "VR: Hamilton's Plan and Who Pays",
+     "indent": 0,
+     "published": false,
+     "type": "assignment",
+     "ref": "a18413",
+     "week": 24
+    },
+    {
+     "title": "VR: Markets, Monopolies, and Competition",
+     "indent": 0,
+     "published": false,
+     "type": "assignment",
+     "ref": "a18414",
+     "week": 25
+    },
+    {
+     "title": "VR: Command and Market",
+     "indent": 0,
+     "published": false,
+     "type": "assignment",
+     "ref": "a18415",
+     "week": 26
+    },
+    {
      "title": "Module 7 Outro: Money and Markets",
      "indent": 0,
      "published": true,
@@ -14255,6 +14672,14 @@
      "published": true,
      "type": "quiz",
      "ref": "q5428",
+     "week": 27
+    },
+    {
+     "title": "VR: When the Republic Is Tested",
+     "indent": 0,
+     "published": false,
+     "type": "assignment",
+     "ref": "a18416",
      "week": 27
     },
     {
@@ -14518,6 +14943,30 @@
      "week": 30
     },
     {
+     "title": "VR: The Roots of the Republic",
+     "indent": 0,
+     "published": false,
+     "type": "assignment",
+     "ref": "a18417",
+     "week": 28
+    },
+    {
+     "title": "VR: Natural Rights to the Declaration",
+     "indent": 0,
+     "published": false,
+     "type": "assignment",
+     "ref": "a18418",
+     "week": 29
+    },
+    {
+     "title": "VR: The Constitution Made and Ratified",
+     "indent": 0,
+     "published": false,
+     "type": "assignment",
+     "ref": "a18419",
+     "week": 30
+    },
+    {
      "title": "Module 9 Outro: Origins",
      "indent": 0,
      "published": true,
@@ -14778,6 +15227,30 @@
      "week": 33
     },
     {
+     "title": "VR: Three Branches and Their Checks",
+     "indent": 0,
+     "published": false,
+     "type": "assignment",
+     "ref": "a18420",
+     "week": 31
+    },
+    {
+     "title": "VR: Federalism and Amending the Constitution",
+     "indent": 0,
+     "published": false,
+     "type": "assignment",
+     "ref": "a18421",
+     "week": 32
+    },
+    {
+     "title": "VR: Rights and Landmark Cases",
+     "indent": 0,
+     "published": false,
+     "type": "assignment",
+     "ref": "a18422",
+     "week": 33
+    },
+    {
      "title": "Module 10 Outro: Organization and Citizens",
      "indent": 0,
      "published": true,
@@ -15009,6 +15482,30 @@
      "published": true,
      "type": "quiz",
      "ref": "q5429",
+     "week": 36
+    },
+    {
+     "title": "VR: Ballots, Press, and Local Action",
+     "indent": 0,
+     "published": false,
+     "type": "assignment",
+     "ref": "a18423",
+     "week": 34
+    },
+    {
+     "title": "VR: America and the World",
+     "indent": 0,
+     "published": false,
+     "type": "assignment",
+     "ref": "a18424",
+     "week": 35
+    },
+    {
+     "title": "VR: Review Map for the Practice Exam",
+     "indent": 0,
+     "published": false,
+     "type": "assignment",
+     "ref": "a18425",
      "week": 36
     },
     {
