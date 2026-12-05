@@ -1,0 +1,201 @@
+{
+ "id": "txhist7-m34-sparkle",
+ "label": "Austin and the Rise of Tech · Sparkle",
+ "code": "txhist7",
+ "title": "Grade 7 Texas History, Week 34: Austin and the Rise of Tech (Sparkle)",
+ "file": "cartridges/txhist7-m34-sparkle.imscc",
+ "bytes": 34374,
+ "version": "2026.12.05",
+ "built": "2026-12-05T16:10:13",
+ "front_page": "wiki_content/course-home.html",
+ "items": 8,
+ "modules": [
+  {
+   "id": "m_34",
+   "title": "Week 34: Austin and the Rise of Tech",
+   "gid": "gccbdaaf802967e636758d6ad59bcd9b6",
+   "published": true,
+   "items": 8,
+   "xml": "course_settings/module_meta.xml"
+  }
+ ],
+ "counts": {
+  "pages": 4,
+  "assignments": 2,
+  "quizzes": 3,
+  "discussions": 0,
+  "files": 0,
+  "modules": 1,
+  "items": 8
+ },
+ "weights": [
+  {
+   "title": "Homework",
+   "weight": 60.0
+  },
+  {
+   "title": "Projects & Milestones",
+   "weight": 30.0
+  },
+  {
+   "title": "VR",
+   "weight": 10.0
+  }
+ ],
+ "groups": [
+  {
+   "id": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "title": "Homework",
+   "weight": 60.0,
+   "position": 1
+  },
+  {
+   "id": "gb374eaeb0fa1ea024219b80e09dc4449",
+   "title": "Projects & Milestones",
+   "weight": 30.0,
+   "position": 2
+  },
+  {
+   "id": "g4150e2a79ce07c44a3d6c926b7fc28d0",
+   "title": "VR",
+   "weight": 10.0,
+   "position": 3
+  }
+ ],
+ "graded_items": [
+  {
+   "id": "a_w34_primary_source",
+   "type": "assignment",
+   "title": "Week 34 Primary Source Assessment",
+   "gid": "gf21b8e53d43296b703f180d82a12b4d3",
+   "xml": "gf21b8e53d43296b703f180d82a12b4d3/assignment_settings.xml",
+   "module": "m_34",
+   "week": 34,
+   "kind": null,
+   "points": 16.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_w34_vr",
+   "type": "assignment",
+   "title": "Week 34 VR: Why Austin, and the Live Music Capital",
+   "gid": "gd707894e0838595f14110f26e710b194",
+   "xml": "gd707894e0838595f14110f26e710b194/assignment_settings.xml",
+   "module": "m_34",
+   "week": 34,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4150e2a79ce07c44a3d6c926b7fc28d0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w34_intro",
+   "type": "quiz",
+   "title": "Week 34 Module Intro",
+   "gid": "g738e8b275b9e95dadb27b211bcb3892f",
+   "xml": "g738e8b275b9e95dadb27b211bcb3892f/assessment_meta.xml",
+   "module": "m_34",
+   "week": 34,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w34_reading",
+   "type": "quiz",
+   "title": "Week 34 Reading Quiz",
+   "gid": "g8caa850c3068b5dbbb5d7d03161b22c4",
+   "xml": "g8caa850c3068b5dbbb5d7d03161b22c4/assessment_meta.xml",
+   "module": "m_34",
+   "week": 34,
+   "kind": null,
+   "points": 7.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w34_outro",
+   "type": "quiz",
+   "title": "Week 34 Module Outro",
+   "gid": "g70cad82756833a89ed4989296d1fe181",
+   "xml": "g70cad82756833a89ed4989296d1fe181/assessment_meta.xml",
+   "module": "m_34",
+   "week": 34,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  }
+ ],
+ "settings": {
+  "course_settings": "course_settings/course_settings.xml",
+  "assignment_groups": "course_settings/assignment_groups.xml",
+  "module_meta": "course_settings/module_meta.xml",
+  "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
+ },
+ "weighted": true,
+ "source": "spec txhist7-m34-sparkle.spec.json",
+ "verify": {
+  "ok": true,
+  "warnings": [],
+  "stats": {
+   "resources": 13,
+   "resource_types": {
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
+    "webcontent": 4,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3
+   },
+   "organization_items": 8,
+   "modules": 1,
+   "module_items": 8,
+   "module_item_types": {
+    "WikiPage": 3,
+    "Quizzes::Quiz": 3,
+    "Assignment": 2
+   },
+   "default_view": "wiki",
+   "pages": 4,
+   "front_page": "wiki_content/course-home.html",
+   "assignment_groups": 3,
+   "group_refs": 4,
+   "quizzes": 3,
+   "assignments": 2,
+   "discussions": 0,
+   "files": 0,
+   "points_listed": 40.0
+  }
+ },
+ "status": "ready",
+ "spec_sha": "ad46525ce384adc917ca608a3655dbaa7114a45a45d0e56cf64e35cf0a88a106",
+ "art_pack": null
+}

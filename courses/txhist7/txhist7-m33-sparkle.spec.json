@@ -1,0 +1,703 @@
+{
+ "course": {
+  "title": "Grade 7 Texas History, Week 33: Post-War Texas (Sparkle)",
+  "code": "txhist7",
+  "default_view": "wiki",
+  "weighted": true,
+  "announcements_on_home": false
+ },
+ "assignment_groups": [
+  {
+   "id": "ag_homework",
+   "title": "Homework",
+   "weight": 60.0
+  },
+  {
+   "id": "ag_projects",
+   "title": "Projects & Milestones",
+   "weight": 30.0
+  },
+  {
+   "id": "ag_vr",
+   "title": "VR",
+   "weight": 10.0
+  }
+ ],
+ "rubrics": [
+  {
+   "id": "r_primary_source",
+   "title": "Primary Source Assessment Rubric",
+   "free_form_comments": false,
+   "criteria": [
+    {
+     "description": "Understanding of the material",
+     "long_description": "Shows accurate, specific knowledge from the lessons and the source.",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "Accurate and specific, with details from both the lessons and the source.",
+       "long_description": "",
+       "points": 6.0
+      },
+      {
+       "description": "Mostly accurate, with some detail.",
+       "long_description": "",
+       "points": 4.5
+      },
+      {
+       "description": "Some accurate ideas, but vague or incomplete.",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Little accurate knowledge shown, or the source is ignored.",
+       "long_description": "",
+       "points": 1.5
+      }
+     ]
+    },
+    {
+     "description": "Quality of reasoning",
+     "long_description": "Explains how and why, and connects the evidence to the question.",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "Clear explanation that connects evidence to a conclusion.",
+       "long_description": "",
+       "points": 6.0
+      },
+      {
+       "description": "Some explanation; the connection is partly stated.",
+       "long_description": "",
+       "points": 4.5
+      },
+      {
+       "description": "States a conclusion with little explanation.",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "No reasoning shown, or reasoning does not fit the question.",
+       "long_description": "",
+       "points": 1.5
+      }
+     ]
+    },
+    {
+     "description": "Clarity and precision of expression",
+     "long_description": "Writes clearly, in the student&#39;s own words, with precise terms.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Clear, organized, in own words, with correct terms.",
+       "long_description": "",
+       "points": 4.0
+      },
+      {
+       "description": "Mostly clear; some vague or misused terms.",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Hard to follow in places.",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Unclear, or copied from the source.",
+       "long_description": "",
+       "points": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r_vr",
+   "title": "VR Rubric",
+   "free_form_comments": false,
+   "criteria": [
+    {
+     "description": "Displays built and placed",
+     "long_description": "Every label is made and placed with the name it belongs to.",
+     "points": 3.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 1.5
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Spoken reasons use facts from the lessons",
+     "long_description": "On the recording, each placed label gets a reason that uses facts from the lessons.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 4.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Recording and snapshot submitted",
+     "long_description": "Both the walk-through recording and the snapshot are submitted.",
+     "points": 1.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 1.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 0.5
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Reflection",
+     "long_description": "The reflection says which label was hardest to place and what in the lessons settled it.",
+     "points": 2.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 1.0
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "id": "p_w33_module_map",
+   "title": "Week 33 Module Map: Post-War Texas",
+   "slug": "week-33-module-map-post-war-texas",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#6A1B4D; border-bottom:4px dashed #FFC857; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>WEEK 33 · MODULE MAP</strong></div><div style=\"font-family:'Orbitron',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Week 33 Module Map: Post-War Texas</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">Quarter 4: Convergence and Divergence · Geography pass: air conditioning and the Sunbelt</div></div><div style=\"text-align:center; margin:0 0 18px; color:#FFC857; font-size:20px; line-height:1;\">— ✺ —<div style=\"border-top:1px solid #A24A06; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #A24A06; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Texas reaches its closest alignment with the nation at mid-century. A Sunbelt boom comes from a machine, and Texas faces the fact that a changing economy does not change an old order on its own.</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #6A1B4D; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#6A1B4D; color:#FFFFFF; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Your lessons this week</strong></div><ul style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0;\"><li><strong>Lesson 1:</strong> The Sunbelt Boom</li><li><strong>Lesson 2:</strong> Civil Rights and the Americanization of Texas</li></ul></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #A24A06; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A24A06; color:#FFFFFF; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What to turn in</strong></div><ul style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0;\"><li><strong>Reading quiz:</strong> Week 33 Reading Quiz</li><li><strong>Primary source assessment:</strong> Week 33 Primary Source Assessment</li><li><strong>VR write-up:</strong> Week 33 VR Write-Up, based on your immersive session</li></ul></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #FFC857; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#FFC857; color:#1B2434; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Keep going all quarter</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Read each lesson all the way through before you start the quiz. The read-aloud player at the top of each lesson can help you follow along, and the speaker button next to each vocabulary word plays its pronunciation.</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #FFC857; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#FFC857; color:#1B2434; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Something to watch for</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Courage and service: notice them in Heman Sweatt, Hector P. García, Pete Hernández, Barbara Jordan, and Oveta Culp Hobby.</p></div></div>",
+   "front_page": false,
+   "published": true
+  },
+  {
+   "id": "p_w33_lesson_1",
+   "title": "Week 33 Lesson 1: The Sunbelt Boom",
+   "slug": "week-33-lesson-1-the-sunbelt-boom",
+   "html": "<p style=\"font-size: 16px; color: #1a2340; line-height: 1.6; margin: 0 0 12px 0;\">Read the lesson below. When you finish, mark this page as done.</p>\n<iframe src=\"https://optimaondemand.github.io/optima-history/texas-wwii-postwar/the-sunbelt-boom.html\" title=\"The Sunbelt Boom\" width=\"100%\" height=\"2800\" style=\"border: 1px solid #D0D9E8; border-radius: 8px; display: block;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>\n<p style=\"font-size: 14px; color: #6b7a99; line-height: 1.5; margin: 12px 0 0 0;\">If the lesson does not load, <a href=\"https://optimaondemand.github.io/optima-history/texas-wwii-postwar/the-sunbelt-boom.html\" target=\"_blank\">open it in a new tab</a>.</p>\n",
+   "front_page": false,
+   "published": true
+  },
+  {
+   "id": "p_w33_lesson_2",
+   "title": "Week 33 Lesson 2: Civil Rights and the Americanization of Texas",
+   "slug": "week-33-lesson-2-civil-rights-and-the-americanization-of-texas",
+   "html": "<p style=\"font-size: 16px; color: #1a2340; line-height: 1.6; margin: 0 0 12px 0;\">Read the lesson below. When you finish, mark this page as done.</p>\n<iframe src=\"https://optimaondemand.github.io/optima-history/texas-wwii-postwar/civil-rights-and-the-americanization-of-texas.html\" title=\"Civil Rights and the Americanization of Texas\" width=\"100%\" height=\"2860\" style=\"border: 1px solid #D0D9E8; border-radius: 8px; display: block;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>\n<p style=\"font-size: 14px; color: #6b7a99; line-height: 1.5; margin: 12px 0 0 0;\">If the lesson does not load, <a href=\"https://optimaondemand.github.io/optima-history/texas-wwii-postwar/civil-rights-and-the-americanization-of-texas.html\" target=\"_blank\">open it in a new tab</a>.</p>\n",
+   "front_page": false,
+   "published": true
+  }
+ ],
+ "assignments": [
+  {
+   "id": "a_w33_primary_source",
+   "title": "Week 33 Primary Source Assessment",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#6A1B4D; border-bottom:4px dashed #FFC857; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>PRIMARY SOURCE ASSESSMENT</strong></div><div style=\"font-family:'Orbitron',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Primary Source Assessment</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">16 points · written answers · one turn-in</div></div><div style=\"text-align:center; margin:0 0 18px; color:#FFC857; font-size:20px; line-height:1;\">— ✺ —<div style=\"border-top:1px solid #A24A06; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #A24A06; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A24A06; color:#FFFFFF; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Read the sources below. Then answer both questions in 3 to 5 sentences each, in your own words. Use what you learned in the lessons as well as what the source says. Your teacher will score your answers with the rubric on this page.</p><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Open the lessons The Sunbelt Boom and Civil Rights and the Americanization of Texas, and use your highlights and notes in My Notebook to help you. Type your answers in the text box, and write the question number before each one. Read the rubric at the bottom, check your answers against it, then submit.</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #FFC857; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#FFC857; color:#1B2434; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Source A</strong></div><div style=\"font-size:15px; color:#4A5568; font-style:italic; margin-bottom:10px;\">Hernandez v. Texas, 347 U.S. 475 (1954), opinion of Chief Justice Warren (excerpts)</div><blockquote style=\"margin:0 0 8px; padding:10px 16px; border-left:4px solid #FFC857; background:#F3EBF0; font-size:17px; line-height:1.65; color:#1B2434;\">The Fourteenth Amendment is not directed solely against discrimination due to a \"two-class theory,\" that is, based upon differences between \"white\" and Negro.<br><br>But community prejudices are not static, and from time to time other differences from the community norm may define other groups which need the same protection.</blockquote></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #FFC857; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#FFC857; color:#1B2434; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Source B</strong></div><div style=\"font-size:15px; color:#4A5568; font-style:italic; margin-bottom:10px;\">Sweatt v. Painter, 339 U.S. 629 (1950), opinion of Chief Justice Vinson (excerpt)</div><blockquote style=\"margin:0 0 8px; padding:10px 16px; border-left:4px solid #FFC857; background:#F3EBF0; font-size:17px; line-height:1.65; color:#1B2434;\">[T]he University of Texas Law School possesses to a far greater degree those qualities which are incapable of objective measurement but which make for greatness in a law school. . . . reputation of the faculty, experience of the administration, position and influence of the alumni, standing in the community, traditions and prestige.</blockquote></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #A24A06; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A24A06; color:#FFFFFF; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Question 1</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">In Hernandez, the Court says that \"community prejudices are not static.\" What idea about the Constitution and equal protection is behind this sentence, and what fact about Pete Hernandez's trial shows why it mattered?</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #A24A06; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A24A06; color:#FFFFFF; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Question 2</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">In Sweatt, the Court looked at qualities such as reputation, alumni, and tradition, not only buildings and books. Suppose the Court had decided that the separate law school was equal. What might that have meant for later cases, including schools? Explain your reasoning.</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #6A1B4D; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#6A1B4D; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Rubric</strong></div><table style=\"border-collapse:collapse; width:100%; margin-top:6px;\"><tbody><tr><th style=\"border:1px solid #DDD3DA; padding:8px; text-align:left; vertical-align:top; background:#F3EBF0; font-size:14px; width:22%;\">Understanding of the material<br><span style=\" color:#4A5568;\">Shows accurate, specific knowledge from the lessons and the source.</span><br><span style=\"color:#A24A06;\">6.0 pts</span></th><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>6.0 pts</strong><br>Accurate and specific, with details from both the lessons and the source.</td><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.5 pts</strong><br>Mostly accurate, with some detail.</td><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>Some accurate ideas, but vague or incomplete.</td><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>Little accurate knowledge shown, or the source is ignored.</td></tr><tr><th style=\"border:1px solid #DDD3DA; padding:8px; text-align:left; vertical-align:top; background:#F3EBF0; font-size:14px; width:22%;\">Quality of reasoning<br><span style=\" color:#4A5568;\">Explains how and why, and connects the evidence to the question.</span><br><span style=\"color:#A24A06;\">6.0 pts</span></th><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>6.0 pts</strong><br>Clear explanation that connects evidence to a conclusion.</td><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.5 pts</strong><br>Some explanation; the connection is partly stated.</td><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>States a conclusion with little explanation.</td><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>No reasoning shown, or reasoning does not fit the question.</td></tr><tr><th style=\"border:1px solid #DDD3DA; padding:8px; text-align:left; vertical-align:top; background:#F3EBF0; font-size:14px; width:22%;\">Clarity and precision of expression<br><span style=\" color:#4A5568;\">Writes clearly, in the student's own words, with precise terms.</span><br><span style=\"color:#A24A06;\">4.0 pts</span></th><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.0 pts</strong><br>Clear, organized, in own words, with correct terms.</td><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>Mostly clear; some vague or misused terms.</td><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>2.0 pts</strong><br>Hard to follow in places.</td><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.0 pts</strong><br>Unclear, or copied from the source.</td></tr></tbody></table></div></div>",
+   "points": 16.0,
+   "grading_type": "points",
+   "submission_types": "online_text_entry",
+   "group": "ag_homework",
+   "rubric": "r_primary_source",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "allowed_extensions": "",
+   "week": 33
+  },
+  {
+   "id": "a_w33_vr",
+   "title": "Week 33 VR: Cities, Cool Air and the Courts",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#6A1B4D; border-bottom:4px dashed #FFC857; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>WEEK 33 · VR SESSION</strong></div><div style=\"font-family:'Orbitron',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Cities, Cool Air and the Courts</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">Week 33 · Post-war Texas · about 30 minutes (about 25 in your headset) · 10 points</div></div><div style=\"text-align:center; margin:0 0 18px; color:#FFC857; font-size:20px; line-height:1;\">— ✺ —<div style=\"border-top:1px solid #A24A06; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #6A1B4D; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#6A1B4D; color:#FFFFFF; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Before you start</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Look back at this week's two lessons, and use your highlights and notes in My Notebook to help you with your labels. Then follow the parts below, and submit your recording, your snapshot and your reflection. Read the rubric at the bottom before you submit.</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #A24A06; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A24A06; color:#FFFFFF; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What you're doing</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">You will build a display of three Texas cities and what each built. Then you will build a display of four court cases and what each decided. You will walk both and explain them out loud. Your recording is the work.</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #6A1B4D; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#6A1B4D; color:#FFFFFF; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What you'll need</strong></div><ul style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0 0 10px;\"><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written on paper</li><li>About 30 minutes</li></ul></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #6A1B4D; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#6A1B4D; color:#FFFFFF; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>How to join</strong></div><table style=\"border-collapse:collapse; width:100%; margin:0 0 10px;\"><tbody><tr><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:15px; color:#1B2434; background:#F3EBF0; width:22%;\"><strong>Platform</strong></td><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:15px; color:#1B2434;\">Arthur</td></tr><tr><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:15px; color:#1B2434; background:#F3EBF0; width:22%;\"><strong>Device</strong></td><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:15px; color:#1B2434;\">VR headset or desktop</td></tr><tr><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:15px; color:#1B2434; background:#F3EBF0; width:22%;\"><strong>Room</strong></td><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:15px; color:#1B2434;\">Old Town</td></tr><tr><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:15px; color:#1B2434; background:#F3EBF0; width:22%;\"><strong>Start</strong></td><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:15px; color:#1B2434;\">Wherever you arrive. The room has no signs, so everything you need is on this page.</td></tr></tbody></table></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #A24A06; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A24A06; color:#FFFFFF; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 1: Before you go in (5 minutes)</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Write each short label on paper.</p><p style=\"font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:16px; color:#A24A06; margin:14px 0 6px;\"><strong>Set A: Which city?</strong></p><ul style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0 0 10px;\"><li>Name labels: Houston / Dallas and Fort Worth / San Antonio</li><li>Item labels:<ol style=\"margin:4px 0;\"><li>HemisFair and the River Walk</li><li>Medical Center and Mission Control</li><li>One huge airport in 1974</li><li>Banking and company headquarters</li></ol></li></ul><p style=\"font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:16px; color:#A24A06; margin:14px 0 6px;\"><strong>Set B: Which case?</strong></p><ul style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0 0 10px;\"><li>Name labels: Smith v. Allwright / Sweatt v. Painter / Hernández v. Texas / Brown v. Board of Education</li><li>Item labels:<ol style=\"margin:4px 0;\"><li>All-white jury in Jackson County</li><li>Segregated public schools</li><li>Mail carrier refused at the law school</li><li>Houston dentist and the party primary</li></ol></li></ul><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Also write one sentence: Why did Texas have no single center?</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #A24A06; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A24A06; color:#FFFFFF; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 2: Build your displays (about 15 minutes)</strong></div><ol style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0 0 10px;\"><li>Choose three objects for Set A. Make a label for each name and attach it.</li><li>Make the four item labels. Place each next to the name it belongs with.</li><li>Choose four objects for Set B. Make a label for each name and attach it.</li><li>Make the four item labels. Place each next to the name it belongs with.</li></ol></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #A24A06; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A24A06; color:#FFFFFF; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 3: Walk and explain (about 7 minutes)</strong></div><ol style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0 0 10px;\"><li>Start your walk-through recording.</li><li>Walk Set A. At each name, read the item and give one reason from the lesson.</li><li>Walk Set B the same way.</li><li>Stop the recording. Take a snapshot of the finished town and save it as <code>W33_LastName</code>.</li></ol></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #A24A06; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A24A06; color:#FFFFFF; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 4: After you take the headset off (3 minutes)</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">In 3 or 4 sentences, say which label was hardest to place and what in the lessons settled it. Add your sentence from Part 1.</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #FFC857; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#FFC857; color:#1B2434; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What to submit</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Your recording, your snapshot, and your reflection in the text box.</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #FFC857; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#FFC857; color:#1B2434; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>If you get stuck</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Submit what you have with a note about what stopped you.</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #6A1B4D; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#6A1B4D; color:#FFFFFF; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Rubric</strong></div><table style=\"border-collapse:collapse; width:100%; margin-top:6px;\"><tbody><tr><th style=\"border:1px solid #DDD3DA; padding:8px; text-align:left; vertical-align:top; background:#F3EBF0; font-size:14px; width:22%;\">Displays built and placed<br><span style=\"color:#4A5568;\">Every label is made and placed with the name it belongs to.</span><br><span style=\"color:#A24A06;\">3.0 pts</span></th><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>Partly</td><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr><tr><th style=\"border:1px solid #DDD3DA; padding:8px; text-align:left; vertical-align:top; background:#F3EBF0; font-size:14px; width:22%;\">Spoken reasons use facts from the lessons<br><span style=\"color:#4A5568;\">On the recording, each placed label gets a reason that uses facts from the lessons.</span><br><span style=\"color:#A24A06;\">4.0 pts</span></th><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>2.0 pts</strong><br>Partly</td><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr><tr><th style=\"border:1px solid #DDD3DA; padding:8px; text-align:left; vertical-align:top; background:#F3EBF0; font-size:14px; width:22%;\">Recording and snapshot submitted<br><span style=\"color:#4A5568;\">Both the walk-through recording and the snapshot are submitted.</span><br><span style=\"color:#A24A06;\">1.0 pts</span></th><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.5 pts</strong><br>Partly</td><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr><tr><th style=\"border:1px solid #DDD3DA; padding:8px; text-align:left; vertical-align:top; background:#F3EBF0; font-size:14px; width:22%;\">Reflection<br><span style=\"color:#4A5568;\">The reflection says which label was hardest to place and what in the lessons settled it.</span><br><span style=\"color:#A24A06;\">2.0 pts</span></th><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>2.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.0 pts</strong><br>Partly</td><td style=\"border:1px solid #DDD3DA; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr></tbody></table></div></div>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag_vr",
+   "rubric": "r_vr",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "allowed_extensions": "",
+   "week": 33
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "q_w33_intro",
+   "title": "Week 33 Module Intro",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#6A1B4D; border-bottom:4px dashed #FFC857; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>MODULE INTRO</strong></div><div style=\"font-family:'Orbitron',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Module Intro</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">2 questions · survey · one attempt</div></div><div style=\"text-align:center; margin:0 0 18px; color:#FFC857; font-size:20px; line-height:1;\">— ✺ —<div style=\"border-top:1px solid #A24A06; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #6A1B4D; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#6A1B4D; color:#FFFFFF; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Essential question</strong></div><p style=\"font-family:'Orbitron',Georgia,'Times New Roman',serif; font-size:22px; color:#1B2434; line-height:1.4; margin:0;\">Why did Texas grow so quickly after the war, and how did it come to look so much like the rest of the nation?</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #A24A06; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A24A06; color:#FFFFFF; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Before you open this week's lessons, read the Module Map, then answer these two questions. This survey is not graded, and a guess is fine. Your teacher reads the answers to see what the class already thinks.</p></div></div>",
+   "quiz_type": "survey",
+   "allowed_attempts": 1,
+   "shuffle_answers": false,
+   "show_correct_answers": true,
+   "published": true,
+   "week": 33,
+   "questions": [
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">This week's essential question is: Why did Texas grow so quickly after the war, and how did it come to look so much like the rest of the nation? Write two or three sentences with your best first answer, even if it is a guess.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Have you read this week's Module Map, and do you know what you need to turn in?</p>",
+     "points": 0,
+     "answers": [
+      {
+       "text": "Yes, I have read it and I know what is due.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "I read it, but I have a question about what is due.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Not yet. I will read it now.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "q_w33_reading",
+   "title": "Week 33 Reading Quiz",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#6A1B4D; border-bottom:4px dashed #FFC857; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>READING QUIZ</strong></div><div style=\"font-family:'Orbitron',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Reading Quiz</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">7 questions · 7 points · 2 attempts</div></div><div style=\"text-align:center; margin:0 0 18px; color:#FFC857; font-size:20px; line-height:1;\">— ✺ —<div style=\"border-top:1px solid #A24A06; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #6A1B4D; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#6A1B4D; color:#FFFFFF; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Before you start</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Read both lessons before you start. Choose the best answer for each question. You may take this quiz twice, and your higher score counts.</p></div></div>",
+   "quiz_type": "assignment",
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": false,
+   "published": true,
+   "week": 33,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Which combination best explains why mass growth in the Sunbelt became possible after World War II?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Air conditioning that made summers livable, along with cheap land and low taxes.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Cooler summers across the whole state, along with higher taxes on every business that came to Texas.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The end of the oil industry, along with the closing of the bases.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Higher rainfall across the plains, along with the creation of new rivers.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">In 1940 most Texans lived on farms and in small towns, and by 1950 more lived in cities. What does this show?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Texas changed from a mostly rural state to an urban one within a decade.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Texas had fewer people living in the state in 1950 than it had had in the year 1940.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The cities of Texas had stopped growing and had begun to shrink.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Farming came to an end in the state of Texas after the war.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">San Antonio grew more slowly and with less wealth than Houston or Dallas. Which strength does the lesson give for San Antonio?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Oil refineries along a deep channel that led to the Gulf of Mexico.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Aircraft factories that employed many thousands of workers in the city.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The military bases, along with its history and its Mexican American culture.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "A deep-water port on the Gulf that was open to ocean ships.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Why did the University of Texas and Texas A&amp;M have a special advantage when they grew after the war?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "The federal government paid all of their costs for many decades, so they never needed any other money.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "They charged no fees at all to students who came from other states.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Public land in West Texas set aside for them earned large sums when oil was found there.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "They received a share of the money earned by Houston's medical center.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Why did the Supreme Court rule in Sweatt v. Painter that the separate law school was not equal?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "It was too far away from the city of Houston for most students, and it had no real library.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It had too many students for the few rooms that it was given.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It cost far more to attend than the University of Texas Law School.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It could not give the same education, with the same teachers, library, and standing.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">The GI Forum took up the case of Felix Longoria. What did the case show?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "The Forum could change the laws of Texas on its own authority, and it did so after the Longoria case.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The army refused to bury any soldiers who were killed overseas.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "A soldier killed in the war could still be refused a funeral because he was Mexican American.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Longoria had asked for a separate cemetery for Mexican American soldiers.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Hernandez v. Texas reached the Supreme Court in 1954. What did the Court decide?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Only white and Black people were protected by the Fourteenth Amendment, so Mexican Americans had no claim.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The Constitution protects Mexican Americans from being kept off juries because of their background.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Every Texas jury from then on had to include a Mexican American member.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Pete Hernandez had to go free because the Court found that he was innocent.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ],
+   "group": "ag_homework"
+  },
+  {
+   "id": "q_w33_outro",
+   "title": "Week 33 Module Outro",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#6A1B4D; border-bottom:4px dashed #FFC857; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>MODULE OUTRO</strong></div><div style=\"font-family:'Orbitron',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Module Outro</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">4 questions · survey · one attempt</div></div><div style=\"text-align:center; margin:0 0 18px; color:#FFC857; font-size:20px; line-height:1;\">— ✺ —<div style=\"border-top:1px solid #A24A06; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #6A1B4D; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#6A1B4D; color:#FFFFFF; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Essential question</strong></div><p style=\"font-family:'Orbitron',Georgia,'Times New Roman',serif; font-size:22px; color:#1B2434; line-height:1.4; margin:0;\">Why did Texas grow so quickly after the war, and how did it come to look so much like the rest of the nation?</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3DA; border-top:4px solid #A24A06; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A24A06; color:#FFFFFF; font-family:'Exo 2',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">When you have finished this week's lessons, quiz, and primary source assessment, answer these four questions. This survey is not graded. Your teacher reads the answers to see what is clear and what needs more work.</p></div></div>",
+   "quiz_type": "survey",
+   "allowed_attempts": 1,
+   "shuffle_answers": false,
+   "show_correct_answers": true,
+   "published": true,
+   "week": 33,
+   "questions": [
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Here is the question again: Why did Texas grow so quickly after the war, and how did it come to look so much like the rest of the nation? Answer it now in three or four sentences, using what you learned this week.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">How well do you understand this week's material?</p>",
+     "points": 0,
+     "answers": [
+      {
+       "text": "5: I could explain this week to a friend, with examples.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "4: I understand most of it and could explain the main events.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "3: I understand some of it, but parts are fuzzy.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "2: I understand only a little of it.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "1: I am lost and need help.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">What is one thing from this week that is still unclear? If everything is clear, write what you found most interesting.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Choose one person from this week's lessons. Which of these virtues did you see in what that person did: courage, courtesy, honesty, perseverance, self-government, service, or responsibility? Name the person, the virtue, and what they did.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  }
+ ],
+ "discussions": [],
+ "files": [],
+ "modules": [
+  {
+   "id": "m_33",
+   "title": "Week 33: Post-War Texas",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "page",
+     "published": true,
+     "ref": "p_w33_module_map",
+     "title": "Week 33 Module Map: Post-War Texas"
+    },
+    {
+     "type": "quiz",
+     "published": true,
+     "ref": "q_w33_intro",
+     "title": "Week 33 Module Intro",
+     "week": 33,
+     "completion": "must_submit"
+    },
+    {
+     "type": "page",
+     "published": true,
+     "ref": "p_w33_lesson_1",
+     "title": "Week 33 Lesson 1: The Sunbelt Boom",
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "published": true,
+     "ref": "p_w33_lesson_2",
+     "title": "Week 33 Lesson 2: Civil Rights and the Americanization of Texas",
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "quiz",
+     "published": true,
+     "ref": "q_w33_reading",
+     "title": "Week 33 Reading Quiz",
+     "week": 33,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "published": true,
+     "ref": "a_w33_primary_source",
+     "title": "Week 33 Primary Source Assessment",
+     "week": 33,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "published": true,
+     "ref": "a_w33_vr",
+     "title": "Week 33 VR: Cities, Cool Air and the Courts",
+     "week": 33,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "published": true,
+     "ref": "q_w33_outro",
+     "title": "Week 33 Module Outro",
+     "week": 33,
+     "completion": "must_submit"
+    }
+   ]
+  }
+ ],
+ "source": {
+  "note": "Sparkled edition of one week of Grade 7 Texas History, Spring Semester. Read from Canvas course 275 (optimaoaoteam.instructure.com, naming authority; titles, order, quiz questions) with _build/pull_canvas.py on 2026-12-05; the sparkled module, not its \"(Unsparkled)\" twin. Ids, points, groups, rubrics and weeks match the semester kit so importing an edition updates items in place; the VR write-up is new (id a_w33_vr, group ag_vr, rubric r_vr). Lessons are iframe pages on https://optimaondemand.github.io/optima-history/."
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "id": "txhist7-m36-sparkle",
+ "label": "Contemporary Texas - Capstone · Sparkle",
+ "code": "txhist7",
+ "title": "Grade 7 Texas History, Week 36: Contemporary Texas - Capstone (Sparkle)",
+ "file": "cartridges/txhist7-m36-sparkle.imscc",
+ "bytes": 54808,
+ "version": "2026.12.05",
+ "built": "2026-12-05T16:10:15",
+ "front_page": "wiki_content/course-home.html",
+ "items": 9,
+ "modules": [
+  {
+   "id": "m_36",
+   "title": "Week 36: Contemporary Texas - Capstone",
+   "gid": "g3fe782a0cae0a48fc8511279fa96b396",
+   "published": true,
+   "items": 9,
+   "xml": "course_settings/module_meta.xml"
+  }
+ ],
+ "counts": {
+  "pages": 3,
+  "assignments": 3,
+  "quizzes": 4,
+  "discussions": 0,
+  "files": 0,
+  "modules": 1,
+  "items": 9
+ },
+ "weights": [
+  {
+   "title": "Homework",
+   "weight": 60.0
+  },
+  {
+   "title": "Projects & Milestones",
+   "weight": 30.0
+  },
+  {
+   "title": "VR",
+   "weight": 10.0
+  }
+ ],
+ "groups": [
+  {
+   "id": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "title": "Homework",
+   "weight": 60.0,
+   "position": 1
+  },
+  {
+   "id": "gb374eaeb0fa1ea024219b80e09dc4449",
+   "title": "Projects & Milestones",
+   "weight": 30.0,
+   "position": 2
+  },
+  {
+   "id": "g4150e2a79ce07c44a3d6c926b7fc28d0",
+   "title": "VR",
+   "weight": 10.0,
+   "position": 3
+  }
+ ],
+ "graded_items": [
+  {
+   "id": "a_w36_primary_source",
+   "type": "assignment",
+   "title": "Week 36 Primary Source Assessment",
+   "gid": "gdd0891c643afae59999129cd5a22fa7a",
+   "xml": "gdd0891c643afae59999129cd5a22fa7a/assignment_settings.xml",
+   "module": "m_36",
+   "week": 36,
+   "kind": null,
+   "points": 16.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_w36_year_end_essay",
+   "type": "assignment",
+   "title": "Week 36 Year-End Synthesis Essay",
+   "gid": "g81497e567786739dc99a03fb613fd028",
+   "xml": "g81497e567786739dc99a03fb613fd028/assignment_settings.xml",
+   "module": "m_36",
+   "week": 36,
+   "kind": null,
+   "points": 16.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gb374eaeb0fa1ea024219b80e09dc4449",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_w36_vr",
+   "type": "assignment",
+   "title": "Week 36 VR: Closer or Apart?",
+   "gid": "g9ccfc8792206713eb677a8c5ce42498b",
+   "xml": "g9ccfc8792206713eb677a8c5ce42498b/assignment_settings.xml",
+   "module": "m_36",
+   "week": 36,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4150e2a79ce07c44a3d6c926b7fc28d0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w36_intro",
+   "type": "quiz",
+   "title": "Week 36 Module Intro",
+   "gid": "g25e43ffab4c0628651180ea51edb3b97",
+   "xml": "g25e43ffab4c0628651180ea51edb3b97/assessment_meta.xml",
+   "module": "m_36",
+   "week": 36,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w36_reading",
+   "type": "quiz",
+   "title": "Week 36 Reading Quiz",
+   "gid": "ge2703b71a3a37049344fe7aa739451b8",
+   "xml": "ge2703b71a3a37049344fe7aa739451b8/assessment_meta.xml",
+   "module": "m_36",
+   "week": 36,
+   "kind": null,
+   "points": 6.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_q4_exam",
+   "type": "quiz",
+   "title": "Week 36 Quarter 4 Exam",
+   "gid": "gc84ef81d51eb9b3cd45a10943f8eb3fa",
+   "xml": "gc84ef81d51eb9b3cd45a10943f8eb3fa/assessment_meta.xml",
+   "module": "m_36",
+   "week": 36,
+   "kind": null,
+   "points": 28.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "gb374eaeb0fa1ea024219b80e09dc4449",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w36_outro",
+   "type": "quiz",
+   "title": "Week 36 Module Outro",
+   "gid": "g6fb14927f18f35ea8eb68b074b429c1e",
+   "xml": "g6fb14927f18f35ea8eb68b074b429c1e/assessment_meta.xml",
+   "module": "m_36",
+   "week": 36,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  }
+ ],
+ "settings": {
+  "course_settings": "course_settings/course_settings.xml",
+  "assignment_groups": "course_settings/assignment_groups.xml",
+  "module_meta": "course_settings/module_meta.xml",
+  "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
+ },
+ "weighted": true,
+ "source": "spec txhist7-m36-sparkle.spec.json",
+ "verify": {
+  "ok": true,
+  "warnings": [],
+  "stats": {
+   "resources": 15,
+   "resource_types": {
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 8,
+    "webcontent": 3,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 4
+   },
+   "organization_items": 9,
+   "modules": 1,
+   "module_items": 9,
+   "module_item_types": {
+    "WikiPage": 2,
+    "Quizzes::Quiz": 4,
+    "Assignment": 3
+   },
+   "default_view": "wiki",
+   "pages": 3,
+   "front_page": "wiki_content/course-home.html",
+   "assignment_groups": 3,
+   "group_refs": 7,
+   "quizzes": 4,
+   "assignments": 3,
+   "discussions": 0,
+   "files": 0,
+   "points_listed": 110.0
+  }
+ },
+ "status": "ready",
+ "spec_sha": "dcf557d13d4339f3eb37bfd06ff093890fae12a3881455e785b83306a904e1b0",
+ "art_pack": null
+}

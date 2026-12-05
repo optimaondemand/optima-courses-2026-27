@@ -4,29 +4,29 @@
  "code": "mswhist10",
  "title": "World History: Age of Enlightenment to Present (Mississippi), Spring Semester (Weeks 19-36)",
  "file": "cartridges/mswhist10-m17-sparkle.imscc",
- "bytes": 28469,
- "version": "2026.11.23",
- "built": "2026-11-23T15:22:20",
+ "bytes": 32188,
+ "version": "2026.12.05",
+ "built": "2026-12-05T15:58:16",
  "front_page": "wiki_content/course-home.html",
- "items": 9,
+ "items": 10,
  "modules": [
   {
    "id": "m_17",
    "title": "Module 17: Hitler",
    "gid": "g0be021059b31b21ea7c0b8b23037dc74",
    "published": true,
-   "items": 9,
+   "items": 10,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
-  "assignments": 1,
+  "assignments": 2,
   "quizzes": 2,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 9
+  "items": 10
  },
  "weights": [
   {
@@ -44,6 +44,10 @@
   {
    "title": "Quarterly Exams",
    "weight": 30.0
+  },
+  {
+   "title": "VR",
+   "weight": 0.0
   }
  ],
  "groups": [
@@ -70,6 +74,12 @@
    "title": "Quarterly Exams",
    "weight": 30.0,
    "position": 4
+  },
+  {
+   "id": "g4679da428e3da4fa576f6b8f67f205b4",
+   "title": "VR",
+   "weight": 0.0,
+   "position": 5
   }
  ],
  "graded_items": [
@@ -86,6 +96,24 @@
    "points_editable": true,
    "graded": true,
    "group": "ge273aa2f3ca1bfa2c77cc0c88b7b7221",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_m17_9",
+   "type": "assignment",
+   "title": "17.9 VR Activity: From Beer Hall to Chancellery",
+   "gid": "gd99fa6b37699e3009d9af9c52c54a050",
+   "xml": "gd99fa6b37699e3009d9af9c52c54a050/assignment_settings.xml",
+   "module": "m_17",
+   "week": 25,
+   "kind": "vr-activity",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4679da428e3da4fa576f6b8f67f205b4",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -113,7 +141,7 @@
   {
    "id": "q_m17_9",
    "type": "quiz",
-   "title": "17.9 Module 17 Review: Hitler",
+   "title": "17.10 Module 17 Review: Hitler",
    "gid": "g9faa9624a443e79734471e5119432d55",
    "xml": "g9faa9624a443e79734471e5119432d55/assessment_meta.xml",
    "module": "m_17",
@@ -160,35 +188,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 14,
+   "resources": 15,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 5,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
     "webcontent": 6,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 9,
+   "organization_items": 10,
    "modules": 1,
-   "module_items": 9,
+   "module_items": 10,
    "module_item_types": {
     "Quizzes::Quiz": 2,
     "WikiPage": 5,
-    "Assignment": 1,
+    "Assignment": 2,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
-   "assignment_groups": 4,
-   "group_refs": 2,
+   "assignment_groups": 5,
+   "group_refs": 3,
    "quizzes": 2,
-   "assignments": 1,
+   "assignments": 2,
    "discussions": 1,
    "files": 0,
-   "points_listed": 26.0
+   "points_listed": 36.0
   }
  },
  "status": "ready",
- "spec_sha": "72eac4ab2eee83509c213c66a350ea7f252ea04de36824fcabdc74951b840346",
+ "spec_sha": "1fec983f51afeda5d55b9bb237ffae61b82d01228a86b02382324f7c3dcc412e",
  "art_pack": null
 }
