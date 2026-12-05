@@ -1,0 +1,703 @@
+{
+ "course": {
+  "title": "Grade 7 Texas History, Week 24: Cowboys and Indians: Rangers vs Comanches (Sparkle)",
+  "code": "txhist7",
+  "default_view": "wiki",
+  "weighted": true,
+  "announcements_on_home": false
+ },
+ "assignment_groups": [
+  {
+   "id": "ag_homework",
+   "title": "Homework",
+   "weight": 60.0
+  },
+  {
+   "id": "ag_projects",
+   "title": "Projects & Milestones",
+   "weight": 30.0
+  },
+  {
+   "id": "ag_vr",
+   "title": "VR",
+   "weight": 10.0
+  }
+ ],
+ "rubrics": [
+  {
+   "id": "r_primary_source",
+   "title": "Primary Source Assessment Rubric",
+   "free_form_comments": false,
+   "criteria": [
+    {
+     "description": "Understanding of the material",
+     "long_description": "Shows accurate, specific knowledge from the lessons and the source.",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "Accurate and specific, with details from both the lessons and the source.",
+       "long_description": "",
+       "points": 6.0
+      },
+      {
+       "description": "Mostly accurate, with some detail.",
+       "long_description": "",
+       "points": 4.5
+      },
+      {
+       "description": "Some accurate ideas, but vague or incomplete.",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Little accurate knowledge shown, or the source is ignored.",
+       "long_description": "",
+       "points": 1.5
+      }
+     ]
+    },
+    {
+     "description": "Quality of reasoning",
+     "long_description": "Explains how and why, and connects the evidence to the question.",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "Clear explanation that connects evidence to a conclusion.",
+       "long_description": "",
+       "points": 6.0
+      },
+      {
+       "description": "Some explanation; the connection is partly stated.",
+       "long_description": "",
+       "points": 4.5
+      },
+      {
+       "description": "States a conclusion with little explanation.",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "No reasoning shown, or reasoning does not fit the question.",
+       "long_description": "",
+       "points": 1.5
+      }
+     ]
+    },
+    {
+     "description": "Clarity and precision of expression",
+     "long_description": "Writes clearly, in the student&#39;s own words, with precise terms.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Clear, organized, in own words, with correct terms.",
+       "long_description": "",
+       "points": 4.0
+      },
+      {
+       "description": "Mostly clear; some vague or misused terms.",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Hard to follow in places.",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Unclear, or copied from the source.",
+       "long_description": "",
+       "points": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r_vr",
+   "title": "VR Rubric",
+   "free_form_comments": false,
+   "criteria": [
+    {
+     "description": "Displays built and placed",
+     "long_description": "Every label is made and placed with the name it belongs to.",
+     "points": 3.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 1.5
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Spoken reasons use facts from the lessons",
+     "long_description": "On the recording, each placed label gets a reason that uses facts from the lessons.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 4.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Recording and snapshot submitted",
+     "long_description": "Both the walk-through recording and the snapshot are submitted.",
+     "points": 1.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 1.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 0.5
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Reflection",
+     "long_description": "The reflection says which label was hardest to place and what in the lessons settled it.",
+     "points": 2.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 1.0
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "id": "p_w24_module_map",
+   "title": "Week 24 Module Map: Cowboys and Indians: Rangers vs Comanches",
+   "slug": "week-24-module-map-cowboys-and-indians-rangers-vs-comanches",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#2E3A27; border-bottom:4px dashed #E0B04A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>WEEK 24 · MODULE MAP</strong></div><div style=\"font-family:'Alegreya',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Week 24 Module Map: Cowboys and Indians: Rangers vs Comanches</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">Quarter 3: The Price of Union · Geography pass: the raiding frontier, still open</div></div><div style=\"text-align:center; margin:0 0 18px; color:#E0B04A; font-size:20px; line-height:1;\">— ≈ ≈ ≈ —<div style=\"border-top:1px solid #2B5C8A; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #2B5C8A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">A decade into statehood, the Comanche frontier is still the dominant fact on the ground.</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #2E3A27; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2E3A27; color:#FFFFFF; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Your lessons this week</strong></div><ul style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0;\"><li><strong>Lesson 1:</strong> Comanche Power on the Frontier</li><li><strong>Lesson 2:</strong> The Early Texas Rangers</li></ul></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #2B5C8A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2B5C8A; color:#FFFFFF; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What to turn in</strong></div><ul style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0;\"><li><strong>Reading quiz:</strong> Week 24 Reading Quiz</li><li><strong>Primary source assessment:</strong> Week 24 Primary Source Assessment</li><li><strong>VR write-up:</strong> Week 24 VR Write-Up, based on your immersive session</li></ul></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #E0B04A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#E0B04A; color:#1B2434; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Keep going all quarter</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Read each lesson all the way through before you start the quiz. The read-aloud player at the top of each lesson can help you follow along, and the speaker button next to each vocabulary word plays its pronunciation.</p></div></div>",
+   "front_page": false,
+   "published": true
+  },
+  {
+   "id": "p_w24_lesson_1",
+   "title": "Week 24 Lesson 1: Comanche Power on the Frontier",
+   "slug": "week-24-lesson-1-comanche-power-on-the-frontier",
+   "html": "<p style=\"font-size: 16px; color: #1a2340; line-height: 1.6; margin: 0 0 12px 0;\">Read the lesson below. When you finish, mark this page as done.</p>\n<iframe src=\"https://optimaondemand.github.io/optima-history/texas-annexation-reconstruction/comanche-power-on-the-frontier.html\" title=\"Comanche Power on the Frontier\" width=\"100%\" height=\"2720\" style=\"border: 1px solid #D0D9E8; border-radius: 8px; display: block;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>\n<p style=\"font-size: 14px; color: #6b7a99; line-height: 1.5; margin: 12px 0 0 0;\">If the lesson does not load, <a href=\"https://optimaondemand.github.io/optima-history/texas-annexation-reconstruction/comanche-power-on-the-frontier.html\" target=\"_blank\">open it in a new tab</a>.</p>\n",
+   "front_page": false,
+   "published": true
+  },
+  {
+   "id": "p_w24_lesson_2",
+   "title": "Week 24 Lesson 2: The Early Texas Rangers",
+   "slug": "week-24-lesson-2-the-early-texas-rangers",
+   "html": "<p style=\"font-size: 16px; color: #1a2340; line-height: 1.6; margin: 0 0 12px 0;\">Read the lesson below. When you finish, mark this page as done.</p>\n<iframe src=\"https://optimaondemand.github.io/optima-history/texas-annexation-reconstruction/the-early-texas-rangers.html\" title=\"The Early Texas Rangers\" width=\"100%\" height=\"2804\" style=\"border: 1px solid #D0D9E8; border-radius: 8px; display: block;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>\n<p style=\"font-size: 14px; color: #6b7a99; line-height: 1.5; margin: 12px 0 0 0;\">If the lesson does not load, <a href=\"https://optimaondemand.github.io/optima-history/texas-annexation-reconstruction/the-early-texas-rangers.html\" target=\"_blank\">open it in a new tab</a>.</p>\n",
+   "front_page": false,
+   "published": true
+  }
+ ],
+ "assignments": [
+  {
+   "id": "a_w24_primary_source",
+   "title": "Week 24 Primary Source Assessment",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#2E3A27; border-bottom:4px dashed #E0B04A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>PRIMARY SOURCE ASSESSMENT</strong></div><div style=\"font-family:'Alegreya',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Primary Source Assessment</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">16 points · written answers · one turn-in</div></div><div style=\"text-align:center; margin:0 0 18px; color:#E0B04A; font-size:20px; line-height:1;\">— ≈ ≈ ≈ —<div style=\"border-top:1px solid #2B5C8A; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #2B5C8A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2B5C8A; color:#FFFFFF; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Read the source below. Then answer both questions in 3 to 5 sentences each, in your own words. Use what you learned in the lessons as well as what the source says. Your teacher will score your answers with the rubric on this page.</p><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Open the lessons Comanche Power on the Frontier and The Early Texas Rangers, and use your highlights and notes in My Notebook to help you. Type your answers in the text box, and write the question number before each one. Read the rubric at the bottom, check your answers against it, then submit.</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #E0B04A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#E0B04A; color:#1B2434; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Source B</strong></div><div style=\"font-size:15px; color:#4A5568; font-style:italic; margin-bottom:10px;\">John H. Robertson, letter from Meridian, Bosque County, January 22, 1858 (excerpt)</div><blockquote style=\"margin:0 0 8px; padding:10px 16px; border-left:4px solid #E0B04A; background:#EDF0E6; font-size:17px; line-height:1.65; color:#1B2434;\">Dear Uncle . . . I have some Frontier News the Indians are Doing mischief 30 or 40 miles West &amp; North of me they have stolen too thousand horses from the Leon Bosque &amp; Pecon Byou Country they made there last drive that I haveve heard of about the Light of the Last Moon they killed four White men &amp; one Negro &amp; shot arrows into another Negro . . . ther is a gooDeal of uneasness eaven through hear about &amp; Horses some are going Back and some are Still going west Regardless of the Indians. There was a man By the Name of Walker taken into Custody &amp; comited to Jail in Waco for Horse stealing &amp; a Mexican from Leon taken up by the Rangers who I expect they will hang with out a regular trial . . . there is 125 Rangers in small Companies along on the frontier from Gaits Ville &amp; to Steavens ville and Pecon Byou and more a expected to come on.</blockquote></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #2B5C8A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2B5C8A; color:#FFFFFF; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Question 1</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Robertson writes that there were 125 Rangers in small companies along the frontier. Even with the army's forts, why would settlers like Robertson have wanted Rangers on the frontier?</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #2B5C8A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2B5C8A; color:#FFFFFF; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Question 2</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Robertson expects Rangers will hang a Mexican prisoner \"with out a regular trial.\" What idea about law is at stake in that sentence, and how does it connect to the lesson's two-sided view of the Rangers?</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #2E3A27; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2E3A27; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Rubric</strong></div><table style=\"border-collapse:collapse; width:100%; margin-top:6px;\"><tbody><tr><th style=\"border:1px solid #D8DCD2; padding:8px; text-align:left; vertical-align:top; background:#EDF0E6; font-size:14px; width:22%;\">Understanding of the material<br><span style=\" color:#4A5568;\">Shows accurate, specific knowledge from the lessons and the source.</span><br><span style=\"color:#2B5C8A;\">6.0 pts</span></th><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>6.0 pts</strong><br>Accurate and specific, with details from both the lessons and the source.</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.5 pts</strong><br>Mostly accurate, with some detail.</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>Some accurate ideas, but vague or incomplete.</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>Little accurate knowledge shown, or the source is ignored.</td></tr><tr><th style=\"border:1px solid #D8DCD2; padding:8px; text-align:left; vertical-align:top; background:#EDF0E6; font-size:14px; width:22%;\">Quality of reasoning<br><span style=\" color:#4A5568;\">Explains how and why, and connects the evidence to the question.</span><br><span style=\"color:#2B5C8A;\">6.0 pts</span></th><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>6.0 pts</strong><br>Clear explanation that connects evidence to a conclusion.</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.5 pts</strong><br>Some explanation; the connection is partly stated.</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>States a conclusion with little explanation.</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>No reasoning shown, or reasoning does not fit the question.</td></tr><tr><th style=\"border:1px solid #D8DCD2; padding:8px; text-align:left; vertical-align:top; background:#EDF0E6; font-size:14px; width:22%;\">Clarity and precision of expression<br><span style=\" color:#4A5568;\">Writes clearly, in the student's own words, with precise terms.</span><br><span style=\"color:#2B5C8A;\">4.0 pts</span></th><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.0 pts</strong><br>Clear, organized, in own words, with correct terms.</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>Mostly clear; some vague or misused terms.</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>2.0 pts</strong><br>Hard to follow in places.</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.0 pts</strong><br>Unclear, or copied from the source.</td></tr></tbody></table></div></div>",
+   "points": 16.0,
+   "grading_type": "points",
+   "submission_types": "online_text_entry",
+   "group": "ag_homework",
+   "rubric": "r_primary_source",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "allowed_extensions": "",
+   "week": 24
+  },
+  {
+   "id": "a_w24_vr",
+   "title": "Week 24 VR: Rangers and the Plains",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#2E3A27; border-bottom:4px dashed #E0B04A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>WEEK 24 · VR SESSION</strong></div><div style=\"font-family:'Alegreya',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Rangers and the Plains</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">Week 24 · Comanche power and the early Rangers · about 30 minutes (about 25 in your headset) · 10 points</div></div><div style=\"text-align:center; margin:0 0 18px; color:#E0B04A; font-size:20px; line-height:1;\">— ≈ ≈ ≈ —<div style=\"border-top:1px solid #2B5C8A; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #2E3A27; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2E3A27; color:#FFFFFF; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Before you start</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Look back at this week's two lessons, and use your highlights and notes in My Notebook to help you with your labels. Then follow the parts below, and submit your recording, your snapshot and your reflection. Read the rubric at the bottom before you submit.</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #2B5C8A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2B5C8A; color:#FFFFFF; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What you're doing</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">You will build two small displays, one about what gave the Comanche their power and one about what gave the Rangers an edge. Then you will lay five events along a line. You will walk everything and explain it out loud. Your recording is the work.</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #2E3A27; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2E3A27; color:#FFFFFF; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What you'll need</strong></div><ul style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0 0 10px;\"><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written on paper</li><li>About 30 minutes</li></ul></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #2E3A27; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2E3A27; color:#FFFFFF; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>How to join</strong></div><table style=\"border-collapse:collapse; width:100%; margin:0 0 10px;\"><tbody><tr><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:15px; color:#1B2434; background:#EDF0E6; width:22%;\"><strong>Platform</strong></td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:15px; color:#1B2434;\">Arthur</td></tr><tr><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:15px; color:#1B2434; background:#EDF0E6; width:22%;\"><strong>Device</strong></td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:15px; color:#1B2434;\">VR headset or desktop</td></tr><tr><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:15px; color:#1B2434; background:#EDF0E6; width:22%;\"><strong>Room</strong></td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:15px; color:#1B2434;\">The Countryside</td></tr><tr><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:15px; color:#1B2434; background:#EDF0E6; width:22%;\"><strong>Start</strong></td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:15px; color:#1B2434;\">Wherever you arrive. The room has no signs, so everything you need is on this page.</td></tr></tbody></table></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #2B5C8A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2B5C8A; color:#FFFFFF; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 1: Before you go in (5 minutes)</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Write each short label on paper.</p><p style=\"font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:16px; color:#2B5C8A; margin:14px 0 6px;\"><strong>Set A: Comanche power</strong></p><ul style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0 0 10px;\"><li>Name labels: Horses / No single chief / Comanchero trade</li><li>Item labels:<ol style=\"margin:4px 0;\"><li>One band could not promise for all</li><li>Follow herds and strike far away</li><li>Helped raiding go on</li></ol></li></ul><p style=\"font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:16px; color:#2B5C8A; margin:14px 0 6px;\"><strong>Set B: The Rangers' edge</strong></p><ul style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0 0 10px;\"><li>Name labels: Fighting from horseback / The Colt revolver / Native scouts</li><li>Item labels:<ol style=\"margin:4px 0;\"><li>Fire again and again</li><li>Read the signs of a camp</li><li>Keep up over long distances</li></ol></li></ul><p style=\"font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:16px; color:#2B5C8A; margin:14px 0 6px;\"><strong>Set C: Five events (a line)</strong></p><ul style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0 0 10px;\"><li>Start label: START</li><li>Event labels, listed here in no order:<ol style=\"margin:4px 0;\"><li>Army builds first forts</li><li>Linnville burned</li><li>Reservation on the Clear Fork</li><li>Meusebach's treaty</li><li>Reservation peoples moved north</li></ol></li></ul><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Also write one sentence: Why could a small Ranger company face a larger party?</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #2B5C8A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2B5C8A; color:#FFFFFF; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 2: Build your displays (about 15 minutes)</strong></div><ol style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0 0 10px;\"><li>Choose three objects for Set A. Make a label for each name and attach it. Make the item labels and place each next to the name it belongs with.</li><li>Choose three other objects for Set B. Do the same.</li><li>Pick a long open stretch. Make a START label. Make the five event labels and place them along it, earliest first.</li></ol></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #2B5C8A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2B5C8A; color:#FFFFFF; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 3: Walk and explain (about 7 minutes)</strong></div><ol style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0 0 10px;\"><li>Start your walk-through recording.</li><li>Walk Set A, then Set B. At each name, read the item and give one reason from the lessons.</li><li>Walk Set C from START. At each event, say what happened.</li><li>Stop the recording. Take a snapshot of the finished field and save it as <code>W24_LastName</code>.</li></ol></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #2B5C8A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2B5C8A; color:#FFFFFF; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 4: After you take the headset off (3 minutes)</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">In 3 or 4 sentences, say which label was hardest to place and what in the lessons settled it. Add your sentence from Part 1.</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #E0B04A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#E0B04A; color:#1B2434; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What to submit</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Your recording, your snapshot, and your reflection in the text box.</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #E0B04A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#E0B04A; color:#1B2434; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>If you get stuck</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Submit what you have with a note about what stopped you.</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #2E3A27; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2E3A27; color:#FFFFFF; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Rubric</strong></div><table style=\"border-collapse:collapse; width:100%; margin-top:6px;\"><tbody><tr><th style=\"border:1px solid #D8DCD2; padding:8px; text-align:left; vertical-align:top; background:#EDF0E6; font-size:14px; width:22%;\">Displays built and placed<br><span style=\"color:#4A5568;\">Every label is made and placed with the name it belongs to.</span><br><span style=\"color:#2B5C8A;\">3.0 pts</span></th><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>Partly</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr><tr><th style=\"border:1px solid #D8DCD2; padding:8px; text-align:left; vertical-align:top; background:#EDF0E6; font-size:14px; width:22%;\">Spoken reasons use facts from the lessons<br><span style=\"color:#4A5568;\">On the recording, each placed label gets a reason that uses facts from the lessons.</span><br><span style=\"color:#2B5C8A;\">4.0 pts</span></th><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>2.0 pts</strong><br>Partly</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr><tr><th style=\"border:1px solid #D8DCD2; padding:8px; text-align:left; vertical-align:top; background:#EDF0E6; font-size:14px; width:22%;\">Recording and snapshot submitted<br><span style=\"color:#4A5568;\">Both the walk-through recording and the snapshot are submitted.</span><br><span style=\"color:#2B5C8A;\">1.0 pts</span></th><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.5 pts</strong><br>Partly</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr><tr><th style=\"border:1px solid #D8DCD2; padding:8px; text-align:left; vertical-align:top; background:#EDF0E6; font-size:14px; width:22%;\">Reflection<br><span style=\"color:#4A5568;\">The reflection says which label was hardest to place and what in the lessons settled it.</span><br><span style=\"color:#2B5C8A;\">2.0 pts</span></th><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>2.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.0 pts</strong><br>Partly</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr></tbody></table></div></div>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag_vr",
+   "rubric": "r_vr",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "allowed_extensions": "",
+   "week": 24
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "q_w24_intro",
+   "title": "Week 24 Module Intro",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#2E3A27; border-bottom:4px dashed #E0B04A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>MODULE INTRO</strong></div><div style=\"font-family:'Alegreya',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Module Intro</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">2 questions · survey · one attempt</div></div><div style=\"text-align:center; margin:0 0 18px; color:#E0B04A; font-size:20px; line-height:1;\">— ≈ ≈ ≈ —<div style=\"border-top:1px solid #2B5C8A; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #2E3A27; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2E3A27; color:#FFFFFF; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Essential question</strong></div><p style=\"font-family:'Alegreya',Georgia,'Times New Roman',serif; font-size:22px; color:#1B2434; line-height:1.4; margin:0;\">Why was the Comanche frontier still the dominant fact on the ground a decade after statehood?</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #2B5C8A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2B5C8A; color:#FFFFFF; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Before you open this week's lessons, read the Module Map, then answer these two questions. This survey is not graded, and a guess is fine. Your teacher reads the answers to see what the class already thinks.</p></div></div>",
+   "quiz_type": "survey",
+   "allowed_attempts": 1,
+   "shuffle_answers": false,
+   "show_correct_answers": true,
+   "published": true,
+   "week": 24,
+   "questions": [
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">This week's essential question is: Why was the Comanche frontier still the dominant fact on the ground a decade after statehood? Write two or three sentences with your best first answer, even if it is a guess.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Have you read this week's Module Map, and do you know what you need to turn in?</p>",
+     "points": 0,
+     "answers": [
+      {
+       "text": "Yes, I have read it and I know what is due.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "I read it, but I have a question about what is due.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Not yet. I will read it now.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "q_w24_reading",
+   "title": "Week 24 Reading Quiz",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#2E3A27; border-bottom:4px dashed #E0B04A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>READING QUIZ</strong></div><div style=\"font-family:'Alegreya',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Reading Quiz</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">7 questions · 7 points · 2 attempts</div></div><div style=\"text-align:center; margin:0 0 18px; color:#E0B04A; font-size:20px; line-height:1;\">— ≈ ≈ ≈ —<div style=\"border-top:1px solid #2B5C8A; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #2E3A27; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2E3A27; color:#FFFFFF; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Before you start</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Read both lessons before you start. Choose the best answer for each question. You may take this quiz twice, and your higher score counts.</p></div></div>",
+   "quiz_type": "assignment",
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": false,
+   "published": true,
+   "week": 24,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">The Comanche were a family of bands, and each band chose its own leaders. Why did this make treaties difficult?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Comanche leaders refused to speak with any Texans at all.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "There was only one chief who spoke for every band.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "A promise made by one band did not bind the other bands.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The Comanche had no settled homeland to defend.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">The horse changed Comanche life. Which result does the lesson describe?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "The Comanche gave up hunting bison and began to farm the plains, which kept them near their camps.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The Comanche moved back to the Rocky Mountains and never returned to Texas.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Texans gave the Comanche their first horses in the year 1840 as gifts.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Riders could follow bison for hundreds of miles and strike a ranch before help arrived.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Meusebach's 1847 treaty with Penateka leaders did not bring peace to the whole frontier. Why not?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "It covered only the Penateka and a small area, and other bands were not part of it.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The Germans broke the treaty within a week, and the Comanche then refused to speak with Texans again.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The Comanche had no interest in making any treaty with anyone at all.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The treaty was never signed by either side, so it never took effect.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Texans said that army forts did not protect them well, so they kept the Rangers. What fact from the lesson supports this view?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "The forts had all been closed by the army in 1848, so Texans had to defend themselves alone.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The forts were far apart, and soldiers on foot rarely caught Comanche riders.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The Rangers were paid much more than the regular soldiers were.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The Comanche never attacked any settlement that stood near a fort.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Why did the Colt revolver matter at Walker's Creek in 1844?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "It could shoot far enough to outrange any rifle then in use, so the Comanche could not get near.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It frightened the Comanche, who had never before seen a gun of any kind.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It was the first firearm that anyone had ever used in the state of Texas.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The Rangers could fire again and again from horseback instead of stopping to reload.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Rangers captured Cynthia Ann Parker at the Pease River in 1860. What does the lesson say the fight shows?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "How hard it was to tell a camp of warriors from a camp of families.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "That the Comanche had given up raiding, and that Rangers never harmed any civilians.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "That Rangers always took care to avoid harming civilians.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "That the army alone defended the frontier by then.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Comancheros traded bread, tools, and cloth for horses and cattle. How did that trade help the Comanche?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "It forced them to stop raiding Texas ranches and to depend on the traders for food.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It made them depend on Texas merchants for food.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It replaced hunting bison as their main source of food.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It gave them goods and a market for animals, many taken in raids.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ],
+   "group": "ag_homework"
+  },
+  {
+   "id": "q_w24_outro",
+   "title": "Week 24 Module Outro",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#2E3A27; border-bottom:4px dashed #E0B04A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>MODULE OUTRO</strong></div><div style=\"font-family:'Alegreya',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Module Outro</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">4 questions · survey · one attempt</div></div><div style=\"text-align:center; margin:0 0 18px; color:#E0B04A; font-size:20px; line-height:1;\">— ≈ ≈ ≈ —<div style=\"border-top:1px solid #2B5C8A; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #2E3A27; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2E3A27; color:#FFFFFF; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Essential question</strong></div><p style=\"font-family:'Alegreya',Georgia,'Times New Roman',serif; font-size:22px; color:#1B2434; line-height:1.4; margin:0;\">Why was the Comanche frontier still the dominant fact on the ground a decade after statehood?</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #2B5C8A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2B5C8A; color:#FFFFFF; font-family:'Bitter',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">When you have finished this week's lessons, quiz, and primary source assessment, answer these four questions. This survey is not graded. Your teacher reads the answers to see what is clear and what needs more work.</p></div></div>",
+   "quiz_type": "survey",
+   "allowed_attempts": 1,
+   "shuffle_answers": false,
+   "show_correct_answers": true,
+   "published": true,
+   "week": 24,
+   "questions": [
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Here is the question again: Why was the Comanche frontier still the dominant fact on the ground a decade after statehood? Answer it now in three or four sentences, using what you learned this week.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">How well do you understand this week's material?</p>",
+     "points": 0,
+     "answers": [
+      {
+       "text": "5: I could explain this week to a friend, with examples.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "4: I understand most of it and could explain the main events.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "3: I understand some of it, but parts are fuzzy.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "2: I understand only a little of it.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "1: I am lost and need help.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">What is one thing from this week that is still unclear? If everything is clear, write what you found most interesting.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Choose one person from this week's lessons. Which of these virtues did you see in what that person did: courage, courtesy, honesty, perseverance, self-government, service, or responsibility? Name the person, the virtue, and what they did.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  }
+ ],
+ "discussions": [],
+ "files": [],
+ "modules": [
+  {
+   "id": "m_24",
+   "title": "Week 24: Cowboys and Indians: Rangers vs Comanches",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "page",
+     "published": true,
+     "ref": "p_w24_module_map",
+     "title": "Week 24 Module Map: Cowboys and Indians: Rangers vs Comanches"
+    },
+    {
+     "type": "quiz",
+     "published": true,
+     "ref": "q_w24_intro",
+     "title": "Week 24 Module Intro",
+     "week": 24,
+     "completion": "must_submit"
+    },
+    {
+     "type": "page",
+     "published": true,
+     "ref": "p_w24_lesson_1",
+     "title": "Week 24 Lesson 1: Comanche Power on the Frontier",
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "published": true,
+     "ref": "p_w24_lesson_2",
+     "title": "Week 24 Lesson 2: The Early Texas Rangers",
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "quiz",
+     "published": true,
+     "ref": "q_w24_reading",
+     "title": "Week 24 Reading Quiz",
+     "week": 24,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "published": true,
+     "ref": "a_w24_primary_source",
+     "title": "Week 24 Primary Source Assessment",
+     "week": 24,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "published": true,
+     "ref": "a_w24_vr",
+     "title": "Week 24 VR: Rangers and the Plains",
+     "week": 24,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "published": true,
+     "ref": "q_w24_outro",
+     "title": "Week 24 Module Outro",
+     "week": 24,
+     "completion": "must_submit"
+    }
+   ]
+  }
+ ],
+ "source": {
+  "note": "Sparkled edition of one week of Grade 7 Texas History, Spring Semester. Read from Canvas course 275 (optimaoaoteam.instructure.com, naming authority; titles, order, quiz questions) with _build/pull_canvas.py on 2026-12-05; the sparkled module, not its \"(Unsparkled)\" twin. Ids, points, groups, rubrics and weeks match the semester kit so importing an edition updates items in place; the VR write-up is new (id a_w24_vr, group ag_vr, rubric r_vr). Lessons are iframe pages on https://optimaondemand.github.io/optima-history/."
+ }
+}

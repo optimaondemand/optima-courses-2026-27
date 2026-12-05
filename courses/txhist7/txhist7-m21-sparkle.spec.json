@@ -1,0 +1,703 @@
+{
+ "course": {
+  "title": "Grade 7 Texas History, Week 21: The Civil War and Reconstruction (Sparkle)",
+  "code": "txhist7",
+  "default_view": "wiki",
+  "weighted": true,
+  "announcements_on_home": false
+ },
+ "assignment_groups": [
+  {
+   "id": "ag_homework",
+   "title": "Homework",
+   "weight": 60.0
+  },
+  {
+   "id": "ag_projects",
+   "title": "Projects & Milestones",
+   "weight": 30.0
+  },
+  {
+   "id": "ag_vr",
+   "title": "VR",
+   "weight": 10.0
+  }
+ ],
+ "rubrics": [
+  {
+   "id": "r_primary_source",
+   "title": "Primary Source Assessment Rubric",
+   "free_form_comments": false,
+   "criteria": [
+    {
+     "description": "Understanding of the material",
+     "long_description": "Shows accurate, specific knowledge from the lessons and the source.",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "Accurate and specific, with details from both the lessons and the source.",
+       "long_description": "",
+       "points": 6.0
+      },
+      {
+       "description": "Mostly accurate, with some detail.",
+       "long_description": "",
+       "points": 4.5
+      },
+      {
+       "description": "Some accurate ideas, but vague or incomplete.",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Little accurate knowledge shown, or the source is ignored.",
+       "long_description": "",
+       "points": 1.5
+      }
+     ]
+    },
+    {
+     "description": "Quality of reasoning",
+     "long_description": "Explains how and why, and connects the evidence to the question.",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "Clear explanation that connects evidence to a conclusion.",
+       "long_description": "",
+       "points": 6.0
+      },
+      {
+       "description": "Some explanation; the connection is partly stated.",
+       "long_description": "",
+       "points": 4.5
+      },
+      {
+       "description": "States a conclusion with little explanation.",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "No reasoning shown, or reasoning does not fit the question.",
+       "long_description": "",
+       "points": 1.5
+      }
+     ]
+    },
+    {
+     "description": "Clarity and precision of expression",
+     "long_description": "Writes clearly, in the student&#39;s own words, with precise terms.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Clear, organized, in own words, with correct terms.",
+       "long_description": "",
+       "points": 4.0
+      },
+      {
+       "description": "Mostly clear; some vague or misused terms.",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Hard to follow in places.",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Unclear, or copied from the source.",
+       "long_description": "",
+       "points": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r_vr",
+   "title": "VR Rubric",
+   "free_form_comments": false,
+   "criteria": [
+    {
+     "description": "Displays built and placed",
+     "long_description": "Every label is made and placed with the name it belongs to.",
+     "points": 3.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 1.5
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Spoken reasons use facts from the lessons",
+     "long_description": "On the recording, each placed label gets a reason that uses facts from the lessons.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 4.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Recording and snapshot submitted",
+     "long_description": "Both the walk-through recording and the snapshot are submitted.",
+     "points": 1.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 1.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 0.5
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Reflection",
+     "long_description": "The reflection says which label was hardest to place and what in the lessons settled it.",
+     "points": 2.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 1.0
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "id": "p_w21_module_map",
+   "title": "Week 21 Module Map: The Civil War and Reconstruction",
+   "slug": "week-21-module-map-the-civil-war-and-reconstruction",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#2B2D35; border-bottom:4px dashed #D9B873; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>WEEK 21 · MODULE MAP</strong></div><div style=\"font-family:'Cinzel',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Week 21 Module Map: The Civil War and Reconstruction</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">Quarter 3: The Price of Union</div></div><div style=\"text-align:center; margin:0 0 18px; color:#D9B873; font-size:20px; line-height:1;\">— ◆ —<div style=\"border-top:1px solid #8E2B21; margin-top:6px;\"></div></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #8E2B21; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><p style=\"font-size:17px; color:#20222A; line-height:1.6; margin:0 0 10px;\">Texans fight on two fronts at once, then live through the undoing of the system the war was fought to defend. It is a big week, so take it one lesson at a time.</p></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #2B2D35; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2B2D35; color:#FFFFFF; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Your lessons this week</strong></div><ul style=\"font-size:17px; color:#20222A; line-height:1.7; margin:0;\"><li><strong>Lesson 1:</strong> Texans in the Civil War: East and West</li><li><strong>Lesson 2:</strong> Reconstruction in Texas</li></ul></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #8E2B21; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8E2B21; color:#FFFFFF; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What to turn in</strong></div><ul style=\"font-size:17px; color:#20222A; line-height:1.7; margin:0;\"><li><strong>Reading quiz:</strong> Week 21 Reading Quiz</li><li><strong>Primary source assessment:</strong> Week 21 Primary Source Assessment</li><li><strong>VR write-up:</strong> Week 21 VR Write-Up, based on your immersive session</li></ul></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #D9B873; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#D9B873; color:#20222A; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Keep going all quarter</strong></div><p style=\"font-size:17px; color:#20222A; line-height:1.6; margin:0 0 10px;\">Read each lesson all the way through before you start the quiz. The read-aloud player at the top of each lesson can help you follow along, and the speaker button next to each vocabulary word plays its pronunciation.</p></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #D9B873; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#D9B873; color:#20222A; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Something to watch for</strong></div><p style=\"font-size:17px; color:#20222A; line-height:1.6; margin:0 0 10px;\">Perseverance: notice it in the Texans who fought on in Virginia and the Trans-Mississippi, and in the freedpeople who built schools and churches.</p></div></div>",
+   "front_page": false,
+   "published": true
+  },
+  {
+   "id": "p_w21_lesson_1",
+   "title": "Week 21 Lesson 1: Texans in the Civil War: East and West",
+   "slug": "week-21-lesson-1-texans-in-the-civil-war-east-and-west",
+   "html": "<p style=\"font-size: 16px; color: #1a2340; line-height: 1.6; margin: 0 0 12px 0;\">Read the lesson below. When you finish, mark this page as done.</p>\n<iframe src=\"https://optimaondemand.github.io/optima-history/texas-annexation-reconstruction/texans-in-the-civil-war-east-and-west.html\" title=\"Texans in the Civil War: East and West\" width=\"100%\" height=\"2756\" style=\"border: 1px solid #D0D9E8; border-radius: 8px; display: block;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>\n<p style=\"font-size: 14px; color: #6b7a99; line-height: 1.5; margin: 12px 0 0 0;\">If the lesson does not load, <a href=\"https://optimaondemand.github.io/optima-history/texas-annexation-reconstruction/texans-in-the-civil-war-east-and-west.html\" target=\"_blank\">open it in a new tab</a>.</p>\n",
+   "front_page": false,
+   "published": true
+  },
+  {
+   "id": "p_w21_lesson_2",
+   "title": "Week 21 Lesson 2: Reconstruction in Texas",
+   "slug": "week-21-lesson-2-reconstruction-in-texas",
+   "html": "<p style=\"font-size: 16px; color: #1a2340; line-height: 1.6; margin: 0 0 12px 0;\">Read the lesson below. When you finish, mark this page as done.</p>\n<iframe src=\"https://optimaondemand.github.io/optima-history/texas-annexation-reconstruction/reconstruction-in-texas.html\" title=\"Reconstruction in Texas\" width=\"100%\" height=\"2741\" style=\"border: 1px solid #D0D9E8; border-radius: 8px; display: block;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>\n<p style=\"font-size: 14px; color: #6b7a99; line-height: 1.5; margin: 12px 0 0 0;\">If the lesson does not load, <a href=\"https://optimaondemand.github.io/optima-history/texas-annexation-reconstruction/reconstruction-in-texas.html\" target=\"_blank\">open it in a new tab</a>.</p>\n",
+   "front_page": false,
+   "published": true
+  }
+ ],
+ "assignments": [
+  {
+   "id": "a_w21_primary_source",
+   "title": "Week 21 Primary Source Assessment",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#2B2D35; border-bottom:4px dashed #D9B873; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>PRIMARY SOURCE ASSESSMENT</strong></div><div style=\"font-family:'Cinzel',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Primary Source Assessment</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">16 points · written answers · one turn-in</div></div><div style=\"text-align:center; margin:0 0 18px; color:#D9B873; font-size:20px; line-height:1;\">— ◆ —<div style=\"border-top:1px solid #8E2B21; margin-top:6px;\"></div></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #8E2B21; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8E2B21; color:#FFFFFF; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#20222A; line-height:1.6; margin:0 0 10px;\">Read the sources below. Then answer both questions in 3 to 5 sentences each, in your own words. Use what you learned in the lessons as well as what the source says. Your teacher will score your answers with the rubric on this page.</p><p style=\"font-size:17px; color:#20222A; line-height:1.6; margin:0 0 10px;\">Open the lessons Texans in the Civil War: East and West and Reconstruction in Texas, and use your highlights and notes in My Notebook to help you. Type your answers in the text box, and write the question number before each one. Read the rubric at the bottom, check your answers against it, then submit.</p></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #D9B873; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#D9B873; color:#20222A; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Source A</strong></div><div style=\"font-size:15px; color:#505460; font-style:italic; margin-bottom:10px;\">Grenville L. Gage, 1st Texas Infantry, letter from camp near Richmond, Virginia, 1862 (excerpt)</div><blockquote style=\"margin:0 0 8px; padding:10px 16px; border-left:4px solid #D9B873; background:#F1EBDD; font-size:17px; line-height:1.65; color:#20222A;\">I have had to lie on my face in an open field all day when it appeared to me that I would melt with heat and was afraid to move hand or foot for fear of being shot all to pieces, as there was between thirty and forty cannon firing on us all day long.</blockquote></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #D9B873; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#D9B873; color:#20222A; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Source B</strong></div><div style=\"font-size:15px; color:#505460; font-style:italic; margin-bottom:10px;\">List of Freedmen who have been Murdered in the state of Texas since the close of the Rebellion (1866), first entries</div><blockquote style=\"margin:0 0 8px; padding:10px 16px; border-left:4px solid #D9B873; background:#F1EBDD; font-size:17px; line-height:1.65; color:#20222A;\">Luke Adams. Killed by William Richard, Bosque County, June 1865. Aged 14 years. Whipped to death.</blockquote></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #8E2B21; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8E2B21; color:#FFFFFF; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Question 1</strong></div><p style=\"font-size:17px; color:#20222A; line-height:1.6; margin:0 0 10px;\">Gage describes lying in a field all day under cannon fire. Using this letter and what you know about Hood's Texas Brigade, explain what the letter helps you understand about the war that a list of battles does not.</p></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #8E2B21; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8E2B21; color:#FFFFFF; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Question 2</strong></div><p style=\"font-size:17px; color:#20222A; line-height:1.6; margin:0 0 10px;\">The list records killings of freedpeople in 1865 and shows no punishment. Why would a Freedmen's Bureau office keep such a list, and what does it suggest about how well freedpeople in Texas were protected?</p></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #2B2D35; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2B2D35; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Rubric</strong></div><table style=\"border-collapse:collapse; width:100%; margin-top:6px;\"><tbody><tr><th style=\"border:1px solid #DDD6C8; padding:8px; text-align:left; vertical-align:top; background:#F1EBDD; font-size:14px; width:22%;\">Understanding of the material<br><span style=\" color:#505460;\">Shows accurate, specific knowledge from the lessons and the source.</span><br><span style=\"color:#8E2B21;\">6.0 pts</span></th><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>6.0 pts</strong><br>Accurate and specific, with details from both the lessons and the source.</td><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.5 pts</strong><br>Mostly accurate, with some detail.</td><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>Some accurate ideas, but vague or incomplete.</td><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>Little accurate knowledge shown, or the source is ignored.</td></tr><tr><th style=\"border:1px solid #DDD6C8; padding:8px; text-align:left; vertical-align:top; background:#F1EBDD; font-size:14px; width:22%;\">Quality of reasoning<br><span style=\" color:#505460;\">Explains how and why, and connects the evidence to the question.</span><br><span style=\"color:#8E2B21;\">6.0 pts</span></th><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>6.0 pts</strong><br>Clear explanation that connects evidence to a conclusion.</td><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.5 pts</strong><br>Some explanation; the connection is partly stated.</td><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>States a conclusion with little explanation.</td><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>No reasoning shown, or reasoning does not fit the question.</td></tr><tr><th style=\"border:1px solid #DDD6C8; padding:8px; text-align:left; vertical-align:top; background:#F1EBDD; font-size:14px; width:22%;\">Clarity and precision of expression<br><span style=\" color:#505460;\">Writes clearly, in the student's own words, with precise terms.</span><br><span style=\"color:#8E2B21;\">4.0 pts</span></th><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.0 pts</strong><br>Clear, organized, in own words, with correct terms.</td><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>Mostly clear; some vague or misused terms.</td><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>2.0 pts</strong><br>Hard to follow in places.</td><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.0 pts</strong><br>Unclear, or copied from the source.</td></tr></tbody></table></div></div>",
+   "points": 16.0,
+   "grading_type": "points",
+   "submission_types": "online_text_entry",
+   "group": "ag_homework",
+   "rubric": "r_primary_source",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "allowed_extensions": "",
+   "week": 21
+  },
+  {
+   "id": "a_w21_vr",
+   "title": "Week 21 VR: Two Fronts and Three Stages",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#2B2D35; border-bottom:4px dashed #D9B873; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>WEEK 21 · VR SESSION</strong></div><div style=\"font-family:'Cinzel',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Two Fronts and Three Stages</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">Week 21 · Civil War and Reconstruction · about 30 minutes (about 25 in your headset) · 10 points</div></div><div style=\"text-align:center; margin:0 0 18px; color:#D9B873; font-size:20px; line-height:1;\">— ◆ —<div style=\"border-top:1px solid #8E2B21; margin-top:6px;\"></div></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #2B2D35; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2B2D35; color:#FFFFFF; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Before you start</strong></div><p style=\"font-size:17px; color:#20222A; line-height:1.6; margin:0 0 10px;\">Look back at this week's two lessons, and use your highlights and notes in My Notebook to help you with your labels. Then follow the parts below, and submit your recording, your snapshot and your reflection. Read the rubric at the bottom before you submit.</p></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #8E2B21; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8E2B21; color:#FFFFFF; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What you're doing</strong></div><p style=\"font-size:17px; color:#20222A; line-height:1.6; margin:0 0 10px;\">You will split an open field in two, one half for each front where Texans fought, and sort five battles between them. Then you will build three stages of Reconstruction and sort five events among them. You will walk both displays and explain them out loud. Your recording is the work.</p></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #2B2D35; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2B2D35; color:#FFFFFF; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What you'll need</strong></div><ul style=\"font-size:17px; color:#20222A; line-height:1.7; margin:0 0 10px;\"><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written on paper</li><li>About 30 minutes</li></ul></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #2B2D35; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2B2D35; color:#FFFFFF; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>How to join</strong></div><table style=\"border-collapse:collapse; width:100%; margin:0 0 10px;\"><tbody><tr><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:15px; color:#20222A; background:#F1EBDD; width:22%;\"><strong>Platform</strong></td><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:15px; color:#20222A;\">Arthur</td></tr><tr><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:15px; color:#20222A; background:#F1EBDD; width:22%;\"><strong>Device</strong></td><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:15px; color:#20222A;\">VR headset or desktop</td></tr><tr><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:15px; color:#20222A; background:#F1EBDD; width:22%;\"><strong>Room</strong></td><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:15px; color:#20222A;\">The Countryside</td></tr><tr><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:15px; color:#20222A; background:#F1EBDD; width:22%;\"><strong>Start</strong></td><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:15px; color:#20222A;\">Wherever you arrive. The room has no signs, so everything you need is on this page.</td></tr></tbody></table></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #8E2B21; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8E2B21; color:#FFFFFF; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 1: Before you go in (5 minutes)</strong></div><p style=\"font-size:17px; color:#20222A; line-height:1.6; margin:0 0 10px;\">Write each short label on paper.</p><p style=\"font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:16px; color:#8E2B21; margin:14px 0 6px;\"><strong>Set A: Two fronts</strong></p><ul style=\"font-size:17px; color:#20222A; line-height:1.7; margin:0 0 10px;\"><li>Name labels: With Lee's army in the East / In the West or on Texas ground</li><li>Item labels:<ol style=\"margin:4px 0;\"><li>Gettysburg, 1863</li><li>Glorieta Pass, 1862</li><li>Antietam, 1862</li><li>Mansfield, 1864</li><li>The Wilderness, 1864</li></ol></li></ul><p style=\"font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:16px; color:#8E2B21; margin:14px 0 6px;\"><strong>Set B: Three stages</strong></p><ul style=\"font-size:17px; color:#20222A; line-height:1.7; margin:0 0 10px;\"><li>Name labels: The presidential plan / Congress takes over / Redemption</li><li>Item labels:<ol style=\"margin:4px 0;\"><li>Richard Coke wins</li><li>Sheridan removes Throckmorton</li><li>Black Codes passed</li><li>State police ended</li><li>Black men vote for the first time</li></ol></li></ul><p style=\"font-size:17px; color:#20222A; line-height:1.6; margin:0 0 10px;\">Also write one sentence: What did Texans have to settle in 1865 that Texans in the East never had to?</p></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #8E2B21; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8E2B21; color:#FFFFFF; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 2: Build your displays (about 15 minutes)</strong></div><ol style=\"font-size:17px; color:#20222A; line-height:1.7; margin:0 0 10px;\"><li>Choose two objects or spots, well apart, for Set A. Make a label for each name and attach it.</li><li>Make the five item labels. Place each next to the name it belongs with.</li><li>Choose three objects or spots in a row for Set B, in the order the stages came. Make a label for each name and attach it.</li><li>Make the five item labels. Place each next to the name it belongs with.</li></ol></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #8E2B21; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8E2B21; color:#FFFFFF; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 3: Walk and explain (about 7 minutes)</strong></div><ol style=\"font-size:17px; color:#20222A; line-height:1.7; margin:0 0 10px;\"><li>Start your walk-through recording.</li><li>Walk Set A. At each battle, say where it was and one fact about it.</li><li>Walk Set B in order. At each event, say what happened and who held power.</li><li>Stop the recording. Take a snapshot of the finished field and save it as <code>W21_LastName</code>.</li></ol></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #8E2B21; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8E2B21; color:#FFFFFF; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 4: After you take the headset off (3 minutes)</strong></div><p style=\"font-size:17px; color:#20222A; line-height:1.6; margin:0 0 10px;\">In 3 or 4 sentences, say which label was hardest to place and what in the lessons settled it. Add your sentence from Part 1.</p></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #D9B873; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#D9B873; color:#20222A; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What to submit</strong></div><p style=\"font-size:17px; color:#20222A; line-height:1.6; margin:0 0 10px;\">Your recording, your snapshot, and your reflection in the text box.</p></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #D9B873; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#D9B873; color:#20222A; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>If you get stuck</strong></div><p style=\"font-size:17px; color:#20222A; line-height:1.6; margin:0 0 10px;\">Submit what you have with a note about what stopped you.</p></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #2B2D35; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2B2D35; color:#FFFFFF; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Rubric</strong></div><table style=\"border-collapse:collapse; width:100%; margin-top:6px;\"><tbody><tr><th style=\"border:1px solid #DDD6C8; padding:8px; text-align:left; vertical-align:top; background:#F1EBDD; font-size:14px; width:22%;\">Displays built and placed<br><span style=\"color:#505460;\">Every label is made and placed with the name it belongs to.</span><br><span style=\"color:#8E2B21;\">3.0 pts</span></th><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>Partly</td><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr><tr><th style=\"border:1px solid #DDD6C8; padding:8px; text-align:left; vertical-align:top; background:#F1EBDD; font-size:14px; width:22%;\">Spoken reasons use facts from the lessons<br><span style=\"color:#505460;\">On the recording, each placed label gets a reason that uses facts from the lessons.</span><br><span style=\"color:#8E2B21;\">4.0 pts</span></th><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>2.0 pts</strong><br>Partly</td><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr><tr><th style=\"border:1px solid #DDD6C8; padding:8px; text-align:left; vertical-align:top; background:#F1EBDD; font-size:14px; width:22%;\">Recording and snapshot submitted<br><span style=\"color:#505460;\">Both the walk-through recording and the snapshot are submitted.</span><br><span style=\"color:#8E2B21;\">1.0 pts</span></th><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.5 pts</strong><br>Partly</td><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr><tr><th style=\"border:1px solid #DDD6C8; padding:8px; text-align:left; vertical-align:top; background:#F1EBDD; font-size:14px; width:22%;\">Reflection<br><span style=\"color:#505460;\">The reflection says which label was hardest to place and what in the lessons settled it.</span><br><span style=\"color:#8E2B21;\">2.0 pts</span></th><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>2.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.0 pts</strong><br>Partly</td><td style=\"border:1px solid #DDD6C8; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr></tbody></table></div></div>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag_vr",
+   "rubric": "r_vr",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "allowed_extensions": "",
+   "week": 21
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "q_w21_intro",
+   "title": "Week 21 Module Intro",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#2B2D35; border-bottom:4px dashed #D9B873; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>MODULE INTRO</strong></div><div style=\"font-family:'Cinzel',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Module Intro</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">2 questions · survey · one attempt</div></div><div style=\"text-align:center; margin:0 0 18px; color:#D9B873; font-size:20px; line-height:1;\">— ◆ —<div style=\"border-top:1px solid #8E2B21; margin-top:6px;\"></div></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #2B2D35; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2B2D35; color:#FFFFFF; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Essential question</strong></div><p style=\"font-family:'Cinzel',Georgia,'Times New Roman',serif; font-size:22px; color:#20222A; line-height:1.4; margin:0;\">How did the Civil War and Reconstruction change who governed Texas?</p></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #8E2B21; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8E2B21; color:#FFFFFF; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#20222A; line-height:1.6; margin:0 0 10px;\">Before you open this week's lessons, read the Module Map, then answer these two questions. This survey is not graded, and a guess is fine. Your teacher reads the answers to see what the class already thinks.</p></div></div>",
+   "quiz_type": "survey",
+   "allowed_attempts": 1,
+   "shuffle_answers": false,
+   "show_correct_answers": true,
+   "published": true,
+   "week": 21,
+   "questions": [
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">This week's essential question is: How did the Civil War and Reconstruction change who governed Texas? Write two or three sentences with your best first answer, even if it is a guess.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Have you read this week's Module Map, and do you know what you need to turn in?</p>",
+     "points": 0,
+     "answers": [
+      {
+       "text": "Yes, I have read it and I know what is due.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "I read it, but I have a question about what is due.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Not yet. I will read it now.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "q_w21_reading",
+   "title": "Week 21 Reading Quiz",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#2B2D35; border-bottom:4px dashed #D9B873; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>READING QUIZ</strong></div><div style=\"font-family:'Cinzel',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Reading Quiz</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">7 questions · 7 points · 2 attempts</div></div><div style=\"text-align:center; margin:0 0 18px; color:#D9B873; font-size:20px; line-height:1;\">— ◆ —<div style=\"border-top:1px solid #8E2B21; margin-top:6px;\"></div></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #2B2D35; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2B2D35; color:#FFFFFF; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Before you start</strong></div><p style=\"font-size:17px; color:#20222A; line-height:1.6; margin:0 0 10px;\">Read both lessons before you start. Choose the best answer for each question. You may take this quiz twice, and your higher score counts.</p></div></div>",
+   "quiz_type": "assignment",
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": false,
+   "published": true,
+   "week": 21,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">The 1st Texas lost more than 80 of every 100 men at Antietam in a single day. What can you infer about how Lee used the Texans?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "He gave them some of the hardest and most dangerous fighting.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "He kept them in reserve far from the fighting and used them to guard supplies.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "He used them only to guard the army's supply wagons.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "He sent them home before the main fighting began.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">At the Wilderness the Texans shouted \"Lee to the rear!\" and refused to charge until he went back. What does this show?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "The soldiers trusted Lee and did not want to lose him.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The soldiers wanted to give up the fight and were trying to send Lee home.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The soldiers had stopped obeying every order.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Lee had little experience leading men in battle.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">John Bell Hood was a fine brigade leader but lost most of the Army of Tennessee in failed attacks. Which statement best fits the lesson?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Hood was never brave enough to lead men into battle when under fire.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Hood refused to attack at Atlanta, Franklin, or Nashville and was relieved.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Hood's army was larger than any army that the Union had in the field.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Daring that works for a brigade can be dangerous in command of a whole army.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Texas cotton was hauled to Brownsville and across the Río Grande to Matamoros. Why did this route work for the Confederacy?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Matamoros was a Confederate port, and Texas troops guarded the whole of its harbor against the Union.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The Union army had built and guarded the road to the river crossing.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Mexico was neutral, so ships of other countries could dock there despite the blockade.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Texas ports had never shipped any cotton before the war began in 1861.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Under the first plan for Reconstruction, Texas passed Black Codes in 1866. Why did Congress take over the plan?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Black Texans had asked Congress to close the new schools and to send the army home again.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Congress and many Northerners saw the Black Codes as slavery under another name.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Texas had refused to hold any elections after the war.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "President Johnson wanted the army to run every state government.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Governor Davis asked President Grant to send soldiers in 1874, and Grant refused. Why would holding Davis in office by force have been hard?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Davis had no enemies left among the people of the state of Texas.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Grant had no soldiers available anywhere in the whole country at the time.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The Freedmen's Bureau had asked Davis to step down from the governor's office.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Davis had lost by a wide margin, and many white Texans would have fought the army.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">According to the lesson, what did freedpeople do after the Union army announced freedom in Texas?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Many searched for family and built churches and schools, though most received no land.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Most were given small farms by the Freedmen's Bureau and soon left cotton farming for good.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Nearly all stayed on the same farms under the same old terms.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Most left Texas at once and crossed the river into Mexico.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ],
+   "group": "ag_homework"
+  },
+  {
+   "id": "q_w21_outro",
+   "title": "Week 21 Module Outro",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#2B2D35; border-bottom:4px dashed #D9B873; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>MODULE OUTRO</strong></div><div style=\"font-family:'Cinzel',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Module Outro</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">4 questions · survey · one attempt</div></div><div style=\"text-align:center; margin:0 0 18px; color:#D9B873; font-size:20px; line-height:1;\">— ◆ —<div style=\"border-top:1px solid #8E2B21; margin-top:6px;\"></div></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #2B2D35; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2B2D35; color:#FFFFFF; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Essential question</strong></div><p style=\"font-family:'Cinzel',Georgia,'Times New Roman',serif; font-size:22px; color:#20222A; line-height:1.4; margin:0;\">How did the Civil War and Reconstruction change who governed Texas?</p></div><div style=\"background:#FBF8F1; border:1px solid #DDD6C8; border-top:4px solid #8E2B21; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8E2B21; color:#FFFFFF; font-family:'Old Standard TT',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#20222A; line-height:1.6; margin:0 0 10px;\">When you have finished this week's lessons, quiz, and primary source assessment, answer these four questions. This survey is not graded. Your teacher reads the answers to see what is clear and what needs more work.</p></div></div>",
+   "quiz_type": "survey",
+   "allowed_attempts": 1,
+   "shuffle_answers": false,
+   "show_correct_answers": true,
+   "published": true,
+   "week": 21,
+   "questions": [
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Here is the question again: How did the Civil War and Reconstruction change who governed Texas? Answer it now in three or four sentences, using what you learned this week.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">How well do you understand this week's material?</p>",
+     "points": 0,
+     "answers": [
+      {
+       "text": "5: I could explain this week to a friend, with examples.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "4: I understand most of it and could explain the main events.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "3: I understand some of it, but parts are fuzzy.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "2: I understand only a little of it.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "1: I am lost and need help.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">What is one thing from this week that is still unclear? If everything is clear, write what you found most interesting.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Choose one person from this week's lessons. Which of these virtues did you see in what that person did: courage, courtesy, honesty, perseverance, self-government, service, or responsibility? Name the person, the virtue, and what they did.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  }
+ ],
+ "discussions": [],
+ "files": [],
+ "modules": [
+  {
+   "id": "m_21",
+   "title": "Week 21: The Civil War and Reconstruction",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "page",
+     "published": true,
+     "ref": "p_w21_module_map",
+     "title": "Week 21 Module Map: The Civil War and Reconstruction"
+    },
+    {
+     "type": "quiz",
+     "published": true,
+     "ref": "q_w21_intro",
+     "title": "Week 21 Module Intro",
+     "week": 21,
+     "completion": "must_submit"
+    },
+    {
+     "type": "page",
+     "published": true,
+     "ref": "p_w21_lesson_1",
+     "title": "Week 21 Lesson 1: Texans in the Civil War: East and West",
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "published": true,
+     "ref": "p_w21_lesson_2",
+     "title": "Week 21 Lesson 2: Reconstruction in Texas",
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "quiz",
+     "published": true,
+     "ref": "q_w21_reading",
+     "title": "Week 21 Reading Quiz",
+     "week": 21,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "published": true,
+     "ref": "a_w21_primary_source",
+     "title": "Week 21 Primary Source Assessment",
+     "week": 21,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "published": true,
+     "ref": "a_w21_vr",
+     "title": "Week 21 VR: Two Fronts and Three Stages",
+     "week": 21,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "published": true,
+     "ref": "q_w21_outro",
+     "title": "Week 21 Module Outro",
+     "week": 21,
+     "completion": "must_submit"
+    }
+   ]
+  }
+ ],
+ "source": {
+  "note": "Sparkled edition of one week of Grade 7 Texas History, Spring Semester. Read from Canvas course 275 (optimaoaoteam.instructure.com, naming authority; titles, order, quiz questions) with _build/pull_canvas.py on 2026-12-05; the sparkled module, not its \"(Unsparkled)\" twin. Ids, points, groups, rubrics and weeks match the semester kit so importing an edition updates items in place; the VR write-up is new (id a_w21_vr, group ag_vr, rubric r_vr). Lessons are iframe pages on https://optimaondemand.github.io/optima-history/."
+ }
+}
