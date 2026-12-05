@@ -4,29 +4,29 @@
  "code": "2109310",
  "title": "09 HS World Hist SP 2109310",
  "file": "cartridges/2109310-m22-sparkle.imscc",
- "bytes": 35389,
- "version": "2026.11.20",
- "built": "2026-11-20T21:32:24",
+ "bytes": 40513,
+ "version": "2026.12.04",
+ "built": "2026-12-04T21:01:54",
  "front_page": "wiki_content/course-home.html",
- "items": 9,
+ "items": 10,
  "modules": [
   {
    "id": "m_22",
    "title": "England: Crown and Parliament",
    "gid": "g3e40bf749a3477db2df48b5a33d89383",
    "published": true,
-   "items": 9,
+   "items": 10,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
-  "assignments": 0,
+  "assignments": 1,
   "quizzes": 3,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 9
+  "items": 10
  },
  "weights": [
   {
@@ -93,6 +93,24 @@
   }
  ],
  "graded_items": [
+  {
+   "id": "a_22_7",
+   "type": "assignment",
+   "title": "VR Activity: Crown Against Parliament",
+   "gid": "g8f73139bda5266f00a60342ed54315ca",
+   "xml": "g8f73139bda5266f00a60342ed54315ca/assignment_settings.xml",
+   "module": "m_22",
+   "week": 22,
+   "kind": "vr-activity",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g1daad3edb10362f5d0a996d2b452084d",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
   {
    "id": "q_22_0",
    "type": "quiz",
@@ -181,34 +199,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 15,
+   "resources": 16,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 5,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
     "webcontent": 6,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 9,
+   "organization_items": 10,
    "modules": 1,
-   "module_items": 9,
+   "module_items": 10,
    "module_item_types": {
     "Quizzes::Quiz": 3,
     "WikiPage": 5,
-    "DiscussionTopic": 1
+    "DiscussionTopic": 1,
+    "Assignment": 1
    },
    "default_view": "wiki",
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 6,
-   "group_refs": 3,
+   "group_refs": 4,
    "quizzes": 3,
-   "assignments": 0,
+   "assignments": 1,
    "discussions": 1,
    "files": 0,
-   "points_listed": 28.0
+   "points_listed": 38.0
   }
  },
  "status": "ready",
- "spec_sha": "e10d657060d660f7d862984c4b6217dec969ca52b81d23c8acf7420a32772301",
+ "spec_sha": "435e994f3ce4d89b3a33c8825b3663a1c3cab48b56042bad0c58f3cd742ba4ef",
  "art_pack": null
 }

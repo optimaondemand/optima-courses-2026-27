@@ -40,121 +40,6 @@
  ],
  "rubrics": [
   {
-   "id": "r_23_5",
-   "title": "23.5 VR Activity: A Courtier's Walk rubric",
-   "free_form_comments": false,
-   "criteria": [
-    {
-     "description": "Understanding of the material",
-     "long_description": "",
-     "points": 4.0,
-     "ratings": [
-      {
-       "description": "Excellent",
-       "long_description": "Shows accurate understanding of the lesson and uses specific details from the session as evidence.",
-       "points": 4.0
-      },
-      {
-       "description": "Proficient",
-       "long_description": "Shows accurate understanding but uses few specific details from the session.",
-       "points": 3.0
-      },
-      {
-       "description": "Developing",
-       "long_description": "Shows partial understanding, with some errors or vague claims.",
-       "points": 2.0
-      },
-      {
-       "description": "Beginning",
-       "long_description": "Does not connect the session to the lesson, or the work is missing.",
-       "points": 1.0
-      }
-     ]
-    },
-    {
-     "description": "Quality of reasoning",
-     "long_description": "",
-     "points": 4.0,
-     "ratings": [
-      {
-       "description": "Excellent",
-       "long_description": "Builds a clear argument from at least two images and explains how each supports the claim.",
-       "points": 4.0
-      },
-      {
-       "description": "Proficient",
-       "long_description": "Supports the claim with images, though one connection is thin.",
-       "points": 3.0
-      },
-      {
-       "description": "Developing",
-       "long_description": "States a claim with little support, or describes the images without arguing from them.",
-       "points": 2.0
-      },
-      {
-       "description": "Beginning",
-       "long_description": "Offers opinions without evidence from the session.",
-       "points": 1.0
-      }
-     ]
-    },
-    {
-     "description": "Clarity and precision of expression",
-     "long_description": "",
-     "points": 4.0,
-     "ratings": [
-      {
-       "description": "Excellent",
-       "long_description": "Writes clear, well-organized sentences and names which image supports each point.",
-       "points": 4.0
-      },
-      {
-       "description": "Proficient",
-       "long_description": "Writing is clear with minor lapses in organization or precision.",
-       "points": 3.0
-      },
-      {
-       "description": "Developing",
-       "long_description": "Writing is often unclear, or the images are not tied to the text.",
-       "points": 2.0
-      },
-      {
-       "description": "Beginning",
-       "long_description": "Writing is too unclear to follow.",
-       "points": 1.0
-      }
-     ]
-    },
-    {
-     "description": "Intellectual honesty",
-     "long_description": "",
-     "points": 4.0,
-     "ratings": [
-      {
-       "description": "Excellent",
-       "long_description": "Names what a reconstruction cannot tell us and avoids overclaiming from what was seen.",
-       "points": 4.0
-      },
-      {
-       "description": "Proficient",
-       "long_description": "Acknowledges at least one limit of what a reconstruction can show.",
-       "points": 3.0
-      },
-      {
-       "description": "Developing",
-       "long_description": "Mentions limits only in passing, or claims more than the images allow.",
-       "points": 2.0
-      },
-      {
-       "description": "Beginning",
-       "long_description": "Treats the reconstruction as proof of what really happened.",
-       "points": 1.0
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "r_23_6",
    "title": "23.6 Discussion: Did Louis XIV Make France Strong or Hollow It Out? rubric",
    "free_form_comments": false,
@@ -204,6 +89,101 @@
      ]
     }
    ]
+  },
+  {
+   "id": "r_vr",
+   "title": "VR Rubric",
+   "free_form_comments": false,
+   "criteria": [
+    {
+     "description": "Displays built and placed",
+     "long_description": "",
+     "points": 3.0,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "Both displays are built. Each item label sits next to the name it belongs with, and the five events are set out in order.",
+       "points": 3.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Both displays are built but several labels are misplaced or the events are out of order.",
+       "points": 1.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "A display is missing or most labels are misplaced.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Spoken reasons use facts from the lessons",
+     "long_description": "",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "At each stop the student gives a reason with a specific fact from the lessons and links one event to the next.",
+       "points": 4.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Reasons are given but some are vague or lack a fact from the lessons.",
+       "points": 2.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Few reasons are given, or they do not use the lessons.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Recording and snapshot submitted",
+     "long_description": "",
+     "points": 1.0,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "Both the recording and the snapshot are submitted.",
+       "points": 1.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Neither is submitted.",
+       "points": 0.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "One of the two is submitted.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Reflection",
+     "long_description": "",
+     "points": 2.0,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "Three or four sentences name a hard label and what in the lesson settled it.",
+       "points": 2.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "A reflection is present but thin or generic.",
+       "points": 1.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No reflection.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
   }
  ],
  "pages": [
@@ -241,11 +221,11 @@
  "assignments": [
   {
    "id": "a_23_5",
-   "title": "VR Activity: A Courtier's Walk",
-   "html": "<div id=\"sparkled-assessment\" style=\"max-width:860px;margin:0 auto;color:#1F1A15;line-height:1.55;font-size:17px\"><div style=\"background:#10261A;border-bottom:4px solid #C9A227;border-radius:10px;padding:18px 22px;margin:0 0 6px\"><div style=\"font-size:12px;color:#9FD3B0;margin-bottom:6px\">VR ACTIVITY</div><div style=\"font-size:26px;line-height:1.25;color:#fff;font-family:Georgia,'Times New Roman',serif\">A Courtier's Walk</div><div style=\"font-size:15px;color:#E8DDC6;margin-top:4px\">Solo · one in-headset session</div><div style=\"font-size:15px;color:#E8CF7A;margin-top:6px\">16 points · file upload or text entry</div></div><div style=\"text-align:center;color:#C9A227;font-size:18px;line-height:1;margin:14px 0 4px\">⚜ ❦ ⚜</div><div style=\"height:1px;background:#2F5D3A;margin:0 0 18px\"></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #10261A;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#10261A;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Before you start</span></div><p style=\"margin:0\">Finish both lessons and read both sources first. Your notes from each page are kept in My Notebook, the button inside the page, so open it before you write. Then write your answers and submit them in this assignment.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #2F5D3A;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#2F5D3A;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">WHAT YOU'RE DOING</span></div><p style=\"font-size:16px; color:#1F1A15; line-height:1.6;\">Louis XIV used a palace as a tool of government. In your VR headset you will walk through a reconstruction of a grand royal palace and watch how the rooms, halls, and distances arrange people around a king. Your task is to find evidence that the space itself helped Louis keep his nobles close and dependent.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #C9A227;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#7A5F0C;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">WHAT YOU'LL NEED</span></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; border-left: 3px solid #E3D6C0; padding-left: 14px;\"><span style=\"color:#7A5F0C; font-size: 16px; flex-shrink: 0;\">▶</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">Your VR headset, charged and ready</div></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; border-left: 3px solid #E3D6C0; padding-left: 14px;\"><span style=\"color:#7A5F0C; font-size: 16px; flex-shrink: 0;\">▶</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">Your course page for this week, which lists the session link and the place to enter</div></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; border-left: 3px solid #E3D6C0; padding-left: 14px;\"><span style=\"color:#7A5F0C; font-size: 16px; flex-shrink: 0;\">▶</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">A notebook or open document for quick notes while you are in the session</div></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; border-left: 3px solid #E3D6C0; padding-left: 14px;\"><span style=\"color:#7A5F0C; font-size: 16px; flex-shrink: 0;\">▶</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">About 45 minutes in one sitting</div></div></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #10261A;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#10261A;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">HOW TO JOIN</span></div><div style=\"background:#FFFCF6; border:1px solid #E3D6C0; border-radius:6px; padding:14px 18px;\"><div style=\"font-size:15px; color:#1F1A15; margin-bottom:6px;\"><strong>Where to go:</strong> Open your immersive session from the link on your course page, then enter the location named there.</div><div style=\"font-size:15px; color:#1F1A15; margin-bottom:6px;\"><strong>Solo or group:</strong> Solo. You do not need a partner.</div><div style=\"font-size:15px; color:#1F1A15; margin-bottom:6px;\"><strong>If something fails:</strong> Write down what happened and use the help contact on your course page. Do not skip the activity.</div></div></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #10261A;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#10261A;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">WHAT TO DO, IN ORDER</span></div><div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px;\">\n<div style=\"min-width: 26px; height: 26px; border-radius: 50%; background:#10261A;color:#E8CF7A; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;\">1</div>\n<div style=\"font-size: 17px; color: #1F1A15; line-height: 1.6;\"><strong>Review first.</strong> Reread the sections of the lesson “The Sun King: Versailles and the Taming of the Nobles” called The Palace and The Daily Show. Remember that rank decided who sat on a chair and who on a stool, and that only the king could give pensions and offices.</div>\n</div><div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px;\">\n<div style=\"min-width: 26px; height: 26px; border-radius: 50%; background:#10261A;color:#E8CF7A; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;\">2</div>\n<div style=\"font-size: 17px; color: #1F1A15; line-height: 1.6;\"><strong>Walk the route.</strong> Move through the space the way a nobleman would, starting at the entrance and working toward the king's own rooms. Take your time, and note how far you have to walk and what you pass along the way.</div>\n</div><div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px;\">\n<div style=\"min-width: 26px; height: 26px; border-radius: 50%; background:#10261A;color:#E8CF7A; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;\">3</div>\n<div style=\"font-size: 17px; color: #1F1A15; line-height: 1.6;\"><strong>Stop at three places.</strong> Choose three spots where the design of the space seems to serve the king. At each one, capture a picture with your headset and jot a note about what you see.</div>\n</div><div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px;\">\n<div style=\"min-width: 26px; height: 26px; border-radius: 50%; background:#10261A;color:#E8CF7A; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;\">4</div>\n<div style=\"font-size: 17px; color: #1F1A15; line-height: 1.6;\"><strong>Look for the audience.</strong> Pay attention to who is meant to be watching at each spot. Ask yourself who is supposed to feel small, who is supposed to feel honored, and who is supposed to feel watched.</div>\n</div><div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px;\">\n<div style=\"min-width: 26px; height: 26px; border-radius: 50%; background:#10261A;color:#E8CF7A; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;\">5</div>\n<div style=\"font-size: 17px; color: #1F1A15; line-height: 1.6;\"><strong>Write your response.</strong> After you leave the session, write one paragraph of about 150 to 200 words that answers this question: How does the design of the space help the king control proud nobles, and what might it cost him?</div>\n</div></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #C9A227;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#7A5F0C;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">WHAT TO SUBMIT</span></div><p style=\"font-size:16px; color:#1F1A15; line-height:1.6;\">Submit your three captured images and your paragraph in the Canvas assignment. Use the images as evidence in your writing, and name which picture you are referring to.</p><p style=\"font-size:14px; color:#5B5148;\"><strong>Estimated time:</strong> 45 minutes</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #2F5D3A;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#2F5D3A;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">SUCCESS CRITERIA</span></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px;\"><span style=\"color:#7A5F0C; font-size: 18px; flex-shrink: 0; line-height: 1.2;\">☐</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">I walked a full route from the entrance toward the king's rooms.</div></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px;\"><span style=\"color:#7A5F0C; font-size: 18px; flex-shrink: 0; line-height: 1.2;\">☐</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">I captured three images that show different parts of the space.</div></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px;\"><span style=\"color:#7A5F0C; font-size: 18px; flex-shrink: 0; line-height: 1.2;\">☐</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">My paragraph uses at least two of my images as evidence.</div></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px;\"><span style=\"color:#7A5F0C; font-size: 18px; flex-shrink: 0; line-height: 1.2;\">☐</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">My paragraph connects what I saw to what I read about Versailles in the lesson “The Sun King: Versailles and the Taming of the Nobles”.</div></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px;\"><span style=\"color:#7A5F0C; font-size: 18px; flex-shrink: 0; line-height: 1.2;\">☐</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">I wrote in complete sentences and kept to about 150 to 200 words.</div></div></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #6B6358;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#6B6358;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">FACILITATOR NOTE</span></div><p style=\"font-size:14px; color:#1F1A15; line-height:1.6; font-style:italic;\">Teacher-facing. Before releasing this activity, add the session link and the specific location to the course page, and confirm that students have a way to capture images in their headsets. The instructions above are platform-neutral on purpose. Grade with the course rubric for VR activities: three images as evidence, a paragraph that cites them, and reasoning tied to the lesson.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #10261A;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#10261A;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Rubric (16 pts)</span></div><table style=\"width:100%;border-collapse:collapse\"><thead><tr style=\"background:#10261A\"><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #10261A;width:22%\">Criteria</th><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #10261A\">Level</th><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #10261A\">Level</th><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #10261A\">Level</th><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #10261A\">Level</th></tr></thead><tbody><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#F8EFCF;color:#10261A\">Understanding of the material<br><span style=\"font-size:12px;color:#2F5D3A\">4 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>4 Excellent</b><br>Shows accurate understanding of the lesson and uses specific details from the session as evidence.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>3 Proficient</b><br>Shows accurate understanding but uses few specific details from the session.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>2 Developing</b><br>Shows partial understanding, with some errors or vague claims.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>1 Beginning</b><br>Does not connect the session to the lesson, or the work is missing.</td></tr><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#F8EFCF;color:#10261A\">Quality of reasoning<br><span style=\"font-size:12px;color:#2F5D3A\">4 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>4 Excellent</b><br>Builds a clear argument from at least two images and explains how each supports the claim.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>3 Proficient</b><br>Supports the claim with images, though one connection is thin.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>2 Developing</b><br>States a claim with little support, or describes the images without arguing from them.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>1 Beginning</b><br>Offers opinions without evidence from the session.</td></tr><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#F8EFCF;color:#10261A\">Clarity and precision of expression<br><span style=\"font-size:12px;color:#2F5D3A\">4 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>4 Excellent</b><br>Writes clear, well-organized sentences and names which image supports each point.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>3 Proficient</b><br>Writing is clear with minor lapses in organization or precision.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>2 Developing</b><br>Writing is often unclear, or the images are not tied to the text.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>1 Beginning</b><br>Writing is too unclear to follow.</td></tr><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#F8EFCF;color:#10261A\">Intellectual honesty<br><span style=\"font-size:12px;color:#2F5D3A\">4 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>4 Excellent</b><br>Names what a reconstruction cannot tell us and avoids overclaiming from what was seen.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>3 Proficient</b><br>Acknowledges at least one limit of what a reconstruction can show.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>2 Developing</b><br>Mentions limits only in passing, or claims more than the images allow.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>1 Beginning</b><br>Treats the reconstruction as proof of what really happened.</td></tr></tbody></table><div style=\"text-align:right;margin-top:6px;font-size:13px;color:#5B5148\">16 pts total</div></div></div>",
-   "points": 16.0,
-   "group": "ag_deep_feedback",
-   "rubric": "r_23_5",
+   "title": "VR Activity: The King's Court and the King's Wars",
+   "html": "<div id=\"sparkled-assessment\" style=\"max-width:860px;margin:0 auto;color:#1F1A15;line-height:1.55;font-size:17px\"><div style=\"background:#10261A;border-bottom:4px solid #C9A227;border-radius:10px;padding:18px 22px;margin:0 0 6px\"><div style=\"font-size:12px;color:#9FD3B0;margin-bottom:6px\">VR ACTIVITY</div><div style=\"font-size:26px;line-height:1.25;color:#fff;font-family:Georgia,'Times New Roman',serif\">The King's Court and the King's Wars</div><div style=\"font-size:15px;color:#E8DDC6;margin-top:4px\">Solo · about 30 minutes in your headset</div><div style=\"font-size:15px;color:#E8CF7A;margin-top:6px\">10 points · file upload or text entry</div></div><div style=\"text-align:center;color:#C9A227;font-size:18px;line-height:1;margin:14px 0 4px\">⚜ ❦ ⚜</div><div style=\"height:1px;background:#2F5D3A;margin:0 0 18px\"></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #10261A;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#10261A;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Before you start</span></div><p style=\"margin:0\">Finish both lessons first. Your notes from each lesson are kept in My Notebook, the button inside the lesson, so open it before you write. Then take part in the session and submit your work in this assignment.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #2F5D3A;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#2F5D3A;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">What you’re doing</span></div><p style=\"margin:0 0 10px\">You will use a room as a backdrop and build two displays in it. First you label four people, events, or ideas from <em>The Sun King: Versailles and the Taming of the Nobles</em> and set a short note next to each. Then you lay out five events from <em>Louis XIV's Wars and the Revocation of the Edict of Nantes</em> in order along a path, and you walk it while you speak. Your recording is the main work.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #C9A227;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#7A5F0C;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">What you’ll need</span></div><ul style=\"margin:0 0 10px 22px;padding:0\">\n<li style=\"margin:0 0 4px\">Your VR headset (a desktop screen also works)</li>\n<li style=\"margin:0 0 4px\">The label lists below, written on paper or copied somewhere you can see them</li>\n<li style=\"margin:0 0 4px\">About 45 minutes in all: 10 before, about 30 inside, and 5 after</li></ul><p style=\"margin:0 0 10px\"><strong>Comfort.</strong> Clear a safe play area and adjust the headset until it sits well. You can take it off and stop at any time, and you can finish another day.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #10261A;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#10261A;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">How to join</span></div><table style=\"border-collapse:collapse;width:100%\"><tbody>\n<tr><td style=\"padding:4px 14px 4px 0;\"><strong>Platform</strong></td><td style=\"padding:4px 0;\">Arthur</td></tr>\n<tr><td style=\"padding:4px 14px 4px 0;\"><strong>Device</strong></td><td style=\"padding:4px 0;\">VR headset or desktop</td></tr>\n<tr><td style=\"padding:4px 14px 4px 0;\"><strong>Room</strong></td><td style=\"padding:4px 0;\">Optima Gallery</td></tr>\n<tr><td style=\"padding:4px 14px 4px 0;\"><strong>Start</strong></td><td style=\"padding:4px 0;\">Wherever you arrive. The room has no signs, so everything you need is on this page.</td></tr>\n</tbody></table></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #10261A;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#10261A;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Part 1: Before you go in (about 10 minutes)</span></div><p style=\"margin:0 0 10px\">Write each short label below on paper. You will make them in the room. The lists are not in matching order.</p><p style=\"margin:0 0 10px\"><strong>First display, from <em>The Sun King: Versailles and the Taming of the Nobles</em></strong></p><p style=\"margin:0 0 10px\">Name labels:</p><ul style=\"margin:0 0 10px 22px;padding:0\"><li style=\"margin:0 0 4px\">After Mazarin's death, 1661</li><li style=\"margin:0 0 4px\">The Fronde</li><li style=\"margin:0 0 4px\">Colbert</li><li style=\"margin:0 0 4px\">Louis's army</li></ul><p style=\"margin:0 0 10px\">Note labels:</p><ol style=\"margin:0 0 10px 22px;padding:0\"><li style=\"margin:0 0 4px\">Showed that rebellious nobles and an angry capital could be deadly</li><li style=\"margin:0 0 4px\">Grew to several hundred thousand men, the largest in Europe</li><li style=\"margin:0 0 4px\">Taxed foreign goods heavily and built state workshops</li><li style=\"margin:0 0 4px\">Louis names no chief minister and rules himself</li></ol><p style=\"margin:0 0 10px\"><strong>Second display, from <em>Louis XIV's Wars and the Revocation of the Edict of Nantes</em></strong></p><p style=\"margin:0 0 10px\">Event labels:</p><ol style=\"margin:0 0 10px 22px;padding:0\"><li style=\"margin:0 0 4px\">Louis's first war begins, over lands in the Spanish Netherlands</li><li style=\"margin:0 0 4px\">La Salle claims the Mississippi basin for France</li><li style=\"margin:0 0 4px\">Protestant worship is forbidden throughout France</li><li style=\"margin:0 0 4px\">William defeats James II and his French soldiers at the Boyne</li><li style=\"margin:0 0 4px\">Louis attacks the Dutch Republic with an enormous army</li></ol><p style=\"margin:0 0 10px\">Also write one sentence that answers this question: <em>Which of Louis's tools do you think mattered most, and what does the lesson say about it?</em></p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #10261A;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#10261A;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Part 2: Build your displays (about 12 minutes)</span></div><ol style=\"margin:0 0 10px 22px;padding:0\">\n<li style=\"margin:0 0 4px\">Choose four objects in one part of the room, far enough apart that you can walk between them. Make a name label for each and attach it.</li>\n<li style=\"margin:0 0 4px\">Make the four note labels. Place each one next to the name it belongs with.</li>\n<li style=\"margin:0 0 4px\">Choose five spots in a line along a path you can walk. This path is a timeline, not a map.</li>\n<li style=\"margin:0 0 4px\">Make the five event labels. Attach one to each spot, in the order you believe the events happened.</li></ol></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #10261A;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#10261A;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Part 3: Walk and explain (about 15 minutes)</span></div><ol style=\"margin:0 0 10px 22px;padding:0\">\n<li style=\"margin:0 0 4px\">Start your walk-through recording.</li>\n<li style=\"margin:0 0 4px\">Walk the first display. At each name, say the name, read the note beside it, and give one fact from the lesson that explains why they belong together.</li>\n<li style=\"margin:0 0 4px\">Walk the path in order. At each event, say what it was, what came right before it, and what came right after it. Give one reason that one step led to the next.</li>\n<li style=\"margin:0 0 4px\">Before you stop, say your sentence from Part 1 out loud.</li>\n<li style=\"margin:0 0 4px\">Stop the recording. Then take a snapshot of the finished room and save it as <code style=\"background:#F8EFCF;padding:1px 6px;border-radius:4px\">Court_LastName</code>.</li></ol></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #2F5D3A;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#2F5D3A;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Part 4: After you take the headset off (about 5 minutes)</span></div><p style=\"margin:0 0 10px\">In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #C9A227;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#7A5F0C;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">What to submit</span></div><p style=\"margin:0 0 10px\">Your recording, your snapshot, and your reflection in the text box.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #2F5D3A;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#2F5D3A;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">If you get stuck</span></div><p style=\"margin:0 0 10px\">Submit what you have with a note about what stopped you.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #10261A;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#10261A;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Rubric (10 pts)</span></div><table style=\"width:100%;border-collapse:collapse\"><thead><tr style=\"background:#10261A\"><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #10261A;width:22%\">Criteria</th><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #10261A\">Level</th><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #10261A\">Level</th><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #10261A\">Level</th></tr></thead><tbody><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#F8EFCF;color:#10261A\">Displays built and placed<br><span style=\"font-size:12px;color:#2F5D3A\">3 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>3 Full</b><br>Both displays are built. Each item label sits next to the name it belongs with, and the five events are set out in order.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>1 Partial</b><br>Both displays are built but several labels are misplaced or the events are out of order.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>0 Not yet</b><br>A display is missing or most labels are misplaced.</td></tr><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#F8EFCF;color:#10261A\">Spoken reasons use facts from the lessons<br><span style=\"font-size:12px;color:#2F5D3A\">4 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>4 Full</b><br>At each stop the student gives a reason with a specific fact from the lessons and links one event to the next.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>2 Partial</b><br>Reasons are given but some are vague or lack a fact from the lessons.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>0 Not yet</b><br>Few reasons are given, or they do not use the lessons.</td></tr><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#F8EFCF;color:#10261A\">Recording and snapshot submitted<br><span style=\"font-size:12px;color:#2F5D3A\">1 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>1 Full</b><br>Both the recording and the snapshot are submitted.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>0 Not yet</b><br>Neither is submitted.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>0 Partial</b><br>One of the two is submitted.</td></tr><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#F8EFCF;color:#10261A\">Reflection<br><span style=\"font-size:12px;color:#2F5D3A\">2 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>2 Full</b><br>Three or four sentences name a hard label and what in the lesson settled it.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>1 Partial</b><br>A reflection is present but thin or generic.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>0 Not yet</b><br>No reflection.</td></tr></tbody></table><div style=\"text-align:right;margin-top:6px;font-size:13px;color:#5B5148\">10 pts total</div></div></div>",
+   "points": 10.0,
+   "group": "ag_discussions",
+   "rubric": "r_vr",
    "rubric_use_for_grading": true,
    "grading_type": "points",
    "submission_types": "online_upload,online_text_entry",
@@ -493,7 +473,7 @@
     {
      "type": "assignment",
      "ref": "a_23_5",
-     "title": "VR Activity: A Courtier's Walk",
+     "title": "VR Activity: The King's Court and the King's Wars",
      "published": true,
      "week": 23
     },
@@ -515,6 +495,6 @@
   }
  ],
  "source": {
-  "note": "Sparkled edition of one module of HS World History, Spring Semester. Read from Canvas course 290 (naming authority; titles, order, quiz questions) with _build/pull_canvas.py on 2026-11-20; the sparkled module, not its \"(Unsparkled)\" twin. Module and item numbers removed from student-facing titles. Ids, points, groups, rubrics and weeks match the semester kit so importing an edition updates items in place. Lessons, primary sources and maps are iframe pages on https://optimaondemand.github.io/hsworldhistory-lessons-spring/. Build folder: Course Workshops/09WorldHistory-Spring/03_Build."
+  "note": "Sparkled edition of one module of HS World History, Spring Semester. Read from Canvas course 290 (naming authority; titles, order, quiz questions) with _build/pull_canvas.py on 2026-11-20; the sparkled module, not its \"(Unsparkled)\" twin. Module and item numbers removed from student-facing titles. Ids, points, groups, rubrics and weeks match the semester kit so importing an edition updates items in place. Lessons, primary sources and maps are iframe pages on https://optimaondemand.github.io/hsworldhistory-lessons-spring/. Build folder: Course Workshops/09WorldHistory-Spring/03_Build. VR activities refreshed 2026-12-04 from the live sparkled modules of Canvas 290 (one per week, 10 points, Tier 2 Discussions, shared VR Rubric); every other item was compared with Canvas and already matched."
  }
 }

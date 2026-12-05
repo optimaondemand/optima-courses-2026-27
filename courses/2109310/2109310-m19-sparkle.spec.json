@@ -40,121 +40,6 @@
  ],
  "rubrics": [
   {
-   "id": "r_19_5",
-   "title": "19.5 VR Activity: Standing on the Causeway rubric",
-   "free_form_comments": false,
-   "criteria": [
-    {
-     "description": "Understanding of the material",
-     "long_description": "",
-     "points": 4.0,
-     "ratings": [
-      {
-       "description": "Excellent",
-       "long_description": "Shows accurate understanding of the lesson and uses specific details from the session as evidence.",
-       "points": 4.0
-      },
-      {
-       "description": "Proficient",
-       "long_description": "Shows accurate understanding but uses few specific details from the session.",
-       "points": 3.0
-      },
-      {
-       "description": "Developing",
-       "long_description": "Shows partial understanding, with some errors or vague claims.",
-       "points": 2.0
-      },
-      {
-       "description": "Beginning",
-       "long_description": "Does not connect the session to the lesson, or the work is missing.",
-       "points": 1.0
-      }
-     ]
-    },
-    {
-     "description": "Quality of reasoning",
-     "long_description": "",
-     "points": 4.0,
-     "ratings": [
-      {
-       "description": "Excellent",
-       "long_description": "Builds a clear argument from at least two images and explains how each supports the claim.",
-       "points": 4.0
-      },
-      {
-       "description": "Proficient",
-       "long_description": "Supports the claim with images, though one connection is thin.",
-       "points": 3.0
-      },
-      {
-       "description": "Developing",
-       "long_description": "States a claim with little support, or describes the images without arguing from them.",
-       "points": 2.0
-      },
-      {
-       "description": "Beginning",
-       "long_description": "Offers opinions without evidence from the session.",
-       "points": 1.0
-      }
-     ]
-    },
-    {
-     "description": "Clarity and precision of expression",
-     "long_description": "",
-     "points": 4.0,
-     "ratings": [
-      {
-       "description": "Excellent",
-       "long_description": "Writes clear, well-organized sentences and names which image supports each point.",
-       "points": 4.0
-      },
-      {
-       "description": "Proficient",
-       "long_description": "Writing is clear with minor lapses in organization or precision.",
-       "points": 3.0
-      },
-      {
-       "description": "Developing",
-       "long_description": "Writing is often unclear, or the images are not tied to the text.",
-       "points": 2.0
-      },
-      {
-       "description": "Beginning",
-       "long_description": "Writing is too unclear to follow.",
-       "points": 1.0
-      }
-     ]
-    },
-    {
-     "description": "Intellectual honesty",
-     "long_description": "",
-     "points": 4.0,
-     "ratings": [
-      {
-       "description": "Excellent",
-       "long_description": "Names what a reconstruction cannot tell us and avoids overclaiming from what was seen.",
-       "points": 4.0
-      },
-      {
-       "description": "Proficient",
-       "long_description": "Acknowledges at least one limit of what a reconstruction can show.",
-       "points": 3.0
-      },
-      {
-       "description": "Developing",
-       "long_description": "Mentions limits only in passing, or claims more than the images allow.",
-       "points": 2.0
-      },
-      {
-       "description": "Beginning",
-       "long_description": "Treats the reconstruction as proof of what really happened.",
-       "points": 1.0
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "r_19_6",
    "title": "19.6 Discussion: Why Did Two Empires Fall to a Few Hundred Spaniards? rubric",
    "free_form_comments": false,
@@ -204,6 +89,101 @@
      ]
     }
    ]
+  },
+  {
+   "id": "r_vr",
+   "title": "VR Rubric",
+   "free_form_comments": false,
+   "criteria": [
+    {
+     "description": "Displays built and placed",
+     "long_description": "",
+     "points": 3.0,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "Both displays are built. Each item label sits next to the name it belongs with, and the five events are set out in order.",
+       "points": 3.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Both displays are built but several labels are misplaced or the events are out of order.",
+       "points": 1.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "A display is missing or most labels are misplaced.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Spoken reasons use facts from the lessons",
+     "long_description": "",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "At each stop the student gives a reason with a specific fact from the lessons and links one event to the next.",
+       "points": 4.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Reasons are given but some are vague or lack a fact from the lessons.",
+       "points": 2.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Few reasons are given, or they do not use the lessons.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Recording and snapshot submitted",
+     "long_description": "",
+     "points": 1.0,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "Both the recording and the snapshot are submitted.",
+       "points": 1.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Neither is submitted.",
+       "points": 0.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "One of the two is submitted.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Reflection",
+     "long_description": "",
+     "points": 2.0,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "Three or four sentences name a hard label and what in the lesson settled it.",
+       "points": 2.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "A reflection is present but thin or generic.",
+       "points": 1.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No reflection.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
   }
  ],
  "pages": [
@@ -241,11 +221,11 @@
  "assignments": [
   {
    "id": "a_19_5",
-   "title": "VR Activity: Standing on the Causeway",
-   "html": "<div id=\"sparkled-assessment\" style=\"max-width:860px;margin:0 auto;color:#1F1A15;line-height:1.55;font-size:17px\"><div style=\"background:#0E1C42;border-bottom:4px solid #C7922C;border-radius:10px;padding:18px 22px;margin:0 0 6px\"><div style=\"font-size:12px;color:#7FD3F0;margin-bottom:6px\">VR ACTIVITY</div><div style=\"font-size:26px;line-height:1.25;color:#fff;font-family:Georgia,'Times New Roman',serif\">Standing on the Causeway</div><div style=\"font-size:15px;color:#E8DDC6;margin-top:4px\">Solo · one in-headset session</div><div style=\"font-size:15px;color:#F2C14E;margin-top:6px\">16 points · file upload or text entry</div></div><div style=\"text-align:center;color:#C7922C;font-size:18px;line-height:1;margin:14px 0 4px\">❦ ❧ ❦</div><div style=\"height:1px;background:#A3431E;margin:0 0 18px\"></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #0E1C42;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#0E1C42;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Before you start</span></div><p style=\"margin:0\">Finish both lessons first. Your notes from each lesson are kept in My Notebook, the button inside the lesson, so open it before you write. Then take part in the session and submit your work in this assignment.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #A3431E;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#A3431E;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">WHAT YOU'RE DOING</span></div><p style=\"font-size:16px; color:#1F1A15; line-height:1.6;\">In the lessons you read how Moctezuma met Cortés on a causeway and let him into Tenochtitlan. In your VR headset you will stand in a reconstructed city of the ancient Americas and judge the space for yourself. Your task is to decide what the layout of the city made easy for the Mexica and what it made dangerous.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #C7922C;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#8F6516;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">WHAT YOU'LL NEED</span></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; border-left: 3px solid #E3D6C0; padding-left: 14px;\"><span style=\"color:#8F6516; font-size: 16px; flex-shrink: 0;\">▶</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">Your VR headset, charged and ready</div></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; border-left: 3px solid #E3D6C0; padding-left: 14px;\"><span style=\"color:#8F6516; font-size: 16px; flex-shrink: 0;\">▶</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">Your course page for this week, which lists the session link and the place to enter</div></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; border-left: 3px solid #E3D6C0; padding-left: 14px;\"><span style=\"color:#8F6516; font-size: 16px; flex-shrink: 0;\">▶</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">A notebook or open document for quick notes while you are in the session</div></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; border-left: 3px solid #E3D6C0; padding-left: 14px;\"><span style=\"color:#8F6516; font-size: 16px; flex-shrink: 0;\">▶</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">About 45 minutes in one sitting</div></div></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #0E1C42;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#0E1C42;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">HOW TO JOIN</span></div><div style=\"background:#FFFCF6; border:1px solid #E3D6C0; border-radius:6px; padding:14px 18px;\"><div style=\"font-size:15px; color:#1F1A15; margin-bottom:6px;\"><strong>Where to go:</strong> Open your immersive session from the link on your course page, then enter the location named there.</div><div style=\"font-size:15px; color:#1F1A15; margin-bottom:6px;\"><strong>Solo or group:</strong> Solo. You do not need a partner.</div><div style=\"font-size:15px; color:#1F1A15; margin-bottom:6px;\"><strong>If something fails:</strong> Write down what happened and use the help contact on your course page. Do not skip the activity.</div></div></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #0E1C42;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#0E1C42;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">WHAT TO DO, IN ORDER</span></div><div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px;\">\n<div style=\"min-width: 26px; height: 26px; border-radius: 50%; background:#0E1C42;color:#F2C14E; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;\">1</div>\n<div style=\"font-size: 17px; color: #1F1A15; line-height: 1.6;\"><strong>Review first.</strong> Skim this module’s lessons again, paying attention to the causeways, the canals, and the entry of Cortés.</div>\n</div><div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px;\">\n<div style=\"min-width: 26px; height: 26px; border-radius: 50%; background:#0E1C42;color:#F2C14E; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;\">2</div>\n<div style=\"font-size: 17px; color: #1F1A15; line-height: 1.6;\"><strong>Enter and look around.</strong> Spend at least ten minutes moving slowly through the space. Take in the size of the city, the water around it, and the narrow ways in and out.</div>\n</div><div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px;\">\n<div style=\"min-width: 26px; height: 26px; border-radius: 50%; background:#0E1C42;color:#F2C14E; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;\">3</div>\n<div style=\"font-size: 17px; color: #1F1A15; line-height: 1.6;\"><strong>Stop at three places.</strong> Choose three spots that matter most for how the city could be defended or entered. At each one, use your headset's capture tool to take a picture, and jot a note about what you see.</div>\n</div><div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px;\">\n<div style=\"min-width: 26px; height: 26px; border-radius: 50%; background:#0E1C42;color:#F2C14E; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;\">4</div>\n<div style=\"font-size: 17px; color: #1F1A15; line-height: 1.6;\"><strong>Test an idea.</strong> Stand where a column of soldiers would have to walk in single file. Ask yourself what the space would have allowed a defender to do, and what it would have allowed an invader to do.</div>\n</div><div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px;\">\n<div style=\"min-width: 26px; height: 26px; border-radius: 50%; background:#0E1C42;color:#F2C14E; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;\">5</div>\n<div style=\"font-size: 17px; color: #1F1A15; line-height: 1.6;\"><strong>Write your response.</strong> After you leave the session, write one paragraph of about 150 to 200 words that answers this question: What does the layout of the city suggest about the choice Moctezuma made, and about how easily it could have gone another way?</div>\n</div></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #C7922C;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#8F6516;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">WHAT TO SUBMIT</span></div><p style=\"font-size:16px; color:#1F1A15; line-height:1.6;\">Submit your three captured images and your paragraph in the Canvas assignment. Use the images as evidence in your writing, and name which picture you are referring to.</p><p style=\"font-size:14px; color:#5B5148;\"><strong>Estimated time:</strong> 45 minutes</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #A3431E;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#A3431E;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">SUCCESS CRITERIA</span></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px;\"><span style=\"color:#8F6516; font-size: 18px; flex-shrink: 0; line-height: 1.2;\">☐</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">I spent at least ten minutes moving through the space.</div></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px;\"><span style=\"color:#8F6516; font-size: 18px; flex-shrink: 0; line-height: 1.2;\">☐</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">I captured three images that show different parts of the space.</div></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px;\"><span style=\"color:#8F6516; font-size: 18px; flex-shrink: 0; line-height: 1.2;\">☐</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">My paragraph uses at least two of my images as evidence.</div></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px;\"><span style=\"color:#8F6516; font-size: 18px; flex-shrink: 0; line-height: 1.2;\">☐</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">My paragraph connects what I saw to what I read in this module’s lessons.</div></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px;\"><span style=\"color:#8F6516; font-size: 18px; flex-shrink: 0; line-height: 1.2;\">☐</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">I wrote in complete sentences and kept to about 150 to 200 words.</div></div></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #6B6358;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#6B6358;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">FACILITATOR NOTE</span></div><p style=\"font-size:14px; color:#1F1A15; line-height:1.6; font-style:italic;\">Teacher-facing. Before releasing this activity, add the session link and the specific location to the course page, and confirm that students have a way to capture images in their headsets. The instructions above are platform-neutral on purpose. Grade with the course rubric for VR activities: three images as evidence, a paragraph that cites them, and reasoning tied to the lesson.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #0E1C42;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#0E1C42;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Rubric (16 pts)</span></div><table style=\"width:100%;border-collapse:collapse\"><thead><tr style=\"background:#0E1C42\"><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #0E1C42;width:22%\">Criteria</th><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #0E1C42\">Level</th><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #0E1C42\">Level</th><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #0E1C42\">Level</th><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #0E1C42\">Level</th></tr></thead><tbody><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#FBF1DC;color:#0E1C42\">Understanding of the material<br><span style=\"font-size:12px;color:#A3431E\">4 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>4 Excellent</b><br>Shows accurate understanding of the lesson and uses specific details from the session as evidence.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>3 Proficient</b><br>Shows accurate understanding but uses few specific details from the session.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>2 Developing</b><br>Shows partial understanding, with some errors or vague claims.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>1 Beginning</b><br>Does not connect the session to the lesson, or the work is missing.</td></tr><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#FBF1DC;color:#0E1C42\">Quality of reasoning<br><span style=\"font-size:12px;color:#A3431E\">4 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>4 Excellent</b><br>Builds a clear argument from at least two images and explains how each supports the claim.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>3 Proficient</b><br>Supports the claim with images, though one connection is thin.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>2 Developing</b><br>States a claim with little support, or describes the images without arguing from them.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>1 Beginning</b><br>Offers opinions without evidence from the session.</td></tr><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#FBF1DC;color:#0E1C42\">Clarity and precision of expression<br><span style=\"font-size:12px;color:#A3431E\">4 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>4 Excellent</b><br>Writes clear, well-organized sentences and names which image supports each point.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>3 Proficient</b><br>Writing is clear with minor lapses in organization or precision.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>2 Developing</b><br>Writing is often unclear, or the images are not tied to the text.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>1 Beginning</b><br>Writing is too unclear to follow.</td></tr><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#FBF1DC;color:#0E1C42\">Intellectual honesty<br><span style=\"font-size:12px;color:#A3431E\">4 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>4 Excellent</b><br>Names what a reconstruction cannot tell us and avoids overclaiming from what was seen.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>3 Proficient</b><br>Acknowledges at least one limit of what a reconstruction can show.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>2 Developing</b><br>Mentions limits only in passing, or claims more than the images allow.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>1 Beginning</b><br>Treats the reconstruction as proof of what really happened.</td></tr></tbody></table><div style=\"text-align:right;margin-top:6px;font-size:13px;color:#5B5148\">16 pts total</div></div></div>",
-   "points": 16.0,
-   "group": "ag_deep_feedback",
-   "rubric": "r_19_5",
+   "title": "VR Activity: Cajamarca to Cusco: Two Conquests in One Room",
+   "html": "<div id=\"sparkled-assessment\" style=\"max-width:860px;margin:0 auto;color:#1F1A15;line-height:1.55;font-size:17px\"><div style=\"background:#0E1C42;border-bottom:4px solid #C7922C;border-radius:10px;padding:18px 22px;margin:0 0 6px\"><div style=\"font-size:12px;color:#7FD3F0;margin-bottom:6px\">VR ACTIVITY</div><div style=\"font-size:26px;line-height:1.25;color:#fff;font-family:Georgia,'Times New Roman',serif\">Cajamarca to Cusco: Two Conquests in One Room</div><div style=\"font-size:15px;color:#E8DDC6;margin-top:4px\">Solo · about 30 minutes in your headset</div><div style=\"font-size:15px;color:#F2C14E;margin-top:6px\">10 points · file upload or text entry</div></div><div style=\"text-align:center;color:#C7922C;font-size:18px;line-height:1;margin:14px 0 4px\">❦ ❧ ❦</div><div style=\"height:1px;background:#A3431E;margin:0 0 18px\"></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #0E1C42;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#0E1C42;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Before you start</span></div><p style=\"margin:0\">Finish both lessons first. Your notes from each lesson are kept in My Notebook, the button inside the lesson, so open it before you write. Then take part in the session and submit your work in this assignment.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #A3431E;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#A3431E;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">What you’re doing</span></div><p style=\"margin:0 0 10px\">You will use a room as a backdrop and build two displays in it. First you label four people, events, or ideas from <em>Cortés and the Fall of the Aztec Empire</em> and set a short note next to each. Then you lay out five events from <em>Pizarro, the Inca, and the Silver of Potosí</em> in order along a path, and you walk it while you speak. Your recording is the main work.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #C7922C;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#8F6516;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">What you’ll need</span></div><ul style=\"margin:0 0 10px 22px;padding:0\">\n<li style=\"margin:0 0 4px\">Your VR headset (a desktop screen also works)</li>\n<li style=\"margin:0 0 4px\">The label lists below, written on paper or copied somewhere you can see them</li>\n<li style=\"margin:0 0 4px\">About 45 minutes in all: 10 before, about 30 inside, and 5 after</li></ul><p style=\"margin:0 0 10px\"><strong>Comfort.</strong> Clear a safe play area and adjust the headset until it sits well. You can take it off and stop at any time, and you can finish another day.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #0E1C42;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#0E1C42;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">How to join</span></div><table style=\"border-collapse:collapse;width:100%\"><tbody>\n<tr><td style=\"padding:4px 14px 4px 0;\"><strong>Platform</strong></td><td style=\"padding:4px 0;\">Arthur</td></tr>\n<tr><td style=\"padding:4px 14px 4px 0;\"><strong>Device</strong></td><td style=\"padding:4px 0;\">VR headset or desktop</td></tr>\n<tr><td style=\"padding:4px 14px 4px 0;\"><strong>Room</strong></td><td style=\"padding:4px 0;\">Maya Pyramid</td></tr>\n<tr><td style=\"padding:4px 14px 4px 0;\"><strong>Start</strong></td><td style=\"padding:4px 0;\">Wherever you arrive. The room has no signs, so everything you need is on this page.</td></tr>\n</tbody></table></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #0E1C42;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#0E1C42;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Part 1: Before you go in (about 10 minutes)</span></div><p style=\"margin:0 0 10px\">Write each short label below on paper. You will make them in the room. The lists are not in matching order.</p><p style=\"margin:0 0 10px\"><strong>First display, from <em>Cortés and the Fall of the Aztec Empire</em></strong></p><p style=\"margin:0 0 10px\">Name labels:</p><ul style=\"margin:0 0 10px 22px;padding:0\"><li style=\"margin:0 0 4px\">Tenochtitlan</li><li style=\"margin:0 0 4px\">Malintzin</li><li style=\"margin:0 0 4px\">Tlaxcala</li><li style=\"margin:0 0 4px\">Veracruz</li></ul><p style=\"margin:0 0 10px\">Note labels:</p><ol style=\"margin:0 0 10px 22px;padding:0\"><li style=\"margin:0 0 4px\">Spoke both Nahuatl and Maya</li><li style=\"margin:0 0 4px\">An island capital joined to the shore by causeways</li><li style=\"margin:0 0 4px\">Never conquered by the Mexica</li><li style=\"margin:0 0 4px\">The town whose council elected Cortés captain</li></ol><p style=\"margin:0 0 10px\"><strong>Second display, from <em>Pizarro, the Inca, and the Silver of Potosí</em></strong></p><p style=\"margin:0 0 10px\">Event labels:</p><ol style=\"margin:0 0 10px 22px;padding:0\"><li style=\"margin:0 0 4px\">Atahualpa is tried and executed</li><li style=\"margin:0 0 4px\">Pizarro's men spring the trap at Cajamarca</li><li style=\"margin:0 0 4px\">Atahualpa fills a room with gold and silver</li><li style=\"margin:0 0 4px\">The Sapa Inca dies and his sons begin a civil war</li><li style=\"margin:0 0 4px\">Manco Inca besieges Cusco</li></ol><p style=\"margin:0 0 10px\">Also write one sentence that answers this question: <em>Which moment on your path could most easily have gone another way?</em></p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #0E1C42;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#0E1C42;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Part 2: Build your displays (about 12 minutes)</span></div><ol style=\"margin:0 0 10px 22px;padding:0\">\n<li style=\"margin:0 0 4px\">Choose four objects in one part of the room, far enough apart that you can walk between them. Make a name label for each and attach it.</li>\n<li style=\"margin:0 0 4px\">Make the four note labels. Place each one next to the name it belongs with.</li>\n<li style=\"margin:0 0 4px\">Choose five spots in a line along a path you can walk. This path is a timeline, not a map.</li>\n<li style=\"margin:0 0 4px\">Make the five event labels. Attach one to each spot, in the order you believe the events happened.</li></ol></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #0E1C42;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#0E1C42;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Part 3: Walk and explain (about 15 minutes)</span></div><ol style=\"margin:0 0 10px 22px;padding:0\">\n<li style=\"margin:0 0 4px\">Start your walk-through recording.</li>\n<li style=\"margin:0 0 4px\">Walk the first display. At each name, say the name, read the note beside it, and give one fact from the lesson that explains why they belong together.</li>\n<li style=\"margin:0 0 4px\">Walk the path in order. At each event, say what it was, what came right before it, and what came right after it. Give one reason that one step led to the next.</li>\n<li style=\"margin:0 0 4px\">Before you stop, say your sentence from Part 1 out loud.</li>\n<li style=\"margin:0 0 4px\">Stop the recording. Then take a snapshot of the finished room and save it as <code style=\"background:#FBF1DC;padding:1px 6px;border-radius:4px\">Conquests_LastName</code>.</li></ol></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #A3431E;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#A3431E;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Part 4: After you take the headset off (about 5 minutes)</span></div><p style=\"margin:0 0 10px\">In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #C7922C;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#8F6516;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">What to submit</span></div><p style=\"margin:0 0 10px\">Your recording, your snapshot, and your reflection in the text box.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #A3431E;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#A3431E;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">If you get stuck</span></div><p style=\"margin:0 0 10px\">Submit what you have with a note about what stopped you.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #0E1C42;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#0E1C42;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Rubric (10 pts)</span></div><table style=\"width:100%;border-collapse:collapse\"><thead><tr style=\"background:#0E1C42\"><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #0E1C42;width:22%\">Criteria</th><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #0E1C42\">Level</th><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #0E1C42\">Level</th><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #0E1C42\">Level</th></tr></thead><tbody><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#FBF1DC;color:#0E1C42\">Displays built and placed<br><span style=\"font-size:12px;color:#A3431E\">3 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>3 Full</b><br>Both displays are built. Each item label sits next to the name it belongs with, and the five events are set out in order.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>1 Partial</b><br>Both displays are built but several labels are misplaced or the events are out of order.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>0 Not yet</b><br>A display is missing or most labels are misplaced.</td></tr><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#FBF1DC;color:#0E1C42\">Spoken reasons use facts from the lessons<br><span style=\"font-size:12px;color:#A3431E\">4 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>4 Full</b><br>At each stop the student gives a reason with a specific fact from the lessons and links one event to the next.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>2 Partial</b><br>Reasons are given but some are vague or lack a fact from the lessons.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>0 Not yet</b><br>Few reasons are given, or they do not use the lessons.</td></tr><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#FBF1DC;color:#0E1C42\">Recording and snapshot submitted<br><span style=\"font-size:12px;color:#A3431E\">1 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>1 Full</b><br>Both the recording and the snapshot are submitted.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>0 Not yet</b><br>Neither is submitted.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>0 Partial</b><br>One of the two is submitted.</td></tr><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#FBF1DC;color:#0E1C42\">Reflection<br><span style=\"font-size:12px;color:#A3431E\">2 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>2 Full</b><br>Three or four sentences name a hard label and what in the lesson settled it.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>1 Partial</b><br>A reflection is present but thin or generic.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>0 Not yet</b><br>No reflection.</td></tr></tbody></table><div style=\"text-align:right;margin-top:6px;font-size:13px;color:#5B5148\">10 pts total</div></div></div>",
+   "points": 10.0,
+   "group": "ag_discussions",
+   "rubric": "r_vr",
    "rubric_use_for_grading": true,
    "grading_type": "points",
    "submission_types": "online_upload,online_text_entry",
@@ -493,7 +473,7 @@
     {
      "type": "assignment",
      "ref": "a_19_5",
-     "title": "VR Activity: Standing on the Causeway",
+     "title": "VR Activity: Cajamarca to Cusco: Two Conquests in One Room",
      "published": true,
      "week": 19
     },
@@ -515,6 +495,6 @@
   }
  ],
  "source": {
-  "note": "Sparkled edition of one module of HS World History, Spring Semester. Read from Canvas course 290 (naming authority; titles, order, quiz questions) with _build/pull_canvas.py on 2026-11-20; the sparkled module, not its \"(Unsparkled)\" twin. Module and item numbers removed from student-facing titles. Ids, points, groups, rubrics and weeks match the semester kit so importing an edition updates items in place. Lessons, primary sources and maps are iframe pages on https://optimaondemand.github.io/hsworldhistory-lessons-spring/. Build folder: Course Workshops/09WorldHistory-Spring/03_Build."
+  "note": "Sparkled edition of one module of HS World History, Spring Semester. Read from Canvas course 290 (naming authority; titles, order, quiz questions) with _build/pull_canvas.py on 2026-11-20; the sparkled module, not its \"(Unsparkled)\" twin. Module and item numbers removed from student-facing titles. Ids, points, groups, rubrics and weeks match the semester kit so importing an edition updates items in place. Lessons, primary sources and maps are iframe pages on https://optimaondemand.github.io/hsworldhistory-lessons-spring/. Build folder: Course Workshops/09WorldHistory-Spring/03_Build. VR activities refreshed 2026-12-04 from the live sparkled modules of Canvas 290 (one per week, 10 points, Tier 2 Discussions, shared VR Rubric); every other item was compared with Canvas and already matched."
  }
 }
