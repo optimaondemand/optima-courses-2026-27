@@ -4,29 +4,29 @@
  "code": "2100310",
  "title": "10 HS US Hist Recon-Pres 2100310 Q3-Q4",
  "file": "cartridges/2100310-m5-sparkle.imscc",
- "bytes": 27505,
- "version": "2026.11.21",
- "built": "2026-11-21T03:12:06",
+ "bytes": 32151,
+ "version": "2026.12.04",
+ "built": "2026-12-04T21:17:06",
  "front_page": "wiki_content/course-home.html",
- "items": 10,
+ "items": 11,
  "modules": [
   {
    "id": "m_5",
    "title": "The Hundred Days and the New Deal",
    "gid": "gfe1f4862c38c5f414ede9ace148a0e5b",
    "published": true,
-   "items": 10,
+   "items": 11,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 7,
-  "assignments": 1,
+  "assignments": 2,
   "quizzes": 2,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 10
+  "items": 11
  },
  "weights": [
   {
@@ -93,6 +93,24 @@
    "week": 5,
    "kind": "primary-source-report",
    "points": 20.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gdc1f05459985f4aad9a4e2186919dc43",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_m5_vr",
+   "type": "assignment",
+   "title": "VR: Three Laws and a Fragile Recovery",
+   "gid": "g82119d8ba021c04b2548cf4d9d0c8113",
+   "xml": "g82119d8ba021c04b2548cf4d9d0c8113/assignment_settings.xml",
+   "module": "m_5",
+   "week": 5,
+   "kind": "vr",
+   "points": 10.0,
    "points_editable": true,
    "graded": true,
    "group": "gdc1f05459985f4aad9a4e2186919dc43",
@@ -170,35 +188,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 15,
+   "resources": 16,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 5,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
     "webcontent": 7,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 10,
+   "organization_items": 11,
    "modules": 1,
-   "module_items": 10,
+   "module_items": 11,
    "module_item_types": {
     "Quizzes::Quiz": 2,
     "WikiPage": 6,
-    "Assignment": 1,
+    "Assignment": 2,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 7,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 5,
-   "group_refs": 2,
+   "group_refs": 3,
    "quizzes": 2,
-   "assignments": 1,
+   "assignments": 2,
    "discussions": 1,
    "files": 0,
-   "points_listed": 30.0
+   "points_listed": 40.0
   }
  },
  "status": "ready",
- "spec_sha": "831a06c35a72d5d95a8931ac3b25de19507730fc9f74fd1f2df76d1a86283bbe",
+ "spec_sha": "0ec40b06065fd6e13960d255eab84c334f216d569d1ddbaa9c86c312a34b44a9",
  "art_pack": null
 }

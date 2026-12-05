@@ -4,29 +4,29 @@
  "code": "2100310",
  "title": "10 HS US Hist Recon-Pres 2100310 Q3-Q4",
  "file": "cartridges/2100310-m13.imscc",
- "bytes": 23145,
- "version": "2026.11.21",
- "built": "2026-11-21T02:45:45",
+ "bytes": 26868,
+ "version": "2026.12.04",
+ "built": "2026-12-04T21:18:45",
  "front_page": "wiki_content/course-home.html",
- "items": 8,
+ "items": 9,
  "modules": [
   {
    "id": "m_13",
    "title": "The Brink and the Great Society",
    "gid": "g48bb5dee7471baf21c122528fd1693d2",
    "published": true,
-   "items": 8,
+   "items": 9,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 5,
-  "assignments": 1,
+  "assignments": 2,
   "quizzes": 2,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 8
+  "items": 9
  },
  "weights": [
   {
@@ -93,6 +93,24 @@
    "week": 13,
    "kind": "primary-source-report",
    "points": 20.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gdc1f05459985f4aad9a4e2186919dc43",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_m13_vr",
+   "type": "assignment",
+   "title": "VR: October 1962 and the Great Society Years",
+   "gid": "g8b4f91aa0444cce468419f1de0aa8d6b",
+   "xml": "g8b4f91aa0444cce468419f1de0aa8d6b/assignment_settings.xml",
+   "module": "m_13",
+   "week": 13,
+   "kind": "vr",
+   "points": 10.0,
    "points_editable": true,
    "graded": true,
    "group": "gdc1f05459985f4aad9a4e2186919dc43",
@@ -170,35 +188,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 13,
+   "resources": 14,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 5,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
     "webcontent": 5,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 8,
+   "organization_items": 9,
    "modules": 1,
-   "module_items": 8,
+   "module_items": 9,
    "module_item_types": {
     "Quizzes::Quiz": 2,
     "WikiPage": 4,
-    "Assignment": 1,
+    "Assignment": 2,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 5,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 5,
-   "group_refs": 2,
+   "group_refs": 3,
    "quizzes": 2,
-   "assignments": 1,
+   "assignments": 2,
    "discussions": 1,
    "files": 0,
-   "points_listed": 30.0
+   "points_listed": 40.0
   }
  },
  "status": "ready",
- "spec_sha": "3a4181f421bb99a1921822ace8986fe857733e4732956cf0cf6cef450702a8bf",
+ "spec_sha": "65eb1cd63f77cff8c1ae3fbbd19ae759038f298554ed1a5f0b6adb6caeea6465",
  "art_pack": null
 }

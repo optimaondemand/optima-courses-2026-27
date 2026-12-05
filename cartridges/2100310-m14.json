@@ -4,29 +4,29 @@
  "code": "2100310",
  "title": "10 HS US Hist Recon-Pres 2100310 Q3-Q4",
  "file": "cartridges/2100310-m14.imscc",
- "bytes": 28704,
- "version": "2026.11.21",
- "built": "2026-11-21T02:45:46",
+ "bytes": 32400,
+ "version": "2026.12.04",
+ "built": "2026-12-04T21:18:57",
  "front_page": "wiki_content/course-home.html",
- "items": 8,
+ "items": 9,
  "modules": [
   {
    "id": "m_14",
    "title": "Vietnam and the Movements",
    "gid": "gc27890064a1c5310e0fd33670f3fc941",
    "published": true,
-   "items": 8,
+   "items": 9,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 5,
-  "assignments": 0,
+  "assignments": 1,
   "quizzes": 3,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 8
+  "items": 9
  },
  "weights": [
   {
@@ -83,6 +83,24 @@
   }
  ],
  "graded_items": [
+  {
+   "id": "a_m14_vr",
+   "type": "assignment",
+   "title": "VR: The Record of the War and the Year 1968",
+   "gid": "gf9a8cf2988cc833d7c074b7d7ca9a3eb",
+   "xml": "gf9a8cf2988cc833d7c074b7d7ca9a3eb/assignment_settings.xml",
+   "module": "m_14",
+   "week": 14,
+   "kind": "vr",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gdc1f05459985f4aad9a4e2186919dc43",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
   {
    "id": "q_m14_intro",
    "type": "quiz",
@@ -171,34 +189,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 14,
+   "resources": 15,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 5,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
     "webcontent": 5,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 8,
+   "organization_items": 9,
    "modules": 1,
-   "module_items": 8,
+   "module_items": 9,
    "module_item_types": {
     "Quizzes::Quiz": 3,
     "WikiPage": 4,
-    "DiscussionTopic": 1
+    "DiscussionTopic": 1,
+    "Assignment": 1
    },
    "default_view": "wiki",
    "pages": 5,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 5,
-   "group_refs": 3,
+   "group_refs": 4,
    "quizzes": 3,
-   "assignments": 0,
+   "assignments": 1,
    "discussions": 1,
    "files": 0,
-   "points_listed": 26.0
+   "points_listed": 36.0
   }
  },
  "status": "ready",
- "spec_sha": "bfacdc33bf7fb445b0ec1f9d6f3d962f308706c48545758c40c1d7fea71aaa7f",
+ "spec_sha": "11735a0608601a478360b6caa0594cad95769d138e75fb840698cb81f4cf2876",
  "art_pack": null
 }

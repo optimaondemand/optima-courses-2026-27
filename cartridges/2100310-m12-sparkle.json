@@ -4,29 +4,29 @@
  "code": "2100310",
  "title": "10 HS US Hist Recon-Pres 2100310 Q3-Q4",
  "file": "cartridges/2100310-m12-sparkle.imscc",
- "bytes": 22040,
- "version": "2026.11.21",
- "built": "2026-11-21T03:12:09",
+ "bytes": 26699,
+ "version": "2026.12.04",
+ "built": "2026-12-04T21:18:39",
  "front_page": "wiki_content/course-home.html",
- "items": 7,
+ "items": 8,
  "modules": [
   {
    "id": "m_12",
    "title": "The Civil Rights Movement",
    "gid": "g7ffeda21222dac91c89bf318c75993ea",
    "published": true,
-   "items": 7,
+   "items": 8,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 5,
-  "assignments": 0,
+  "assignments": 1,
   "quizzes": 2,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 7
+  "items": 8
  },
  "weights": [
   {
@@ -83,6 +83,24 @@
   }
  ],
  "graded_items": [
+  {
+   "id": "a_m12_vr",
+   "type": "assignment",
+   "title": "VR: Who Held the Power and the March of Direct Action",
+   "gid": "g1e305a50c60aaf908895d7f997097bc7",
+   "xml": "g1e305a50c60aaf908895d7f997097bc7/assignment_settings.xml",
+   "module": "m_12",
+   "week": 12,
+   "kind": "vr",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gdc1f05459985f4aad9a4e2186919dc43",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
   {
    "id": "q_m12_intro",
    "type": "quiz",
@@ -152,34 +170,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 12,
+   "resources": 13,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 4,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 5,
     "webcontent": 5,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 7,
+   "organization_items": 8,
    "modules": 1,
-   "module_items": 7,
+   "module_items": 8,
    "module_item_types": {
     "Quizzes::Quiz": 2,
     "WikiPage": 4,
+    "Assignment": 1,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 5,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 5,
-   "group_refs": 1,
+   "group_refs": 2,
    "quizzes": 2,
-   "assignments": 0,
+   "assignments": 1,
    "discussions": 1,
    "files": 0,
-   "points_listed": 10.0
+   "points_listed": 20.0
   }
  },
  "status": "ready",
- "spec_sha": "e375a663c84003d5b6b1aeb9e6bf3f9b4b72e8db89e082a31fcc43aacd5cb7e3",
+ "spec_sha": "2a2c4402493ee47ba0d072dac9e8e9a0158627fc368f55417fc74d96fa4f6793",
  "art_pack": null
 }

@@ -4,29 +4,29 @@
  "code": "2100310",
  "title": "10 HS US Hist Recon-Pres 2100310 Q3-Q4",
  "file": "cartridges/2100310-m6-sparkle.imscc",
- "bytes": 22043,
- "version": "2026.11.21",
- "built": "2026-11-21T03:12:07",
+ "bytes": 26604,
+ "version": "2026.12.04",
+ "built": "2026-12-04T21:17:20",
  "front_page": "wiki_content/course-home.html",
- "items": 7,
+ "items": 8,
  "modules": [
   {
    "id": "m_6",
    "title": "The Second New Deal and the Court",
    "gid": "g5f17eaddff5aed83eef5db0d384e9303",
    "published": true,
-   "items": 7,
+   "items": 8,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 5,
-  "assignments": 0,
+  "assignments": 1,
   "quizzes": 2,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 7
+  "items": 8
  },
  "weights": [
   {
@@ -83,6 +83,24 @@
   }
  ],
  "graded_items": [
+  {
+   "id": "a_m6_vr",
+   "type": "assignment",
+   "title": "VR: Three Views and the Court Fight",
+   "gid": "g816b1c760b4d35da37092b20d00f51ae",
+   "xml": "g816b1c760b4d35da37092b20d00f51ae/assignment_settings.xml",
+   "module": "m_6",
+   "week": 6,
+   "kind": "vr",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gdc1f05459985f4aad9a4e2186919dc43",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
   {
    "id": "q_m6_intro",
    "type": "quiz",
@@ -152,34 +170,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 12,
+   "resources": 13,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 4,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 5,
     "webcontent": 5,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 7,
+   "organization_items": 8,
    "modules": 1,
-   "module_items": 7,
+   "module_items": 8,
    "module_item_types": {
     "Quizzes::Quiz": 2,
     "WikiPage": 4,
+    "Assignment": 1,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 5,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 5,
-   "group_refs": 1,
+   "group_refs": 2,
    "quizzes": 2,
-   "assignments": 0,
+   "assignments": 1,
    "discussions": 1,
    "files": 0,
-   "points_listed": 10.0
+   "points_listed": 20.0
   }
  },
  "status": "ready",
- "spec_sha": "7e888e66b024e12af5c3ae6da22d054c1bd5b105c8d2f46e01f573ddec25c3e1",
+ "spec_sha": "598f0f6d6a96fe8d8a434b6447b3d00528b94a8a247ed533ff234b2e7cc8d787",
  "art_pack": null
 }

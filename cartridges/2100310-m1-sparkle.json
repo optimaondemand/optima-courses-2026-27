@@ -4,29 +4,29 @@
  "code": "2100310",
  "title": "10 HS US Hist Recon-Pres 2100310 Q3-Q4",
  "file": "cartridges/2100310-m1-sparkle.imscc",
- "bytes": 44228,
- "version": "2026.11.21",
- "built": "2026-11-21T03:12:05",
+ "bytes": 48688,
+ "version": "2026.12.04",
+ "built": "2026-12-04T21:16:14",
  "front_page": "wiki_content/course-home.html",
- "items": 13,
+ "items": 14,
  "modules": [
   {
    "id": "m_1",
    "title": "The League Rejected and the Red Scare",
    "gid": "gdfe9ad453b5af01cb0708af9f609fcf6",
    "published": true,
-   "items": 13,
+   "items": 14,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 7,
-  "assignments": 3,
+  "assignments": 4,
   "quizzes": 3,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 13
+  "items": 14
  },
  "weights": [
   {
@@ -138,6 +138,24 @@
    "lock_at": null
   },
   {
+   "id": "a_m1_vr",
+   "type": "assignment",
+   "title": "VR: The Senate Fight and the Year of Fear",
+   "gid": "gf933604d3f97907a1636c1308b2fb161",
+   "xml": "gf933604d3f97907a1636c1308b2fb161/assignment_settings.xml",
+   "module": "m_1",
+   "week": 1,
+   "kind": "vr",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gdc1f05459985f4aad9a4e2186919dc43",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "q_m1_intro",
    "type": "quiz",
    "title": "Module Intro: Before You Begin",
@@ -225,35 +243,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 19,
+   "resources": 20,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 8,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 9,
     "webcontent": 7,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 13,
+   "organization_items": 14,
    "modules": 1,
-   "module_items": 13,
+   "module_items": 14,
    "module_item_types": {
     "Quizzes::Quiz": 3,
     "WikiPage": 6,
-    "Assignment": 3,
+    "Assignment": 4,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 7,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 5,
-   "group_refs": 6,
+   "group_refs": 7,
    "quizzes": 3,
-   "assignments": 3,
+   "assignments": 4,
    "discussions": 1,
    "files": 0,
-   "points_listed": 82.0
+   "points_listed": 92.0
   }
  },
  "status": "ready",
- "spec_sha": "55a463bd0de2ee2cd3c95172b45c9e4d5ab388b2e1824e569d9bac94e187f2e2",
+ "spec_sha": "96d8e93659ce77dc60b1bcb432da29b808294c02230606da89dcdeb5347c20b6",
  "art_pack": null
 }

@@ -4,29 +4,29 @@
  "code": "2100310",
  "title": "10 HS US Hist Recon-Pres 2100310 Q3-Q4",
  "file": "cartridges/2100310-m4-sparkle.imscc",
- "bytes": 32230,
- "version": "2026.11.21",
- "built": "2026-11-21T03:12:06",
+ "bytes": 36890,
+ "version": "2026.12.04",
+ "built": "2026-12-04T21:16:53",
  "front_page": "wiki_content/course-home.html",
- "items": 10,
+ "items": 11,
  "modules": [
   {
    "id": "m_4",
    "title": "The Crash of 1929 and the Depression",
    "gid": "g26c53c7911501eecc4d5048991991d3a",
    "published": true,
-   "items": 10,
+   "items": 11,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 7,
-  "assignments": 0,
+  "assignments": 1,
   "quizzes": 3,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 10
+  "items": 11
  },
  "weights": [
   {
@@ -83,6 +83,24 @@
   }
  ],
  "graded_items": [
+  {
+   "id": "a_m4_vr",
+   "type": "assignment",
+   "title": "VR: Paths Not Taken and the Summer of 1932",
+   "gid": "g50e1ac94cf1583754695c0bbbc6e9231",
+   "xml": "g50e1ac94cf1583754695c0bbbc6e9231/assignment_settings.xml",
+   "module": "m_4",
+   "week": 4,
+   "kind": "vr",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gdc1f05459985f4aad9a4e2186919dc43",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
   {
    "id": "q_m4_intro",
    "type": "quiz",
@@ -171,34 +189,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 16,
+   "resources": 17,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 5,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
     "webcontent": 7,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 10,
+   "organization_items": 11,
    "modules": 1,
-   "module_items": 10,
+   "module_items": 11,
    "module_item_types": {
     "Quizzes::Quiz": 3,
     "WikiPage": 6,
-    "DiscussionTopic": 1
+    "DiscussionTopic": 1,
+    "Assignment": 1
    },
    "default_view": "wiki",
    "pages": 7,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 5,
-   "group_refs": 3,
+   "group_refs": 4,
    "quizzes": 3,
-   "assignments": 0,
+   "assignments": 1,
    "discussions": 1,
    "files": 0,
-   "points_listed": 26.0
+   "points_listed": 36.0
   }
  },
  "status": "ready",
- "spec_sha": "a7d30d2ab978a997e2bc809105dba96d5af1c3c3a0923955acbfeb1c6c16e39f",
+ "spec_sha": "7d6350f0a27d831356243a6ddacd1d297b389b1b91040e544ec24c91c136aa9a",
  "art_pack": null
 }

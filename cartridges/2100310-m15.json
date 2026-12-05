@@ -4,29 +4,29 @@
  "code": "2100310",
  "title": "10 HS US Hist Recon-Pres 2100310 Q3-Q4",
  "file": "cartridges/2100310-m15.imscc",
- "bytes": 24178,
- "version": "2026.11.21",
- "built": "2026-11-21T02:45:47",
+ "bytes": 27925,
+ "version": "2026.12.04",
+ "built": "2026-12-04T21:19:10",
  "front_page": "wiki_content/course-home.html",
- "items": 8,
+ "items": 9,
  "modules": [
   {
    "id": "m_15",
    "title": "Nixon, Watergate, and the Test of the Constitution",
    "gid": "g332a81cca8afd4731bd638a2f9725e42",
    "published": true,
-   "items": 8,
+   "items": 9,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 5,
-  "assignments": 1,
+  "assignments": 2,
   "quizzes": 2,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 8
+  "items": 9
  },
  "weights": [
   {
@@ -93,6 +93,24 @@
    "week": 15,
    "kind": "primary-source-report",
    "points": 20.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gdc1f05459985f4aad9a4e2186919dc43",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_m15_vr",
+   "type": "assignment",
+   "title": "VR: Nixon's Design and the Watergate Story",
+   "gid": "g002ca7f1c175edf2455e2b4277aeb2df",
+   "xml": "g002ca7f1c175edf2455e2b4277aeb2df/assignment_settings.xml",
+   "module": "m_15",
+   "week": 15,
+   "kind": "vr",
+   "points": 10.0,
    "points_editable": true,
    "graded": true,
    "group": "gdc1f05459985f4aad9a4e2186919dc43",
@@ -170,35 +188,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 13,
+   "resources": 14,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 5,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
     "webcontent": 5,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 8,
+   "organization_items": 9,
    "modules": 1,
-   "module_items": 8,
+   "module_items": 9,
    "module_item_types": {
     "Quizzes::Quiz": 2,
     "WikiPage": 4,
-    "Assignment": 1,
+    "Assignment": 2,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 5,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 5,
-   "group_refs": 2,
+   "group_refs": 3,
    "quizzes": 2,
-   "assignments": 1,
+   "assignments": 2,
    "discussions": 1,
    "files": 0,
-   "points_listed": 30.0
+   "points_listed": 40.0
   }
  },
  "status": "ready",
- "spec_sha": "48195ee026c7a83ebde0481afbb0f4c212e478c4582af3d775932d64092be58f",
+ "spec_sha": "d6ea9f707d9b4d9ba6a1b84e439044170a3e6a99b6301e372085ca25493f61ee",
  "art_pack": null
 }

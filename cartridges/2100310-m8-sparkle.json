@@ -4,29 +4,29 @@
  "code": "2100310",
  "title": "10 HS US Hist Recon-Pres 2100310 Q3-Q4",
  "file": "cartridges/2100310-m8-sparkle.imscc",
- "bytes": 22019,
- "version": "2026.11.21",
- "built": "2026-11-21T03:12:07",
+ "bytes": 26589,
+ "version": "2026.12.04",
+ "built": "2026-12-04T21:17:47",
  "front_page": "wiki_content/course-home.html",
- "items": 7,
+ "items": 8,
  "modules": [
   {
    "id": "m_8",
    "title": "The War in Europe and the Pacific",
    "gid": "ged2af601b48efed501c450360df3c6e4",
    "published": true,
-   "items": 7,
+   "items": 8,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 5,
-  "assignments": 0,
+  "assignments": 1,
   "quizzes": 2,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 7
+  "items": 8
  },
  "weights": [
   {
@@ -83,6 +83,24 @@
   }
  ],
  "graded_items": [
+  {
+   "id": "a_m8_vr",
+   "type": "assignment",
+   "title": "VR: What Officials Did and the Pacific Road",
+   "gid": "g840824e17ab88a305f1ebab902ff6c97",
+   "xml": "g840824e17ab88a305f1ebab902ff6c97/assignment_settings.xml",
+   "module": "m_8",
+   "week": 8,
+   "kind": "vr",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gdc1f05459985f4aad9a4e2186919dc43",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
   {
    "id": "q_m8_intro",
    "type": "quiz",
@@ -152,34 +170,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 12,
+   "resources": 13,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 4,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 5,
     "webcontent": 5,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 7,
+   "organization_items": 8,
    "modules": 1,
-   "module_items": 7,
+   "module_items": 8,
    "module_item_types": {
     "Quizzes::Quiz": 2,
     "WikiPage": 4,
+    "Assignment": 1,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 5,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 5,
-   "group_refs": 1,
+   "group_refs": 2,
    "quizzes": 2,
-   "assignments": 0,
+   "assignments": 1,
    "discussions": 1,
    "files": 0,
-   "points_listed": 10.0
+   "points_listed": 20.0
   }
  },
  "status": "ready",
- "spec_sha": "0fb1ff5b0be64adf9c8fdb0d396b1f7f75a824443ce3c9fc8fbf1d714cc8f2e9",
+ "spec_sha": "8c28bd07017bef389026d38377ed9939cc860d2bf31a6e0625f66205d1556358",
  "art_pack": null
 }

@@ -4,29 +4,29 @@
  "code": "2100310",
  "title": "10 HS US Hist Recon-Pres 2100310 Q3-Q4",
  "file": "cartridges/2100310-m3.imscc",
- "bytes": 21896,
- "version": "2026.11.21",
- "built": "2026-11-21T02:45:38",
+ "bytes": 25629,
+ "version": "2026.12.04",
+ "built": "2026-12-04T21:16:33",
  "front_page": "wiki_content/course-home.html",
- "items": 9,
+ "items": 10,
  "modules": [
   {
    "id": "m_3",
    "title": "Mass Culture and Culture War in the 1920s",
    "gid": "g2b66cea7bc85994481c144619d2777fe",
    "published": true,
-   "items": 9,
+   "items": 10,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 7,
-  "assignments": 0,
+  "assignments": 1,
   "quizzes": 2,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 9
+  "items": 10
  },
  "weights": [
   {
@@ -83,6 +83,24 @@
   }
  ],
  "graded_items": [
+  {
+   "id": "a_m3_vr",
+   "type": "assignment",
+   "title": "VR: A Shared Culture and the Dayton Trial",
+   "gid": "g57639bc2bf80e611c8ee591d810e291f",
+   "xml": "g57639bc2bf80e611c8ee591d810e291f/assignment_settings.xml",
+   "module": "m_3",
+   "week": 3,
+   "kind": "vr",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gdc1f05459985f4aad9a4e2186919dc43",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
   {
    "id": "q_m3_intro",
    "type": "quiz",
@@ -152,34 +170,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 14,
+   "resources": 15,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 4,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 5,
     "webcontent": 7,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 9,
+   "organization_items": 10,
    "modules": 1,
-   "module_items": 9,
+   "module_items": 10,
    "module_item_types": {
     "Quizzes::Quiz": 2,
     "WikiPage": 6,
+    "Assignment": 1,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 7,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 5,
-   "group_refs": 1,
+   "group_refs": 2,
    "quizzes": 2,
-   "assignments": 0,
+   "assignments": 1,
    "discussions": 1,
    "files": 0,
-   "points_listed": 10.0
+   "points_listed": 20.0
   }
  },
  "status": "ready",
- "spec_sha": "0a27b2ecd546ca64eed8513b50f4d4e57d93b569bbf42d6000ba730c3a8dedb6",
+ "spec_sha": "47eb0d1f3889a32eba4b73ac095726860c1acde8c4e2d84dbeab40196ec653d0",
  "art_pack": null
 }
