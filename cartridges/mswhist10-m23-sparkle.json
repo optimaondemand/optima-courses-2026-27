@@ -4,29 +4,29 @@
  "code": "mswhist10",
  "title": "World History: Age of Enlightenment to Present (Mississippi), Spring Semester (Weeks 19-36)",
  "file": "cartridges/mswhist10-m23-sparkle.imscc",
- "bytes": 28743,
- "version": "2026.11.23",
- "built": "2026-11-23T15:23:00",
+ "bytes": 32505,
+ "version": "2026.12.05",
+ "built": "2026-12-05T15:58:18",
  "front_page": "wiki_content/course-home.html",
- "items": 9,
+ "items": 10,
  "modules": [
   {
    "id": "m_23",
    "title": "Module 23: Victory and Its Judgment",
    "gid": "gf158168e4972de1dcaf7d46f975c415c",
    "published": true,
-   "items": 9,
+   "items": 10,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
-  "assignments": 1,
+  "assignments": 2,
   "quizzes": 2,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 9
+  "items": 10
  },
  "weights": [
   {
@@ -44,6 +44,10 @@
   {
    "title": "Quarterly Exams",
    "weight": 30.0
+  },
+  {
+   "title": "VR",
+   "weight": 0.0
   }
  ],
  "groups": [
@@ -70,6 +74,12 @@
    "title": "Quarterly Exams",
    "weight": 30.0,
    "position": 4
+  },
+  {
+   "id": "g4679da428e3da4fa576f6b8f67f205b4",
+   "title": "VR",
+   "weight": 0.0,
+   "position": 5
   }
  ],
  "graded_items": [
@@ -86,6 +96,24 @@
    "points_editable": true,
    "graded": true,
    "group": "ge273aa2f3ca1bfa2c77cc0c88b7b7221",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_m23_9",
+   "type": "assignment",
+   "title": "23.9 VR Activity: The Choice and the Court",
+   "gid": "g9bf44322e59750898fb84594ebc675da",
+   "xml": "g9bf44322e59750898fb84594ebc675da/assignment_settings.xml",
+   "module": "m_23",
+   "week": 31,
+   "kind": "vr-activity",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4679da428e3da4fa576f6b8f67f205b4",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -113,7 +141,7 @@
   {
    "id": "q_m23_9",
    "type": "quiz",
-   "title": "23.9 Module 23 Review: Victory and Its Judgment",
+   "title": "23.10 Module 23 Review: Victory and Its Judgment",
    "gid": "g97380fa99deab92fa3da3e844a28bfbd",
    "xml": "g97380fa99deab92fa3da3e844a28bfbd/assessment_meta.xml",
    "module": "m_23",
@@ -160,35 +188,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 14,
+   "resources": 15,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 5,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
     "webcontent": 6,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 9,
+   "organization_items": 10,
    "modules": 1,
-   "module_items": 9,
+   "module_items": 10,
    "module_item_types": {
     "Quizzes::Quiz": 2,
     "WikiPage": 5,
-    "Assignment": 1,
+    "Assignment": 2,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
-   "assignment_groups": 4,
-   "group_refs": 2,
+   "assignment_groups": 5,
+   "group_refs": 3,
    "quizzes": 2,
-   "assignments": 1,
+   "assignments": 2,
    "discussions": 1,
    "files": 0,
-   "points_listed": 26.0
+   "points_listed": 36.0
   }
  },
  "status": "ready",
- "spec_sha": "fece5bafd3c0fb3c8e7506c95280bd32811ce2c6a4749afd1970a655a60750db",
+ "spec_sha": "4530b464a0cba82ce55d34e0b0d2c9fb471c179e38776c1e8971e4aeaa0dff6f",
  "art_pack": null
 }
