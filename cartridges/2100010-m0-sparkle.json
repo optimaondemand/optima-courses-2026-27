@@ -4,29 +4,29 @@
  "code": "2100010",
  "title": "07 MJ US Hist 1492-Recon Spring 2100010",
  "file": "cartridges/2100010-m0-sparkle.imscc",
- "bytes": 64479,
- "version": "2026.11.21",
- "built": "2026-11-21T02:53:02",
+ "bytes": 73152,
+ "version": "2026.12.04",
+ "built": "2026-12-04T19:19:56",
  "front_page": "wiki_content/course-home.html",
- "items": 20,
+ "items": 22,
  "modules": [
   {
    "id": "m_sp_fe",
    "title": "Founding Era: The Republic Learns to Disagree",
    "gid": "g1f6f88c542e45f6e45ce3b4e789cf922",
    "published": true,
-   "items": 20,
+   "items": 22,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 9,
-  "assignments": 4,
+  "assignments": 6,
   "quizzes": 6,
   "discussions": 2,
   "files": 0,
   "modules": 1,
-  "items": 20
+  "items": 22
  },
  "weights": [
   {
@@ -130,6 +130,42 @@
    "points_editable": true,
    "graded": true,
    "group": "g7224d38ab7d07cfe93fccbd4de8f7dcf",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18433",
+   "type": "assignment",
+   "title": "VR (Lessons F.1 and F.2): Two Advisers and the Adams Years",
+   "gid": "ge3be0e1e316296a37c71e234910c5b64",
+   "xml": "ge3be0e1e316296a37c71e234910c5b64/assignment_settings.xml",
+   "module": "m_sp_fe",
+   "week": 19,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gc6d3fd9caf7c63fbd896c494da769d10",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18434",
+   "type": "assignment",
+   "title": "VR (Lessons F.3 and F.4): The Tie of 1800 and Marshall's Four Cases",
+   "gid": "g704749bcc4009dfc27519e5513bbb41a",
+   "xml": "g704749bcc4009dfc27519e5513bbb41a/assignment_settings.xml",
+   "module": "m_sp_fe",
+   "week": 20,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gc6d3fd9caf7c63fbd896c494da769d10",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -298,35 +334,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 30,
+   "resources": 32,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 13,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 15,
     "webcontent": 9,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 6,
     "imsdt_xmlv1p1": 2
    },
-   "organization_items": 20,
+   "organization_items": 22,
    "modules": 1,
-   "module_items": 20,
+   "module_items": 22,
    "module_item_types": {
     "Quizzes::Quiz": 6,
     "WikiPage": 8,
-    "Assignment": 4,
+    "Assignment": 6,
     "DiscussionTopic": 2
    },
    "default_view": "wiki",
    "pages": 9,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 3,
-   "group_refs": 10,
+   "group_refs": 12,
    "quizzes": 6,
-   "assignments": 4,
+   "assignments": 6,
    "discussions": 2,
    "files": 0,
-   "points_listed": 94.0
+   "points_listed": 114.0
   }
  },
  "status": "ready",
- "spec_sha": "35004ea6651bcf53099fc5414c437c3eb0c14ddaa1794bd61ec0c564ac9b2c0d",
+ "spec_sha": "ed1de23b29377063fcbe5d7ecbc8cfe632e584f2c0afab176708138a65d9d90b",
  "art_pack": null
 }

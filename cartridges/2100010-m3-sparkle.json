@@ -4,29 +4,29 @@
  "code": "2100010",
  "title": "07 MJ US Hist 1492-Recon Spring 2100010",
  "file": "cartridges/2100010-m3-sparkle.imscc",
- "bytes": 64513,
- "version": "2026.11.21",
- "built": "2026-11-21T02:53:24",
+ "bytes": 73200,
+ "version": "2026.12.04",
+ "built": "2026-12-04T19:19:57",
  "front_page": "wiki_content/course-home.html",
- "items": 20,
+ "items": 22,
  "modules": [
   {
    "id": "m_sp_3",
    "title": "The South Embraces Hierarchy and Tradition",
    "gid": "gdc778996db9931836de01bd1a319b7ac",
    "published": true,
-   "items": 20,
+   "items": 22,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 9,
-  "assignments": 4,
+  "assignments": 6,
   "quizzes": 6,
   "discussions": 2,
   "files": 0,
   "modules": 1,
-  "items": 20
+  "items": 22
  },
  "weights": [
   {
@@ -130,6 +130,42 @@
    "points_editable": true,
    "graded": true,
    "group": "ge9b02d067b4890e1b131beaccd5e9670",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18438",
+   "type": "assignment",
+   "title": "VR (Lessons 2.3 and 3.1): Four Answers and a Troubling Inheritance",
+   "gid": "g285d4d931abd9e8bd88f2ff85794ea2b",
+   "xml": "g285d4d931abd9e8bd88f2ff85794ea2b/assignment_settings.xml",
+   "module": "m_sp_3",
+   "week": 24,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gc6d3fd9caf7c63fbd896c494da769d10",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18439",
+   "type": "assignment",
+   "title": "VR (Lessons 3.2 and 3.3): The Cotton Timeline and the Southern Response",
+   "gid": "gfa039660581e275985ecb4f2b2842f78",
+   "xml": "gfa039660581e275985ecb4f2b2842f78/assignment_settings.xml",
+   "module": "m_sp_3",
+   "week": 25,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gc6d3fd9caf7c63fbd896c494da769d10",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -298,35 +334,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 30,
+   "resources": 32,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 13,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 15,
     "webcontent": 9,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 6,
     "imsdt_xmlv1p1": 2
    },
-   "organization_items": 20,
+   "organization_items": 22,
    "modules": 1,
-   "module_items": 20,
+   "module_items": 22,
    "module_item_types": {
     "Quizzes::Quiz": 6,
     "WikiPage": 8,
-    "Assignment": 4,
+    "Assignment": 6,
     "DiscussionTopic": 2
    },
    "default_view": "wiki",
    "pages": 9,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 3,
-   "group_refs": 10,
+   "group_refs": 12,
    "quizzes": 6,
-   "assignments": 4,
+   "assignments": 6,
    "discussions": 2,
    "files": 0,
-   "points_listed": 94.0
+   "points_listed": 114.0
   }
  },
  "status": "ready",
- "spec_sha": "ba08beba14f16ef7d379d767e064694855f75ab5321c5bf55667468750477677",
+ "spec_sha": "e6ac24e7511976ffd5ef63bfb06b0b0aeb0adea5653cecff4f5609efc2be3a35",
  "art_pack": null
 }

@@ -4,29 +4,29 @@
  "code": "2100010",
  "title": "07 MJ US Hist 1492-Recon Spring 2100010",
  "file": "cartridges/2100010-m4-sparkle.imscc",
- "bytes": 89775,
- "version": "2026.11.21",
- "built": "2026-11-21T02:53:32",
+ "bytes": 98495,
+ "version": "2026.12.04",
+ "built": "2026-12-04T19:19:57",
  "front_page": "wiki_content/course-home.html",
- "items": 22,
+ "items": 24,
  "modules": [
   {
    "id": "m_sp_4",
    "title": "North and South Practice Compromise",
    "gid": "gb6a95623cff8cdb5a1bff4adb8bdfd79",
    "published": true,
-   "items": 22,
+   "items": 24,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 9,
-  "assignments": 5,
+  "assignments": 7,
   "quizzes": 7,
   "discussions": 2,
   "files": 0,
   "modules": 1,
-  "items": 22
+  "items": 24
  },
  "weights": [
   {
@@ -148,6 +148,42 @@
    "points_editable": true,
    "graded": true,
    "group": "g7224d38ab7d07cfe93fccbd4de8f7dcf",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18440",
+   "type": "assignment",
+   "title": "VR (Lessons 3.4 and 4.1): Two Sides of Texas and the Road to the Missouri Compromise",
+   "gid": "g3c741aefec49bef7c511adc460acec2e",
+   "xml": "g3c741aefec49bef7c511adc460acec2e/assignment_settings.xml",
+   "module": "m_sp_4",
+   "week": 26,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gc6d3fd9caf7c63fbd896c494da769d10",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18441",
+   "type": "assignment",
+   "title": "VR (Lessons 4.2 and 4.3): Four Voices and the Road to Annexation",
+   "gid": "g4fdcd0d4686848c4d0e3ade719cbe064",
+   "xml": "g4fdcd0d4686848c4d0e3ade719cbe064/assignment_settings.xml",
+   "module": "m_sp_4",
+   "week": 27,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gc6d3fd9caf7c63fbd896c494da769d10",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -335,35 +371,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 33,
+   "resources": 35,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 15,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 17,
     "webcontent": 9,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 7,
     "imsdt_xmlv1p1": 2
    },
-   "organization_items": 22,
+   "organization_items": 24,
    "modules": 1,
-   "module_items": 22,
+   "module_items": 24,
    "module_item_types": {
     "Quizzes::Quiz": 7,
     "WikiPage": 8,
-    "Assignment": 5,
+    "Assignment": 7,
     "DiscussionTopic": 2
    },
    "default_view": "wiki",
    "pages": 9,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 3,
-   "group_refs": 13,
+   "group_refs": 15,
    "quizzes": 7,
-   "assignments": 5,
+   "assignments": 7,
    "discussions": 2,
    "files": 0,
-   "points_listed": 188.0
+   "points_listed": 208.0
   }
  },
  "status": "ready",
- "spec_sha": "d026672a5bde788a64c16ab69b9f169c950271be3c3cef382b24231c1c21001d",
+ "spec_sha": "14ca76b6022e34fa0b10a0eab106319b2525099a8d8f22bcf4946117b5c9f2c9",
  "art_pack": null
 }
