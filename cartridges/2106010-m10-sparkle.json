@@ -4,29 +4,29 @@
  "code": "2106010",
  "title": "08 MJ Civics 2106010",
  "file": "cartridges/2106010-m10-sparkle.imscc",
- "bytes": 107179,
- "version": "2026.11.20",
- "built": "2026-11-20T15:47:55",
+ "bytes": 120393,
+ "version": "2026.12.04",
+ "built": "2026-12-04T18:49:25",
  "front_page": "wiki_content/course-home.html",
- "items": 30,
+ "items": 33,
  "modules": [
   {
    "id": "m_10",
    "title": "Organization and Citizens",
    "gid": "gc71fbb5e853a702bc75bf76a14c72ece",
    "published": false,
-   "items": 30,
+   "items": 33,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 14,
-  "assignments": 1,
+  "assignments": 4,
   "quizzes": 13,
   "discussions": 3,
   "files": 0,
   "modules": 1,
-  "items": 30
+  "items": 33
  },
  "weights": [
   {
@@ -44,6 +44,10 @@
   {
    "title": "Sync Activities",
    "weight": 10.0
+  },
+  {
+   "title": "VR",
+   "weight": 0
   }
  ],
  "groups": [
@@ -70,6 +74,12 @@
    "title": "Sync Activities",
    "weight": 10.0,
    "position": 4
+  },
+  {
+   "id": "g6e5143b01b4c9b20e0e01908ae0832c7",
+   "title": "VR",
+   "weight": 0.0,
+   "position": 5
   }
  ],
  "graded_items": [
@@ -86,6 +96,60 @@
    "points_editable": true,
    "graded": true,
    "group": "g32121e992833b8a6241fba40fe9fbc9e",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18420",
+   "type": "assignment",
+   "title": "VR: Three Branches and Their Checks",
+   "gid": "gdf4cec4a575b268c369976bb9d5e82eb",
+   "xml": "gdf4cec4a575b268c369976bb9d5e82eb/assignment_settings.xml",
+   "module": "m_10",
+   "week": 31,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6e5143b01b4c9b20e0e01908ae0832c7",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18421",
+   "type": "assignment",
+   "title": "VR: Federalism and Amending the Constitution",
+   "gid": "g8b3ee1e931c35285147e4a7731e4ea2a",
+   "xml": "g8b3ee1e931c35285147e4a7731e4ea2a/assignment_settings.xml",
+   "module": "m_10",
+   "week": 32,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6e5143b01b4c9b20e0e01908ae0832c7",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18422",
+   "type": "assignment",
+   "title": "VR: Rights and Landmark Cases",
+   "gid": "g14683a49163eb85588ecd1bc334fac4b",
+   "xml": "g14683a49163eb85588ecd1bc334fac4b/assignment_settings.xml",
+   "module": "m_10",
+   "week": 33,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6e5143b01b4c9b20e0e01908ae0832c7",
    "published": false,
    "due_at": null,
    "unlock_at": null,
@@ -405,35 +469,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 48,
+   "resources": 51,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 18,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 21,
     "webcontent": 14,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 13,
     "imsdt_xmlv1p1": 3
    },
-   "organization_items": 30,
+   "organization_items": 33,
    "modules": 1,
-   "module_items": 30,
+   "module_items": 33,
    "module_item_types": {
     "WikiPage": 13,
     "Quizzes::Quiz": 13,
     "DiscussionTopic": 3,
-    "Assignment": 1
+    "Assignment": 4
    },
    "default_view": "wiki",
    "pages": 14,
    "front_page": "wiki_content/course-home.html",
-   "assignment_groups": 4,
-   "group_refs": 26,
+   "assignment_groups": 5,
+   "group_refs": 29,
    "quizzes": 13,
-   "assignments": 1,
+   "assignments": 4,
    "discussions": 3,
    "files": 0,
-   "points_listed": 124.0
+   "points_listed": 154.0
   }
  },
  "status": "ready",
- "spec_sha": "1d1abdf47c59f8d06aba59ec96310528c75f46a6a0db8d8a608bd89b523c35ad",
+ "spec_sha": "d5f40ccee24901f1d3418e0b8a61d1d5c7ff1aa92ce9b078a5e8863d0e0b0c96",
  "art_pack": null
 }

@@ -4,29 +4,29 @@
  "code": "2106010",
  "title": "08 MJ Civics 2106010",
  "file": "cartridges/2106010-m11-sparkle.imscc",
- "bytes": 131067,
- "version": "2026.11.20",
- "built": "2026-11-20T15:48:02",
+ "bytes": 144642,
+ "version": "2026.12.04",
+ "built": "2026-12-04T18:49:33",
  "front_page": "wiki_content/course-home.html",
- "items": 27,
+ "items": 30,
  "modules": [
   {
    "id": "m_11",
    "title": "Policy and Practice",
    "gid": "g83a78ee9ecb36ed7b944d5135ba50929",
    "published": false,
-   "items": 27,
+   "items": 30,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 12,
-  "assignments": 0,
+  "assignments": 3,
   "quizzes": 13,
   "discussions": 3,
   "files": 0,
   "modules": 1,
-  "items": 27
+  "items": 30
  },
  "weights": [
   {
@@ -44,6 +44,10 @@
   {
    "title": "Sync Activities",
    "weight": 10.0
+  },
+  {
+   "title": "VR",
+   "weight": 0
   }
  ],
  "groups": [
@@ -70,9 +74,69 @@
    "title": "Sync Activities",
    "weight": 10.0,
    "position": 4
+  },
+  {
+   "id": "g6e5143b01b4c9b20e0e01908ae0832c7",
+   "title": "VR",
+   "weight": 0.0,
+   "position": 5
   }
  ],
  "graded_items": [
+  {
+   "id": "a18423",
+   "type": "assignment",
+   "title": "VR: Ballots, Press, and Local Action",
+   "gid": "g08483af2775fe89c14fda993440b51d4",
+   "xml": "g08483af2775fe89c14fda993440b51d4/assignment_settings.xml",
+   "module": "m_11",
+   "week": 34,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6e5143b01b4c9b20e0e01908ae0832c7",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18424",
+   "type": "assignment",
+   "title": "VR: America and the World",
+   "gid": "g87059a8f971fd98d995376abc013444f",
+   "xml": "g87059a8f971fd98d995376abc013444f/assignment_settings.xml",
+   "module": "m_11",
+   "week": 35,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6e5143b01b4c9b20e0e01908ae0832c7",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18425",
+   "type": "assignment",
+   "title": "VR: Review Map for the Practice Exam",
+   "gid": "g276db319232f32f6ab4ec2cf36944ab2",
+   "xml": "g276db319232f32f6ab4ec2cf36944ab2/assignment_settings.xml",
+   "module": "m_11",
+   "week": 36,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6e5143b01b4c9b20e0e01908ae0832c7",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
   {
    "id": "q5414",
    "type": "quiz",
@@ -387,34 +451,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 45,
+   "resources": 48,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 17,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 20,
     "webcontent": 12,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 13,
     "imsdt_xmlv1p1": 3
    },
-   "organization_items": 27,
+   "organization_items": 30,
    "modules": 1,
-   "module_items": 27,
+   "module_items": 30,
    "module_item_types": {
     "WikiPage": 11,
     "Quizzes::Quiz": 13,
-    "DiscussionTopic": 3
+    "DiscussionTopic": 3,
+    "Assignment": 3
    },
    "default_view": "wiki",
    "pages": 12,
    "front_page": "wiki_content/course-home.html",
-   "assignment_groups": 4,
-   "group_refs": 21,
+   "assignment_groups": 5,
+   "group_refs": 24,
    "quizzes": 13,
-   "assignments": 0,
+   "assignments": 3,
    "discussions": 3,
    "files": 0,
-   "points_listed": 196.0
+   "points_listed": 226.0
   }
  },
  "status": "ready",
- "spec_sha": "2f404187b7aa37a49845bf65e32731160adfd3f66f42e494f8a1b215bd6d5251",
+ "spec_sha": "59acd17d8b46a067ac0c9a20c73e8cbe33f0da73d25d487a23d3904518307de6",
  "art_pack": null
 }
