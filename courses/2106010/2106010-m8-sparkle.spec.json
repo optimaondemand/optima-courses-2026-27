@@ -29,6 +29,12 @@
    "title": "Sync Activities",
    "weight": 10.0,
    "canvas_id": 747
+  },
+  {
+   "id": "ag960",
+   "title": "VR",
+   "weight": 0,
+   "canvas_id": 960
   }
  ],
  "rubrics": [
@@ -146,6 +152,101 @@
      ]
     }
    ]
+  },
+  {
+   "id": "r2109",
+   "title": "VR Rubric",
+   "free_form_comments": false,
+   "criteria": [
+    {
+     "description": "Displays built and placed",
+     "long_description": "",
+     "points": 3.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "Both sets built, every label made and placed",
+       "points": 3.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "",
+       "points": 1.5
+      },
+      {
+       "description": "No marks",
+       "long_description": "Some labels missing or misplaced",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Spoken reasons use facts from the lessons",
+     "long_description": "",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "Gives a reason from the lessons at each station or stop",
+       "points": 4.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "No marks",
+       "long_description": "Reasons are missing or not from the lessons",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Recording and snapshot submitted",
+     "long_description": "",
+     "points": 1.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "Both submitted",
+       "points": 1.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "",
+       "points": 0.5
+      },
+      {
+       "description": "No marks",
+       "long_description": "One or both missing",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Reflection",
+     "long_description": "",
+     "points": 2.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "Names the hardest label and what settled it, and returns to the question",
+       "points": 2.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "",
+       "points": 1.0
+      },
+      {
+       "description": "No marks",
+       "long_description": "Reflection is partial",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
   }
  ],
  "pages": [
@@ -200,6 +301,20 @@
    "submission_types": "online_text_entry,online_upload",
    "group": "ag746",
    "rubric": "r1344",
+   "rubric_use_for_grading": true,
+   "published": false,
+   "allowed_extensions": "",
+   "omit_from_final_grade": false
+  },
+  {
+   "id": "a18416",
+   "title": "VR: When the Republic Is Tested",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#233840; border-bottom:4px solid #CB9528; border-radius:10px; padding:18px 22px; margin-bottom:20px;\"><div style=\"font-size:12px;  color:#7FDAF0; margin-bottom:6px;\"><strong>VR LESSON</strong></div><div style=\"font-family:Marcellus, Georgia, 'Times New Roman', serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">VR: When the Republic Is Tested</div><div style=\"font-size:15px; color:#F6C44A;\">When the Republic Is Tested · about 25 minutes in your headset · 10 points</div></div>\n<div style=\"text-align:center; margin:0 0 20px; border-top:1px solid #A97218; padding-top:6px; color:#CB9528; font-size:18px; line-height:1;\">● ○ ●</div>\n<div style=\"background:#FFFFFF; border:1px solid #E4D7BF; border-top:4px solid #233840; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#233840; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What to do</strong></div><div style=\"display:flex; align-items:flex-start; gap:12px; margin-bottom:12px;\"><div style=\"min-width:28px; height:28px; border-radius:50%; background:#233840; color:#F6C44A; font-size:14px; text-align:center; line-height:28px; flex-shrink:0;\"><strong>1</strong></div><div style=\"font-size:17px; color:#1F1A15; line-height:1.6;\">Finish both lessons first: <em>From Weimar to the Holocaust</em> and <em>September 11 and the American Response</em>. Open <strong>My Notebook</strong> (the button at the end of the page) to see your saved notes.</div></div><div style=\"display:flex; align-items:flex-start; gap:12px; margin-bottom:12px;\"><div style=\"min-width:28px; height:28px; border-radius:50%; background:#233840; color:#F6C44A; font-size:14px; text-align:center; line-height:28px; flex-shrink:0;\"><strong>2</strong></div><div style=\"font-size:17px; color:#1F1A15; line-height:1.6;\">Read Part 1 and write each label on paper before you put on your headset.</div></div><div style=\"display:flex; align-items:flex-start; gap:12px; margin-bottom:12px;\"><div style=\"min-width:28px; height:28px; border-radius:50%; background:#233840; color:#F6C44A; font-size:14px; text-align:center; line-height:28px; flex-shrink:0;\"><strong>3</strong></div><div style=\"font-size:17px; color:#1F1A15; line-height:1.6;\">Do Parts 2 and 3 in your VR headset (a desktop screen also works), then do Part 4 afterward.</div></div><div style=\"display:flex; align-items:flex-start; gap:12px; margin-bottom:12px;\"><div style=\"min-width:28px; height:28px; border-radius:50%; background:#233840; color:#F6C44A; font-size:14px; text-align:center; line-height:28px; flex-shrink:0;\"><strong>4</strong></div><div style=\"font-size:17px; color:#1F1A15; line-height:1.6;\">Read the rubric at the bottom. Then submit your recording, your snapshot, and your reflection.</div></div></div>\n<div style=\"background:#FFFFFF; border:1px solid #E4D7BF; border-top:4px solid #A97218; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A97218; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What you're doing</strong></div><p style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 10px;\">You will build two displays inside a VR room, using labels you make yourself. Set A is \"From law to catastrophe\" and Set B is \"The response to September 11\". Then you will walk through the room, record yourself explaining each display, and take a snapshot. The recording is the work.</p></div>\n<div style=\"background:#FFFFFF; border:1px solid #E4D7BF; border-top:4px solid #A97218; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A97218; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What you'll need</strong></div><ul style=\"margin:0 0 10px; padding-left:22px;\"><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">Your VR headset (a desktop screen also works)</li><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">The label list below, written out or copied somewhere you can see it</li><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">About 37 minutes in all</li></ul></div>\n<div style=\"background:#FFFFFF; border:1px solid #E4D7BF; border-top:4px solid #A97218; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A97218; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>How to join</strong></div><table style=\"border-collapse:collapse; width:100%;\"><tbody><tr><th style=\"border:1px solid #E4D7BF; padding:8px; text-align:left; vertical-align:top; background:#FCF2DB; font-size:15px; width:22%;\">Platform</th><td style=\"border:1px solid #E4D7BF; padding:8px; vertical-align:top; font-size:15px;\">Arthur</td></tr><tr><th style=\"border:1px solid #E4D7BF; padding:8px; text-align:left; vertical-align:top; background:#FCF2DB; font-size:15px; width:22%;\">Device</th><td style=\"border:1px solid #E4D7BF; padding:8px; vertical-align:top; font-size:15px;\">VR headset or desktop</td></tr><tr><th style=\"border:1px solid #E4D7BF; padding:8px; text-align:left; vertical-align:top; background:#FCF2DB; font-size:15px; width:22%;\">Room</th><td style=\"border:1px solid #E4D7BF; padding:8px; vertical-align:top; font-size:15px;\">Optima Gallery</td></tr><tr><th style=\"border:1px solid #E4D7BF; padding:8px; text-align:left; vertical-align:top; background:#FCF2DB; font-size:15px; width:22%;\">Start</th><td style=\"border:1px solid #E4D7BF; padding:8px; vertical-align:top; font-size:15px;\">Wherever you arrive. The room has no signs, so everything you need is on this page.</td></tr></tbody></table></div>\n<div style=\"background:#FFFFFF; border:1px solid #E4D7BF; border-top:4px solid #A97218; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A97218; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 1 · Before you go in (5 minutes)</strong></div><p style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 10px;\">Write each short label below on paper. You will make them in the room. The item labels are listed in mixed order on purpose.</p><p style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:12px 0 6px;\"><strong>Set A: From law to catastrophe</strong></p><ul style=\"margin:0 0 10px; padding-left:22px;\"><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">Name labels: Stop 1, Stop 2, Stop 3, Stop 4, Stop 5</li><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">Item labels:<ol style=\"margin:6px 0 0; padding-left:22px;\"><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">World War II begins</li><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">Nuremberg trials of Nazi leaders</li><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">Officials meet at Wannsee</li><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">Nuremberg Laws define citizenship</li><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">Mobs burn synagogues across Germany</li></ol></li></ul><p style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:12px 0 6px;\"><strong>Set B: The response to September 11</strong></p><ul style=\"margin:0 0 10px; padding-left:22px;\"><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">Name labels: Stop 1, Stop 2, Stop 3, Stop 4, Stop 5</li><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">Item labels:<ol style=\"margin:6px 0 0; padding-left:22px;\"><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">Congress authorizes use of force</li><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">Homeland Security Department created</li><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">Bush visits a mosque</li><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">Bush speaks to Congress</li><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">War in Afghanistan begins</li></ol></li></ul><p style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 10px;\">Also write one question you still have about how a free people keeps both its safety and its liberty. You will use it in your reflection.</p></div>\n<div style=\"background:#FFFFFF; border:1px solid #E4D7BF; border-top:4px solid #A97218; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A97218; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 2 · Build your displays (about 15 minutes)</strong></div><ol style=\"margin:0 0 10px; padding-left:22px;\"><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">Choose 5 stations in a line for Set A. Make the labels Stop 1, Stop 2, Stop 3, Stop 4, Stop 5 and attach one to each station, in order.</li><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">Make the 5 item labels. Decide which event belongs at each stop, and place each label next to its stop.</li><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">Choose 5 stations in a line for Set B. Make the labels Stop 1, Stop 2, Stop 3, Stop 4, Stop 5 and attach one to each station, in order.</li><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">Make the 5 item labels. Decide which event belongs at each stop, and place each label next to its stop.</li></ol></div>\n<div style=\"background:#FFFFFF; border:1px solid #E4D7BF; border-top:4px solid #A97218; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A97218; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 3 · Walk and explain (about 12 minutes)</strong></div><ol style=\"margin:0 0 10px; padding-left:22px;\"><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">Start your walk-through recording.</li><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">Walk Set A from Stop 1 to the last stop. At each stop, say what happened and give one reason it comes before the next stop.</li><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">Walk Set B from Stop 1 to the last stop. At each stop, say what happened and give one reason it comes before the next stop.</li><li style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 6px;\">Stop the recording, then take a snapshot of the finished room and save it as <code style=\"background:#F5ECDC; padding:1px 5px; border-radius:3px;\">LastName_FirstName_VRTested_CIV8_2627</code>.</li></ol></div>\n<div style=\"background:#FFFFFF; border:1px solid #E4D7BF; border-top:4px solid #A97218; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A97218; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 4 · After you take the headset off (5 minutes)</strong></div><p style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 10px;\">In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it. Then add your question from Part 1 and say whether the lessons answered it.</p></div>\n<div style=\"background:#FFFFFF; border:1px solid #E4D7BF; border-top:4px solid #A97218; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A97218; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What to submit</strong></div><p style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 10px;\">Your recording, your snapshot, and your reflection in the text box.</p></div>\n<div style=\"background:#FFFFFF; border:1px solid #E4D7BF; border-top:4px solid #A97218; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A97218; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>If you get stuck</strong></div><p style=\"font-size:17px; color:#1F1A15; line-height:1.6; margin:0 0 10px;\">Comfort comes first. If the headset feels wrong, or you need a break, stop and take one. Then submit what you have with a note about what stopped you.</p></div>\n<div style=\"background:#FFFFFF; border:1px solid #E4D7BF; border-top:4px solid #233840; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#233840; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Rubric</strong></div><table style=\"border-collapse:collapse; width:100%; margin-top:6px;\"><tbody><tr><th style=\"border:1px solid #E4D7BF; padding:8px; text-align:left; vertical-align:top; background:#FCF2DB; font-size:14px; width:22%;\">Displays built and placed<br><span style=\"color:#A97218;\">3 pts</span></th><td style=\"border:1px solid #E4D7BF; padding:8px; vertical-align:top; font-size:14px;\"><strong>3 pts</strong><br>Full marks<br><span style=\"color:#5C5847;\">Both sets built, every label made and placed</span></td><td style=\"border:1px solid #E4D7BF; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>Partial<br><span style=\"color:#5C5847;\"></span></td><td style=\"border:1px solid #E4D7BF; padding:8px; vertical-align:top; font-size:14px;\"><strong>0 pts</strong><br>No marks<br><span style=\"color:#5C5847;\">Some labels missing or misplaced</span></td></tr><tr><th style=\"border:1px solid #E4D7BF; padding:8px; text-align:left; vertical-align:top; background:#FCF2DB; font-size:14px; width:22%;\">Spoken reasons use facts from the lessons<br><span style=\"color:#A97218;\">4 pts</span></th><td style=\"border:1px solid #E4D7BF; padding:8px; vertical-align:top; font-size:14px;\"><strong>4 pts</strong><br>Full marks<br><span style=\"color:#5C5847;\">Gives a reason from the lessons at each station or stop</span></td><td style=\"border:1px solid #E4D7BF; padding:8px; vertical-align:top; font-size:14px;\"><strong>2 pts</strong><br>Partial<br><span style=\"color:#5C5847;\"></span></td><td style=\"border:1px solid #E4D7BF; padding:8px; vertical-align:top; font-size:14px;\"><strong>0 pts</strong><br>No marks<br><span style=\"color:#5C5847;\">Reasons are missing or not from the lessons</span></td></tr><tr><th style=\"border:1px solid #E4D7BF; padding:8px; text-align:left; vertical-align:top; background:#FCF2DB; font-size:14px; width:22%;\">Recording and snapshot submitted<br><span style=\"color:#A97218;\">1 pts</span></th><td style=\"border:1px solid #E4D7BF; padding:8px; vertical-align:top; font-size:14px;\"><strong>1 pts</strong><br>Full marks<br><span style=\"color:#5C5847;\">Both submitted</span></td><td style=\"border:1px solid #E4D7BF; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.5 pts</strong><br>Partial<br><span style=\"color:#5C5847;\"></span></td><td style=\"border:1px solid #E4D7BF; padding:8px; vertical-align:top; font-size:14px;\"><strong>0 pts</strong><br>No marks<br><span style=\"color:#5C5847;\">One or both missing</span></td></tr><tr><th style=\"border:1px solid #E4D7BF; padding:8px; text-align:left; vertical-align:top; background:#FCF2DB; font-size:14px; width:22%;\">Reflection<br><span style=\"color:#A97218;\">2 pts</span></th><td style=\"border:1px solid #E4D7BF; padding:8px; vertical-align:top; font-size:14px;\"><strong>2 pts</strong><br>Full marks<br><span style=\"color:#5C5847;\">Names the hardest label and what settled it, and returns to the question</span></td><td style=\"border:1px solid #E4D7BF; padding:8px; vertical-align:top; font-size:14px;\"><strong>1 pts</strong><br>Partial<br><span style=\"color:#5C5847;\"></span></td><td style=\"border:1px solid #E4D7BF; padding:8px; vertical-align:top; font-size:14px;\"><strong>0 pts</strong><br>No marks<br><span style=\"color:#5C5847;\">Reflection is partial</span></td></tr></tbody></table></div></div>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag960",
+   "rubric": "r2109",
    "rubric_use_for_grading": true,
    "published": false,
    "allowed_extensions": "",
@@ -2104,6 +2219,14 @@
      "published": false,
      "type": "quiz",
      "ref": "q5428",
+     "week": 27
+    },
+    {
+     "title": "VR: When the Republic Is Tested",
+     "indent": 0,
+     "published": false,
+     "type": "assignment",
+     "ref": "a18416",
      "week": 27
     },
     {

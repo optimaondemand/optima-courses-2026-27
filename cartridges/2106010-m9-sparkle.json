@@ -4,29 +4,29 @@
  "code": "2106010",
  "title": "08 MJ Civics 2106010",
  "file": "cartridges/2106010-m9-sparkle.imscc",
- "bytes": 107780,
- "version": "2026.11.20",
- "built": "2026-11-20T15:47:48",
+ "bytes": 120807,
+ "version": "2026.12.04",
+ "built": "2026-12-04T18:49:14",
  "front_page": "wiki_content/course-home.html",
- "items": 30,
+ "items": 33,
  "modules": [
   {
    "id": "m_9",
    "title": "Origins",
    "gid": "gcef6b63a88b4ec026ebfef28fcdc8251",
    "published": false,
-   "items": 30,
+   "items": 33,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 14,
-  "assignments": 1,
+  "assignments": 4,
   "quizzes": 13,
   "discussions": 3,
   "files": 0,
   "modules": 1,
-  "items": 30
+  "items": 33
  },
  "weights": [
   {
@@ -44,6 +44,10 @@
   {
    "title": "Sync Activities",
    "weight": 10.0
+  },
+  {
+   "title": "VR",
+   "weight": 0
   }
  ],
  "groups": [
@@ -70,6 +74,12 @@
    "title": "Sync Activities",
    "weight": 10.0,
    "position": 4
+  },
+  {
+   "id": "g6e5143b01b4c9b20e0e01908ae0832c7",
+   "title": "VR",
+   "weight": 0.0,
+   "position": 5
   }
  ],
  "graded_items": [
@@ -86,6 +96,60 @@
    "points_editable": true,
    "graded": true,
    "group": "g32121e992833b8a6241fba40fe9fbc9e",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18417",
+   "type": "assignment",
+   "title": "VR: The Roots of the Republic",
+   "gid": "gf84c553a8722ee53c371d27a0d8692a6",
+   "xml": "gf84c553a8722ee53c371d27a0d8692a6/assignment_settings.xml",
+   "module": "m_9",
+   "week": 28,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6e5143b01b4c9b20e0e01908ae0832c7",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18418",
+   "type": "assignment",
+   "title": "VR: Natural Rights to the Declaration",
+   "gid": "g5b18f2259f6457d3857e8ab1f5ee7b1f",
+   "xml": "g5b18f2259f6457d3857e8ab1f5ee7b1f/assignment_settings.xml",
+   "module": "m_9",
+   "week": 29,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6e5143b01b4c9b20e0e01908ae0832c7",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18419",
+   "type": "assignment",
+   "title": "VR: The Constitution Made and Ratified",
+   "gid": "g0a825c76717c452fe65f04c49ddc1165",
+   "xml": "g0a825c76717c452fe65f04c49ddc1165/assignment_settings.xml",
+   "module": "m_9",
+   "week": 30,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6e5143b01b4c9b20e0e01908ae0832c7",
    "published": false,
    "due_at": null,
    "unlock_at": null,
@@ -405,35 +469,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 48,
+   "resources": 51,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 18,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 21,
     "webcontent": 14,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 13,
     "imsdt_xmlv1p1": 3
    },
-   "organization_items": 30,
+   "organization_items": 33,
    "modules": 1,
-   "module_items": 30,
+   "module_items": 33,
    "module_item_types": {
     "WikiPage": 13,
     "Quizzes::Quiz": 13,
     "DiscussionTopic": 3,
-    "Assignment": 1
+    "Assignment": 4
    },
    "default_view": "wiki",
    "pages": 14,
    "front_page": "wiki_content/course-home.html",
-   "assignment_groups": 4,
-   "group_refs": 26,
+   "assignment_groups": 5,
+   "group_refs": 29,
    "quizzes": 13,
-   "assignments": 1,
+   "assignments": 4,
    "discussions": 3,
    "files": 0,
-   "points_listed": 124.0
+   "points_listed": 154.0
   }
  },
  "status": "ready",
- "spec_sha": "769002448531c5e642816c2bc1be35e2ac3a6ca39ea8cec9052b1e114567409b",
+ "spec_sha": "ac5f59f4c142488da8f64518abbc21747334c291fec9cb6d0843b5eb4a30601f",
  "art_pack": null
 }

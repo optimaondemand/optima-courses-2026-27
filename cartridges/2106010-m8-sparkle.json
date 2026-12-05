@@ -4,29 +4,29 @@
  "code": "2106010",
  "title": "08 MJ Civics 2106010",
  "file": "cartridges/2106010-m8-sparkle.imscc",
- "bytes": 81678,
- "version": "2026.11.20",
- "built": "2026-11-20T15:47:41",
+ "bytes": 86305,
+ "version": "2026.12.04",
+ "built": "2026-12-04T18:49:05",
  "front_page": "wiki_content/course-home.html",
- "items": 13,
+ "items": 14,
  "modules": [
   {
    "id": "m_8",
    "title": "A Republic Tested",
    "gid": "g55e3d9b1f8dd612d204101e0c15dbf0b",
    "published": false,
-   "items": 13,
+   "items": 14,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
-  "assignments": 1,
+  "assignments": 2,
   "quizzes": 6,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 13
+  "items": 14
  },
  "weights": [
   {
@@ -44,6 +44,10 @@
   {
    "title": "Sync Activities",
    "weight": 10.0
+  },
+  {
+   "title": "VR",
+   "weight": 0
   }
  ],
  "groups": [
@@ -70,6 +74,12 @@
    "title": "Sync Activities",
    "weight": 10.0,
    "position": 4
+  },
+  {
+   "id": "g6e5143b01b4c9b20e0e01908ae0832c7",
+   "title": "VR",
+   "weight": 0.0,
+   "position": 5
   }
  ],
  "graded_items": [
@@ -86,6 +96,24 @@
    "points_editable": true,
    "graded": true,
    "group": "g32121e992833b8a6241fba40fe9fbc9e",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18416",
+   "type": "assignment",
+   "title": "VR: When the Republic Is Tested",
+   "gid": "g39f3c2809b29a2d7ef24af4e2f356079",
+   "xml": "g39f3c2809b29a2d7ef24af4e2f356079/assignment_settings.xml",
+   "module": "m_8",
+   "week": 27,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6e5143b01b4c9b20e0e01908ae0832c7",
    "published": false,
    "due_at": null,
    "unlock_at": null,
@@ -236,35 +264,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 22,
+   "resources": 23,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 9,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 10,
     "webcontent": 6,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 6,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 13,
+   "organization_items": 14,
    "modules": 1,
-   "module_items": 13,
+   "module_items": 14,
    "module_item_types": {
     "WikiPage": 5,
     "Quizzes::Quiz": 6,
-    "Assignment": 1,
+    "Assignment": 2,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
-   "assignment_groups": 4,
-   "group_refs": 10,
+   "assignment_groups": 5,
+   "group_refs": 11,
    "quizzes": 6,
-   "assignments": 1,
+   "assignments": 2,
    "discussions": 1,
    "files": 0,
-   "points_listed": 128.0
+   "points_listed": 138.0
   }
  },
  "status": "ready",
- "spec_sha": "6585452e78b152540b5bde76b9c514d557624e0f7e685794b119f58a135d7f26",
+ "spec_sha": "56babf6aaa3ea2585e9c0c2bdca277a5ef0b89665cf5589a5aca16be46ba24f2",
  "art_pack": null
 }

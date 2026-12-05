@@ -4,9 +4,9 @@
  "code": "1001040",
  "title": "M/J Language Arts 2 · A Midsummer Night's Dream (Sparkle)",
  "file": "cartridges/1001040-m42-sparkle.imscc",
- "bytes": 26248,
- "version": "2026.11.17",
- "built": "2026-11-17T15:05:17",
+ "bytes": 26296,
+ "version": "2026.12.04",
+ "built": "2026-12-04T13:49:13",
  "front_page": "wiki_content/course-home.html",
  "items": 5,
  "modules": [
@@ -30,25 +30,25 @@
  },
  "weights": [
   {
-   "title": "Lessons",
-   "weight": 0
+   "title": "Homework and Completion",
+   "weight": 60
   },
   {
-   "title": "Quizzes",
-   "weight": 0
+   "title": "Projects and Assessments",
+   "weight": 40
   }
  ],
  "groups": [
   {
-   "id": "g02ea296ade98af5ade182a7135ae4c0e",
-   "title": "Lessons",
-   "weight": 0.0,
+   "id": "g290cfc64aaa5e20348205131cdedd595",
+   "title": "Homework and Completion",
+   "weight": 60.0,
    "position": 1
   },
   {
-   "id": "g57d51786ce10242053049210ad668419",
-   "title": "Quizzes",
-   "weight": 0.0,
+   "id": "gb4e894e42fc9693df5279532a2088aa1",
+   "title": "Projects and Assessments",
+   "weight": 40.0,
    "position": 2
   }
  ],
@@ -65,7 +65,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g02ea296ade98af5ade182a7135ae4c0e",
+   "group": "g290cfc64aaa5e20348205131cdedd595",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -83,7 +83,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g02ea296ade98af5ade182a7135ae4c0e",
+   "group": "g290cfc64aaa5e20348205131cdedd595",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -101,7 +101,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g02ea296ade98af5ade182a7135ae4c0e",
+   "group": "g290cfc64aaa5e20348205131cdedd595",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -119,7 +119,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g02ea296ade98af5ade182a7135ae4c0e",
+   "group": "g290cfc64aaa5e20348205131cdedd595",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -138,7 +138,7 @@
    "points_editable": false,
    "quiz_type": "assignment",
    "graded": true,
-   "group": "g57d51786ce10242053049210ad668419",
+   "group": "gb4e894e42fc9693df5279532a2088aa1",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -151,7 +151,7 @@
   "module_meta": "course_settings/module_meta.xml",
   "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
  },
- "weighted": false,
+ "weighted": true,
  "source": "spec 1001040-m42-sparkle.spec.json",
  "verify": {
   "ok": true,
@@ -183,6 +183,6 @@
   }
  },
  "status": "ready",
- "spec_sha": "37772773ba2961b9a9e264413a3ea5503f64b3ee42f974f8de8afc4fd9ab8ba2",
+ "spec_sha": "a1d8393f36b56fed085fca71fa2102befd49195b3a3549aec26353fc317853d6",
  "art_pack": null
 }

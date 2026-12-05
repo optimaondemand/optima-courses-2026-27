@@ -40,121 +40,6 @@
  ],
  "rubrics": [
   {
-   "id": "r_36_5",
-   "title": "36.5 VR Activity: Follow the Container rubric",
-   "free_form_comments": false,
-   "criteria": [
-    {
-     "description": "Understanding of the material",
-     "long_description": "",
-     "points": 4.0,
-     "ratings": [
-      {
-       "description": "Excellent",
-       "long_description": "Shows accurate understanding of the lesson and uses specific details from the session as evidence.",
-       "points": 4.0
-      },
-      {
-       "description": "Proficient",
-       "long_description": "Shows accurate understanding but uses few specific details from the session.",
-       "points": 3.0
-      },
-      {
-       "description": "Developing",
-       "long_description": "Shows partial understanding, with some errors or vague claims.",
-       "points": 2.0
-      },
-      {
-       "description": "Beginning",
-       "long_description": "Does not connect the session to the lesson, or the work is missing.",
-       "points": 1.0
-      }
-     ]
-    },
-    {
-     "description": "Quality of reasoning",
-     "long_description": "",
-     "points": 4.0,
-     "ratings": [
-      {
-       "description": "Excellent",
-       "long_description": "Builds a clear argument from at least two images and explains how each supports the claim.",
-       "points": 4.0
-      },
-      {
-       "description": "Proficient",
-       "long_description": "Supports the claim with images, though one connection is thin.",
-       "points": 3.0
-      },
-      {
-       "description": "Developing",
-       "long_description": "States a claim with little support, or describes the images without arguing from them.",
-       "points": 2.0
-      },
-      {
-       "description": "Beginning",
-       "long_description": "Offers opinions without evidence from the session.",
-       "points": 1.0
-      }
-     ]
-    },
-    {
-     "description": "Clarity and precision of expression",
-     "long_description": "",
-     "points": 4.0,
-     "ratings": [
-      {
-       "description": "Excellent",
-       "long_description": "Writes clear, well-organized sentences and names which image supports each point.",
-       "points": 4.0
-      },
-      {
-       "description": "Proficient",
-       "long_description": "Writing is clear with minor lapses in organization or precision.",
-       "points": 3.0
-      },
-      {
-       "description": "Developing",
-       "long_description": "Writing is often unclear, or the images are not tied to the text.",
-       "points": 2.0
-      },
-      {
-       "description": "Beginning",
-       "long_description": "Writing is too unclear to follow.",
-       "points": 1.0
-      }
-     ]
-    },
-    {
-     "description": "Intellectual honesty",
-     "long_description": "",
-     "points": 4.0,
-     "ratings": [
-      {
-       "description": "Excellent",
-       "long_description": "Names what a reconstruction cannot tell us and avoids overclaiming from what was seen.",
-       "points": 4.0
-      },
-      {
-       "description": "Proficient",
-       "long_description": "Acknowledges at least one limit of what a reconstruction can show.",
-       "points": 3.0
-      },
-      {
-       "description": "Developing",
-       "long_description": "Mentions limits only in passing, or claims more than the images allow.",
-       "points": 2.0
-      },
-      {
-       "description": "Beginning",
-       "long_description": "Treats the reconstruction as proof of what really happened.",
-       "points": 1.0
-      }
-     ]
-    }
-   ]
-  },
-  {
    "id": "r_36_6",
    "title": "36.6 Discussion: Is Globalization Uniting or Dividing the World? rubric",
    "free_form_comments": false,
@@ -204,6 +89,101 @@
      ]
     }
    ]
+  },
+  {
+   "id": "r_vr",
+   "title": "VR Rubric",
+   "free_form_comments": false,
+   "criteria": [
+    {
+     "description": "Displays built and placed",
+     "long_description": "",
+     "points": 3.0,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "Both displays are built. Each item label sits next to the name it belongs with, and the five events are set out in order.",
+       "points": 3.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Both displays are built but several labels are misplaced or the events are out of order.",
+       "points": 1.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "A display is missing or most labels are misplaced.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Spoken reasons use facts from the lessons",
+     "long_description": "",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "At each stop the student gives a reason with a specific fact from the lessons and links one event to the next.",
+       "points": 4.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Reasons are given but some are vague or lack a fact from the lessons.",
+       "points": 2.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Few reasons are given, or they do not use the lessons.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Recording and snapshot submitted",
+     "long_description": "",
+     "points": 1.0,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "Both the recording and the snapshot are submitted.",
+       "points": 1.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Neither is submitted.",
+       "points": 0.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "One of the two is submitted.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Reflection",
+     "long_description": "",
+     "points": 2.0,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "Three or four sentences name a hard label and what in the lesson settled it.",
+       "points": 2.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "A reflection is present but thin or generic.",
+       "points": 1.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No reflection.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
   }
  ],
  "pages": [
@@ -241,11 +221,11 @@
  "assignments": [
   {
    "id": "a_36_5",
-   "title": "VR Activity: Follow the Container",
-   "html": "<div id=\"sparkled-assessment\" style=\"max-width:860px;margin:0 auto;color:#1F1A15;line-height:1.55;font-size:17px\"><div style=\"background:#10151F;border-bottom:4px solid #F2C230;border-radius:10px;padding:18px 22px;margin:0 0 6px\"><div style=\"font-size:12px;color:#9CC3F2;margin-bottom:6px\">VR ACTIVITY</div><div style=\"font-size:26px;line-height:1.25;color:#fff;font-family:Georgia,'Times New Roman',serif\">Follow the Container</div><div style=\"font-size:15px;color:#E8DDC6;margin-top:4px\">Solo · one in-headset session</div><div style=\"font-size:15px;color:#F6D56B;margin-top:6px\">16 points · file upload or text entry</div></div><div style=\"text-align:center;color:#F2C230;font-size:18px;line-height:1;margin:14px 0 4px\">◉ ◌ ◉</div><div style=\"height:1px;background:#1E56B8;margin:0 0 18px\"></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #10151F;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#10151F;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Before you start</span></div><p style=\"margin:0\">Finish both lessons and read both sources first. Your notes from each page are kept in My Notebook, the button inside the page, so open it before you write. Then write your answers and submit them in this assignment.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #1E56B8;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#1E56B8;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">WHAT YOU'RE DOING</span></div><p style=\"font-size:16px; color:#1F1A15; line-height:1.6;\">In 1956 a single ship carried fifty-eight truck bodies packed in its hold, and the shipping container changed how the world trades. In your VR headset you will follow a container through a reconstruction of a modern port and the chain that carries goods from a factory to a shop. Your task is to find evidence of who gains and who is strained along the way.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #F2C230;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#755A00;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">WHAT YOU'LL NEED</span></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; border-left: 3px solid #E3D6C0; padding-left: 14px;\"><span style=\"color:#755A00; font-size: 16px; flex-shrink: 0;\">▶</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">Your VR headset, charged and ready</div></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; border-left: 3px solid #E3D6C0; padding-left: 14px;\"><span style=\"color:#755A00; font-size: 16px; flex-shrink: 0;\">▶</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">Your course page for this week, which lists the session link and the place to enter</div></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; border-left: 3px solid #E3D6C0; padding-left: 14px;\"><span style=\"color:#755A00; font-size: 16px; flex-shrink: 0;\">▶</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">A notebook or open document for quick notes while you are in the session</div></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 8px; border-left: 3px solid #E3D6C0; padding-left: 14px;\"><span style=\"color:#755A00; font-size: 16px; flex-shrink: 0;\">▶</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">About 45 minutes in one sitting</div></div></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #10151F;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#10151F;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">HOW TO JOIN</span></div><div style=\"background:#FFFCF6; border:1px solid #E3D6C0; border-radius:6px; padding:14px 18px;\"><div style=\"font-size:15px; color:#1F1A15; margin-bottom:6px;\"><strong>Where to go:</strong> Open your immersive session from the link on your course page, then enter the location named there.</div><div style=\"font-size:15px; color:#1F1A15; margin-bottom:6px;\"><strong>Solo or group:</strong> Solo. You do not need a partner.</div><div style=\"font-size:15px; color:#1F1A15; margin-bottom:6px;\"><strong>If something fails:</strong> Write down what happened and use the help contact on your course page. Do not skip the activity.</div></div></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #10151F;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#10151F;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">WHAT TO DO, IN ORDER</span></div><div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px;\">\n<div style=\"min-width: 26px; height: 26px; border-radius: 50%; background:#10151F;color:#F6D56B; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;\">1</div>\n<div style=\"font-size: 17px; color: #1F1A15; line-height: 1.6;\"><strong>Review first.</strong> Reread the sections of the lesson “A Globalizing World: Trade, People, and Science” called Trade Without Walls and Uniting or Dividing. Remember that cheaper shipping let goods be made far from where they are sold, and that the gains and costs fell on different people.</div>\n</div><div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px;\">\n<div style=\"min-width: 26px; height: 26px; border-radius: 50%; background:#10151F;color:#F6D56B; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;\">2</div>\n<div style=\"font-size: 17px; color: #1F1A15; line-height: 1.6;\"><strong>Start at the factory end.</strong> Begin where the goods are made or loaded, and note how the work is organized and how many people it needs.</div>\n</div><div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px;\">\n<div style=\"min-width: 26px; height: 26px; border-radius: 50%; background:#10151F;color:#F6D56B; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;\">3</div>\n<div style=\"font-size: 17px; color: #1F1A15; line-height: 1.6;\"><strong>Follow the box.</strong> Move with a container from the ship to the crane, the train, and the truck. Notice how little a person has to open or touch it along the way.</div>\n</div><div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px;\">\n<div style=\"min-width: 26px; height: 26px; border-radius: 50%; background:#10151F;color:#F6D56B; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;\">4</div>\n<div style=\"font-size: 17px; color: #1F1A15; line-height: 1.6;\"><strong>Stop at three places.</strong> Choose three spots that show a gain or a cost of this system. At each one, capture a picture with your headset and jot a note about what you see.</div>\n</div><div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px;\">\n<div style=\"min-width: 26px; height: 26px; border-radius: 50%; background:#10151F;color:#F6D56B; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;\">5</div>\n<div style=\"font-size: 17px; color: #1F1A15; line-height: 1.6;\"><strong>Look for the people.</strong> At each spot, ask who has a job because of this system, who might have lost one, and who is not on the chain at all.</div>\n</div><div style=\"display: flex; align-items: flex-start; gap: 12px; margin-bottom: 14px;\">\n<div style=\"min-width: 26px; height: 26px; border-radius: 50%; background:#10151F;color:#F6D56B; font-size: 13px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;\">6</div>\n<div style=\"font-size: 17px; color: #1F1A15; line-height: 1.6;\"><strong>Write your response.</strong> After you leave the session, write one paragraph of about 150 to 200 words that answers this question: Who gains and who is strained along this chain, and what can a model of a port never tell you about the people whose lives depend on it?</div>\n</div></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #F2C230;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#755A00;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">WHAT TO SUBMIT</span></div><p style=\"font-size:16px; color:#1F1A15; line-height:1.6;\">Submit your three captured images and your paragraph in the Canvas assignment. Use the images as evidence in your writing, and name which picture you are referring to.</p><p style=\"font-size:14px; color:#5B5148;\"><strong>Estimated time:</strong> 45 minutes</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #1E56B8;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#1E56B8;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">SUCCESS CRITERIA</span></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px;\"><span style=\"color:#755A00; font-size: 18px; flex-shrink: 0; line-height: 1.2;\">☐</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">I followed a container from the ship to the end of the chain.</div></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px;\"><span style=\"color:#755A00; font-size: 18px; flex-shrink: 0; line-height: 1.2;\">☐</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">I captured three images that show different parts of the port or chain.</div></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px;\"><span style=\"color:#755A00; font-size: 18px; flex-shrink: 0; line-height: 1.2;\">☐</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">My paragraph uses at least two of my images as evidence.</div></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px;\"><span style=\"color:#755A00; font-size: 18px; flex-shrink: 0; line-height: 1.2;\">☐</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">My paragraph connects what I saw to what I read about trade and globalization in the lesson “A Globalizing World: Trade, People, and Science”.</div></div><div style=\"display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px;\"><span style=\"color:#755A00; font-size: 18px; flex-shrink: 0; line-height: 1.2;\">☐</span><div style=\"font-size: 16px; color: #1F1A15; line-height: 1.55;\">I wrote in complete sentences and kept to about 150 to 200 words.</div></div></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #6B6358;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#6B6358;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">FACILITATOR NOTE</span></div><p style=\"font-size:14px; color:#1F1A15; line-height:1.6; font-style:italic;\">Teacher-facing. Before releasing this activity, add the session link and the specific location to the course page, and confirm that students have a way to capture images in their headsets. The instructions above assume a walkable reconstruction of a container port and its supply chain. If none is available, substitute another walkable space that shows how goods move around the world, such as a model of a factory and a shipping route, and adjust the steps and review section to match, and note the substitution in the teacher's manual. The instructions are platform-neutral on purpose. Grade with the course rubric for VR activities: three images as evidence, a paragraph that cites them, and reasoning tied to the lesson.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #10151F;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#10151F;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Rubric (16 pts)</span></div><table style=\"width:100%;border-collapse:collapse\"><thead><tr style=\"background:#10151F\"><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #10151F;width:22%\">Criteria</th><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #10151F\">Level</th><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #10151F\">Level</th><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #10151F\">Level</th><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #10151F\">Level</th></tr></thead><tbody><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#FCF3CF;color:#10151F\">Understanding of the material<br><span style=\"font-size:12px;color:#1E56B8\">4 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>4 Excellent</b><br>Shows accurate understanding of the lesson and uses specific details from the session as evidence.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>3 Proficient</b><br>Shows accurate understanding but uses few specific details from the session.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>2 Developing</b><br>Shows partial understanding, with some errors or vague claims.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>1 Beginning</b><br>Does not connect the session to the lesson, or the work is missing.</td></tr><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#FCF3CF;color:#10151F\">Quality of reasoning<br><span style=\"font-size:12px;color:#1E56B8\">4 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>4 Excellent</b><br>Builds a clear argument from at least two images and explains how each supports the claim.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>3 Proficient</b><br>Supports the claim with images, though one connection is thin.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>2 Developing</b><br>States a claim with little support, or describes the images without arguing from them.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>1 Beginning</b><br>Offers opinions without evidence from the session.</td></tr><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#FCF3CF;color:#10151F\">Clarity and precision of expression<br><span style=\"font-size:12px;color:#1E56B8\">4 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>4 Excellent</b><br>Writes clear, well-organized sentences and names which image supports each point.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>3 Proficient</b><br>Writing is clear with minor lapses in organization or precision.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>2 Developing</b><br>Writing is often unclear, or the images are not tied to the text.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>1 Beginning</b><br>Writing is too unclear to follow.</td></tr><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#FCF3CF;color:#10151F\">Intellectual honesty<br><span style=\"font-size:12px;color:#1E56B8\">4 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>4 Excellent</b><br>Names what a reconstruction cannot tell us and avoids overclaiming from what was seen.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>3 Proficient</b><br>Acknowledges at least one limit of what a reconstruction can show.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>2 Developing</b><br>Mentions limits only in passing, or claims more than the images allow.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>1 Beginning</b><br>Treats the reconstruction as proof of what really happened.</td></tr></tbody></table><div style=\"text-align:right;margin-top:6px;font-size:13px;color:#5B5148\">16 pts total</div></div></div>",
-   "points": 16.0,
-   "group": "ag_deep_feedback",
-   "rubric": "r_36_5",
+   "title": "VR Activity: From Tehran to the Trading Floor",
+   "html": "<div id=\"sparkled-assessment\" style=\"max-width:860px;margin:0 auto;color:#1F1A15;line-height:1.55;font-size:17px\"><div style=\"background:#10151F;border-bottom:4px solid #F2C230;border-radius:10px;padding:18px 22px;margin:0 0 6px\"><div style=\"font-size:12px;color:#9CC3F2;margin-bottom:6px\">VR ACTIVITY</div><div style=\"font-size:26px;line-height:1.25;color:#fff;font-family:Georgia,'Times New Roman',serif\">From Tehran to the Trading Floor</div><div style=\"font-size:15px;color:#E8DDC6;margin-top:4px\">Solo · about 30 minutes in your headset</div><div style=\"font-size:15px;color:#F6D56B;margin-top:6px\">10 points · file upload or text entry</div></div><div style=\"text-align:center;color:#F2C230;font-size:18px;line-height:1;margin:14px 0 4px\">◉ ◌ ◉</div><div style=\"height:1px;background:#1E56B8;margin:0 0 18px\"></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #10151F;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#10151F;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Before you start</span></div><p style=\"margin:0\">Finish both lessons first. Your notes from each lesson are kept in My Notebook, the button inside the lesson, so open it before you write. Then take part in the session and submit your work in this assignment.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #1E56B8;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#1E56B8;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">What you’re doing</span></div><p style=\"margin:0 0 10px\">You will use a room as a backdrop and build two displays in it. First you label four people, events, or ideas from <em>Religion, Revolution, and Terror: Iran 1979 to 9/11</em> and set a short note next to each. Then you lay out five events from <em>A Globalizing World: Trade, People, and Science</em> in order along a path, and you walk it while you speak. Your recording is the main work.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #F2C230;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#755A00;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">What you’ll need</span></div><ul style=\"margin:0 0 10px 22px;padding:0\">\n<li style=\"margin:0 0 4px\">Your VR headset (a desktop screen also works)</li>\n<li style=\"margin:0 0 4px\">The label lists below, written on paper or copied somewhere you can see them</li>\n<li style=\"margin:0 0 4px\">About 45 minutes in all: 10 before, about 30 inside, and 5 after</li></ul><p style=\"margin:0 0 10px\"><strong>Comfort.</strong> Clear a safe play area and adjust the headset until it sits well. You can take it off and stop at any time, and you can finish another day.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #10151F;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#10151F;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">How to join</span></div><table style=\"border-collapse:collapse;width:100%\"><tbody>\n<tr><td style=\"padding:4px 14px 4px 0;\"><strong>Platform</strong></td><td style=\"padding:4px 0;\">Arthur</td></tr>\n<tr><td style=\"padding:4px 14px 4px 0;\"><strong>Device</strong></td><td style=\"padding:4px 0;\">VR headset or desktop</td></tr>\n<tr><td style=\"padding:4px 14px 4px 0;\"><strong>Room</strong></td><td style=\"padding:4px 0;\">Optima News</td></tr>\n<tr><td style=\"padding:4px 14px 4px 0;\"><strong>Start</strong></td><td style=\"padding:4px 0;\">Wherever you arrive. The room has no signs, so everything you need is on this page.</td></tr>\n</tbody></table></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #10151F;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#10151F;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Part 1: Before you go in (about 10 minutes)</span></div><p style=\"margin:0 0 10px\">Write each short label below on paper. You will make them in the room. The lists are not in matching order.</p><p style=\"margin:0 0 10px\"><strong>First display, from <em>Religion, Revolution, and Terror: Iran 1979 to 9/11</em></strong></p><p style=\"margin:0 0 10px\">Name labels:</p><ul style=\"margin:0 0 10px 22px;padding:0\"><li style=\"margin:0 0 4px\">The hostages, 1979 to 1981</li><li style=\"margin:0 0 4px\">Iraq invades Iran, 1980</li><li style=\"margin:0 0 4px\">The Soviets in Afghanistan</li><li style=\"margin:0 0 4px\">Flight 93</li></ul><p style=\"margin:0 0 10px\">Note labels:</p><ol style=\"margin:0 0 10px 22px;padding:0\"><li style=\"margin:0 0 4px\">Invaded in 1979 and withdrew in 1989</li><li style=\"margin:0 0 4px\">Fifty-two Americans were held for 444 days</li><li style=\"margin:0 0 4px\">A war that lasted eight years</li><li style=\"margin:0 0 4px\">The passengers fought the hijackers</li></ol><p style=\"margin:0 0 10px\"><strong>Second display, from <em>A Globalizing World: Trade, People, and Science</em></strong></p><p style=\"margin:0 0 10px\">Event labels:</p><ol style=\"margin:0 0 10px 22px;padding:0\"><li style=\"margin:0 0 4px\">The first message passes between two computers</li><li style=\"margin:0 0 4px\">India drops many controls on its economy</li><li style=\"margin:0 0 4px\">Twenty-three countries sign an agreement to cut taxes on imported goods</li><li style=\"margin:0 0 4px\">China joins the World Trade Organization</li><li style=\"margin:0 0 4px\">Deng Xiaoping begins to allow markets in China</li></ol><p style=\"margin:0 0 10px\">Also write one sentence that answers this question: <em>Which step on your path did the most to link distant countries together?</em></p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #10151F;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#10151F;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Part 2: Build your displays (about 12 minutes)</span></div><ol style=\"margin:0 0 10px 22px;padding:0\">\n<li style=\"margin:0 0 4px\">Choose four objects in one part of the room, far enough apart that you can walk between them. Make a name label for each and attach it.</li>\n<li style=\"margin:0 0 4px\">Make the four note labels. Place each one next to the name it belongs with.</li>\n<li style=\"margin:0 0 4px\">Choose five spots in a line along a path you can walk. This path is a timeline, not a map.</li>\n<li style=\"margin:0 0 4px\">Make the five event labels. Attach one to each spot, in the order you believe the events happened.</li></ol></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #10151F;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#10151F;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Part 3: Walk and explain (about 15 minutes)</span></div><ol style=\"margin:0 0 10px 22px;padding:0\">\n<li style=\"margin:0 0 4px\">Start your walk-through recording.</li>\n<li style=\"margin:0 0 4px\">Walk the first display. At each name, say the name, read the note beside it, and give one fact from the lesson that explains why they belong together.</li>\n<li style=\"margin:0 0 4px\">Walk the path in order. At each event, say what it was, what came right before it, and what came right after it. Give one reason that one step led to the next.</li>\n<li style=\"margin:0 0 4px\">Before you stop, say your sentence from Part 1 out loud.</li>\n<li style=\"margin:0 0 4px\">Stop the recording. Then take a snapshot of the finished room and save it as <code style=\"background:#FCF3CF;padding:1px 6px;border-radius:4px\">Modern_LastName</code>.</li></ol></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #1E56B8;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#1E56B8;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Part 4: After you take the headset off (about 5 minutes)</span></div><p style=\"margin:0 0 10px\">In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #F2C230;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#755A00;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">What to submit</span></div><p style=\"margin:0 0 10px\">Your recording, your snapshot, and your reflection in the text box.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #1E56B8;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#1E56B8;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">If you get stuck</span></div><p style=\"margin:0 0 10px\">Submit what you have with a note about what stopped you.</p></div><div style=\"background:#FFFCF6;border:1px solid #E3D6C0;border-top:4px solid #10151F;border-radius:12px;padding:18px 22px;margin:0 0 18px\"><div style=\"margin:0 0 12px\"><span style=\"display:inline-block;background:#10151F;color:#fff;font-size:12px;border-radius:999px;padding:3px 12px\">Rubric (10 pts)</span></div><table style=\"width:100%;border-collapse:collapse\"><thead><tr style=\"background:#10151F\"><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #10151F;width:22%\">Criteria</th><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #10151F\">Level</th><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #10151F\">Level</th><th style=\"padding:8px 10px;font-size:12px;color:#fff;text-align:left;border:1px solid #10151F\">Level</th></tr></thead><tbody><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#FCF3CF;color:#10151F\">Displays built and placed<br><span style=\"font-size:12px;color:#1E56B8\">3 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>3 Full</b><br>Both displays are built. Each item label sits next to the name it belongs with, and the five events are set out in order.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>1 Partial</b><br>Both displays are built but several labels are misplaced or the events are out of order.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>0 Not yet</b><br>A display is missing or most labels are misplaced.</td></tr><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#FCF3CF;color:#10151F\">Spoken reasons use facts from the lessons<br><span style=\"font-size:12px;color:#1E56B8\">4 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>4 Full</b><br>At each stop the student gives a reason with a specific fact from the lessons and links one event to the next.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>2 Partial</b><br>Reasons are given but some are vague or lack a fact from the lessons.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>0 Not yet</b><br>Few reasons are given, or they do not use the lessons.</td></tr><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#FCF3CF;color:#10151F\">Recording and snapshot submitted<br><span style=\"font-size:12px;color:#1E56B8\">1 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>1 Full</b><br>Both the recording and the snapshot are submitted.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>0 Not yet</b><br>Neither is submitted.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>0 Partial</b><br>One of the two is submitted.</td></tr><tr><td style=\"padding:8px 10px;font-size:14px;vertical-align:top;border:1px solid #E3D6C0;background:#FCF3CF;color:#10151F\">Reflection<br><span style=\"font-size:12px;color:#1E56B8\">2 pts</span></td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>2 Full</b><br>Three or four sentences name a hard label and what in the lesson settled it.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>1 Partial</b><br>A reflection is present but thin or generic.</td><td style=\"padding:8px 10px;font-size:13px;vertical-align:top;border:1px solid #E3D6C0\"><b>0 Not yet</b><br>No reflection.</td></tr></tbody></table><div style=\"text-align:right;margin-top:6px;font-size:13px;color:#5B5148\">10 pts total</div></div></div>",
+   "points": 10.0,
+   "group": "ag_discussions",
+   "rubric": "r_vr",
    "rubric_use_for_grading": true,
    "grading_type": "points",
    "submission_types": "online_upload,online_text_entry",
@@ -4846,7 +4826,7 @@
     {
      "type": "assignment",
      "ref": "a_36_5",
-     "title": "VR Activity: Follow the Container",
+     "title": "VR Activity: From Tehran to the Trading Floor",
      "published": true,
      "week": 36
     },
@@ -4889,6 +4869,6 @@
   }
  ],
  "source": {
-  "note": "Sparkled edition of one module of HS World History, Spring Semester. Read from Canvas course 290 (naming authority; titles, order, quiz questions) with _build/pull_canvas.py on 2026-11-20; the sparkled module, not its \"(Unsparkled)\" twin. Module and item numbers removed from student-facing titles. Ids, points, groups, rubrics and weeks match the semester kit so importing an edition updates items in place. Lessons, primary sources and maps are iframe pages on https://optimaondemand.github.io/hsworldhistory-lessons-spring/. Build folder: Course Workshops/09WorldHistory-Spring/03_Build."
+  "note": "Sparkled edition of one module of HS World History, Spring Semester. Read from Canvas course 290 (naming authority; titles, order, quiz questions) with _build/pull_canvas.py on 2026-11-20; the sparkled module, not its \"(Unsparkled)\" twin. Module and item numbers removed from student-facing titles. Ids, points, groups, rubrics and weeks match the semester kit so importing an edition updates items in place. Lessons, primary sources and maps are iframe pages on https://optimaondemand.github.io/hsworldhistory-lessons-spring/. Build folder: Course Workshops/09WorldHistory-Spring/03_Build. VR activities refreshed 2026-12-04 from the live sparkled modules of Canvas 290 (one per week, 10 points, Tier 2 Discussions, shared VR Rubric); every other item was compared with Canvas and already matched."
  }
 }

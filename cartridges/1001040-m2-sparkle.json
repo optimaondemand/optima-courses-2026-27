@@ -4,9 +4,9 @@
  "code": "1001040",
  "title": "M/J Language Arts 2 · The Call of the Wild (Sparkle)",
  "file": "cartridges/1001040-m2-sparkle.imscc",
- "bytes": 128879,
- "version": "2026.11.12",
- "built": "2026-11-12T07:20:15",
+ "bytes": 128946,
+ "version": "2026.12.04",
+ "built": "2026-12-04T13:49:11",
  "front_page": "wiki_content/course-home.html",
  "items": 36,
  "modules": [
@@ -70,16 +70,26 @@
  },
  "weights": [
   {
-   "title": "Assignments",
-   "weight": 0
+   "title": "Homework and Completion",
+   "weight": 60
+  },
+  {
+   "title": "Projects and Assessments",
+   "weight": 40
   }
  ],
  "groups": [
   {
-   "id": "g6766197399729c4b9811d3f7abbc5f02",
-   "title": "Assignments",
-   "weight": 0.0,
+   "id": "g951bf62cd064d4c1188325aebc129dd9",
+   "title": "Homework and Completion",
+   "weight": 60.0,
    "position": 1
+  },
+  {
+   "id": "g14b7536a5e4eb866e453dadd17593a22",
+   "title": "Projects and Assessments",
+   "weight": 40.0,
+   "position": 2
   }
  ],
  "graded_items": [
@@ -95,7 +105,7 @@
    "points": 45.0,
    "points_editable": true,
    "graded": true,
-   "group": "g6766197399729c4b9811d3f7abbc5f02",
+   "group": "g951bf62cd064d4c1188325aebc129dd9",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -113,7 +123,7 @@
    "points": 45.0,
    "points_editable": true,
    "graded": true,
-   "group": "g6766197399729c4b9811d3f7abbc5f02",
+   "group": "g951bf62cd064d4c1188325aebc129dd9",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -131,7 +141,7 @@
    "points": 45.0,
    "points_editable": true,
    "graded": true,
-   "group": "g6766197399729c4b9811d3f7abbc5f02",
+   "group": "g951bf62cd064d4c1188325aebc129dd9",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -149,7 +159,7 @@
    "points": 45.0,
    "points_editable": true,
    "graded": true,
-   "group": "g6766197399729c4b9811d3f7abbc5f02",
+   "group": "g951bf62cd064d4c1188325aebc129dd9",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -167,7 +177,7 @@
    "points": 45.0,
    "points_editable": true,
    "graded": true,
-   "group": "g6766197399729c4b9811d3f7abbc5f02",
+   "group": "g951bf62cd064d4c1188325aebc129dd9",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -185,7 +195,7 @@
    "points": 40.0,
    "points_editable": true,
    "graded": true,
-   "group": "g6766197399729c4b9811d3f7abbc5f02",
+   "group": "g14b7536a5e4eb866e453dadd17593a22",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -204,7 +214,7 @@
    "points_editable": false,
    "quiz_type": "assignment",
    "graded": true,
-   "group": "g6766197399729c4b9811d3f7abbc5f02",
+   "group": "g14b7536a5e4eb866e453dadd17593a22",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -223,7 +233,7 @@
    "points_editable": false,
    "quiz_type": "assignment",
    "graded": true,
-   "group": "g6766197399729c4b9811d3f7abbc5f02",
+   "group": "g14b7536a5e4eb866e453dadd17593a22",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -242,7 +252,7 @@
    "points_editable": false,
    "quiz_type": "assignment",
    "graded": true,
-   "group": "g6766197399729c4b9811d3f7abbc5f02",
+   "group": "g14b7536a5e4eb866e453dadd17593a22",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -261,7 +271,7 @@
    "points_editable": false,
    "quiz_type": "assignment",
    "graded": true,
-   "group": "g6766197399729c4b9811d3f7abbc5f02",
+   "group": "g14b7536a5e4eb866e453dadd17593a22",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -280,7 +290,7 @@
    "points_editable": false,
    "quiz_type": "assignment",
    "graded": true,
-   "group": "g6766197399729c4b9811d3f7abbc5f02",
+   "group": "g14b7536a5e4eb866e453dadd17593a22",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -299,7 +309,7 @@
    "points_editable": false,
    "quiz_type": "assignment",
    "graded": true,
-   "group": "g6766197399729c4b9811d3f7abbc5f02",
+   "group": "g14b7536a5e4eb866e453dadd17593a22",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -312,7 +322,7 @@
   "module_meta": "course_settings/module_meta.xml",
   "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
  },
- "weighted": false,
+ "weighted": true,
  "source": "spec 1001040-m2-sparkle.spec.json",
  "verify": {
   "ok": true,
@@ -335,7 +345,7 @@
    "default_view": "wiki",
    "pages": 25,
    "front_page": "wiki_content/course-home.html",
-   "assignment_groups": 1,
+   "assignment_groups": 2,
    "group_refs": 18,
    "quizzes": 6,
    "assignments": 6,
@@ -345,6 +355,6 @@
   }
  },
  "status": "ready",
- "spec_sha": "8a98baf39c488e56599d7c91e09bd5048415032c74abaac80fd48def96701d05",
+ "spec_sha": "9e994130ad7cbf5434a6c2ed1004be540c5c5e11dc653657369794624a575a36",
  "art_pack": null
 }

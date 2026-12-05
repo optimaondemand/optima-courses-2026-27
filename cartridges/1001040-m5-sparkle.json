@@ -1,0 +1,244 @@
+{
+ "id": "1001040-m5-sparkle",
+ "label": "Short Stories · Sparkle",
+ "code": "1001040",
+ "title": "M/J Language Arts 2 · Short Stories (Sparkle)",
+ "file": "cartridges/1001040-m5-sparkle.imscc",
+ "bytes": 37892,
+ "version": "2026.12.04",
+ "built": "2026-12-04T13:49:13",
+ "front_page": "wiki_content/course-home.html",
+ "items": 8,
+ "modules": [
+  {
+   "id": "ss_m_w1",
+   "title": "Short Stories · Week 1",
+   "gid": "g9ee668d78bdb56813a508d5a6248ad9c",
+   "published": true,
+   "items": 8,
+   "xml": "course_settings/module_meta.xml"
+  }
+ ],
+ "counts": {
+  "pages": 1,
+  "assignments": 6,
+  "quizzes": 1,
+  "discussions": 1,
+  "files": 0,
+  "modules": 1,
+  "items": 8
+ },
+ "weights": [
+  {
+   "title": "Homework and Completion",
+   "weight": 60
+  },
+  {
+   "title": "Projects and Assessments",
+   "weight": 40
+  }
+ ],
+ "groups": [
+  {
+   "id": "g97ca83e1d7c4e85fd7f7621f047cd1a8",
+   "title": "Homework and Completion",
+   "weight": 60.0,
+   "position": 1
+  },
+  {
+   "id": "gc905bf018d2f0531fcf078c5ca551e44",
+   "title": "Projects and Assessments",
+   "weight": 40.0,
+   "position": 2
+  }
+ ],
+ "graded_items": [
+  {
+   "id": "ss_a_w1_l1",
+   "type": "assignment",
+   "title": "Ship-Trap Island",
+   "gid": "gf6e2a4660f765bc96d127a8d61ecc5d6",
+   "xml": "gf6e2a4660f765bc96d127a8d61ecc5d6/assignment_settings.xml",
+   "module": "ss_m_w1",
+   "week": 15,
+   "kind": "lesson-assignment",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g97ca83e1d7c4e85fd7f7621f047cd1a8",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "ss_a_w1_l2",
+   "type": "assignment",
+   "title": "Building Suspense",
+   "gid": "ge7ef9e87632fe37f33dc1e1955c702bd",
+   "xml": "ge7ef9e87632fe37f33dc1e1955c702bd/assignment_settings.xml",
+   "module": "ss_m_w1",
+   "week": 15,
+   "kind": "lesson-assignment",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g97ca83e1d7c4e85fd7f7621f047cd1a8",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "ss_a_w1_l3",
+   "type": "assignment",
+   "title": "The Writer's Bench",
+   "gid": "g85e6960a956a3e566c9fee734deea777",
+   "xml": "g85e6960a956a3e566c9fee734deea777/assignment_settings.xml",
+   "module": "ss_m_w1",
+   "week": 15,
+   "kind": "lesson-assignment",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g97ca83e1d7c4e85fd7f7621f047cd1a8",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "ss_a_w1_l4",
+   "type": "assignment",
+   "title": "The Twist",
+   "gid": "g7c11db707fe2c5c1bd9dacb581946c00",
+   "xml": "g7c11db707fe2c5c1bd9dacb581946c00/assignment_settings.xml",
+   "module": "ss_m_w1",
+   "week": 15,
+   "kind": "lesson-assignment",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g97ca83e1d7c4e85fd7f7621f047cd1a8",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "ss_a_w1_l5",
+   "type": "assignment",
+   "title": "Write Your Story",
+   "gid": "g73beae6d5f1031b5e4618b412c94e598",
+   "xml": "g73beae6d5f1031b5e4618b412c94e598/assignment_settings.xml",
+   "module": "ss_m_w1",
+   "week": 15,
+   "kind": "lesson-assignment",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g97ca83e1d7c4e85fd7f7621f047cd1a8",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "ss_a_final_project",
+   "type": "assignment",
+   "title": "Write Your Own Suspense Story",
+   "gid": "gdf76f991ce8df47a67ca504e56714def",
+   "xml": "gdf76f991ce8df47a67ca504e56714def/assignment_settings.xml",
+   "module": "ss_m_w1",
+   "week": 15,
+   "kind": "module-project",
+   "points": 40.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gc905bf018d2f0531fcf078c5ca551e44",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "ss_q_w1_quiz",
+   "type": "quiz",
+   "title": "Week 1 Quiz",
+   "gid": "g3993aa4040d3b7ab6194e44c3434439e",
+   "xml": "g3993aa4040d3b7ab6194e44c3434439e/assessment_meta.xml",
+   "module": "ss_m_w1",
+   "week": 15,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "gc905bf018d2f0531fcf078c5ca551e44",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "ss_d_discussion",
+   "type": "discussion",
+   "title": "Short Stories Discussion (optional)",
+   "gid": "g2796ab8da459f6f944a0f2cfde812c5b",
+   "xml": "g37dffbfa03060247654fe58ecadd19fd.xml",
+   "module": "ss_m_w1",
+   "week": 15,
+   "kind": "module-discussion",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g97ca83e1d7c4e85fd7f7621f047cd1a8",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  }
+ ],
+ "settings": {
+  "course_settings": "course_settings/course_settings.xml",
+  "assignment_groups": "course_settings/assignment_groups.xml",
+  "module_meta": "course_settings/module_meta.xml",
+  "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
+ },
+ "weighted": true,
+ "source": "spec 1001040-m5-sparkle.spec.json",
+ "verify": {
+  "ok": true,
+  "warnings": [],
+  "stats": {
+   "resources": 12,
+   "resource_types": {
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 9,
+    "webcontent": 1,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 1,
+    "imsdt_xmlv1p1": 1
+   },
+   "organization_items": 8,
+   "modules": 1,
+   "module_items": 8,
+   "module_item_types": {
+    "Assignment": 6,
+    "DiscussionTopic": 1,
+    "Quizzes::Quiz": 1
+   },
+   "default_view": "wiki",
+   "pages": 1,
+   "front_page": "wiki_content/course-home.html",
+   "assignment_groups": 2,
+   "group_refs": 9,
+   "quizzes": 1,
+   "assignments": 6,
+   "discussions": 1,
+   "files": 0,
+   "points_listed": 132.0
+  }
+ },
+ "status": "ready",
+ "spec_sha": "b040686129335bdcd32ce3da72152b6e081cd165606577d182df9677f754844d",
+ "art_pack": null
+}

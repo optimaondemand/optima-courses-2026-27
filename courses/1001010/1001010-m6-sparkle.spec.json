@@ -1,0 +1,1701 @@
+{
+ "course": {
+  "title": "M/J Language Arts 1 · Shakespeare Stories · Sparkle",
+  "code": "1001010",
+  "default_view": "wiki",
+  "weighted": true
+ },
+ "assignment_groups": [
+  {
+   "id": "sh_ag_homework",
+   "title": "Homework and Completion",
+   "weight": 60
+  },
+  {
+   "id": "sh_ag_projects",
+   "title": "Projects and Assessments",
+   "weight": 40
+  }
+ ],
+ "rubrics": [
+  {
+   "id": "sh_r_rr1",
+   "title": "Recorded Reading & Reflection 1 Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Set-up and context",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The part of the tale is named and located. Two sentences say accurately what happens in the passage.",
+       "points": 5.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Located, but the two sentences are vague or describe the wrong thing.",
+       "points": 2.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No set-up.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Accuracy of reading",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Reads the passage as written. Unfamiliar words are attempted and pronounced clearly.",
+       "points": 5.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Frequent misreadings, or lines skipped.",
+       "points": 2.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Passage not read, or far under 300 words.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Pace, volume, and expression",
+     "long_description": "",
+     "points": 8,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Steady pace a listener can follow. Audible throughout. Phrasing and emphasis match what the sentence means.",
+       "points": 8.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Rushed, flat, or hard to hear in places.",
+       "points": 4.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Inaudible or unintelligible.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "The response",
+     "long_description": "",
+     "points": 7,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Completes the chosen response (Talk it through, Make the case, or Change one thing) and points at something specific in the passage just read.",
+       "points": 7.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Answers one question, or answers generally without pointing at the passage.",
+       "points": 3.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No reflection.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sh_r_rr2",
+   "title": "Recorded Reading & Reflection 2 Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Identifies the staging",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Reads the correct stage direction and states accurately what the audience knows that the characters do not.",
+       "points": 5.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Finds the stage direction but the explanation is vague.",
+       "points": 2.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Neither identified.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Explains the choice",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Gives a specific reason, tied to this scene, why the character is hidden rather than told later.",
+       "points": 5.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Gives a general reason that would fit any scene.",
+       "points": 2.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No reason given.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Pace, volume, and expression",
+     "long_description": "",
+     "points": 8,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Covers the whole scene. Each character is clearly distinguished by voice. Audible throughout, and the reading carries the fact that someone is listening.",
+       "points": 8.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Covers the scene but the characters sound the same, or it is rushed or hard to hear in places.",
+       "points": 4.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Not submitted, or inaudible.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Position as character, and play versus retelling",
+     "long_description": "",
+     "points": 7,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Finds a real moment where movement or position reveals character and explains it in their own words, and names one thing the play shows that prose could not.",
+       "points": 7.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "One of the two done well, or both attempted but only restated.",
+       "points": 3.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Neither attempted.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sh_r_forum",
+   "title": "All-Class Forum Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Initial post: claim and evidence",
+     "long_description": "",
+     "points": 10,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Answers all parts. Position stated up front, a specific moment named, the strongest objection answered.",
+       "points": 10.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Answers partly, or the evidence is general rather than a named moment.",
+       "points": 5.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No initial post.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Initial post: originality and vocabulary",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Says something not already on the board, or extends a point explicitly, and uses one of this week's words correctly.",
+       "points": 3.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Restates a point already made, or the word is missing or misused.",
+       "points": 1.5
+      }
+     ]
+    },
+    {
+     "description": "Two replies",
+     "long_description": "",
+     "points": 10,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Both replies engage a classmate's actual reasoning by adding, challenging, or asking.",
+       "points": 10.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "One substantive reply, or two thin ones.",
+       "points": 5.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No replies.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Conduct and writing",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Complete sentences, on topic, courteous.",
+       "points": 2.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Off topic or discourteous.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sh_r_project",
+   "title": "Module Project: What Lasts Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Understanding of the material",
+     "long_description": "the essay shows real command of three texts: the right characters, the right moments, accurately recalled.",
+     "points": 30,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "All three characters and moments are accurate and well chosen; the theme genuinely fits all three.",
+       "points": 30.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Solid, accurate command; characters and moments mostly specific.",
+       "points": 20.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Partial or general knowledge; one character or moment vague or forced.",
+       "points": 10.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Little command; inaccurate, or fewer than three texts.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Quality of reasoning",
+     "long_description": "the topic sentence makes a specific arguable claim; three specific moments support it; the \"what all three share\" sentence and closing land the argument.",
+     "points": 30,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Claim is specific and earned; three specific moments drive it; connecting and closing sentences are precise and meaningful.",
+       "points": 30.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Clear claim; three moments cited; connecting/closing present but general.",
+       "points": 20.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Claim thin or a restatement of \"they are heroic\"; fewer than three moments; generic closing.",
+       "points": 10.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Summary rather than argument; no real claim.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Clarity and precision of expression",
+     "long_description": "transitions move cleanly between characters; prose is controlled; mechanics correct; the document is assembled cleanly with Heading style.",
+     "points": 20,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Transitions signal each relationship; prose is clear and lively; mechanics clean; document well formatted.",
+       "points": 20.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Transitions present; prose clear; minor errors.",
+       "points": 13.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Few transitions; prose uneven; errors interfere.",
+       "points": 7.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "No transitions; prose unclear; document incomplete.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Intellectual honesty and the reflection (written or recorded)",
+     "long_description": "evidence is real and fairly used; the reflection (\"What I Carry Forward\"), written or recorded, is specific, genuine, and addresses all three parts.",
+     "points": 20,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Evidence accurate and fairly used; reflection is specific, personal, and addresses all three parts; a recording runs 2 to 3 minutes, writing runs 60 to 100 words.",
+       "points": 20.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Evidence accurate; reflection specific and addresses the parts, close to the length (2 to 3 minutes recorded, 60 to 100 words written).",
+       "points": 13.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Some evidence loose; reflection general, one part missing, or well outside the length.",
+       "points": 7.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Evidence absent or invented; reflection missing or off-task.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [],
+ "assignments": [
+  {
+   "id": "sh_a_w1_l1",
+   "title": "Week 1 · Lesson 1: Twelve Years Ago",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-6-shakespeare-stories-sparkle/w1-lesson1-twelve-years-ago.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Download this lesson's PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sh_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 14,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sh_a_w1_l2",
+   "title": "Week 1 · Lesson 2: A Brave World",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-6-shakespeare-stories-sparkle/w1-lesson2-a-brave-world.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Download this lesson's PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sh_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 14,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sh_a_w1_l3",
+   "title": "Week 1 · Lesson 3: The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-6-shakespeare-stories-sparkle/w1-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Download this lesson's PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sh_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 14,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sh_a_w1_l4",
+   "title": "Week 1 · Lesson 4: The Rarer Action",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-6-shakespeare-stories-sparkle/w1-lesson4-the-rarer-action.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Download this lesson's PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sh_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 14,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sh_a_w2_l1",
+   "title": "Week 2 · Lesson 1: This Can Be No Trick",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-6-shakespeare-stories-sparkle/w2-lesson1-this-can-be-no-trick.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Download this lesson's PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sh_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 15,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sh_a_w2_l2",
+   "title": "Week 2 · Lesson 2: Slander into Pity",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-6-shakespeare-stories-sparkle/w2-lesson2-slander-into-pity.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Download this lesson's PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sh_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 15,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sh_a_w2_l3",
+   "title": "Week 2 · Lesson 3: The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-6-shakespeare-stories-sparkle/w2-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Download this lesson's PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sh_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 15,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sh_a_w2_l4",
+   "title": "Week 2 · Lesson 4: The Hidden Listener",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-6-shakespeare-stories-sparkle/w2-lesson4-the-hidden-listener.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Download this lesson's PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sh_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 15,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sh_a_w3_l1",
+   "title": "Week 3 · Lesson 1: A Bridge Between Books",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-6-shakespeare-stories-sparkle/w3-lesson1-a-bridge-between-books.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Download this lesson's PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sh_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 16,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sh_a_w3_l2",
+   "title": "Week 3 · Lesson 2: Choose What Lasts",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-6-shakespeare-stories-sparkle/project1-choose-what-lasts.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Download this lesson's PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sh_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 16,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sh_a_w3_l3",
+   "title": "Week 3 · Lesson 3: Write What Lasts",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-6-shakespeare-stories-sparkle/project2-write-what-lasts.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Download this lesson's PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sh_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 16,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sh_a_rr1",
+   "title": "Recorded Reading & Reflection 1",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#174440;border-bottom:5px solid #F78F1E;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Recorded Reading &amp; Reflection 1</span><div style=\"color:#E3EFEC;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; Shakespeare Stories &middot; Week 1</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">25 points</span><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">Record or upload</span><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">3 to 5 minutes</span><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">Audio is enough</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"font-size:14px;color:#5A6762;line-height:1.65;margin:0 0 18px 0;\">Read a passage of Charles and Mary Lamb's &#8220;The Tempest&#8221; aloud, then give one note on how it is built. One reader, every part.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Choose one passage</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14px;color:#1F2423;line-height:1.6;margin:0 0 6px 0;\">The tale is the book in Lessons 1 and 2. Each passage is 300 to 500 words.</div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">The storm and Prospero's story <span style=\"font-size:13px;color:#5A6762;\">about 450 words</span></div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14px;color:#1F2423;line-height:1.55;\">Begins: &quot;Having these powerful spirits obedient to his will&quot;</div><div style=\"font-size:14px;color:#1F2423;line-height:1.55;\">Ends: &quot;a powerful prince, who was my enemy.&quot;</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Ariel's report <span style=\"font-size:13px;color:#5A6762;\">about 310 words</span></div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14px;color:#1F2423;line-height:1.55;\">Begins: &quot;Having so said, Prospero gently touched his daughter&quot;</div><div style=\"font-size:14px;color:#1F2423;line-height:1.55;\">Ends: &quot;served you without grudge or grumbling.&quot;</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Ferdinand meets Miranda <span style=\"font-size:13px;color:#5A6762;\">about 360 words</span></div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14px;color:#1F2423;line-height:1.55;\">Begins: &quot;'Miranda,' said Prospero, 'tell me what you are looking at yonder.'&quot;</div><div style=\"font-size:14px;color:#1F2423;line-height:1.55;\">Ends: &quot;and to me he seems a true one.&quot;</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">4</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Prospero's choice <span style=\"font-size:13px;color:#5A6762;\">about 410 words</span></div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14px;color:#1F2423;line-height:1.55;\">Begins: &quot;When Prospero left them, he called his spirit Ariel&quot;</div><div style=\"font-size:14px;color:#1F2423;line-height:1.55;\">Ends: &quot;playing at chess with Miranda.&quot;</div></div></td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Record it in four parts, in one take</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">01</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">The scene &middot; <span style=\"font-size:13px;color:#5A6762;\">20 to 30 seconds</span></div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#1F2423;line-height:1.6;margin:0 0 6px 0;\">Say which passage it is, with its first and last words, and two sentences on what happens in it.</div><div style=\"font-size:14px;color:#1F2423;line-height:1.6;margin:0 0 6px 0;\"><em>Table read. ______, from &#8216;The Tempest.&#8217; Just before this, ______.</em></div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">02</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">The read &middot; <span style=\"font-size:13px;color:#5A6762;\">1 minute 30 to 2 minutes 30</span></div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#1F2423;line-height:1.6;margin:0 0 6px 0;\">Read the passage aloud as written. No summing up, skipping or changing words. Rehearse it aloud twice first. Say every name, even the hard ones.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">03</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">The note &middot; <span style=\"font-size:13px;color:#5A6762;\">1 to 2 minutes</span></div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#1F2423;line-height:1.6;margin:0 0 6px 0;\">Choose one.</div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.6;margin:0 0 8px 0;\"><span style=\"font-size:17px;color:#A85A05;\"><strong>A</strong></span>&nbsp; <strong>Talk it through.</strong> Answer two, each pointing at a line in the passage: What does the passage show about a character that was not clear before? One word Lamb chose here, and what a different word would lose. What changed when you said it aloud instead of reading it silently? What does the passage show about Prospero's choice between revenge and forgiveness?</div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.6;margin:0 0 8px 0;\"><span style=\"font-size:17px;color:#A85A05;\"><strong>B</strong></span>&nbsp; <strong>Make the case.</strong> Name one point a listener could argue about (a choice, a line with two meanings, or a choice Lamb made). Say your side in one sentence, quote the words that support it, then state the strongest objection fairly and answer it.</div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.6;margin:0 0 8px 0;\"><span style=\"font-size:17px;color:#A85A05;\"><strong>C</strong></span>&nbsp; <strong>Change one thing.</strong> Name the exact sentence or moment. Describe your replacement so a listener can picture it. Say what Lamb's version does that yours does not, and which works better.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">04</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Sign-off &middot; <span style=\"font-size:13px;color:#5A6762;\">about 10 seconds</span></div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#1F2423;line-height:1.6;margin:0 0 6px 0;\">Close the read in one sentence.</div></div></td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Turn it in</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Press <strong>Record / Upload Media</strong> to record here.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Or record on a phone or any recorder, and upload the file.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Listen once before you submit. You have two attempts; the later one is graded.</div></td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Done when</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">The scene names the passage by its first and last words and says what happens in it.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">The passage is read aloud in full, as written.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">One note is finished after the reading, and it points at a specific line.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">You can be heard the whole way through.</td></tr></tbody></table>",
+   "points": 25.0,
+   "group": "sh_ag_homework",
+   "grading_type": "points",
+   "submission_types": "media_recording,online_upload",
+   "allowed_extensions": "mp3,m4a,wav,mp4,mov,webm,ogg",
+   "rubric": "sh_r_rr1",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "week": 14,
+   "kind": "recorded-reading"
+  },
+  {
+   "id": "sh_a_rr2",
+   "title": "Recorded Reading & Reflection 2",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#174440;border-bottom:5px solid #F78F1E;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Recorded Reading &amp; Reflection 2</span><div style=\"color:#E3EFEC;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; Shakespeare Stories &middot; Week 2</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">25 points</span><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">Record or upload</span><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">2 attempts</span><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">Due before the module closes</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"font-size:14px;color:#5A6762;line-height:1.65;margin:0 0 18px 0;\">The Table Read. Read one scene aloud, every part, then give the staging notes.</div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Choose a scene &middot; <span style=\"font-size:13px;color:#5A6762;\">both are in Lesson 4, The Hidden Listener</span></div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.65;margin-top:6px;\"><div style=\"border:1px solid #D5E3DF;border-top:4px solid #F78F1E;border-radius:0 0 8px 8px;background:#ffffff;padding:18px 22px 8px 22px;margin:0 0 14px 0;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 10px 0;\"><tbody><tr><td style=\"width:40px;min-width:40px;background:#A85A05;color:#ffffff;font-size:19px;text-align:center;vertical-align:middle;padding:9px 0;border-radius:50%;\">A</td><td style=\"padding:0 0 0 14px;vertical-align:middle;\"><span style=\"font-size:20px;color:#174440;\"><em>Much Ado About Nothing</em></span></td><td style=\"text-align:right;vertical-align:middle;\"><span style=\"font-size:12px;color:#5A6762;\"></span></td></tr></tbody></table><div style=\"font-size:14.5px;color:#1F2423;line-height:1.6;margin:0 0 10px 0;\">Act 3, Scene 1. Hero and Ursula praise Benedick's love for Beatrice, knowing Beatrice is hiding within earshot.</div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\">Parts: Hero, Margaret, Ursula, Beatrice (hidden until she steps out).</td></tr></tbody></table></div><div style=\"border:1px solid #D5E3DF;border-top:4px solid #F78F1E;border-radius:0 0 8px 8px;background:#ffffff;padding:18px 22px 8px 22px;margin:0 0 14px 0;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 10px 0;\"><tbody><tr><td style=\"width:40px;min-width:40px;background:#A85A05;color:#ffffff;font-size:19px;text-align:center;vertical-align:middle;padding:9px 0;border-radius:50%;\">B</td><td style=\"padding:0 0 0 14px;vertical-align:middle;\"><span style=\"font-size:20px;color:#174440;\"><em>The Tempest</em></span></td><td style=\"text-align:right;vertical-align:middle;\"><span style=\"font-size:12px;color:#5A6762;\"></span></td></tr></tbody></table><div style=\"font-size:14.5px;color:#1F2423;line-height:1.6;margin:0 0 10px 0;\">Act 3, Scene 1. Ferdinand carries logs; Miranda helps him; Prospero watches unseen.</div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\">Parts: Ferdinand, Miranda, Prospero (heard only by the audience).</td></tr></tbody></table></div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">The read &middot; <span style=\"font-size:13px;color:#5A6762;\">2 to 4 minutes</span></div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.65;margin-top:6px;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\">Read every part. Make each character different in pace, pitch, volume or pause.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\">Read the speakers' lines as if someone unseen is listening.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\">Other readers for the other parts are welcome, never required. No costumes, set or props.</td></tr></tbody></table></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Staging notes &middot; <span style=\"font-size:13px;color:#5A6762;\">2 to 3 minutes, all five</span></div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#1F2423;line-height:1.6;margin:0 0 7px 0;\"><span style=\"font-size:15px;color:#A85A05;\"><strong>1</strong></span>&nbsp; Read aloud the stage direction that places the hidden character.</div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.6;margin:0 0 7px 0;\"><span style=\"font-size:15px;color:#A85A05;\"><strong>2</strong></span>&nbsp; Say what the audience knows that the characters on stage do not.</div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.6;margin:0 0 7px 0;\"><span style=\"font-size:15px;color:#A85A05;\"><strong>3</strong></span>&nbsp; Give one reason, special to this scene, for hiding the character instead of having the news reported later.</div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.6;margin:0 0 7px 0;\"><span style=\"font-size:15px;color:#A85A05;\"><strong>4</strong></span>&nbsp; Read one stage direction where movement or position does the work of words, and say what it shows about that character.</div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.6;margin:0 0 7px 0;\"><span style=\"font-size:15px;color:#A85A05;\"><strong>5</strong></span>&nbsp; Name one thing the play shows that Lamb's prose retelling, which has no stage directions, cannot.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">4</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Sign off &middot; <span style=\"font-size:13px;color:#5A6762;\">10 seconds</span></div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#1F2423;line-height:1.6;margin:0 0 6px 0;\">Your name and the scene you chose.</div></div></td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Submit</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\">Press <strong>Record / Upload Media</strong>, or upload an audio or video file.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\">Audio only is complete; video is welcome, never required.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\">You have two attempts; the later one is graded.</td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Done when</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">Every part read aloud; the characters sound different.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">Read as if someone unseen is listening.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">The placing stage direction read aloud.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">What the audience knows that the characters do not.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">A reason for hiding the character, special to this scene.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">One position or movement moment, explained.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">One thing the play shows that the retelling cannot.</td></tr></tbody></table>",
+   "points": 25.0,
+   "group": "sh_ag_homework",
+   "grading_type": "points",
+   "submission_types": "media_recording,online_upload",
+   "allowed_extensions": "mp3,m4a,wav,mp4,mov,webm,ogg",
+   "rubric": "sh_r_rr2",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "week": 15,
+   "kind": "recorded-reading"
+  },
+  {
+   "id": "sh_a_project",
+   "title": "Module Project: What Lasts",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#174440;border-bottom:5px solid #F78F1E;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Module Project: What Lasts</span><div style=\"color:#E3EFEC;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; Shakespeare Stories &middot; Module Project</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">100 points</span><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">Word file + lesson PDF</span><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">Written or recorded reflection</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"background:#174440;border-left:9px solid #F78F1E;padding:30px 32px;margin:4px 0 16px 0;\"><div style=\"font-size:25px;color:#ffffff;line-height:1.45;\">Of everything you read this year, what lasts?</div></div><div style=\"font-size:14px;color:#5A6762;line-height:1.65;margin:0 0 18px 0;\">Choose one idea, find it in three characters from three different books, and argue that it connects them. Then share a short reflection on what you carry forward, written or recorded. The choice is yours.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Steps</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Choose one idea and three characters from three different books.</div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14px;color:#1F2423;line-height:1.6;margin:0 0 6px 0;\">The four ideas and their questions:</div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\"><strong>Heroism:</strong> what does it look like to do the right thing when it costs something?</td></tr><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\"><strong>Self-Sacrifice:</strong> what does a person give up and receive in return?</td></tr><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\"><strong>Happiness:</strong> how do the characters discover what happiness requires?</td></tr><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\"><strong>Duty:</strong> what does a person owe, to whom, and what happens when it is paid?</td></tr></tbody></table><div style=\"font-size:14px;color:#1F2423;line-height:1.6;margin:0 0 6px 0;\">The Choose What Lasts lesson has a gallery of characters for each idea. Another character is welcome if you can make the case.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Open with a topic sentence that states your argument.</div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#1F2423;line-height:1.6;margin:0 0 6px 0;\">A claim someone could disagree with, not a list of names.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Give one specific moment for each character.</div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#1F2423;line-height:1.6;margin:0 0 6px 0;\">Something the character does, not a general trait. Connect the characters with transitions such as <em>likewise</em>, <em>similarly</em>, <em>in contrast</em>, or <em>while</em>.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">4</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Write one sentence that begins &#8220;What all three of these characters share is ...&#8221;</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">5</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Close with a sentence on what the idea means and why stories keep returning to it.</div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#1F2423;line-height:1.6;margin:0 0 6px 0;\">Saving your main point for the last words of the sentence works well.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">6</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Share a reflection, &#8220;What I Carry Forward.&#8221;</div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#1F2423;line-height:1.6;margin:0 0 6px 0;\">One thing you carry forward from this year's reading, the character who helped you see it, and why it matters now. The character does not have to be one from your essay. Choose one way: write 60 to 100 words, or record yourself speaking for 2 to 3 minutes on any device.</div></div></td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Requirements</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\">The essay is 200 to 250 words, in Word, with the title in Heading 1 and the body in Times New Roman 12 or Calibri 11.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\">Three characters from three different books. Two characters from the same play count as one book.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\">Name each book and its author in your sentences.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\">A written reflection goes under the essay in the same Word file. A recorded reflection is saved as an audio or video file and uploaded here with the Word file.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\">Four of the books are still under copyright: <em>St. George and the Dragon</em>, <em>King Arthur and His Knights of the Round Table</em>, <em>The Adventures of Robin Hood</em>, and <em>The Bronze Bow</em>. Tell their moments in your own words. Short quotations are fine from &#8220;The Tempest,&#8221; &#8220;Much Ado About Nothing,&#8221; and &#8220;The Golden Touch.&#8221;</td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Submit</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">Your Word file</div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14px;color:#1F2423;line-height:1.6;margin:0 0 6px 0;\">Name it <span style=\"font-family:Consolas,'Courier New',monospace;font-size:13px;color:#174440;word-break:break-all;\">LastName_FirstName_WhatLasts_ELA6_Final</span>. Save it in OneDrive, Optima, ELA, ELA6.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">The PDF you downloaded from the Write What Lasts lesson</div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14px;color:#1F2423;line-height:1.6;margin:0 0 6px 0;\">It shows your callboard, your draft, and your reflection (or a note that you recorded it).</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#F78F1E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#174440;line-height:1.35;\">If you chose to record: your recording</div><div style=\"font-size:14.5px;color:#1F2423;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14px;color:#1F2423;line-height:1.6;margin:0 0 6px 0;\">2 to 3 minutes, as an audio or video file. Upload all your files together in one submission.</div></div></td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Done when</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">The essay is 200 to 250 words and names three characters from three different books.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">Each character is supported by a specific moment.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">At least one transition connects the characters.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">The sentence &#8220;What all three of these characters share is ...&#8221; appears.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">The closing sentence says why the idea matters.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">The reflection answers all three parts and is either 60 to 100 words in the Word file or a 2 to 3 minute recording turned in with it.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">The file is named correctly, saved to the ELA6 OneDrive folder, and uploaded here with the lesson PDF (and the recording, if you recorded).</td></tr></tbody></table>",
+   "points": 100.0,
+   "group": "sh_ag_projects",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "",
+   "rubric": "sh_r_project",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "week": 16,
+   "kind": "module-project"
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "sh_q_w1_check",
+   "title": "Week 1 Language Check: Appositives and the dash",
+   "quiz_type": "assignment",
+   "points": 20.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "group": "sh_ag_projects",
+   "published": true,
+   "week": 14,
+   "kind": "language-check",
+   "description": "<div data-ob=\"optima-brand-v2\" style=\"background:#174440;border-bottom:5px solid #F78F1E;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Week 1 Language Check</span><div style=\"color:#E3EFEC;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; Shakespeare Stories &middot; Week 1</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">20 points</span><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">10 questions</span><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">Open-note</span><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">One attempt</span></div><span data-ob-end=\"optima-brand-v2\"></span><table style=\"border-collapse:collapse;width:100%;margin:18px 0 10px 0;\"><tbody><tr><td style=\"width:50%;background:#E3EFEC;border-top:4px solid #174440;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#A85A05;line-height:1.4;margin:0 0 8px 0;\">Grammar &middot; 1 to 5</div><div style=\"font-size:20px;color:#174440;line-height:1.3;\">Appositives and the dash</div></td><td style=\"width:12px;font-size:1px;\">&nbsp;</td><td style=\"width:50%;background:#E3EFEC;border-top:4px solid #174440;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#A85A05;line-height:1.4;margin:0 0 8px 0;\">Words &middot; 6 to 10</div><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">constancy</span><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">vexatious</span><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">penitence</span><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">amends</span><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">deprive</span></td></tr></tbody></table>",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>An <strong>appositive</strong> is</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "a word or phrase that shows what the subject does",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a word that joins two complete thoughts into one sentence",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a noun or noun phrase that renames the noun beside it",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a phrase that tells how, when, or where something happens",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "An appositive renames the noun right beside it, and it is usually set off with commas.",
+     "feedback_incorrect": "An appositive renames a noun, as in \"Prospero, the duke of Milan.\" Which choice describes that job?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Example sentence: Ariel, a faithful spirit, served Prospero. Which words are the <strong>appositive</strong>?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "a faithful spirit",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "served Prospero",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Prospero",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Ariel",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>A faithful spirit</em> renames Ariel and sits between commas.",
+     "feedback_incorrect": "The appositive renames Ariel. Which words could you lift out and still have a whole sentence?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence punctuates its appositive <strong>correctly</strong>?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Example sentence: The king Ferdinand's father, searched the shore.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Example sentence: The king, Ferdinand's father searched the shore.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Example sentence: The king Ferdinand's father searched the shore.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Example sentence: The king, Ferdinand's father, searched the shore.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "In the middle of a sentence, an appositive needs a comma before it and after it.",
+     "feedback_incorrect": "The appositive <em>Ferdinand's father</em> needs a comma on both sides, not one side or none.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence ends with an appositive that is set off <strong>correctly</strong>?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Example sentence: Ferdinand played chess, with Miranda Prospero's daughter.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Example sentence: Ferdinand played chess with Miranda, Prospero's daughter.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Example sentence: Ferdinand played chess with, Miranda, Prospero's daughter.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Example sentence: Ferdinand played chess with Miranda Prospero's daughter.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "At the end of a sentence, one comma before the appositive is enough.",
+     "feedback_incorrect": "Find the noun the appositive renames. Put one comma between that noun and the appositive, and nowhere else.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Example sentence: Prospero's guests—the king, Antonio, and Gonzalo came into the cell. Which mark is <strong>missing</strong>, and where?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "a comma after guests",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a dash after Gonzalo",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a dash after cell",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "nothing is missing",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "In the middle of a sentence, dashes come in a pair: one before the list and one after it.",
+     "feedback_incorrect": "Find the first dash. Where does the appositive end? Its partner goes there.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Prospero set Ferdinand hard tasks to test his <em>constancy</em>. Which of these is the best example of <strong>constancy</strong>?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "A runner who switches to a brand-new team at the start of every season.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "A boy who promises to help and then forgets.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "A friend who visits you every week the whole time you are sick.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "A girl who is cheerful one minute and angry the next.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Constancy is staying faithful and steady. Week after week, the friend does not change.",
+     "feedback_incorrect": "Constancy means staying faithful and steady. Which person keeps doing the same faithful thing over time?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Lamb calls Ariel's tricks on Caliban \"vexatious\" (Lamb, \"The Tempest\"). Which of these would be a <strong>vexatious</strong> trick?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Leaving a warm meal by his door.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Teaching him the names of all the stars that shine over the island.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Carrying half of his wood for him.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Rolling in his path as a hedgehog so the quills prick his feet.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Vexatious means annoying and troublesome. A hedgehog in your path is exactly that.",
+     "feedback_incorrect": "Vexatious means annoying, causing trouble. Which choice would bother Caliban instead of helping him?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Ariel tells Prospero that the king's and Antonio's penitence is sincere. Which detail from the tale shows <strong>penitence</strong>?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "\"Antonio with tears, and sad words of sorrow and true repentance, implored his brother's forgiveness\"",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "\"Grief and terror had so stupefied their senses, that they did not know Prospero\"",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "\"showed him his son Ferdinand playing at chess with Miranda\"",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "\"The king of Naples was almost as much astonished at the beauty and excellent graces of the young Miranda, as his son had been\"",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Penitence is real sorrow for having done wrong. Antonio's tears and his plea for forgiveness show it.",
+     "feedback_incorrect": "Penitence is real sorrow for having done wrong. Which detail shows someone sorry for what he did?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence uses <strong>amends</strong> correctly?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Example sentence: He made amends by blaming his little brother for the fence.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Example sentence: He made amends by hiding the broken fence behind the shed.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Example sentence: He made amends by fixing the fence he had broken.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Example sentence: He made amends by forgetting about the fence completely.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "To make amends is to do something that makes up for a wrong. Fixing what you broke does that.",
+     "feedback_incorrect": "Amends are something you do to make up for a wrong. Which choice actually repairs the harm?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Example sentence: A long illness can ______ a runner of a whole season. Which word fits?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "deprive",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "perish",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "hindrance",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "compassion",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "To deprive someone of something is to take it away. The illness takes the season away.",
+     "feedback_incorrect": "Which word means to take something away from someone? Try each one in the sentence.",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "sh_q_w2_check",
+   "title": "Week 2 Language Check: Dialogue punctuation and vivid verbs",
+   "quiz_type": "assignment",
+   "points": 20.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "group": "sh_ag_projects",
+   "published": true,
+   "week": 15,
+   "kind": "language-check",
+   "description": "<div data-ob=\"optima-brand-v2\" style=\"background:#174440;border-bottom:5px solid #F78F1E;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Week 2 Language Check</span><div style=\"color:#E3EFEC;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; Shakespeare Stories &middot; Week 2</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">20 points</span><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">10 questions</span><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">Open-note</span><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">One attempt</span></div><span data-ob-end=\"optima-brand-v2\"></span><table style=\"border-collapse:collapse;width:100%;margin:18px 0 10px 0;\"><tbody><tr><td style=\"width:50%;background:#E3EFEC;border-top:4px solid #174440;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#A85A05;line-height:1.4;margin:0 0 8px 0;\">Grammar &middot; 1 to 5</div><div style=\"font-size:20px;color:#174440;line-height:1.3;\">Dialogue punctuation and vivid verbs</div></td><td style=\"width:12px;font-size:1px;\">&nbsp;</td><td style=\"width:50%;background:#E3EFEC;border-top:4px solid #174440;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#A85A05;line-height:1.4;margin:0 0 8px 0;\">Words &middot; 6 to 10</div><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">raillery</span><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">slander</span><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">swoon</span><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">console</span><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">requite</span></td></tr></tbody></table>",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which line of dialogue is punctuated <strong>correctly</strong>? Example sentence:</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "\"We will walk up and down this alley\" said Hero.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "\"We will walk up and down this alley,\" said Hero.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "\"We will walk up and down this alley.\" said Hero.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "\"We will walk up and down this alley\", said Hero.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "A comma joins the spoken words to the tag, and it sits inside the closing quotation mark.",
+     "feedback_incorrect": "When the tag comes after the speech, the speech ends with a comma, inside the closing quotation mark.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which line correctly puts the <strong>speaker tag first</strong>? Example sentence:</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Ursula asked \"And when are you to be married, madam?\"",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Ursula asked, \"and when are you to be married, madam?\"",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Ursula asked. \"And when are you to be married, madam?\"",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Ursula asked, \"And when are you to be married, madam?\"",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "A comma follows the tag, and the quoted sentence starts with a capital.",
+     "feedback_incorrect": "A tag that comes first takes a comma, and the spoken sentence still begins with a capital letter.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which line places the <strong>question mark</strong> correctly? Example sentence:</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "\"Is not that strange?\" asked Benedick.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "\"Is not that strange\"? asked Benedick.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "\"Is not that strange?\", asked Benedick.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "\"Is not that strange,\" asked Benedick?",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "The question belongs to Benedick's words, so the question mark goes inside, and no comma is added.",
+     "feedback_incorrect": "Keep the question mark with the spoken question, inside the closing mark. It does the comma's job, so leave the comma out.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>In a conversation written as dialogue, when do you start a <strong>new paragraph</strong>?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "only at the very start of the conversation",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "only after someone asks a question",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "each time the speaker changes",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "never; the whole conversation stays in one paragraph",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "New speaker, new paragraph, so the reader always knows who is talking.",
+     "feedback_incorrect": "The rule is new speaker, new paragraph.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which line has a tag verb that shows <strong>how</strong> the words were said? Example sentences:</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "\"Come here,\" said Hero.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "\"Come here,\" Hero told Ursula.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "\"Come here,\" Hero said to her cousin.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "\"Come here,\" Hero pleaded.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Pleaded</em> shows Hero begging. <em>Said</em> and <em>told</em> only report that she spoke.",
+     "feedback_incorrect": "<em>Said</em> and <em>told</em> only report that someone spoke. Which verb shows the way the words came out?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>At recess, Maya and Leo traded jokes about each other's soccer skills, and both of them laughed the whole time. Their <strong>raillery</strong> was</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "good-humored teasing back and forth",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a serious fight that ended their friendship",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a quiet game played alone",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a promise kept in secret",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "They tease each other, and both enjoy it.",
+     "feedback_incorrect": "Both of them laughed the whole time. What kind of talk is that?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Someone spread a false story that Sam had cheated on the test, and his friends stopped trusting him. The story was <strong>slander</strong> because it</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "was told in a whisper",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "was about a test that the whole class had taken",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "was untrue and hurt his good name",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "made other people laugh",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Slander is a false story that harms someone's good name.",
+     "feedback_incorrect": "What made the story harmful: how it was told, or that it was false and hurt Sam?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>After running in the heat, the runner felt dizzy and sank to the ground in a <strong>swoon</strong>. A swoon is</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "a shout of joy",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a faint",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a short nap",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a sudden sneeze",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Dizzy, then sinking to the ground: the runner fainted.",
+     "feedback_incorrect": "The runner felt dizzy and sank down. Which choice matches?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>When her dog was lost, Ana's grandmother sat with her and held her hand to <strong>console</strong> her. To console someone is to</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "scold them for a mistake",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "teach them a lesson",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "leave them alone so they can think it over",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "comfort them when they are sad",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Her grandmother is comforting her.",
+     "feedback_incorrect": "Ana is sad, and her grandmother holds her hand. What is she doing?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence uses <strong>requite</strong> correctly?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "She was kind to me, so I requited her kindness.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "I will requite the dog for a walk after school.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The team requited the game by ten points.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Please requite the window; it is too cold in here.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "To requite kindness is to give kindness back in return.",
+     "feedback_incorrect": "Requite means to give back love or kindness in return. Which sentence does that?",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "sh_q_w3_check",
+   "title": "Week 3 Language Check: Comparison transitions and the periodic sentence",
+   "quiz_type": "assignment",
+   "points": 20.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "group": "sh_ag_projects",
+   "published": true,
+   "week": 16,
+   "kind": "language-check",
+   "description": "<div data-ob=\"optima-brand-v2\" style=\"background:#174440;border-bottom:5px solid #F78F1E;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Week 3 Language Check</span><div style=\"color:#E3EFEC;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; Shakespeare Stories &middot; Week 3</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">20 points</span><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">10 questions</span><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">Open-note</span><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">One attempt</span></div><span data-ob-end=\"optima-brand-v2\"></span><table style=\"border-collapse:collapse;width:100%;margin:18px 0 10px 0;\"><tbody><tr><td style=\"width:50%;background:#E3EFEC;border-top:4px solid #174440;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#A85A05;line-height:1.4;margin:0 0 8px 0;\">Grammar &middot; 1 to 5</div><div style=\"font-size:20px;color:#174440;line-height:1.3;\">Comparison transitions and the periodic sentence</div></td><td style=\"width:12px;font-size:1px;\">&nbsp;</td><td style=\"width:50%;background:#E3EFEC;border-top:4px solid #174440;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#A85A05;line-height:1.4;margin:0 0 8px 0;\">Words &middot; 6 to 10</div><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">synthesis</span><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">evidence</span><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">distinction</span><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">justify</span><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">timeless</span></td></tr></tbody></table>",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>Example sentences: Claudio believed the lie about Hero. ______, the friar was sure she was innocent. Which word best fills the blank?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Likewise",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "In contrast",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Similarly",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "In the same way",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Claudio and the friar think opposite things, so a word that signals a difference fits.",
+     "feedback_incorrect": "Do Claudio and the friar agree? Pick the word that tells the reader the two ideas pull apart.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Example sentences: Our coach praised the team after the game. The principal, ______, congratulated every player. Which word best fills the blank?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "however",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "instead",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "likewise",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "in contrast",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Both people praise the team, so a word that signals alike fits, with a comma on each side.",
+     "feedback_incorrect": "The coach and the principal do the same thing. Which word tells the reader the ideas match?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which is written correctly?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Midas wished for the Golden Touch. However, he soon regretted it.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Midas wished for the Golden Touch however he soon regretted it.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Midas wished for the Golden Touch, however he soon regretted it.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Midas wished for the Golden Touch, however, he soon regretted it.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "These are two whole sentences. The first ends with a period, and a comma follows <em>However</em>.",
+     "feedback_incorrect": "A comma cannot hold two whole sentences together, even with <em>however</em>. Where should the first sentence end?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence is <strong>periodic</strong>, saving its main point for the last words?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "The king found his son alive after the storm and the long, sad search along the shore.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The king found his son, and the storm was over, and the search was done.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The king found his son alive, and he was glad.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "After the storm and the long search, the king found his son alive.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "The build-up comes first, and the main point, the king found his son alive, lands at the end.",
+     "feedback_incorrect": "Find the main point: the king found his son. Which sentence makes you wait for it until the end?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Why might a writer put a periodic sentence at the very end of an essay?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Because every sentence in a good essay has to be periodic",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Because periodic sentences are always the shortest",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "So the main idea lands last, where a reader feels it",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "So the reader can skip the final sentence",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Saving the main point for the last words makes a closing land.",
+     "feedback_incorrect": "A periodic sentence saves its main point for the end. Why would that help the last sentence of an essay?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Example sentence: All three characters learn that what you love matters more than what you own. This sentence puts three separate stories together into one larger idea. What is it called?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "a synthesis",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a distinction",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "an echo",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "evidence",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "A synthesis puts separate pieces together into one larger idea.",
+     "feedback_incorrect": "The sentence joins three stories into one idea. Which word means putting pieces together?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which of these is <strong>evidence</strong> from \"Much Ado About Nothing,\" not an opinion?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Claudio is the most foolish character in any story ever written.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Hero faints when Claudio accuses her at her wedding.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Weddings in stories should always be happy.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Everyone ought to read this tale.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Evidence is a specific moment from the text. This one happens in the tale.",
+     "feedback_incorrect": "Three of these are opinions someone could argue with. Which one is a moment you can find in the tale?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence names a <strong>distinction</strong> between two people?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "My brother and I both love long summer days at the beach.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "My brother and I each have a red bike.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "My brother is twelve years old.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "My brother wakes up early, but I sleep late.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "A distinction is a clear difference: early against late.",
+     "feedback_incorrect": "Two choices name a likeness, and one names only one person. Which names a difference?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>To <strong>justify</strong> an idea in an essay, a writer must</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "give good reasons and evidence for it",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "say it again in stronger words",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "make it as short as it can be",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "change it until a friend agrees with every word",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "To justify is to give good reasons, and evidence is the strongest reason.",
+     "feedback_incorrect": "Justify means to give good reasons for something. Which choice does that?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Example sentence: Stories about forgiving an enemy still move readers four hundred years later, so the idea seems ______.</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "sudden",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "timeless",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "parallel",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "forgotten",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Timeless</em> means true in every age. Four hundred years is the clue.",
+     "feedback_incorrect": "Look for the clue in the sentence: four hundred years. Which word is about time?",
+     "feedback_general": ""
+    }
+   ]
+  }
+ ],
+ "discussions": [
+  {
+   "id": "sh_d_forum",
+   "title": "All-Class Forum",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#174440;border-bottom:5px solid #F78F1E;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">All-Class Forum</span><div style=\"color:#E3EFEC;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; Shakespeare Stories &middot; Week 2</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">25 points</span><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">1 post + 2 replies</span><span style=\"display:inline-block;border:1px solid #D5E3DF;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A6762;background:#ffffff;\">Post first, then read</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"font-size:14px;color:#5A6762;line-height:1.65;margin:0 0 18px 0;\">At the end of Lamb's tale, Claudio marries Hero, and the palace fills with joy.</div><div style=\"background:#174440;border-left:9px solid #F78F1E;padding:30px 32px;margin:4px 0 16px 0;\"><div style=\"font-size:25px;color:#ffffff;line-height:1.45;\">Has Claudio earned that happy ending?</div></div><table style=\"border-collapse:collapse;width:100%;margin:4px 0 8px 0;\"><tbody><tr><td style=\"width:28.67%;background:#E3EFEC;border-top:4px solid #174440;padding:16px 10px;vertical-align:top;text-align:center;\"><div style=\"font-size:38px;color:#F78F1E;line-height:1;\">1</div><div style=\"font-size:18px;color:#174440;line-height:1.25;margin-top:6px;\">Post</div><div style=\"font-size:13px;color:#1F2423;line-height:1.45;margin-top:5px;\">your answer</div></td><td style=\"width:7%;text-align:center;vertical-align:middle;color:#F78F1E;font-size:26px;line-height:1;\">&#8594;</td><td style=\"width:28.67%;background:#E3EFEC;border-top:4px solid #174440;padding:16px 10px;vertical-align:top;text-align:center;\"><div style=\"font-size:38px;color:#F78F1E;line-height:1;\">2</div><div style=\"font-size:18px;color:#174440;line-height:1.25;margin-top:6px;\">Read</div><div style=\"font-size:13px;color:#1F2423;line-height:1.45;margin-top:5px;\">posts open after yours</div></td><td style=\"width:7%;text-align:center;vertical-align:middle;color:#F78F1E;font-size:26px;line-height:1;\">&#8594;</td><td style=\"width:28.67%;background:#E3EFEC;border-top:4px solid #174440;padding:16px 10px;vertical-align:top;text-align:center;\"><div style=\"font-size:38px;color:#F78F1E;line-height:1;\">3</div><div style=\"font-size:18px;color:#174440;line-height:1.25;margin-top:6px;\">Reply</div><div style=\"font-size:13px;color:#1F2423;line-height:1.45;margin-top:5px;\">two classmates</div></td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Your post</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\">Sentence one: <strong>yes</strong>, <strong>no</strong>, or <strong>partly, and here is the part</strong>.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\">Name one moment from the tale: &#8220;when Claudio ___ at the church,&#8221; not &#8220;he was mean.&#8221;</td></tr><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\">Answer the strongest objection to your side.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\">Use one of this week's words:</td></tr></tbody></table><div style=\"margin:0 0 14px 28px;\"><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">divert</span><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">raillery</span><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">discordant</span><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">disdainful</span><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">requite</span><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">malicious</span><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">blameless</span><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">swoon</span><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">slander</span><span style=\"display:inline-block;background:#FBF6E9;border:1px solid #F78F1E;border-radius:20px;padding:6px 16px;margin:0 8px 8px 0;font-size:16px;color:#174440;line-height:1.2;\">console</span></div><div style=\"background:#FBF6E9;border-left:6px solid #F78F1E;padding:18px 22px;margin:0 0 16px 0;\"><div style=\"font-size:15px;color:#1F2423;line-height:1.65;\"><strong>Say yes?</strong> Answer this: he never says sorry to Hero herself.<br /><br /><strong>Say no?</strong> Answer this: someone worked hard to fool him.</div></div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Your replies</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0 0 8px 0;\"><tbody><tr><td style=\"width:33.33%;border-top:4px solid #174440;background:#E3EFEC;padding:16px 18px;vertical-align:top;\"><div style=\"font-size:19px;color:#174440;line-height:1.3;\">Add</div><div style=\"font-size:14px;color:#1F2423;line-height:1.6;margin-top:7px;\">Evidence they missed.</div></td><td style=\"width:33.33%;border-top:4px solid #174440;background:#E3EFEC;padding:16px 18px;vertical-align:top;\"><div style=\"font-size:19px;color:#174440;line-height:1.3;\">Challenge</div><div style=\"font-size:14px;color:#1F2423;line-height:1.6;margin-top:7px;\">A weak spot in their reasoning, and why.</div></td><td style=\"width:33.33%;border-top:4px solid #174440;background:#E3EFEC;padding:16px 18px;vertical-align:top;\"><div style=\"font-size:19px;color:#174440;line-height:1.3;\">Ask</div><div style=\"font-size:14px;color:#1F2423;line-height:1.6;margin-top:7px;\">A question they could answer.</div></td></tr></tbody></table><div style=\"font-size:14px;color:#5A6762;line-height:1.65;margin:0 0 18px 0;\">Reply to two classmates, at least one who landed somewhere different. &#8220;I agree&#8221; and &#8220;good point&#8221; are not replies.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Ground rules</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\">Complete sentences. Disagree with the idea, not the person.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#F78F1E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.6;padding:0 0 11px 8px;\">Other questions about the tale go in the ungraded <em>Questions about the tale</em> thread.</td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#174440;line-height:1.25;\">Done when</div><div style=\"width:52px;border-bottom:4px solid #F78F1E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">My first sentence takes a side.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">I named a moment and answered the strongest objection.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">I used one of this week's words correctly.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#174440;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#1F2423;line-height:1.55;padding:2px 0 13px 4px;\">Two replies, each adding, challenging, or asking.</td></tr></tbody></table>",
+   "graded": true,
+   "points": 25.0,
+   "group": "sh_ag_homework",
+   "rubric": "sh_r_forum",
+   "rubric_use_for_grading": true,
+   "require_initial_post": true,
+   "discussion_type": "threaded",
+   "published": true,
+   "week": 15,
+   "kind": "all-class-forum"
+  }
+ ],
+ "files": [],
+ "modules": [
+  {
+   "id": "sh_m_w1",
+   "title": "Module 6 · Week 1: The Tempest",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "sh_a_w1_l1",
+     "week": 14,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sh_a_w1_l2",
+     "week": 14,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sh_a_w1_l3",
+     "week": 14,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sh_a_w1_l4",
+     "week": 14,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "sh_q_w1_check",
+     "week": 14
+    },
+    {
+     "type": "assignment",
+     "ref": "sh_a_rr1",
+     "week": 14
+    }
+   ]
+  },
+  {
+   "id": "sh_m_w2",
+   "title": "Module 6 · Week 2: Much Ado About Nothing",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "sh_a_w2_l1",
+     "week": 15,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sh_a_w2_l2",
+     "week": 15,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sh_a_w2_l3",
+     "week": 15,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sh_a_w2_l4",
+     "week": 15,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "sh_q_w2_check",
+     "week": 15
+    },
+    {
+     "type": "discussion",
+     "ref": "sh_d_forum",
+     "week": 15
+    },
+    {
+     "type": "assignment",
+     "ref": "sh_a_rr2",
+     "week": 15
+    }
+   ]
+  },
+  {
+   "id": "sh_m_w3",
+   "title": "Module 6 · Week 3: What Lasts",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "sh_a_w3_l1",
+     "week": 16,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "sh_q_w3_check",
+     "week": 16
+    },
+    {
+     "type": "assignment",
+     "ref": "sh_a_w3_l2",
+     "week": 16,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sh_a_w3_l3",
+     "week": 16,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sh_a_project",
+     "week": 16
+    }
+   ]
+  }
+ ],
+ "source": {
+  "note": "Built 2026-11-18 by _src/canvas/make_kit_spec.py from OneDrive 6th Grade ELA 03_Course (Canvas-Ready) 'Module 6 - Shakespeare Stories_Weeks1-3_Integrated' (canvas-native/*.html + *.json, _src/wN/week.json, _src/proj/project.json). Lessons are to be hosted at https://optimaondemand.github.io/mj-english-language-arts-1/module-6-shakespeare-stories-sparkle/ (TO CONFIRM; nothing is hosted there yet). Every lesson (11) is its own 10-pt assignment (PDF upload) wrapping the GitHub iframe. Week N Language Check (20 pts, 10 x 2) merges the original grammar + vocabulary quizzes. Recorded Readings 1-2 (25 each), the one All-Class Forum (25) and the Module Project (100, rubric 30/30/20/20) carry the original items' tasks and rubrics, restyled. Forum 2, the Quick Writes, the VR items, the organizer, the practice pages and the intro/outro surveys are not carried (folded into the lessons or cut by her rulings). Sparkle = the integrated-week redesign of Module 6; the original Module 6 ships in 1001010-s2."
+ }
+}
