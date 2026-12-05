@@ -1,0 +1,201 @@
+{
+ "id": "txhist7-m35-sparkle",
+ "label": "Immigration, Demographics, and Realignment · Sparkle",
+ "code": "txhist7",
+ "title": "Grade 7 Texas History, Week 35: Immigration, Demographics, and Realignment (Sparkle)",
+ "file": "cartridges/txhist7-m35-sparkle.imscc",
+ "bytes": 34452,
+ "version": "2026.12.05",
+ "built": "2026-12-05T16:04:52",
+ "front_page": "wiki_content/course-home.html",
+ "items": 8,
+ "modules": [
+  {
+   "id": "m_35",
+   "title": "Week 35: Immigration, Demographics, and Realignment",
+   "gid": "g3a480a0ea963e457a39efb3a0f4f0910",
+   "published": true,
+   "items": 8,
+   "xml": "course_settings/module_meta.xml"
+  }
+ ],
+ "counts": {
+  "pages": 4,
+  "assignments": 2,
+  "quizzes": 3,
+  "discussions": 0,
+  "files": 0,
+  "modules": 1,
+  "items": 8
+ },
+ "weights": [
+  {
+   "title": "Homework",
+   "weight": 60.0
+  },
+  {
+   "title": "Projects & Milestones",
+   "weight": 30.0
+  },
+  {
+   "title": "VR",
+   "weight": 10.0
+  }
+ ],
+ "groups": [
+  {
+   "id": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "title": "Homework",
+   "weight": 60.0,
+   "position": 1
+  },
+  {
+   "id": "gb374eaeb0fa1ea024219b80e09dc4449",
+   "title": "Projects & Milestones",
+   "weight": 30.0,
+   "position": 2
+  },
+  {
+   "id": "g4150e2a79ce07c44a3d6c926b7fc28d0",
+   "title": "VR",
+   "weight": 10.0,
+   "position": 3
+  }
+ ],
+ "graded_items": [
+  {
+   "id": "a_w35_primary_source",
+   "type": "assignment",
+   "title": "Week 35 Primary Source Assessment",
+   "gid": "gdec063159be712cd2d40f17f88e2c669",
+   "xml": "gdec063159be712cd2d40f17f88e2c669/assignment_settings.xml",
+   "module": "m_35",
+   "week": 35,
+   "kind": null,
+   "points": 16.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_w35_vr",
+   "type": "assignment",
+   "title": "Week 35 VR: Across the Line and Across the Aisle",
+   "gid": "gc762b7b0c34e9a72b5ca5b1768a2739a",
+   "xml": "gc762b7b0c34e9a72b5ca5b1768a2739a/assignment_settings.xml",
+   "module": "m_35",
+   "week": 35,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4150e2a79ce07c44a3d6c926b7fc28d0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w35_intro",
+   "type": "quiz",
+   "title": "Week 35 Module Intro",
+   "gid": "g2648d4bb6550e8acd7a81f2825c74a70",
+   "xml": "g2648d4bb6550e8acd7a81f2825c74a70/assessment_meta.xml",
+   "module": "m_35",
+   "week": 35,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w35_reading",
+   "type": "quiz",
+   "title": "Week 35 Reading Quiz",
+   "gid": "g5859b97a581ee3bb62903d10bdf42af5",
+   "xml": "g5859b97a581ee3bb62903d10bdf42af5/assessment_meta.xml",
+   "module": "m_35",
+   "week": 35,
+   "kind": null,
+   "points": 7.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w35_outro",
+   "type": "quiz",
+   "title": "Week 35 Module Outro",
+   "gid": "g745175b733c6a309117658131c5d6515",
+   "xml": "g745175b733c6a309117658131c5d6515/assessment_meta.xml",
+   "module": "m_35",
+   "week": 35,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  }
+ ],
+ "settings": {
+  "course_settings": "course_settings/course_settings.xml",
+  "assignment_groups": "course_settings/assignment_groups.xml",
+  "module_meta": "course_settings/module_meta.xml",
+  "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
+ },
+ "weighted": true,
+ "source": "spec txhist7-m35-sparkle.spec.json",
+ "verify": {
+  "ok": true,
+  "warnings": [],
+  "stats": {
+   "resources": 13,
+   "resource_types": {
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
+    "webcontent": 4,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3
+   },
+   "organization_items": 8,
+   "modules": 1,
+   "module_items": 8,
+   "module_item_types": {
+    "WikiPage": 3,
+    "Quizzes::Quiz": 3,
+    "Assignment": 2
+   },
+   "default_view": "wiki",
+   "pages": 4,
+   "front_page": "wiki_content/course-home.html",
+   "assignment_groups": 3,
+   "group_refs": 4,
+   "quizzes": 3,
+   "assignments": 2,
+   "discussions": 0,
+   "files": 0,
+   "points_listed": 40.0
+  }
+ },
+ "status": "ready",
+ "spec_sha": "9c3c2db32542ef685b3f9139af71d16d21b9c2e8fa3d4c0782ef17c8714b269c",
+ "art_pack": null
+}

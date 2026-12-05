@@ -1,0 +1,201 @@
+{
+ "id": "txhist7-m28-sparkle",
+ "label": "Populism and Progressivism · Sparkle",
+ "code": "txhist7",
+ "title": "Grade 7 Texas History, Week 28: Populism and Progressivism (Sparkle)",
+ "file": "cartridges/txhist7-m28-sparkle.imscc",
+ "bytes": 34257,
+ "version": "2026.12.05",
+ "built": "2026-12-05T16:04:43",
+ "front_page": "wiki_content/course-home.html",
+ "items": 8,
+ "modules": [
+  {
+   "id": "m_28",
+   "title": "Week 28: Populism and Progressivism",
+   "gid": "gd622299bfebc4019dc99253619a82c1c",
+   "published": true,
+   "items": 8,
+   "xml": "course_settings/module_meta.xml"
+  }
+ ],
+ "counts": {
+  "pages": 4,
+  "assignments": 2,
+  "quizzes": 3,
+  "discussions": 0,
+  "files": 0,
+  "modules": 1,
+  "items": 8
+ },
+ "weights": [
+  {
+   "title": "Homework",
+   "weight": 60.0
+  },
+  {
+   "title": "Projects & Milestones",
+   "weight": 30.0
+  },
+  {
+   "title": "VR",
+   "weight": 10.0
+  }
+ ],
+ "groups": [
+  {
+   "id": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "title": "Homework",
+   "weight": 60.0,
+   "position": 1
+  },
+  {
+   "id": "gb374eaeb0fa1ea024219b80e09dc4449",
+   "title": "Projects & Milestones",
+   "weight": 30.0,
+   "position": 2
+  },
+  {
+   "id": "g4150e2a79ce07c44a3d6c926b7fc28d0",
+   "title": "VR",
+   "weight": 10.0,
+   "position": 3
+  }
+ ],
+ "graded_items": [
+  {
+   "id": "a_w28_primary_source",
+   "type": "assignment",
+   "title": "Week 28 Primary Source Assessment",
+   "gid": "g56858d630a6f3ebb80565a51f0a26db2",
+   "xml": "g56858d630a6f3ebb80565a51f0a26db2/assignment_settings.xml",
+   "module": "m_28",
+   "week": 28,
+   "kind": null,
+   "points": 16.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_w28_vr",
+   "type": "assignment",
+   "title": "Week 28 VR: From the Alliance to the Railroad Commission",
+   "gid": "g7bd17c83c42444d5dfaf96bd47c6dbe3",
+   "xml": "g7bd17c83c42444d5dfaf96bd47c6dbe3/assignment_settings.xml",
+   "module": "m_28",
+   "week": 28,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4150e2a79ce07c44a3d6c926b7fc28d0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w28_intro",
+   "type": "quiz",
+   "title": "Week 28 Module Intro",
+   "gid": "gf648cd72697d785a5e30630799820434",
+   "xml": "gf648cd72697d785a5e30630799820434/assessment_meta.xml",
+   "module": "m_28",
+   "week": 28,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w28_reading",
+   "type": "quiz",
+   "title": "Week 28 Reading Quiz",
+   "gid": "gf936bf8550825e753c759e84395eacc6",
+   "xml": "gf936bf8550825e753c759e84395eacc6/assessment_meta.xml",
+   "module": "m_28",
+   "week": 28,
+   "kind": null,
+   "points": 7.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w28_outro",
+   "type": "quiz",
+   "title": "Week 28 Module Outro",
+   "gid": "g8db06eab4da0b56c78e9332ce9d28afa",
+   "xml": "g8db06eab4da0b56c78e9332ce9d28afa/assessment_meta.xml",
+   "module": "m_28",
+   "week": 28,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  }
+ ],
+ "settings": {
+  "course_settings": "course_settings/course_settings.xml",
+  "assignment_groups": "course_settings/assignment_groups.xml",
+  "module_meta": "course_settings/module_meta.xml",
+  "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
+ },
+ "weighted": true,
+ "source": "spec txhist7-m28-sparkle.spec.json",
+ "verify": {
+  "ok": true,
+  "warnings": [],
+  "stats": {
+   "resources": 13,
+   "resource_types": {
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
+    "webcontent": 4,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3
+   },
+   "organization_items": 8,
+   "modules": 1,
+   "module_items": 8,
+   "module_item_types": {
+    "WikiPage": 3,
+    "Quizzes::Quiz": 3,
+    "Assignment": 2
+   },
+   "default_view": "wiki",
+   "pages": 4,
+   "front_page": "wiki_content/course-home.html",
+   "assignment_groups": 3,
+   "group_refs": 4,
+   "quizzes": 3,
+   "assignments": 2,
+   "discussions": 0,
+   "files": 0,
+   "points_listed": 40.0
+  }
+ },
+ "status": "ready",
+ "spec_sha": "75b3747c46110ffb3c9265e826b01906394bf7ba0f38e27af804a6209df8d96c",
+ "art_pack": null
+}

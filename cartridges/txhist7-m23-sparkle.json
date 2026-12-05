@@ -1,0 +1,201 @@
+{
+ "id": "txhist7-m23-sparkle",
+ "label": "Civic Duties and Offices · Sparkle",
+ "code": "txhist7",
+ "title": "Grade 7 Texas History, Week 23: Civic Duties and Offices (Sparkle)",
+ "file": "cartridges/txhist7-m23-sparkle.imscc",
+ "bytes": 33955,
+ "version": "2026.12.05",
+ "built": "2026-12-05T16:04:37",
+ "front_page": "wiki_content/course-home.html",
+ "items": 8,
+ "modules": [
+  {
+   "id": "m_23",
+   "title": "Week 23: Civic Duties and Offices",
+   "gid": "g7b305d2ae8c80d8ffb3fc33e22f8c085",
+   "published": true,
+   "items": 8,
+   "xml": "course_settings/module_meta.xml"
+  }
+ ],
+ "counts": {
+  "pages": 4,
+  "assignments": 2,
+  "quizzes": 3,
+  "discussions": 0,
+  "files": 0,
+  "modules": 1,
+  "items": 8
+ },
+ "weights": [
+  {
+   "title": "Homework",
+   "weight": 60.0
+  },
+  {
+   "title": "Projects & Milestones",
+   "weight": 30.0
+  },
+  {
+   "title": "VR",
+   "weight": 10.0
+  }
+ ],
+ "groups": [
+  {
+   "id": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "title": "Homework",
+   "weight": 60.0,
+   "position": 1
+  },
+  {
+   "id": "gb374eaeb0fa1ea024219b80e09dc4449",
+   "title": "Projects & Milestones",
+   "weight": 30.0,
+   "position": 2
+  },
+  {
+   "id": "g4150e2a79ce07c44a3d6c926b7fc28d0",
+   "title": "VR",
+   "weight": 10.0,
+   "position": 3
+  }
+ ],
+ "graded_items": [
+  {
+   "id": "a_w23_primary_source",
+   "type": "assignment",
+   "title": "Week 23 Primary Source Assessment",
+   "gid": "gcf081ee82f96ddd43ef03f59f17006f7",
+   "xml": "gcf081ee82f96ddd43ef03f59f17006f7/assignment_settings.xml",
+   "module": "m_23",
+   "week": 23,
+   "kind": null,
+   "points": 16.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_w23_vr",
+   "type": "assignment",
+   "title": "Week 23 VR: Votes and Leaders",
+   "gid": "gbacb4cc0e5e464e10906082e27ad3e47",
+   "xml": "gbacb4cc0e5e464e10906082e27ad3e47/assignment_settings.xml",
+   "module": "m_23",
+   "week": 23,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4150e2a79ce07c44a3d6c926b7fc28d0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w23_intro",
+   "type": "quiz",
+   "title": "Week 23 Module Intro",
+   "gid": "g12a1d5838983d4a4cacdfdba411a231d",
+   "xml": "g12a1d5838983d4a4cacdfdba411a231d/assessment_meta.xml",
+   "module": "m_23",
+   "week": 23,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w23_reading",
+   "type": "quiz",
+   "title": "Week 23 Reading Quiz",
+   "gid": "gffa61d847ae117ea2a6ae441719f120b",
+   "xml": "gffa61d847ae117ea2a6ae441719f120b/assessment_meta.xml",
+   "module": "m_23",
+   "week": 23,
+   "kind": null,
+   "points": 7.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w23_outro",
+   "type": "quiz",
+   "title": "Week 23 Module Outro",
+   "gid": "gff1ff644725dcee533d6a7dedf06ffb6",
+   "xml": "gff1ff644725dcee533d6a7dedf06ffb6/assessment_meta.xml",
+   "module": "m_23",
+   "week": 23,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  }
+ ],
+ "settings": {
+  "course_settings": "course_settings/course_settings.xml",
+  "assignment_groups": "course_settings/assignment_groups.xml",
+  "module_meta": "course_settings/module_meta.xml",
+  "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
+ },
+ "weighted": true,
+ "source": "spec txhist7-m23-sparkle.spec.json",
+ "verify": {
+  "ok": true,
+  "warnings": [],
+  "stats": {
+   "resources": 13,
+   "resource_types": {
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
+    "webcontent": 4,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3
+   },
+   "organization_items": 8,
+   "modules": 1,
+   "module_items": 8,
+   "module_item_types": {
+    "WikiPage": 3,
+    "Quizzes::Quiz": 3,
+    "Assignment": 2
+   },
+   "default_view": "wiki",
+   "pages": 4,
+   "front_page": "wiki_content/course-home.html",
+   "assignment_groups": 3,
+   "group_refs": 4,
+   "quizzes": 3,
+   "assignments": 2,
+   "discussions": 0,
+   "files": 0,
+   "points_listed": 40.0
+  }
+ },
+ "status": "ready",
+ "spec_sha": "998594a9729051353a0100ead82c8ac907e0c4ec1644dc7a1aae6d67143f8a61",
+ "art_pack": null
+}

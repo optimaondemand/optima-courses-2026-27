@@ -1,0 +1,201 @@
+{
+ "id": "txhist7-m25-sparkle",
+ "label": "The Frontier Cowboy and the Texas Rangers · Sparkle",
+ "code": "txhist7",
+ "title": "Grade 7 Texas History, Week 25: The Frontier Cowboy and the Texas Rangers (Sparkle)",
+ "file": "cartridges/txhist7-m25-sparkle.imscc",
+ "bytes": 34259,
+ "version": "2026.12.05",
+ "built": "2026-12-05T16:04:39",
+ "front_page": "wiki_content/course-home.html",
+ "items": 8,
+ "modules": [
+  {
+   "id": "m_25",
+   "title": "Week 25: The Frontier Cowboy and the Texas Rangers",
+   "gid": "g2df7d2d936c4a5253e4601dc428f24fc",
+   "published": true,
+   "items": 8,
+   "xml": "course_settings/module_meta.xml"
+  }
+ ],
+ "counts": {
+  "pages": 4,
+  "assignments": 2,
+  "quizzes": 3,
+  "discussions": 0,
+  "files": 0,
+  "modules": 1,
+  "items": 8
+ },
+ "weights": [
+  {
+   "title": "Homework",
+   "weight": 60.0
+  },
+  {
+   "title": "Projects & Milestones",
+   "weight": 30.0
+  },
+  {
+   "title": "VR",
+   "weight": 10.0
+  }
+ ],
+ "groups": [
+  {
+   "id": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "title": "Homework",
+   "weight": 60.0,
+   "position": 1
+  },
+  {
+   "id": "gb374eaeb0fa1ea024219b80e09dc4449",
+   "title": "Projects & Milestones",
+   "weight": 30.0,
+   "position": 2
+  },
+  {
+   "id": "g4150e2a79ce07c44a3d6c926b7fc28d0",
+   "title": "VR",
+   "weight": 10.0,
+   "position": 3
+  }
+ ],
+ "graded_items": [
+  {
+   "id": "a_w25_primary_source",
+   "type": "assignment",
+   "title": "Week 25 Primary Source Assessment",
+   "gid": "gff0a4dbc84db9f9e65955dd3d4370f46",
+   "xml": "gff0a4dbc84db9f9e65955dd3d4370f46/assignment_settings.xml",
+   "module": "m_25",
+   "week": 25,
+   "kind": null,
+   "points": 16.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_w25_vr",
+   "type": "assignment",
+   "title": "Week 25 VR: Many Hands on the Ranch",
+   "gid": "g08bd713c6e5d840e6e50caf19ccc0ad0",
+   "xml": "g08bd713c6e5d840e6e50caf19ccc0ad0/assignment_settings.xml",
+   "module": "m_25",
+   "week": 25,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4150e2a79ce07c44a3d6c926b7fc28d0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w25_intro",
+   "type": "quiz",
+   "title": "Week 25 Module Intro",
+   "gid": "g7c7956e56fa69043e38e84f842181f8b",
+   "xml": "g7c7956e56fa69043e38e84f842181f8b/assessment_meta.xml",
+   "module": "m_25",
+   "week": 25,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w25_reading",
+   "type": "quiz",
+   "title": "Week 25 Reading Quiz",
+   "gid": "g86d7592bf8294ecd1ea23ada0d44cd7d",
+   "xml": "g86d7592bf8294ecd1ea23ada0d44cd7d/assessment_meta.xml",
+   "module": "m_25",
+   "week": 25,
+   "kind": null,
+   "points": 7.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w25_outro",
+   "type": "quiz",
+   "title": "Week 25 Module Outro",
+   "gid": "g3bf4aaa8866861528730f30db255b942",
+   "xml": "g3bf4aaa8866861528730f30db255b942/assessment_meta.xml",
+   "module": "m_25",
+   "week": 25,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  }
+ ],
+ "settings": {
+  "course_settings": "course_settings/course_settings.xml",
+  "assignment_groups": "course_settings/assignment_groups.xml",
+  "module_meta": "course_settings/module_meta.xml",
+  "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
+ },
+ "weighted": true,
+ "source": "spec txhist7-m25-sparkle.spec.json",
+ "verify": {
+  "ok": true,
+  "warnings": [],
+  "stats": {
+   "resources": 13,
+   "resource_types": {
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
+    "webcontent": 4,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3
+   },
+   "organization_items": 8,
+   "modules": 1,
+   "module_items": 8,
+   "module_item_types": {
+    "WikiPage": 3,
+    "Quizzes::Quiz": 3,
+    "Assignment": 2
+   },
+   "default_view": "wiki",
+   "pages": 4,
+   "front_page": "wiki_content/course-home.html",
+   "assignment_groups": 3,
+   "group_refs": 4,
+   "quizzes": 3,
+   "assignments": 2,
+   "discussions": 0,
+   "files": 0,
+   "points_listed": 40.0
+  }
+ },
+ "status": "ready",
+ "spec_sha": "9d75e4d0aafd597eb53f91e335bdf9880aef27471bbe9309d9defb9c2f049483",
+ "art_pack": null
+}
