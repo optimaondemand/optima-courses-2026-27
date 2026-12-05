@@ -1,0 +1,703 @@
+{
+ "course": {
+  "title": "Grade 7 Texas History, Week 26: Defeat of the Comanche and Opening of The Frontier (Sparkle)",
+  "code": "txhist7",
+  "default_view": "wiki",
+  "weighted": true,
+  "announcements_on_home": false
+ },
+ "assignment_groups": [
+  {
+   "id": "ag_homework",
+   "title": "Homework",
+   "weight": 60.0
+  },
+  {
+   "id": "ag_projects",
+   "title": "Projects & Milestones",
+   "weight": 30.0
+  },
+  {
+   "id": "ag_vr",
+   "title": "VR",
+   "weight": 10.0
+  }
+ ],
+ "rubrics": [
+  {
+   "id": "r_primary_source",
+   "title": "Primary Source Assessment Rubric",
+   "free_form_comments": false,
+   "criteria": [
+    {
+     "description": "Understanding of the material",
+     "long_description": "Shows accurate, specific knowledge from the lessons and the source.",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "Accurate and specific, with details from both the lessons and the source.",
+       "long_description": "",
+       "points": 6.0
+      },
+      {
+       "description": "Mostly accurate, with some detail.",
+       "long_description": "",
+       "points": 4.5
+      },
+      {
+       "description": "Some accurate ideas, but vague or incomplete.",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Little accurate knowledge shown, or the source is ignored.",
+       "long_description": "",
+       "points": 1.5
+      }
+     ]
+    },
+    {
+     "description": "Quality of reasoning",
+     "long_description": "Explains how and why, and connects the evidence to the question.",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "Clear explanation that connects evidence to a conclusion.",
+       "long_description": "",
+       "points": 6.0
+      },
+      {
+       "description": "Some explanation; the connection is partly stated.",
+       "long_description": "",
+       "points": 4.5
+      },
+      {
+       "description": "States a conclusion with little explanation.",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "No reasoning shown, or reasoning does not fit the question.",
+       "long_description": "",
+       "points": 1.5
+      }
+     ]
+    },
+    {
+     "description": "Clarity and precision of expression",
+     "long_description": "Writes clearly, in the student&#39;s own words, with precise terms.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Clear, organized, in own words, with correct terms.",
+       "long_description": "",
+       "points": 4.0
+      },
+      {
+       "description": "Mostly clear; some vague or misused terms.",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Hard to follow in places.",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Unclear, or copied from the source.",
+       "long_description": "",
+       "points": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r_vr",
+   "title": "VR Rubric",
+   "free_form_comments": false,
+   "criteria": [
+    {
+     "description": "Displays built and placed",
+     "long_description": "Every label is made and placed with the name it belongs to.",
+     "points": 3.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 1.5
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Spoken reasons use facts from the lessons",
+     "long_description": "On the recording, each placed label gets a reason that uses facts from the lessons.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 4.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Recording and snapshot submitted",
+     "long_description": "Both the walk-through recording and the snapshot are submitted.",
+     "points": 1.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 1.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 0.5
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Reflection",
+     "long_description": "The reflection says which label was hardest to place and what in the lessons settled it.",
+     "points": 2.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 1.0
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "id": "p_w26_module_map",
+   "title": "Week 26 Module Map: Defeat of the Comanche and Opening of The Frontier",
+   "slug": "week-26-module-map-defeat-of-the-comanche-and-opening-of-the-frontier",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#4A2A22; border-bottom:4px dashed #E8C46A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>WEEK 26 · MODULE MAP</strong></div><div style=\"font-family:'Rozha One',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Week 26 Module Map: Defeat of the Comanche and Opening of The Frontier</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">Quarter 3: The Price of Union</div></div><div style=\"text-align:center; margin:0 0 18px; color:#E8C46A; font-size:20px; line-height:1;\">— ✣ —<div style=\"border-top:1px solid #2F6B5E; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #2F6B5E; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">The frontier war finally ends, a decade after statehood rather than at it.</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #4A2A22; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#4A2A22; color:#FFFFFF; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Your lessons this week</strong></div><ul style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0;\"><li><strong>Lesson 1:</strong> Quanah Parker and the end of the Summer Moon Empire</li><li><strong>Lesson 2:</strong> The Texas Frontier Opens</li></ul></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #2F6B5E; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2F6B5E; color:#FFFFFF; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What to turn in</strong></div><ul style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0;\"><li><strong>Reading quiz:</strong> Week 26 Reading Quiz</li><li><strong>Primary source assessment:</strong> Week 26 Primary Source Assessment</li><li><strong>VR write-up:</strong> Week 26 VR Write-Up, based on your immersive session</li></ul></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #E8C46A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#E8C46A; color:#1B2434; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Keep going all quarter</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Read each lesson all the way through before you start the quiz. The read-aloud player at the top of each lesson can help you follow along, and the speaker button next to each vocabulary word plays its pronunciation.</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #E8C46A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#E8C46A; color:#1B2434; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Something to watch for</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Responsibility: notice Quanah Parker answering for his people.</p></div></div>",
+   "front_page": false,
+   "published": true
+  },
+  {
+   "id": "p_w26_lesson_1",
+   "title": "Week 26 Lesson 1: Quanah Parker and the end of the Summer Moon Empire",
+   "slug": "week-26-lesson-1-quanah-parker-and-the-end-of-the-summer-moon-empire",
+   "html": "<p style=\"font-size: 16px; color: #1a2340; line-height: 1.6; margin: 0 0 12px 0;\">Read the lesson below. When you finish, mark this page as done.</p>\n<iframe src=\"https://optimaondemand.github.io/optima-history/american-west/quanah-parker-and-the-end-of-the-summer-moon-empire.html\" title=\"Quanah Parker and the end of the Summer Moon Empire\" width=\"100%\" height=\"2850\" style=\"border: 1px solid #D0D9E8; border-radius: 8px; display: block;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>\n<p style=\"font-size: 14px; color: #6b7a99; line-height: 1.5; margin: 12px 0 0 0;\">If the lesson does not load, <a href=\"https://optimaondemand.github.io/optima-history/american-west/quanah-parker-and-the-end-of-the-summer-moon-empire.html\" target=\"_blank\">open it in a new tab</a>.</p>\n",
+   "front_page": false,
+   "published": true
+  },
+  {
+   "id": "p_w26_lesson_2",
+   "title": "Week 26 Lesson 2: The Texas Frontier Opens",
+   "slug": "week-26-lesson-2-the-texas-frontier-opens",
+   "html": "<p style=\"font-size: 16px; color: #1a2340; line-height: 1.6; margin: 0 0 12px 0;\">Read the lesson below. When you finish, mark this page as done.</p>\n<iframe src=\"https://optimaondemand.github.io/optima-history/texas-annexation-reconstruction/the-texas-frontier-opens.html\" title=\"The Texas Frontier Opens\" width=\"100%\" height=\"2798\" style=\"border: 1px solid #D0D9E8; border-radius: 8px; display: block;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>\n<p style=\"font-size: 14px; color: #6b7a99; line-height: 1.5; margin: 12px 0 0 0;\">If the lesson does not load, <a href=\"https://optimaondemand.github.io/optima-history/texas-annexation-reconstruction/the-texas-frontier-opens.html\" target=\"_blank\">open it in a new tab</a>.</p>\n",
+   "front_page": false,
+   "published": true
+  }
+ ],
+ "assignments": [
+  {
+   "id": "a_w26_primary_source",
+   "title": "Week 26 Primary Source Assessment",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#4A2A22; border-bottom:4px dashed #E8C46A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>PRIMARY SOURCE ASSESSMENT</strong></div><div style=\"font-family:'Rozha One',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Primary Source Assessment</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">16 points · written answers · one turn-in</div></div><div style=\"text-align:center; margin:0 0 18px; color:#E8C46A; font-size:20px; line-height:1;\">— ✣ —<div style=\"border-top:1px solid #2F6B5E; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #2F6B5E; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2F6B5E; color:#FFFFFF; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Read the source below. Then answer both questions in 3 to 5 sentences each, in your own words. Use what you learned in the lessons as well as what the source says. Your teacher will score your answers with the rubric on this page.</p><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Open the lessons Quanah Parker and the end of the Summer Moon Empire and The Texas Frontier Opens, and use your highlights and notes in My Notebook to help you. Type your answers in the text box, and write the question number before each one. Read the rubric at the bottom, check your answers against it, then submit.</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #E8C46A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#E8C46A; color:#1B2434; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Source B</strong></div><div style=\"font-size:15px; color:#4A5568; font-style:italic; margin-bottom:10px;\">Quanah Parker, speech at the reburial of his mother, 1910</div><blockquote style=\"margin:0 0 8px; padding:10px 16px; border-left:4px solid #E8C46A; background:#F3ECE6; font-size:17px; line-height:1.65; color:#1B2434;\">Forty years ago my mother died. She captured by Comanche, nine years old. Love Indian and wild life so well no want to go back to white folks. All same people, God say. I love my mother. I like white people. Got great heart. I want my people follow after white way, get educate, know work, make living when payments stop. I tell 'um they got to know pick cotton, plow corn. I want 'um know white man's God. Comanche may die tomorrow, or ten years. When end come then they all be together again. I want to see my mother again. That's why when government United States give money for new grave I have this funeral and ask white folks to help bury. Glad to see so many my people here at funeral. That's all.</blockquote></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #2F6B5E; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2F6B5E; color:#FFFFFF; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Question 1</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Quanah Parker says he wants his people to \"follow after white way\" and \"know work, make living.\" What choice about the future of the Comanche is he making, and what do you know from the lesson that explains why he made it?</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #2F6B5E; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2F6B5E; color:#FFFFFF; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Question 2</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Suppose the southern bison herds had not been destroyed in the 1870s. How might the Comanche's last years of freedom, and the Red River War, have gone differently? Explain your reasoning.</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #4A2A22; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#4A2A22; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Rubric</strong></div><table style=\"border-collapse:collapse; width:100%; margin-top:6px;\"><tbody><tr><th style=\"border:1px solid #DDD3CC; padding:8px; text-align:left; vertical-align:top; background:#F3ECE6; font-size:14px; width:22%;\">Understanding of the material<br><span style=\" color:#4A5568;\">Shows accurate, specific knowledge from the lessons and the source.</span><br><span style=\"color:#2F6B5E;\">6.0 pts</span></th><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>6.0 pts</strong><br>Accurate and specific, with details from both the lessons and the source.</td><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.5 pts</strong><br>Mostly accurate, with some detail.</td><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>Some accurate ideas, but vague or incomplete.</td><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>Little accurate knowledge shown, or the source is ignored.</td></tr><tr><th style=\"border:1px solid #DDD3CC; padding:8px; text-align:left; vertical-align:top; background:#F3ECE6; font-size:14px; width:22%;\">Quality of reasoning<br><span style=\" color:#4A5568;\">Explains how and why, and connects the evidence to the question.</span><br><span style=\"color:#2F6B5E;\">6.0 pts</span></th><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>6.0 pts</strong><br>Clear explanation that connects evidence to a conclusion.</td><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.5 pts</strong><br>Some explanation; the connection is partly stated.</td><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>States a conclusion with little explanation.</td><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>No reasoning shown, or reasoning does not fit the question.</td></tr><tr><th style=\"border:1px solid #DDD3CC; padding:8px; text-align:left; vertical-align:top; background:#F3ECE6; font-size:14px; width:22%;\">Clarity and precision of expression<br><span style=\" color:#4A5568;\">Writes clearly, in the student's own words, with precise terms.</span><br><span style=\"color:#2F6B5E;\">4.0 pts</span></th><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.0 pts</strong><br>Clear, organized, in own words, with correct terms.</td><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>Mostly clear; some vague or misused terms.</td><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>2.0 pts</strong><br>Hard to follow in places.</td><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.0 pts</strong><br>Unclear, or copied from the source.</td></tr></tbody></table></div></div>",
+   "points": 16.0,
+   "grading_type": "points",
+   "submission_types": "online_text_entry",
+   "group": "ag_homework",
+   "rubric": "r_primary_source",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "allowed_extensions": "",
+   "week": 26
+  },
+  {
+   "id": "a_w26_vr",
+   "title": "Week 26 VR: The End of the Free Plains",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#4A2A22; border-bottom:4px dashed #E8C46A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>WEEK 26 · VR SESSION</strong></div><div style=\"font-family:'Rozha One',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">The End of the Free Plains</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">Week 26 · Defeat of the Comanche and the opening of the frontier · about 30 minutes (about 25 in your headset) · 10 points</div></div><div style=\"text-align:center; margin:0 0 18px; color:#E8C46A; font-size:20px; line-height:1;\">— ✣ —<div style=\"border-top:1px solid #2F6B5E; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #4A2A22; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#4A2A22; color:#FFFFFF; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Before you start</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Look back at this week's two lessons, and use your highlights and notes in My Notebook to help you with your labels. Then follow the parts below, and submit your recording, your snapshot and your reflection. Read the rubric at the bottom before you submit.</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #2F6B5E; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2F6B5E; color:#FFFFFF; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What you're doing</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">You will lay out six events that led to the end of the free Comanche along a line, in order. Then you will build a display about water on the plains. You will walk both and explain them out loud. Your recording is the work.</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #4A2A22; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#4A2A22; color:#FFFFFF; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What you'll need</strong></div><ul style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0 0 10px;\"><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written on paper</li><li>About 30 minutes</li></ul></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #4A2A22; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#4A2A22; color:#FFFFFF; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>How to join</strong></div><table style=\"border-collapse:collapse; width:100%; margin:0 0 10px;\"><tbody><tr><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:15px; color:#1B2434; background:#F3ECE6; width:22%;\"><strong>Platform</strong></td><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:15px; color:#1B2434;\">Arthur</td></tr><tr><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:15px; color:#1B2434; background:#F3ECE6; width:22%;\"><strong>Device</strong></td><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:15px; color:#1B2434;\">VR headset or desktop</td></tr><tr><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:15px; color:#1B2434; background:#F3ECE6; width:22%;\"><strong>Room</strong></td><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:15px; color:#1B2434;\">Western Town</td></tr><tr><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:15px; color:#1B2434; background:#F3ECE6; width:22%;\"><strong>Start</strong></td><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:15px; color:#1B2434;\">Wherever you arrive. The room has no signs, so everything you need is on this page.</td></tr></tbody></table></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #2F6B5E; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2F6B5E; color:#FFFFFF; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 1: Before you go in (5 minutes)</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Write each short label on paper.</p><p style=\"font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:16px; color:#2F6B5E; margin:14px 0 6px;\"><strong>Set A: Six events (a line)</strong></p><ul style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0 0 10px;\"><li>Start label: START</li><li>Event labels, listed here in no order:<ol style=\"margin:4px 0;\"><li>Palo Duro Canyon camp struck</li><li>Medicine Lodge Creek treaty</li><li>Army leaves the forts</li><li>Elm Creek raid</li><li>Adobe Walls attack fails</li><li>Wagon train attacked near Jacksboro</li></ol></li></ul><p style=\"font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:16px; color:#2F6B5E; margin:14px 0 6px;\"><strong>Set B: Water and the plains</strong></p><ul style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0 0 10px;\"><li>Name labels: The windmill / Deep wells / Playas</li><li>Item labels:<ol style=\"margin:4px 0;\"><li>Grass but no river</li><li>Lakes that dry in drought</li><li>Too dry for crops</li></ol></li></ul><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Also write one sentence: Which event on the line did the most to bring the Red River War?</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #2F6B5E; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2F6B5E; color:#FFFFFF; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 2: Build your displays (about 15 minutes)</strong></div><ol style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0 0 10px;\"><li>Pick a long open stretch. Make a START label. Make the six event labels and place them along it, earliest first.</li><li>Choose three objects in another part of the room for Set B. Make a label for each name and attach it.</li><li>Make the three item labels. Place each next to the name it belongs with.</li></ol></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #2F6B5E; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2F6B5E; color:#FFFFFF; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 3: Walk and explain (about 7 minutes)</strong></div><ol style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0 0 10px;\"><li>Start your walk-through recording.</li><li>Walk Set A from START. At each event, say what happened and one fact from the lesson.</li><li>Walk Set B. At each name, read the item and say how it solved a problem on the plains.</li><li>Stop the recording. Take a snapshot of the finished plains and save it as <code>W26_LastName</code>.</li></ol></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #2F6B5E; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2F6B5E; color:#FFFFFF; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 4: After you take the headset off (3 minutes)</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">In 3 or 4 sentences, say which label was hardest to place and what in the lessons settled it. Add your sentence from Part 1.</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #E8C46A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#E8C46A; color:#1B2434; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What to submit</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Your recording, your snapshot, and your reflection in the text box.</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #E8C46A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#E8C46A; color:#1B2434; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>If you get stuck</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Submit what you have with a note about what stopped you.</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #4A2A22; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#4A2A22; color:#FFFFFF; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Rubric</strong></div><table style=\"border-collapse:collapse; width:100%; margin-top:6px;\"><tbody><tr><th style=\"border:1px solid #DDD3CC; padding:8px; text-align:left; vertical-align:top; background:#F3ECE6; font-size:14px; width:22%;\">Displays built and placed<br><span style=\"color:#4A5568;\">Every label is made and placed with the name it belongs to.</span><br><span style=\"color:#2F6B5E;\">3.0 pts</span></th><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>Partly</td><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr><tr><th style=\"border:1px solid #DDD3CC; padding:8px; text-align:left; vertical-align:top; background:#F3ECE6; font-size:14px; width:22%;\">Spoken reasons use facts from the lessons<br><span style=\"color:#4A5568;\">On the recording, each placed label gets a reason that uses facts from the lessons.</span><br><span style=\"color:#2F6B5E;\">4.0 pts</span></th><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>2.0 pts</strong><br>Partly</td><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr><tr><th style=\"border:1px solid #DDD3CC; padding:8px; text-align:left; vertical-align:top; background:#F3ECE6; font-size:14px; width:22%;\">Recording and snapshot submitted<br><span style=\"color:#4A5568;\">Both the walk-through recording and the snapshot are submitted.</span><br><span style=\"color:#2F6B5E;\">1.0 pts</span></th><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.5 pts</strong><br>Partly</td><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr><tr><th style=\"border:1px solid #DDD3CC; padding:8px; text-align:left; vertical-align:top; background:#F3ECE6; font-size:14px; width:22%;\">Reflection<br><span style=\"color:#4A5568;\">The reflection says which label was hardest to place and what in the lessons settled it.</span><br><span style=\"color:#2F6B5E;\">2.0 pts</span></th><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>2.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.0 pts</strong><br>Partly</td><td style=\"border:1px solid #DDD3CC; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr></tbody></table></div></div>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag_vr",
+   "rubric": "r_vr",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "allowed_extensions": "",
+   "week": 26
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "q_w26_intro",
+   "title": "Week 26 Module Intro",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#4A2A22; border-bottom:4px dashed #E8C46A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>MODULE INTRO</strong></div><div style=\"font-family:'Rozha One',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Module Intro</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">2 questions · survey · one attempt</div></div><div style=\"text-align:center; margin:0 0 18px; color:#E8C46A; font-size:20px; line-height:1;\">— ✣ —<div style=\"border-top:1px solid #2F6B5E; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #4A2A22; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#4A2A22; color:#FFFFFF; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Essential question</strong></div><p style=\"font-family:'Rozha One',Georgia,'Times New Roman',serif; font-size:22px; color:#1B2434; line-height:1.4; margin:0;\">How did the frontier war finally end, and what did its end open up?</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #2F6B5E; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2F6B5E; color:#FFFFFF; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Before you open this week's lessons, read the Module Map, then answer these two questions. This survey is not graded, and a guess is fine. Your teacher reads the answers to see what the class already thinks.</p></div></div>",
+   "quiz_type": "survey",
+   "allowed_attempts": 1,
+   "shuffle_answers": false,
+   "show_correct_answers": true,
+   "published": true,
+   "week": 26,
+   "questions": [
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">This week's essential question is: How did the frontier war finally end, and what did its end open up? Write two or three sentences with your best first answer, even if it is a guess.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Have you read this week's Module Map, and do you know what you need to turn in?</p>",
+     "points": 0,
+     "answers": [
+      {
+       "text": "Yes, I have read it and I know what is due.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "I read it, but I have a question about what is due.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Not yet. I will read it now.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "q_w26_reading",
+   "title": "Week 26 Reading Quiz",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#4A2A22; border-bottom:4px dashed #E8C46A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>READING QUIZ</strong></div><div style=\"font-family:'Rozha One',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Reading Quiz</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">7 questions · 7 points · 2 attempts</div></div><div style=\"text-align:center; margin:0 0 18px; color:#E8C46A; font-size:20px; line-height:1;\">— ✣ —<div style=\"border-top:1px solid #2F6B5E; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #4A2A22; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#4A2A22; color:#FFFFFF; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Before you start</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Read both lessons before you start. Choose the best answer for each question. You may take this quiz twice, and your higher score counts.</p></div></div>",
+   "quiz_type": "assignment",
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": false,
+   "published": true,
+   "week": 26,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">When Texas joined the Confederacy, the army left the frontier forts and most Texas fighting men went east. What was one result?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Comanche and Kiowa raiders gained a few years of strength they had not had in a decade.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The Comanche signed a treaty with Texas and ended all of their raids while the army was gone.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The frontier line moved steadily farther west as settlers pushed ahead.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The bison herds grew larger across the southern plains during the war.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">The Quahadi did not sign the Medicine Lodge treaty of 1867. What does this fact help explain?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Why the Army never fought the Quahadi at any time in the Red River War or in the years after.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Why Quanah Parker never took part in any war party or battle.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Why bison hunters left Texas before the great herds were gone in the 1870s.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Why some Comanche stayed free on the Llano Estacado after others agreed to a reservation.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">The army was glad when hunters killed the southern bison herds. What does that tell you about its strategy?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "The army wanted to feed its soldiers on bison meat during the winter.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The army wanted the hunters kept safe from raiding parties on the plains.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Without bison, the Plains peoples could no longer live as they had.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The army wanted the hides to make new coats and uniforms for its men.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Mackenzie's men captured about 1,400 horses at Palo Duro Canyon and shot most of them. Why was this so damaging?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Horses were the only food that the Comanche had, and the army wanted to starve them out.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The horses had belonged to Texan ranchers.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The Rangers had asked for the horses to be destroyed.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Without horses, a Plains people could not hunt or move camp.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">The lesson says that in the Red River War the main force against the Comanche was the U.S. Army, though the Rangers took part. Which detail supports this?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "The Rangers fought at Palo Duro Canyon without any help from the army.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The Army never entered Texas at any point during the Red River War.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The Army marched from several directions under officers such as Mackenzie.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The Frontier Battalion was created only after the war had come to an end.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">After 1875, the Rangers' Frontier Battalion hunted outlaws such as Sam Bass instead of raiders. What does this show?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "The Rangers were disbanded by the legislature after the Comanche were beaten.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The Rangers' work turned toward law enforcement once the raiding frontier closed.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The Comanche had become outlaws themselves and were hunted as criminals.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The Rangers had left Texas for good and moved north into Kansas.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">The windmill spread across the plains in the 1880s. Why did it matter for ranching on the Llano Estacado?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "It kept the bison herds away from the cattle on the open grass, so that more grass was left.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It cut the cost of barbed wire for every rancher on the plains.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It took the place of the railroads for hauling cattle across the plains.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It pumped water from underground, so ranchers no longer had to stay near a river.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ],
+   "group": "ag_homework"
+  },
+  {
+   "id": "q_w26_outro",
+   "title": "Week 26 Module Outro",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#4A2A22; border-bottom:4px dashed #E8C46A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>MODULE OUTRO</strong></div><div style=\"font-family:'Rozha One',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Module Outro</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">4 questions · survey · one attempt</div></div><div style=\"text-align:center; margin:0 0 18px; color:#E8C46A; font-size:20px; line-height:1;\">— ✣ —<div style=\"border-top:1px solid #2F6B5E; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #4A2A22; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#4A2A22; color:#FFFFFF; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Essential question</strong></div><p style=\"font-family:'Rozha One',Georgia,'Times New Roman',serif; font-size:22px; color:#1B2434; line-height:1.4; margin:0;\">How did the frontier war finally end, and what did its end open up?</p></div><div style=\"background:#FBF9F2; border:1px solid #DDD3CC; border-top:4px solid #2F6B5E; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#2F6B5E; color:#FFFFFF; font-family:'Zilla Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">When you have finished this week's lessons, quiz, and primary source assessment, answer these four questions. This survey is not graded. Your teacher reads the answers to see what is clear and what needs more work.</p></div></div>",
+   "quiz_type": "survey",
+   "allowed_attempts": 1,
+   "shuffle_answers": false,
+   "show_correct_answers": true,
+   "published": true,
+   "week": 26,
+   "questions": [
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Here is the question again: How did the frontier war finally end, and what did its end open up? Answer it now in three or four sentences, using what you learned this week.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">How well do you understand this week's material?</p>",
+     "points": 0,
+     "answers": [
+      {
+       "text": "5: I could explain this week to a friend, with examples.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "4: I understand most of it and could explain the main events.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "3: I understand some of it, but parts are fuzzy.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "2: I understand only a little of it.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "1: I am lost and need help.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">What is one thing from this week that is still unclear? If everything is clear, write what you found most interesting.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Choose one person from this week's lessons. Which of these virtues did you see in what that person did: courage, courtesy, honesty, perseverance, self-government, service, or responsibility? Name the person, the virtue, and what they did.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  }
+ ],
+ "discussions": [],
+ "files": [],
+ "modules": [
+  {
+   "id": "m_26",
+   "title": "Week 26: Defeat of the Comanche and Opening of The Frontier",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "page",
+     "published": true,
+     "ref": "p_w26_module_map",
+     "title": "Week 26 Module Map: Defeat of the Comanche and Opening of The Frontier"
+    },
+    {
+     "type": "quiz",
+     "published": true,
+     "ref": "q_w26_intro",
+     "title": "Week 26 Module Intro",
+     "week": 26,
+     "completion": "must_submit"
+    },
+    {
+     "type": "page",
+     "published": true,
+     "ref": "p_w26_lesson_1",
+     "title": "Week 26 Lesson 1: Quanah Parker and the end of the Summer Moon Empire",
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "published": true,
+     "ref": "p_w26_lesson_2",
+     "title": "Week 26 Lesson 2: The Texas Frontier Opens",
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "quiz",
+     "published": true,
+     "ref": "q_w26_reading",
+     "title": "Week 26 Reading Quiz",
+     "week": 26,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "published": true,
+     "ref": "a_w26_primary_source",
+     "title": "Week 26 Primary Source Assessment",
+     "week": 26,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "published": true,
+     "ref": "a_w26_vr",
+     "title": "Week 26 VR: The End of the Free Plains",
+     "week": 26,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "published": true,
+     "ref": "q_w26_outro",
+     "title": "Week 26 Module Outro",
+     "week": 26,
+     "completion": "must_submit"
+    }
+   ]
+  }
+ ],
+ "source": {
+  "note": "Sparkled edition of one week of Grade 7 Texas History, Spring Semester. Read from Canvas course 275 (optimaoaoteam.instructure.com, naming authority; titles, order, quiz questions) with _build/pull_canvas.py on 2026-12-05; the sparkled module, not its \"(Unsparkled)\" twin. Ids, points, groups, rubrics and weeks match the semester kit so importing an edition updates items in place; the VR write-up is new (id a_w26_vr, group ag_vr, rubric r_vr). Lessons are iframe pages on https://optimaondemand.github.io/optima-history/."
+ }
+}

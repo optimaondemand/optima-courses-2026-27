@@ -1,0 +1,703 @@
+{
+ "course": {
+  "title": "Grade 7 Texas History, Week 23: Civic Duties and Offices (Sparkle)",
+  "code": "txhist7",
+  "default_view": "wiki",
+  "weighted": true,
+  "announcements_on_home": false
+ },
+ "assignment_groups": [
+  {
+   "id": "ag_homework",
+   "title": "Homework",
+   "weight": 60.0
+  },
+  {
+   "id": "ag_projects",
+   "title": "Projects & Milestones",
+   "weight": 30.0
+  },
+  {
+   "id": "ag_vr",
+   "title": "VR",
+   "weight": 10.0
+  }
+ ],
+ "rubrics": [
+  {
+   "id": "r_primary_source",
+   "title": "Primary Source Assessment Rubric",
+   "free_form_comments": false,
+   "criteria": [
+    {
+     "description": "Understanding of the material",
+     "long_description": "Shows accurate, specific knowledge from the lessons and the source.",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "Accurate and specific, with details from both the lessons and the source.",
+       "long_description": "",
+       "points": 6.0
+      },
+      {
+       "description": "Mostly accurate, with some detail.",
+       "long_description": "",
+       "points": 4.5
+      },
+      {
+       "description": "Some accurate ideas, but vague or incomplete.",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Little accurate knowledge shown, or the source is ignored.",
+       "long_description": "",
+       "points": 1.5
+      }
+     ]
+    },
+    {
+     "description": "Quality of reasoning",
+     "long_description": "Explains how and why, and connects the evidence to the question.",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "Clear explanation that connects evidence to a conclusion.",
+       "long_description": "",
+       "points": 6.0
+      },
+      {
+       "description": "Some explanation; the connection is partly stated.",
+       "long_description": "",
+       "points": 4.5
+      },
+      {
+       "description": "States a conclusion with little explanation.",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "No reasoning shown, or reasoning does not fit the question.",
+       "long_description": "",
+       "points": 1.5
+      }
+     ]
+    },
+    {
+     "description": "Clarity and precision of expression",
+     "long_description": "Writes clearly, in the student&#39;s own words, with precise terms.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Clear, organized, in own words, with correct terms.",
+       "long_description": "",
+       "points": 4.0
+      },
+      {
+       "description": "Mostly clear; some vague or misused terms.",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Hard to follow in places.",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Unclear, or copied from the source.",
+       "long_description": "",
+       "points": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r_vr",
+   "title": "VR Rubric",
+   "free_form_comments": false,
+   "criteria": [
+    {
+     "description": "Displays built and placed",
+     "long_description": "Every label is made and placed with the name it belongs to.",
+     "points": 3.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 1.5
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Spoken reasons use facts from the lessons",
+     "long_description": "On the recording, each placed label gets a reason that uses facts from the lessons.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 4.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Recording and snapshot submitted",
+     "long_description": "Both the walk-through recording and the snapshot are submitted.",
+     "points": 1.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 1.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 0.5
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Reflection",
+     "long_description": "The reflection says which label was hardest to place and what in the lessons settled it.",
+     "points": 2.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 1.0
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "id": "p_w23_module_map",
+   "title": "Week 23 Module Map: Civic Duties and Offices",
+   "slug": "week-23-module-map-civic-duties-and-offices",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#1B3358; border-bottom:4px dashed #F2CB6A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>WEEK 23 · MODULE MAP</strong></div><div style=\"font-family:'Merriweather',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Week 23 Module Map: Civic Duties and Offices</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">Quarter 3: The Price of Union</div></div><div style=\"text-align:center; margin:0 0 18px; color:#F2CB6A; font-size:20px; line-height:1;\">— ✓ —<div style=\"border-top:1px solid #A02B22; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #A02B22; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">The government you studied last week comes with duties and with real people who filled it. This week is about citizenship and Texans who led.</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #1B3358; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#1B3358; color:#FFFFFF; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Your lessons this week</strong></div><ul style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0;\"><li><strong>Lesson 1:</strong> Civics Duties in Texas</li><li><strong>Lesson 2:</strong> Texas Leaders in Action</li></ul></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #A02B22; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A02B22; color:#FFFFFF; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What to turn in</strong></div><ul style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0;\"><li><strong>Reading quiz:</strong> Week 23 Reading Quiz</li><li><strong>Primary source assessment:</strong> Week 23 Primary Source Assessment</li><li><strong>VR write-up:</strong> Week 23 VR Write-Up, based on your immersive session</li></ul></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #F2CB6A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#F2CB6A; color:#1B2434; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Keep going all quarter</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Read each lesson all the way through before you start the quiz. The read-aloud player at the top of each lesson can help you follow along, and the speaker button next to each vocabulary word plays its pronunciation.</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #F2CB6A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#F2CB6A; color:#1B2434; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Something to watch for</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Responsibility and service: notice them in Sam Rayburn, Henry B. González, Barbara Jordan, and Kay Bailey Hutchison.</p></div></div>",
+   "front_page": false,
+   "published": true
+  },
+  {
+   "id": "p_w23_lesson_1",
+   "title": "Week 23 Lesson 1: Civics Duties in Texas",
+   "slug": "week-23-lesson-1-civics-duties-in-texas",
+   "html": "<p style=\"font-size: 16px; color: #1a2340; line-height: 1.6; margin: 0 0 12px 0;\">Read the lesson below. When you finish, mark this page as done.</p>\n<iframe src=\"https://optimaondemand.github.io/optima-history/texas-wwii-postwar/civics-duties-in-texas.html\" title=\"Civics Duties in Texas\" width=\"100%\" height=\"2720\" style=\"border: 1px solid #D0D9E8; border-radius: 8px; display: block;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>\n<p style=\"font-size: 14px; color: #6b7a99; line-height: 1.5; margin: 12px 0 0 0;\">If the lesson does not load, <a href=\"https://optimaondemand.github.io/optima-history/texas-wwii-postwar/civics-duties-in-texas.html\" target=\"_blank\">open it in a new tab</a>.</p>\n",
+   "front_page": false,
+   "published": true
+  },
+  {
+   "id": "p_w23_lesson_2",
+   "title": "Week 23 Lesson 2: Texas Leaders in Action",
+   "slug": "week-23-lesson-2-texas-leaders-in-action",
+   "html": "<p style=\"font-size: 16px; color: #1a2340; line-height: 1.6; margin: 0 0 12px 0;\">Read the lesson below. When you finish, mark this page as done.</p>\n<iframe src=\"https://optimaondemand.github.io/optima-history/texas-wwii-postwar/texas-leaders-in-action.html\" title=\"Texas Leaders in Action\" width=\"100%\" height=\"2768\" style=\"border: 1px solid #D0D9E8; border-radius: 8px; display: block;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>\n<p style=\"font-size: 14px; color: #6b7a99; line-height: 1.5; margin: 12px 0 0 0;\">If the lesson does not load, <a href=\"https://optimaondemand.github.io/optima-history/texas-wwii-postwar/texas-leaders-in-action.html\" target=\"_blank\">open it in a new tab</a>.</p>\n",
+   "front_page": false,
+   "published": true
+  }
+ ],
+ "assignments": [
+  {
+   "id": "a_w23_primary_source",
+   "title": "Week 23 Primary Source Assessment",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#1B3358; border-bottom:4px dashed #F2CB6A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>PRIMARY SOURCE ASSESSMENT</strong></div><div style=\"font-family:'Merriweather',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Primary Source Assessment</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">16 points · written answers · one turn-in</div></div><div style=\"text-align:center; margin:0 0 18px; color:#F2CB6A; font-size:20px; line-height:1;\">— ✓ —<div style=\"border-top:1px solid #A02B22; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #A02B22; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A02B22; color:#FFFFFF; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Read the source below. Then answer both questions in 3 to 5 sentences each, in your own words. Use what you learned in the lessons as well as what the source says. Your teacher will score your answers with the rubric on this page.</p><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Open the lessons Civics Duties in Texas and Texas Leaders in Action, and use your highlights and notes in My Notebook to help you. Type your answers in the text box, and write the question number before each one. Read the rubric at the bottom, check your answers against it, then submit.</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #F2CB6A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#F2CB6A; color:#1B2434; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Source A</strong></div><div style=\"font-size:15px; color:#4A5568; font-style:italic; margin-bottom:10px;\">Barbara Jordan, statement on the impeachment of President Nixon, House Judiciary Committee, July 25, 1974 (excerpt)</div><blockquote style=\"margin:0 0 8px; padding:10px 16px; border-left:4px solid #F2CB6A; background:#EDF0E6; font-size:17px; line-height:1.65; color:#1B2434;\">Earlier today, we heard the beginning of the Preamble to the Constitution of the United States, \"We, the people.\" It is a very eloquent beginning. But when the document was completed on the seventeenth of September 1787 I was not included in that \"We, the people.\" . . . My faith in the Constitution is whole, it is complete, it is total.</blockquote></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #A02B22; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A02B22; color:#FFFFFF; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Question 1</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Jordan says she was left out of \"We, the people\" in 1787 yet declares her faith in the Constitution \"whole, complete, total.\" Using what you know about the fights over the vote in Texas, explain how both statements can be true.</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #A02B22; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A02B22; color:#FFFFFF; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Question 2</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Jordan was elected to the Texas Senate and later Congress. Name two habits of leadership from the lesson that this statement shows, and explain how.</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #1B3358; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#1B3358; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Rubric</strong></div><table style=\"border-collapse:collapse; width:100%; margin-top:6px;\"><tbody><tr><th style=\"border:1px solid #D8DCD2; padding:8px; text-align:left; vertical-align:top; background:#EDF0E6; font-size:14px; width:22%;\">Understanding of the material<br><span style=\" color:#4A5568;\">Shows accurate, specific knowledge from the lessons and the source.</span><br><span style=\"color:#A02B22;\">6.0 pts</span></th><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>6.0 pts</strong><br>Accurate and specific, with details from both the lessons and the source.</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.5 pts</strong><br>Mostly accurate, with some detail.</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>Some accurate ideas, but vague or incomplete.</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>Little accurate knowledge shown, or the source is ignored.</td></tr><tr><th style=\"border:1px solid #D8DCD2; padding:8px; text-align:left; vertical-align:top; background:#EDF0E6; font-size:14px; width:22%;\">Quality of reasoning<br><span style=\" color:#4A5568;\">Explains how and why, and connects the evidence to the question.</span><br><span style=\"color:#A02B22;\">6.0 pts</span></th><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>6.0 pts</strong><br>Clear explanation that connects evidence to a conclusion.</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.5 pts</strong><br>Some explanation; the connection is partly stated.</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>States a conclusion with little explanation.</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>No reasoning shown, or reasoning does not fit the question.</td></tr><tr><th style=\"border:1px solid #D8DCD2; padding:8px; text-align:left; vertical-align:top; background:#EDF0E6; font-size:14px; width:22%;\">Clarity and precision of expression<br><span style=\" color:#4A5568;\">Writes clearly, in the student's own words, with precise terms.</span><br><span style=\"color:#A02B22;\">4.0 pts</span></th><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.0 pts</strong><br>Clear, organized, in own words, with correct terms.</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>Mostly clear; some vague or misused terms.</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>2.0 pts</strong><br>Hard to follow in places.</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.0 pts</strong><br>Unclear, or copied from the source.</td></tr></tbody></table></div></div>",
+   "points": 16.0,
+   "grading_type": "points",
+   "submission_types": "online_text_entry",
+   "group": "ag_homework",
+   "rubric": "r_primary_source",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "allowed_extensions": "",
+   "week": 23
+  },
+  {
+   "id": "a_w23_vr",
+   "title": "Week 23 VR: Votes and Leaders",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#1B3358; border-bottom:4px dashed #F2CB6A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>WEEK 23 · VR SESSION</strong></div><div style=\"font-family:'Merriweather',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Votes and Leaders</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">Week 23 · Civic duties and offices · about 30 minutes (about 25 in your headset) · 10 points</div></div><div style=\"text-align:center; margin:0 0 18px; color:#F2CB6A; font-size:20px; line-height:1;\">— ✓ —<div style=\"border-top:1px solid #A02B22; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #1B3358; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#1B3358; color:#FFFFFF; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Before you start</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Look back at this week's two lessons, and use your highlights and notes in My Notebook to help you with your labels. Then follow the parts below, and submit your recording, your snapshot and your reflection. Read the rubric at the bottom before you submit.</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #A02B22; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A02B22; color:#FFFFFF; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What you're doing</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">You will lay out five steps in the fight for the ballot along a line, in the order they happened. Then you will build a display of four Texas leaders and what each did. You will walk both and explain them out loud. Your recording is the work.</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #1B3358; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#1B3358; color:#FFFFFF; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What you'll need</strong></div><ul style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0 0 10px;\"><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written on paper</li><li>About 30 minutes</li></ul></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #1B3358; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#1B3358; color:#FFFFFF; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>How to join</strong></div><table style=\"border-collapse:collapse; width:100%; margin:0 0 10px;\"><tbody><tr><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:15px; color:#1B2434; background:#EDF0E6; width:22%;\"><strong>Platform</strong></td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:15px; color:#1B2434;\">Arthur</td></tr><tr><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:15px; color:#1B2434; background:#EDF0E6; width:22%;\"><strong>Device</strong></td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:15px; color:#1B2434;\">VR headset or desktop</td></tr><tr><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:15px; color:#1B2434; background:#EDF0E6; width:22%;\"><strong>Room</strong></td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:15px; color:#1B2434;\">United States Capitol</td></tr><tr><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:15px; color:#1B2434; background:#EDF0E6; width:22%;\"><strong>Start</strong></td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:15px; color:#1B2434;\">Wherever you arrive. The room has no signs, so everything you need is on this page.</td></tr></tbody></table></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #A02B22; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A02B22; color:#FFFFFF; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 1: Before you go in (5 minutes)</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Write each short label on paper.</p><p style=\"font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:16px; color:#A02B22; margin:14px 0 6px;\"><strong>Set A: Five steps (a line)</strong></p><ul style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0 0 10px;\"><li>Start label: START</li><li>Event labels, listed here in no order:<ol style=\"margin:4px 0;\"><li>Smith v. Allwright</li><li>Voting age drops to 18</li><li>Poll tax struck down</li><li>Women win primary vote</li><li>Texas adopts a poll tax</li></ol></li></ul><p style=\"font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:16px; color:#A02B22; margin:14px 0 6px;\"><strong>Set B: Four leaders</strong></p><ul style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0 0 10px;\"><li>Name labels: Sam Rayburn / Henry B. González / Barbara Jordan / Kay Bailey Hutchison</li><li>Item labels:<ol style=\"margin:4px 0;\"><li>First Texas woman in U.S. Senate</li><li>36-hour filibuster in 1957</li><li>First Black woman in Texas Senate</li><li>Speaker for 17 years</li></ol></li></ul><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Also write one sentence: Which leader's story took the most preparation before the big moment?</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #A02B22; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A02B22; color:#FFFFFF; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 2: Build your displays (about 15 minutes)</strong></div><ol style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0 0 10px;\"><li>Pick a long open stretch. Make a START label and put it at one end.</li><li>Make the five event labels. Place them along the stretch, earliest first.</li><li>Choose four objects or seats in another part of the hall for Set B. Make a label for each name and attach it.</li><li>Make the four item labels. Place each next to the name it belongs with.</li></ol></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #A02B22; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A02B22; color:#FFFFFF; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 3: Walk and explain (about 7 minutes)</strong></div><ol style=\"font-size:17px; color:#1B2434; line-height:1.7; margin:0 0 10px;\"><li>Start your walk-through recording.</li><li>Walk Set A from START. At each step, say what changed about who could vote.</li><li>Walk Set B. At each leader, read the item and give one more fact from the lesson.</li><li>Stop the recording. Take a snapshot of the finished hall and save it as <code>W23_LastName</code>.</li></ol></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #A02B22; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A02B22; color:#FFFFFF; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 4: After you take the headset off (3 minutes)</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">In 3 or 4 sentences, say which label was hardest to place and what in the lessons settled it. Add your sentence from Part 1.</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #F2CB6A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#F2CB6A; color:#1B2434; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What to submit</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Your recording, your snapshot, and your reflection in the text box.</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #F2CB6A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#F2CB6A; color:#1B2434; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>If you get stuck</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Submit what you have with a note about what stopped you.</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #1B3358; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#1B3358; color:#FFFFFF; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Rubric</strong></div><table style=\"border-collapse:collapse; width:100%; margin-top:6px;\"><tbody><tr><th style=\"border:1px solid #D8DCD2; padding:8px; text-align:left; vertical-align:top; background:#EDF0E6; font-size:14px; width:22%;\">Displays built and placed<br><span style=\"color:#4A5568;\">Every label is made and placed with the name it belongs to.</span><br><span style=\"color:#A02B22;\">3.0 pts</span></th><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>Partly</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr><tr><th style=\"border:1px solid #D8DCD2; padding:8px; text-align:left; vertical-align:top; background:#EDF0E6; font-size:14px; width:22%;\">Spoken reasons use facts from the lessons<br><span style=\"color:#4A5568;\">On the recording, each placed label gets a reason that uses facts from the lessons.</span><br><span style=\"color:#A02B22;\">4.0 pts</span></th><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>2.0 pts</strong><br>Partly</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr><tr><th style=\"border:1px solid #D8DCD2; padding:8px; text-align:left; vertical-align:top; background:#EDF0E6; font-size:14px; width:22%;\">Recording and snapshot submitted<br><span style=\"color:#4A5568;\">Both the walk-through recording and the snapshot are submitted.</span><br><span style=\"color:#A02B22;\">1.0 pts</span></th><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.5 pts</strong><br>Partly</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr><tr><th style=\"border:1px solid #D8DCD2; padding:8px; text-align:left; vertical-align:top; background:#EDF0E6; font-size:14px; width:22%;\">Reflection<br><span style=\"color:#4A5568;\">The reflection says which label was hardest to place and what in the lessons settled it.</span><br><span style=\"color:#A02B22;\">2.0 pts</span></th><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>2.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.0 pts</strong><br>Partly</td><td style=\"border:1px solid #D8DCD2; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr></tbody></table></div></div>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag_vr",
+   "rubric": "r_vr",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "allowed_extensions": "",
+   "week": 23
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "q_w23_intro",
+   "title": "Week 23 Module Intro",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#1B3358; border-bottom:4px dashed #F2CB6A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>MODULE INTRO</strong></div><div style=\"font-family:'Merriweather',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Module Intro</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">2 questions · survey · one attempt</div></div><div style=\"text-align:center; margin:0 0 18px; color:#F2CB6A; font-size:20px; line-height:1;\">— ✓ —<div style=\"border-top:1px solid #A02B22; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #1B3358; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#1B3358; color:#FFFFFF; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Essential question</strong></div><p style=\"font-family:'Merriweather',Georgia,'Times New Roman',serif; font-size:22px; color:#1B2434; line-height:1.4; margin:0;\">How is Texas government organized, and what do its offices ask of the people who hold them?</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #A02B22; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A02B22; color:#FFFFFF; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Before you open this week's lessons, read the Module Map, then answer these two questions. This survey is not graded, and a guess is fine. Your teacher reads the answers to see what the class already thinks.</p></div></div>",
+   "quiz_type": "survey",
+   "allowed_attempts": 1,
+   "shuffle_answers": false,
+   "show_correct_answers": true,
+   "published": true,
+   "week": 23,
+   "questions": [
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">This week's essential question is: How is Texas government organized, and what do its offices ask of the people who hold them? Write two or three sentences with your best first answer, even if it is a guess.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Have you read this week's Module Map, and do you know what you need to turn in?</p>",
+     "points": 0,
+     "answers": [
+      {
+       "text": "Yes, I have read it and I know what is due.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "I read it, but I have a question about what is due.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Not yet. I will read it now.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "q_w23_reading",
+   "title": "Week 23 Reading Quiz",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#1B3358; border-bottom:4px dashed #F2CB6A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>READING QUIZ</strong></div><div style=\"font-family:'Merriweather',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Reading Quiz</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">7 questions · 7 points · 2 attempts</div></div><div style=\"text-align:center; margin:0 0 18px; color:#F2CB6A; font-size:20px; line-height:1;\">— ✓ —<div style=\"border-top:1px solid #A02B22; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #1B3358; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#1B3358; color:#FFFFFF; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Before you start</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">Read both lessons before you start. Choose the best answer for each question. You may take this quiz twice, and your higher score counts.</p></div></div>",
+   "quiz_type": "assignment",
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": false,
+   "published": true,
+   "week": 23,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">The poll tax was a small fee to some people and a large one to others. Which groups does the lesson say could not easily afford it?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Only wealthy landowners and merchants in the largest cities, who were taxed more than anyone else.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Only people who lived in the Hill Country and near the coast.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Many Black Texans, many Mexican Americans, and many poor white farmers.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Only women, until they won the right to vote in 1919.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">In much of the 1900s, the Democratic primary often decided who would hold office in Texas. Why did that make the white primary so powerful?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Primary elections were against the law in Texas, so only the general election mattered at all.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Republicans always won the Democratic primary by a large margin.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The primary was held only one time in every ten years.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Keeping Black voters out of the primary kept them out of the real contest.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">In Smith v. Allwright (1944), what did the Supreme Court decide?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "The Court decided that the poll tax must be ended in every county of the state.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Women could vote in primary elections in Texas.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The voting age should be lowered from 21 to 18.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "A party could not keep voters out of a primary because of race.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">A teachers' association meets with lawmakers to argue for a bill about school funding. Which description fits?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "It is a political party, because it works to win elections and to place its own members in office.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It is an interest group, because it tries to shape one issue rather than win elections.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "It is a jury, because it hears evidence and decides what the facts are.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It is a commissioners court, because it sets a county budget and tax rate.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">In 1941 the House extended the draft by a single vote, 203 to 202, after Sam Rayburn worked to hold his members together. What can you infer?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "The draft had very little effect on the strength of the army.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Rayburn opposed extending the draft and voted against it himself.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Without that vote, the army might have fallen apart before Pearl Harbor.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Texas leaders had very little influence over the decisions made in Washington.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Which statement best sums up what the four leaders had in common?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Great wealth and fame from a very young age, along with a wish to be famous above all else.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Preparation, courage, persistence, and service to something bigger than themselves.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "A strong wish to hold office for its own sake and no other.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "A refusal to work with anyone who belonged to another party.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Eisenhower was born in Denison, Texas, but his family moved to Kansas when he was a toddler. Which statement is best supported?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "He is tied to Texas by birth, though he grew up elsewhere.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "He served for years as a senator from Texas, though he was born in Kansas.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "He was born in a small town in Kansas.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "He taught Mexican American children in Cotulla.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ],
+   "group": "ag_homework"
+  },
+  {
+   "id": "q_w23_outro",
+   "title": "Week 23 Module Outro",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#1B3358; border-bottom:4px dashed #F2CB6A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>MODULE OUTRO</strong></div><div style=\"font-family:'Merriweather',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Module Outro</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">4 questions · survey · one attempt</div></div><div style=\"text-align:center; margin:0 0 18px; color:#F2CB6A; font-size:20px; line-height:1;\">— ✓ —<div style=\"border-top:1px solid #A02B22; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #1B3358; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#1B3358; color:#FFFFFF; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Essential question</strong></div><p style=\"font-family:'Merriweather',Georgia,'Times New Roman',serif; font-size:22px; color:#1B2434; line-height:1.4; margin:0;\">How is Texas government organized, and what do its offices ask of the people who hold them?</p></div><div style=\"background:#FBF9F2; border:1px solid #D8DCD2; border-top:4px solid #A02B22; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#A02B22; color:#FFFFFF; font-family:'Roboto Slab',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#1B2434; line-height:1.6; margin:0 0 10px;\">When you have finished this week's lessons, quiz, and primary source assessment, answer these four questions. This survey is not graded. Your teacher reads the answers to see what is clear and what needs more work.</p></div></div>",
+   "quiz_type": "survey",
+   "allowed_attempts": 1,
+   "shuffle_answers": false,
+   "show_correct_answers": true,
+   "published": true,
+   "week": 23,
+   "questions": [
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Here is the question again: How is Texas government organized, and what do its offices ask of the people who hold them? Answer it now in three or four sentences, using what you learned this week.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">How well do you understand this week's material?</p>",
+     "points": 0,
+     "answers": [
+      {
+       "text": "5: I could explain this week to a friend, with examples.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "4: I understand most of it and could explain the main events.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "3: I understand some of it, but parts are fuzzy.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "2: I understand only a little of it.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "1: I am lost and need help.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">What is one thing from this week that is still unclear? If everything is clear, write what you found most interesting.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Choose one person from this week's lessons. Which of these virtues did you see in what that person did: courage, courtesy, honesty, perseverance, self-government, service, or responsibility? Name the person, the virtue, and what they did.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  }
+ ],
+ "discussions": [],
+ "files": [],
+ "modules": [
+  {
+   "id": "m_23",
+   "title": "Week 23: Civic Duties and Offices",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "page",
+     "published": true,
+     "ref": "p_w23_module_map",
+     "title": "Week 23 Module Map: Civic Duties and Offices"
+    },
+    {
+     "type": "quiz",
+     "published": true,
+     "ref": "q_w23_intro",
+     "title": "Week 23 Module Intro",
+     "week": 23,
+     "completion": "must_submit"
+    },
+    {
+     "type": "page",
+     "published": true,
+     "ref": "p_w23_lesson_1",
+     "title": "Week 23 Lesson 1: Civics Duties in Texas",
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "published": true,
+     "ref": "p_w23_lesson_2",
+     "title": "Week 23 Lesson 2: Texas Leaders in Action",
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "quiz",
+     "published": true,
+     "ref": "q_w23_reading",
+     "title": "Week 23 Reading Quiz",
+     "week": 23,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "published": true,
+     "ref": "a_w23_primary_source",
+     "title": "Week 23 Primary Source Assessment",
+     "week": 23,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "published": true,
+     "ref": "a_w23_vr",
+     "title": "Week 23 VR: Votes and Leaders",
+     "week": 23,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "published": true,
+     "ref": "q_w23_outro",
+     "title": "Week 23 Module Outro",
+     "week": 23,
+     "completion": "must_submit"
+    }
+   ]
+  }
+ ],
+ "source": {
+  "note": "Sparkled edition of one week of Grade 7 Texas History, Spring Semester. Read from Canvas course 275 (optimaoaoteam.instructure.com, naming authority; titles, order, quiz questions) with _build/pull_canvas.py on 2026-12-05; the sparkled module, not its \"(Unsparkled)\" twin. Ids, points, groups, rubrics and weeks match the semester kit so importing an edition updates items in place; the VR write-up is new (id a_w23_vr, group ag_vr, rubric r_vr). Lessons are iframe pages on https://optimaondemand.github.io/optima-history/."
+ }
+}

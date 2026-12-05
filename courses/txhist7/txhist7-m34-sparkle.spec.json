@@ -1,0 +1,703 @@
+{
+ "course": {
+  "title": "Grade 7 Texas History, Week 34: Austin and the Rise of Tech (Sparkle)",
+  "code": "txhist7",
+  "default_view": "wiki",
+  "weighted": true,
+  "announcements_on_home": false
+ },
+ "assignment_groups": [
+  {
+   "id": "ag_homework",
+   "title": "Homework",
+   "weight": 60.0
+  },
+  {
+   "id": "ag_projects",
+   "title": "Projects & Milestones",
+   "weight": 30.0
+  },
+  {
+   "id": "ag_vr",
+   "title": "VR",
+   "weight": 10.0
+  }
+ ],
+ "rubrics": [
+  {
+   "id": "r_primary_source",
+   "title": "Primary Source Assessment Rubric",
+   "free_form_comments": false,
+   "criteria": [
+    {
+     "description": "Understanding of the material",
+     "long_description": "Shows accurate, specific knowledge from the lessons and the source.",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "Accurate and specific, with details from both the lessons and the source.",
+       "long_description": "",
+       "points": 6.0
+      },
+      {
+       "description": "Mostly accurate, with some detail.",
+       "long_description": "",
+       "points": 4.5
+      },
+      {
+       "description": "Some accurate ideas, but vague or incomplete.",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Little accurate knowledge shown, or the source is ignored.",
+       "long_description": "",
+       "points": 1.5
+      }
+     ]
+    },
+    {
+     "description": "Quality of reasoning",
+     "long_description": "Explains how and why, and connects the evidence to the question.",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "Clear explanation that connects evidence to a conclusion.",
+       "long_description": "",
+       "points": 6.0
+      },
+      {
+       "description": "Some explanation; the connection is partly stated.",
+       "long_description": "",
+       "points": 4.5
+      },
+      {
+       "description": "States a conclusion with little explanation.",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "No reasoning shown, or reasoning does not fit the question.",
+       "long_description": "",
+       "points": 1.5
+      }
+     ]
+    },
+    {
+     "description": "Clarity and precision of expression",
+     "long_description": "Writes clearly, in the student&#39;s own words, with precise terms.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Clear, organized, in own words, with correct terms.",
+       "long_description": "",
+       "points": 4.0
+      },
+      {
+       "description": "Mostly clear; some vague or misused terms.",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Hard to follow in places.",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Unclear, or copied from the source.",
+       "long_description": "",
+       "points": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r_vr",
+   "title": "VR Rubric",
+   "free_form_comments": false,
+   "criteria": [
+    {
+     "description": "Displays built and placed",
+     "long_description": "Every label is made and placed with the name it belongs to.",
+     "points": 3.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 1.5
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Spoken reasons use facts from the lessons",
+     "long_description": "On the recording, each placed label gets a reason that uses facts from the lessons.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 4.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Recording and snapshot submitted",
+     "long_description": "Both the walk-through recording and the snapshot are submitted.",
+     "points": 1.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 1.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 0.5
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Reflection",
+     "long_description": "The reflection says which label was hardest to place and what in the lessons settled it.",
+     "points": 2.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 1.0
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "id": "p_w34_module_map",
+   "title": "Week 34 Module Map: Austin and the Rise of Tech",
+   "slug": "week-34-module-map-austin-and-the-rise-of-tech",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#22333B; border-bottom:4px dashed #E0A24A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>WEEK 34 · MODULE MAP</strong></div><div style=\"font-family:'Saira Stencil One',Impact,'Arial Narrow',sans-serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Week 34 Module Map: Austin and the Rise of Tech</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">Quarter 4: Convergence and Divergence</div></div><div style=\"text-align:center; margin:0 0 18px; color:#E0A24A; font-size:20px; line-height:1;\">—•—•—<div style=\"border-top:1px solid #8A4B1F; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #8A4B1F; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><p style=\"font-size:17px; color:#1F2A30; line-height:1.6; margin:0 0 10px;\">Mid-century convergence peaks, and the divergence quietly starts in the one Texas city that ends up least like the rest of the state.</p></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #22333B; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#22333B; color:#FFFFFF; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Your lessons this week</strong></div><ul style=\"font-size:17px; color:#1F2A30; line-height:1.7; margin:0;\"><li><strong>Lesson 1:</strong> Austin Becomes a Tech Town</li><li><strong>Lesson 2:</strong> Austin's Live Music and Cultural Scene</li></ul></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #8A4B1F; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A4B1F; color:#FFFFFF; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What to turn in</strong></div><ul style=\"font-size:17px; color:#1F2A30; line-height:1.7; margin:0;\"><li><strong>Reading quiz:</strong> Week 34 Reading Quiz</li><li><strong>Primary source assessment:</strong> Week 34 Primary Source Assessment</li><li><strong>VR write-up:</strong> Week 34 VR Write-Up, based on your immersive session</li></ul></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #E0A24A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#E0A24A; color:#1F2A30; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Keep going all quarter</strong></div><p style=\"font-size:17px; color:#1F2A30; line-height:1.6; margin:0 0 10px;\">Read each lesson all the way through before you start the quiz. The read-aloud player at the top of each lesson can help you follow along, and the speaker button next to each vocabulary word plays its pronunciation.</p></div></div>",
+   "front_page": false,
+   "published": true
+  },
+  {
+   "id": "p_w34_lesson_1",
+   "title": "Week 34 Lesson 1: Austin Becomes a Tech Town",
+   "slug": "week-34-lesson-1-austin-becomes-a-tech-town",
+   "html": "<p style=\"font-size: 16px; color: #1a2340; line-height: 1.6; margin: 0 0 12px 0;\">Read the lesson below. When you finish, mark this page as done.</p>\n<iframe src=\"https://optimaondemand.github.io/optima-history/texas-wwii-postwar/austin-becomes-a-tech-town.html\" title=\"Austin Becomes a Tech Town\" width=\"100%\" height=\"2881\" style=\"border: 1px solid #D0D9E8; border-radius: 8px; display: block;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>\n<p style=\"font-size: 14px; color: #6b7a99; line-height: 1.5; margin: 12px 0 0 0;\">If the lesson does not load, <a href=\"https://optimaondemand.github.io/optima-history/texas-wwii-postwar/austin-becomes-a-tech-town.html\" target=\"_blank\">open it in a new tab</a>.</p>\n",
+   "front_page": false,
+   "published": true
+  },
+  {
+   "id": "p_w34_lesson_2",
+   "title": "Week 34 Lesson 2: Austin's Live Music and Cultural Scene",
+   "slug": "week-34-lesson-2-austins-live-music-and-cultural-scene",
+   "html": "<p style=\"font-size: 16px; color: #1a2340; line-height: 1.6; margin: 0 0 12px 0;\">Read the lesson below. When you finish, mark this page as done.</p>\n<iframe src=\"https://optimaondemand.github.io/optima-history/texas-wwii-postwar/austin-s-live-music-and-cultural-scene.html\" title=\"Austin's Live Music and Cultural Scene\" width=\"100%\" height=\"2889\" style=\"border: 1px solid #D0D9E8; border-radius: 8px; display: block;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>\n<p style=\"font-size: 14px; color: #6b7a99; line-height: 1.5; margin: 12px 0 0 0;\">If the lesson does not load, <a href=\"https://optimaondemand.github.io/optima-history/texas-wwii-postwar/austin-s-live-music-and-cultural-scene.html\" target=\"_blank\">open it in a new tab</a>.</p>\n",
+   "front_page": false,
+   "published": true
+  }
+ ],
+ "assignments": [
+  {
+   "id": "a_w34_primary_source",
+   "title": "Week 34 Primary Source Assessment",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#22333B; border-bottom:4px dashed #E0A24A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>PRIMARY SOURCE ASSESSMENT</strong></div><div style=\"font-family:'Saira Stencil One',Impact,'Arial Narrow',sans-serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Primary Source Assessment</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">16 points · written answers · one turn-in</div></div><div style=\"text-align:center; margin:0 0 18px; color:#E0A24A; font-size:20px; line-height:1;\">—•—•—<div style=\"border-top:1px solid #8A4B1F; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #8A4B1F; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A4B1F; color:#FFFFFF; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#1F2A30; line-height:1.6; margin:0 0 10px;\">Read the sources below. Then answer both questions in 3 to 5 sentences each, in your own words. Use what you learned in the lessons as well as what the source says. Your teacher will score your answers with the rubric on this page.</p><p style=\"font-size:17px; color:#1F2A30; line-height:1.6; margin:0 0 10px;\">Open the lessons Austin Becomes a Tech Town and Austin's Live Music and Cultural Scene, and use your highlights and notes in My Notebook to help you. Type your answers in the text box, and write the question number before each one. Read the rubric at the bottom, check your answers against it, then submit.</p></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #E0A24A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#E0A24A; color:#1F2A30; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Source A</strong></div><div style=\"font-size:15px; color:#4A5A62; font-style:italic; margin-bottom:10px;\">Texas Senate Resolution 118, 85th Legislature, First Called Session (2017), \"In Memory of Mark Wells White Jr.\" (excerpt)</div><blockquote style=\"margin:0 0 8px; padding:10px 16px; border-left:4px solid #E0A24A; background:#F1ECE6; font-size:17px; line-height:1.65; color:#1F2A30;\">During Governor White's tenure, he grappled with the state's struggling economy due to disruptions in the oil market and the collapse of the savings and loan industry, which led to drastically reduced revenues for the state; however, he welcomed the era of new technology, and he is noted for embracing diversification of the state's economy and for the major role he played in the recruitment to Austin of the research conglomerate MCC.</blockquote></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #E0A24A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#E0A24A; color:#1F2A30; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Source B</strong></div><div style=\"font-size:15px; color:#4A5A62; font-style:italic; margin-bottom:10px;\">Texas Senate Resolution 99, 75th Legislature (1997), welcoming the Legislature to the Great Austin Bash (excerpts)</div><blockquote style=\"margin:0 0 8px; padding:10px 16px; border-left:4px solid #E0A24A; background:#F1ECE6; font-size:17px; line-height:1.65; color:#1F2A30;\">Emerging from a quiet city with a small-town atmosphere to a large, metropolitan seat of government, Austin is home to several outstanding educational institutions and has become a prime site for high-tech businesses.<br><br>Widely known for its diverse music community and live music scene, Austin is alive with the sounds of jazz, country/western, reggae, swing, rock, and blues that can be heard in the various clubs around the city as well as night spots along the city's famous Sixth Street.<br><br>Providing the musical entertainment at the event will be singer-songwriter Jerry Jeff Walker and the western swing music of Asleep at the Wheel, assuring guests of an enjoyable, Texas-style evening filled with the unique hospitality for which the Lone Star State is famous.</blockquote></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #8A4B1F; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A4B1F; color:#FFFFFF; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Question 1</strong></div><p style=\"font-size:17px; color:#1F2A30; line-height:1.6; margin:0 0 10px;\">Using the source and the lesson, explain why Texas leaders wanted to bring a research consortium like MCC to Austin in the 1980s.</p></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #8A4B1F; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A4B1F; color:#FFFFFF; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Question 2</strong></div><p style=\"font-size:17px; color:#1F2A30; line-height:1.6; margin:0 0 10px;\">Using the source and the lesson, explain how Austin's live music scene came to be part of the way the city presented itself to the state's lawmakers.</p></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #22333B; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#22333B; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Rubric</strong></div><table style=\"border-collapse:collapse; width:100%; margin-top:6px;\"><tbody><tr><th style=\"border:1px solid #D9D2C3; padding:8px; text-align:left; vertical-align:top; background:#F1ECE6; font-size:14px; width:22%;\">Understanding of the material<br><span style=\" color:#4A5A62;\">Shows accurate, specific knowledge from the lessons and the source.</span><br><span style=\"color:#8A4B1F;\">6.0 pts</span></th><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>6.0 pts</strong><br>Accurate and specific, with details from both the lessons and the source.</td><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.5 pts</strong><br>Mostly accurate, with some detail.</td><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>Some accurate ideas, but vague or incomplete.</td><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>Little accurate knowledge shown, or the source is ignored.</td></tr><tr><th style=\"border:1px solid #D9D2C3; padding:8px; text-align:left; vertical-align:top; background:#F1ECE6; font-size:14px; width:22%;\">Quality of reasoning<br><span style=\" color:#4A5A62;\">Explains how and why, and connects the evidence to the question.</span><br><span style=\"color:#8A4B1F;\">6.0 pts</span></th><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>6.0 pts</strong><br>Clear explanation that connects evidence to a conclusion.</td><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.5 pts</strong><br>Some explanation; the connection is partly stated.</td><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>States a conclusion with little explanation.</td><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>No reasoning shown, or reasoning does not fit the question.</td></tr><tr><th style=\"border:1px solid #D9D2C3; padding:8px; text-align:left; vertical-align:top; background:#F1ECE6; font-size:14px; width:22%;\">Clarity and precision of expression<br><span style=\" color:#4A5A62;\">Writes clearly, in the student's own words, with precise terms.</span><br><span style=\"color:#8A4B1F;\">4.0 pts</span></th><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.0 pts</strong><br>Clear, organized, in own words, with correct terms.</td><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>Mostly clear; some vague or misused terms.</td><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>2.0 pts</strong><br>Hard to follow in places.</td><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.0 pts</strong><br>Unclear, or copied from the source.</td></tr></tbody></table></div></div>",
+   "points": 16.0,
+   "grading_type": "points",
+   "submission_types": "online_text_entry",
+   "group": "ag_homework",
+   "rubric": "r_primary_source",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "allowed_extensions": "",
+   "week": 34
+  },
+  {
+   "id": "a_w34_vr",
+   "title": "Week 34 VR: Why Austin, and the Live Music Capital",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#22333B; border-bottom:4px dashed #E0A24A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>WEEK 34 · VR SESSION</strong></div><div style=\"font-family:'Saira Stencil One',Impact,'Arial Narrow',sans-serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Why Austin, and the Live Music Capital</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">Week 34 · Austin and the rise of tech · about 30 minutes (about 25 in your headset) · 10 points</div></div><div style=\"text-align:center; margin:0 0 18px; color:#E0A24A; font-size:20px; line-height:1;\">—•—•—<div style=\"border-top:1px solid #8A4B1F; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #22333B; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#22333B; color:#FFFFFF; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Before you start</strong></div><p style=\"font-size:17px; color:#1F2A30; line-height:1.6; margin:0 0 10px;\">Look back at this week's two lessons, and use your highlights and notes in My Notebook to help you with your labels. Then follow the parts below, and submit your recording, your snapshot and your reflection. Read the rubric at the bottom before you submit.</p></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #8A4B1F; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A4B1F; color:#FFFFFF; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What you're doing</strong></div><p style=\"font-size:17px; color:#1F2A30; line-height:1.6; margin:0 0 10px;\">You will build a display of three reasons Austin became a tech town. Then you will lay seven steps in Austin's music story along a line, in order. You will walk both and explain them out loud. Your recording is the work.</p></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #22333B; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#22333B; color:#FFFFFF; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What you'll need</strong></div><ul style=\"font-size:17px; color:#1F2A30; line-height:1.7; margin:0 0 10px;\"><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written on paper</li><li>About 30 minutes</li></ul></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #22333B; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#22333B; color:#FFFFFF; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>How to join</strong></div><table style=\"border-collapse:collapse; width:100%; margin:0 0 10px;\"><tbody><tr><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:15px; color:#1F2A30; background:#F1ECE6; width:22%;\"><strong>Platform</strong></td><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:15px; color:#1F2A30;\">Arthur</td></tr><tr><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:15px; color:#1F2A30; background:#F1ECE6; width:22%;\"><strong>Device</strong></td><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:15px; color:#1F2A30;\">VR headset or desktop</td></tr><tr><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:15px; color:#1F2A30; background:#F1ECE6; width:22%;\"><strong>Room</strong></td><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:15px; color:#1F2A30;\">Optima Gallery</td></tr><tr><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:15px; color:#1F2A30; background:#F1ECE6; width:22%;\"><strong>Start</strong></td><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:15px; color:#1F2A30;\">Wherever you arrive. The room has no signs, so everything you need is on this page.</td></tr></tbody></table></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #8A4B1F; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A4B1F; color:#FFFFFF; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 1: Before you go in (5 minutes)</strong></div><p style=\"font-size:17px; color:#1F2A30; line-height:1.6; margin:0 0 10px;\">Write each short label on paper.</p><p style=\"font-family:'Share Tech Mono','Courier New',monospace; font-size:16px; color:#8A4B1F; margin:14px 0 6px;\"><strong>Set A: Why Austin?</strong></p><ul style=\"font-size:17px; color:#1F2A30; line-height:1.7; margin:0 0 10px;\"><li>Name labels: A joint offer / Early plants / Selling straight to customers</li><li>Item labels:<ol style=\"margin:4px 0;\"><li>Why Dell's computers cost less</li><li>Won MCC over Atlanta and San Diego</li><li>IBM, Texas Instruments and Motorola</li><li>Built a pool of skilled workers</li></ol></li></ul><p style=\"font-family:'Share Tech Mono','Courier New',monospace; font-size:16px; color:#8A4B1F; margin:14px 0 6px;\"><strong>Set B: Seven steps (a line)</strong></p><ul style=\"font-size:17px; color:#1F2A30; line-height:1.7; margin:0 0 10px;\"><li>Start label: START</li><li>Event labels, listed here in no order:<ol style=\"margin:4px 0;\"><li>SXSW starts</li><li>Antone's opens</li><li>Armadillo World Headquarters opens</li><li>Willie Nelson moves back</li><li>Live Music Capital named</li><li>Pilot for Austin City Limits</li><li>The Armadillo closes</li></ol></li></ul><p style=\"font-size:17px; color:#1F2A30; line-height:1.6; margin:0 0 10px;\">Also write one sentence: What did Austin's tech story and its music story have in common?</p></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #8A4B1F; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A4B1F; color:#FFFFFF; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 2: Build your displays (about 15 minutes)</strong></div><ol style=\"font-size:17px; color:#1F2A30; line-height:1.7; margin:0 0 10px;\"><li>Choose three objects for Set A. Make a label for each name and attach it.</li><li>Make the four item labels. Place each next to the name it belongs with.</li><li>Pick a long open stretch. Make a START label. Make the seven event labels and place them along it, earliest first.</li></ol></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #8A4B1F; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A4B1F; color:#FFFFFF; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 3: Walk and explain (about 7 minutes)</strong></div><ol style=\"font-size:17px; color:#1F2A30; line-height:1.7; margin:0 0 10px;\"><li>Start your walk-through recording.</li><li>Walk Set A. At each name, read the item and give one reason from the lesson.</li><li>Walk Set B from START. At each step, say what happened.</li><li>Stop the recording. Take a snapshot of the finished room and save it as <code>W34_LastName</code>.</li></ol></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #8A4B1F; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A4B1F; color:#FFFFFF; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 4: After you take the headset off (3 minutes)</strong></div><p style=\"font-size:17px; color:#1F2A30; line-height:1.6; margin:0 0 10px;\">In 3 or 4 sentences, say which label was hardest to place and what in the lessons settled it. Add your sentence from Part 1.</p></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #E0A24A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#E0A24A; color:#1F2A30; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What to submit</strong></div><p style=\"font-size:17px; color:#1F2A30; line-height:1.6; margin:0 0 10px;\">Your recording, your snapshot, and your reflection in the text box.</p></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #E0A24A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#E0A24A; color:#1F2A30; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>If you get stuck</strong></div><p style=\"font-size:17px; color:#1F2A30; line-height:1.6; margin:0 0 10px;\">Submit what you have with a note about what stopped you.</p></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #22333B; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#22333B; color:#FFFFFF; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Rubric</strong></div><table style=\"border-collapse:collapse; width:100%; margin-top:6px;\"><tbody><tr><th style=\"border:1px solid #D9D2C3; padding:8px; text-align:left; vertical-align:top; background:#F1ECE6; font-size:14px; width:22%;\">Displays built and placed<br><span style=\"color:#4A5A62;\">Every label is made and placed with the name it belongs to.</span><br><span style=\"color:#8A4B1F;\">3.0 pts</span></th><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>Partly</td><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr><tr><th style=\"border:1px solid #D9D2C3; padding:8px; text-align:left; vertical-align:top; background:#F1ECE6; font-size:14px; width:22%;\">Spoken reasons use facts from the lessons<br><span style=\"color:#4A5A62;\">On the recording, each placed label gets a reason that uses facts from the lessons.</span><br><span style=\"color:#8A4B1F;\">4.0 pts</span></th><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>2.0 pts</strong><br>Partly</td><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr><tr><th style=\"border:1px solid #D9D2C3; padding:8px; text-align:left; vertical-align:top; background:#F1ECE6; font-size:14px; width:22%;\">Recording and snapshot submitted<br><span style=\"color:#4A5A62;\">Both the walk-through recording and the snapshot are submitted.</span><br><span style=\"color:#8A4B1F;\">1.0 pts</span></th><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.5 pts</strong><br>Partly</td><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr><tr><th style=\"border:1px solid #D9D2C3; padding:8px; text-align:left; vertical-align:top; background:#F1ECE6; font-size:14px; width:22%;\">Reflection<br><span style=\"color:#4A5A62;\">The reflection says which label was hardest to place and what in the lessons settled it.</span><br><span style=\"color:#8A4B1F;\">2.0 pts</span></th><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>2.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.0 pts</strong><br>Partly</td><td style=\"border:1px solid #D9D2C3; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr></tbody></table></div></div>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag_vr",
+   "rubric": "r_vr",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "allowed_extensions": "",
+   "week": 34
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "q_w34_intro",
+   "title": "Week 34 Module Intro",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#22333B; border-bottom:4px dashed #E0A24A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>MODULE INTRO</strong></div><div style=\"font-family:'Saira Stencil One',Impact,'Arial Narrow',sans-serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Module Intro</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">2 questions · survey · one attempt</div></div><div style=\"text-align:center; margin:0 0 18px; color:#E0A24A; font-size:20px; line-height:1;\">—•—•—<div style=\"border-top:1px solid #8A4B1F; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #22333B; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#22333B; color:#FFFFFF; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Essential question</strong></div><p style=\"font-family:'Saira Stencil One',Impact,'Arial Narrow',sans-serif; font-size:22px; color:#1F2A30; line-height:1.4; margin:0;\">How did Austin become a center of technology?</p></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #8A4B1F; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A4B1F; color:#FFFFFF; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#1F2A30; line-height:1.6; margin:0 0 10px;\">Before you open this week's lessons, read the Module Map, then answer these two questions. This survey is not graded, and a guess is fine. Your teacher reads the answers to see what the class already thinks.</p></div></div>",
+   "quiz_type": "survey",
+   "allowed_attempts": 1,
+   "shuffle_answers": false,
+   "show_correct_answers": true,
+   "published": true,
+   "week": 34,
+   "questions": [
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">This week's essential question is: How did Austin become a center of technology? Write two or three sentences with your best first answer, even if it is a guess.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Have you read this week's Module Map, and do you know what you need to turn in?</p>",
+     "points": 0,
+     "answers": [
+      {
+       "text": "Yes, I have read it and I know what is due.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "I read it, but I have a question about what is due.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Not yet. I will read it now.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "q_w34_reading",
+   "title": "Week 34 Reading Quiz",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#22333B; border-bottom:4px dashed #E0A24A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>READING QUIZ</strong></div><div style=\"font-family:'Saira Stencil One',Impact,'Arial Narrow',sans-serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Reading Quiz</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">7 questions · 7 points · 2 attempts</div></div><div style=\"text-align:center; margin:0 0 18px; color:#E0A24A; font-size:20px; line-height:1;\">—•—•—<div style=\"border-top:1px solid #8A4B1F; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #22333B; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#22333B; color:#FFFFFF; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Before you start</strong></div><p style=\"font-size:17px; color:#1F2A30; line-height:1.6; margin:0 0 10px;\">Read both lessons before you start. Choose the best answer for each question. You may take this quiz twice, and your higher score counts.</p></div></div>",
+   "quiz_type": "assignment",
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": false,
+   "published": true,
+   "week": 34,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Why did American computer companies form the MCC in 1983?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "The federal government ordered them to merge into one company that would be run by the army.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "They wanted to move their factories to Mexico to cut their costs.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The University of Texas needed money from them to build new labs.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "They worried that Japan's plan for new computers would let it take the lead.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Austin won MCC over cities such as Atlanta and San Diego. What helped it win?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Austin already had more computer factories than any rival city, so it won without making any offer.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The University of Texas, the governor, and local leaders joined to make an offer.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Austin had a seaport where large ships could dock and unload goods.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Austin was at that time the capital of the whole United States.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">MCC's research had mixed success. Why does the lesson still say it mattered to Austin?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "It beat Japan's computer project and won the race outright.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The people it brought stayed, and some started new companies.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "It built the city's main airport and its largest highway.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It made Dell Computer into an agency of the Texas government.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">In 2000 and 2001, many Austin internet companies failed, and the industry recovered. What does this suggest about Austin's tech sector?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Technology companies never fail when they are located in a college town, and Austin's firms did not fail.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Austin had no tech workers left in the city after the year 2001.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "A city built on a new industry must be ready for swings, but skilled workers helped it recover.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The University closed its engineering school after the internet bust ended.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Audiences at the Armadillo included college students, hippies, and ranchers. What does this show about Austin's music scene?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "It kept students out of its shows and played only for adults who came from other parts of the state.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It played only classical music in the old armory building at night.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It crossed lines between rock fans and country fans that kept other Texas scenes apart.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "It was run by the big Nashville studios and sent its profits there.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Austin City Limits began regular broadcasts in 1975. How did it help Austin's music?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "It showed viewers across the country what was happening in Austin.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "It put an end to outlaw country music in the state and sent its singers back to Nashville.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It kept the local bands from ever going out on tour.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It was shown only inside the city limits of Austin.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Why do students play such a large part in Austin's live-music scene?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "The university bans musicians from performing on or near its campus.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Tens of thousands of undergraduates make a ready audience on any night.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Students are paid by the city to play at all of the clubs.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The state forbids bands from touring anywhere outside of Austin.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ],
+   "group": "ag_homework"
+  },
+  {
+   "id": "q_w34_outro",
+   "title": "Week 34 Module Outro",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#22333B; border-bottom:4px dashed #E0A24A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>MODULE OUTRO</strong></div><div style=\"font-family:'Saira Stencil One',Impact,'Arial Narrow',sans-serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Module Outro</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">4 questions · survey · one attempt</div></div><div style=\"text-align:center; margin:0 0 18px; color:#E0A24A; font-size:20px; line-height:1;\">—•—•—<div style=\"border-top:1px solid #8A4B1F; margin-top:6px;\"></div></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #22333B; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#22333B; color:#FFFFFF; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Essential question</strong></div><p style=\"font-family:'Saira Stencil One',Impact,'Arial Narrow',sans-serif; font-size:22px; color:#1F2A30; line-height:1.4; margin:0;\">How did Austin become a center of technology?</p></div><div style=\"background:#FBF9F2; border:1px solid #D9D2C3; border-top:4px solid #8A4B1F; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A4B1F; color:#FFFFFF; font-family:'Share Tech Mono','Courier New',monospace; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#1F2A30; line-height:1.6; margin:0 0 10px;\">When you have finished this week's lessons, quiz, and primary source assessment, answer these four questions. This survey is not graded. Your teacher reads the answers to see what is clear and what needs more work.</p></div></div>",
+   "quiz_type": "survey",
+   "allowed_attempts": 1,
+   "shuffle_answers": false,
+   "show_correct_answers": true,
+   "published": true,
+   "week": 34,
+   "questions": [
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Here is the question again: How did Austin become a center of technology? Answer it now in three or four sentences, using what you learned this week.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">How well do you understand this week's material?</p>",
+     "points": 0,
+     "answers": [
+      {
+       "text": "5: I could explain this week to a friend, with examples.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "4: I understand most of it and could explain the main events.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "3: I understand some of it, but parts are fuzzy.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "2: I understand only a little of it.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "1: I am lost and need help.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">What is one thing from this week that is still unclear? If everything is clear, write what you found most interesting.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Choose one person from this week's lessons. Which of these virtues did you see in what that person did: courage, courtesy, honesty, perseverance, self-government, service, or responsibility? Name the person, the virtue, and what they did.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  }
+ ],
+ "discussions": [],
+ "files": [],
+ "modules": [
+  {
+   "id": "m_34",
+   "title": "Week 34: Austin and the Rise of Tech",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "page",
+     "published": true,
+     "ref": "p_w34_module_map",
+     "title": "Week 34 Module Map: Austin and the Rise of Tech"
+    },
+    {
+     "type": "quiz",
+     "published": true,
+     "ref": "q_w34_intro",
+     "title": "Week 34 Module Intro",
+     "week": 34,
+     "completion": "must_submit"
+    },
+    {
+     "type": "page",
+     "published": true,
+     "ref": "p_w34_lesson_1",
+     "title": "Week 34 Lesson 1: Austin Becomes a Tech Town",
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "published": true,
+     "ref": "p_w34_lesson_2",
+     "title": "Week 34 Lesson 2: Austin's Live Music and Cultural Scene",
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "quiz",
+     "published": true,
+     "ref": "q_w34_reading",
+     "title": "Week 34 Reading Quiz",
+     "week": 34,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "published": true,
+     "ref": "a_w34_primary_source",
+     "title": "Week 34 Primary Source Assessment",
+     "week": 34,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "published": true,
+     "ref": "a_w34_vr",
+     "title": "Week 34 VR: Why Austin, and the Live Music Capital",
+     "week": 34,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "published": true,
+     "ref": "q_w34_outro",
+     "title": "Week 34 Module Outro",
+     "week": 34,
+     "completion": "must_submit"
+    }
+   ]
+  }
+ ],
+ "source": {
+  "note": "Sparkled edition of one week of Grade 7 Texas History, Spring Semester. Read from Canvas course 275 (optimaoaoteam.instructure.com, naming authority; titles, order, quiz questions) with _build/pull_canvas.py on 2026-12-05; the sparkled module, not its \"(Unsparkled)\" twin. Ids, points, groups, rubrics and weeks match the semester kit so importing an edition updates items in place; the VR write-up is new (id a_w34_vr, group ag_vr, rubric r_vr). Lessons are iframe pages on https://optimaondemand.github.io/optima-history/."
+ }
+}

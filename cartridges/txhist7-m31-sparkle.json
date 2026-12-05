@@ -1,0 +1,201 @@
+{
+ "id": "txhist7-m31-sparkle",
+ "label": "Boom, Bust, and the Great Depression · Sparkle",
+ "code": "txhist7",
+ "title": "Grade 7 Texas History, Week 31: Boom, Bust, and the Great Depression (Sparkle)",
+ "file": "cartridges/txhist7-m31-sparkle.imscc",
+ "bytes": 33938,
+ "version": "2026.12.05",
+ "built": "2026-12-05T16:04:47",
+ "front_page": "wiki_content/course-home.html",
+ "items": 8,
+ "modules": [
+  {
+   "id": "m_31",
+   "title": "Week 31: Boom, Bust, and the Great Depression",
+   "gid": "gb037590d5f16a1c43e91af9348562746",
+   "published": true,
+   "items": 8,
+   "xml": "course_settings/module_meta.xml"
+  }
+ ],
+ "counts": {
+  "pages": 4,
+  "assignments": 2,
+  "quizzes": 3,
+  "discussions": 0,
+  "files": 0,
+  "modules": 1,
+  "items": 8
+ },
+ "weights": [
+  {
+   "title": "Homework",
+   "weight": 60.0
+  },
+  {
+   "title": "Projects & Milestones",
+   "weight": 30.0
+  },
+  {
+   "title": "VR",
+   "weight": 10.0
+  }
+ ],
+ "groups": [
+  {
+   "id": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "title": "Homework",
+   "weight": 60.0,
+   "position": 1
+  },
+  {
+   "id": "gb374eaeb0fa1ea024219b80e09dc4449",
+   "title": "Projects & Milestones",
+   "weight": 30.0,
+   "position": 2
+  },
+  {
+   "id": "g4150e2a79ce07c44a3d6c926b7fc28d0",
+   "title": "VR",
+   "weight": 10.0,
+   "position": 3
+  }
+ ],
+ "graded_items": [
+  {
+   "id": "a_w31_primary_source",
+   "type": "assignment",
+   "title": "Week 31 Primary Source Assessment",
+   "gid": "g720ec6e17978fd992a1f58559bbee633",
+   "xml": "g720ec6e17978fd992a1f58559bbee633/assignment_settings.xml",
+   "module": "m_31",
+   "week": 31,
+   "kind": null,
+   "points": 16.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_w31_vr",
+   "type": "assignment",
+   "title": "Week 31 VR: Hard Times and a New Voice",
+   "gid": "g5be6c85883bf9d3c27c8e3725af6c261",
+   "xml": "g5be6c85883bf9d3c27c8e3725af6c261/assignment_settings.xml",
+   "module": "m_31",
+   "week": 31,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4150e2a79ce07c44a3d6c926b7fc28d0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w31_intro",
+   "type": "quiz",
+   "title": "Week 31 Module Intro",
+   "gid": "g4d52eb2d531209b3db7529920ae90bf8",
+   "xml": "g4d52eb2d531209b3db7529920ae90bf8/assessment_meta.xml",
+   "module": "m_31",
+   "week": 31,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w31_reading",
+   "type": "quiz",
+   "title": "Week 31 Reading Quiz",
+   "gid": "g123efcf15d81208c13aee08982e99a33",
+   "xml": "g123efcf15d81208c13aee08982e99a33/assessment_meta.xml",
+   "module": "m_31",
+   "week": 31,
+   "kind": null,
+   "points": 7.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w31_outro",
+   "type": "quiz",
+   "title": "Week 31 Module Outro",
+   "gid": "g48624b602c809e12532de109a20cb200",
+   "xml": "g48624b602c809e12532de109a20cb200/assessment_meta.xml",
+   "module": "m_31",
+   "week": 31,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  }
+ ],
+ "settings": {
+  "course_settings": "course_settings/course_settings.xml",
+  "assignment_groups": "course_settings/assignment_groups.xml",
+  "module_meta": "course_settings/module_meta.xml",
+  "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
+ },
+ "weighted": true,
+ "source": "spec txhist7-m31-sparkle.spec.json",
+ "verify": {
+  "ok": true,
+  "warnings": [],
+  "stats": {
+   "resources": 13,
+   "resource_types": {
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
+    "webcontent": 4,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3
+   },
+   "organization_items": 8,
+   "modules": 1,
+   "module_items": 8,
+   "module_item_types": {
+    "WikiPage": 3,
+    "Quizzes::Quiz": 3,
+    "Assignment": 2
+   },
+   "default_view": "wiki",
+   "pages": 4,
+   "front_page": "wiki_content/course-home.html",
+   "assignment_groups": 3,
+   "group_refs": 4,
+   "quizzes": 3,
+   "assignments": 2,
+   "discussions": 0,
+   "files": 0,
+   "points_listed": 40.0
+  }
+ },
+ "status": "ready",
+ "spec_sha": "dd278ffcb18cceca271d15df2cbf3aaebe401886008a3992394dc793c223fa04",
+ "art_pack": null
+}
