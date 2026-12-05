@@ -4,29 +4,29 @@
  "code": "2109310",
  "title": "09 HS World Hist SP 2109310",
  "file": "cartridges/2109310-m32-sparkle.imscc",
- "bytes": 36669,
- "version": "2026.11.20",
- "built": "2026-11-20T21:32:27",
+ "bytes": 41836,
+ "version": "2026.12.04",
+ "built": "2026-12-04T21:03:10",
  "front_page": "wiki_content/course-home.html",
- "items": 9,
+ "items": 10,
  "modules": [
   {
    "id": "m_32",
    "title": "The Settlement and the Dictators",
    "gid": "g1f9090ea9caae691a6b8a6a602225b54",
    "published": true,
-   "items": 9,
+   "items": 10,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
-  "assignments": 0,
+  "assignments": 1,
   "quizzes": 3,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 9
+  "items": 10
  },
  "weights": [
   {
@@ -93,6 +93,24 @@
   }
  ],
  "graded_items": [
+  {
+   "id": "a_32_7",
+   "type": "assignment",
+   "title": "VR Activity: Peace Terms and Rising Dictators",
+   "gid": "g6410064a79b7d0fdfe08b64539971b47",
+   "xml": "g6410064a79b7d0fdfe08b64539971b47/assignment_settings.xml",
+   "module": "m_32",
+   "week": 32,
+   "kind": "vr-activity",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g1daad3edb10362f5d0a996d2b452084d",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
   {
    "id": "q_32_0",
    "type": "quiz",
@@ -181,34 +199,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 15,
+   "resources": 16,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 5,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
     "webcontent": 6,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 9,
+   "organization_items": 10,
    "modules": 1,
-   "module_items": 9,
+   "module_items": 10,
    "module_item_types": {
     "Quizzes::Quiz": 3,
     "WikiPage": 5,
-    "DiscussionTopic": 1
+    "DiscussionTopic": 1,
+    "Assignment": 1
    },
    "default_view": "wiki",
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 6,
-   "group_refs": 3,
+   "group_refs": 4,
    "quizzes": 3,
-   "assignments": 0,
+   "assignments": 1,
    "discussions": 1,
    "files": 0,
-   "points_listed": 30.0
+   "points_listed": 40.0
   }
  },
  "status": "ready",
- "spec_sha": "2a516b060c1db24f23e6cff4b68891aeea3ec9972f603f7d4b5328a2077f27b0",
+ "spec_sha": "2eeae8ac031955a90036e6c77f2d3895d7474ec36fad11dc3de3dc4b64515ec6",
  "art_pack": null
 }

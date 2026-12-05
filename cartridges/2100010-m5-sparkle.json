@@ -4,29 +4,29 @@
  "code": "2100010",
  "title": "07 MJ US Hist 1492-Recon Spring 2100010",
  "file": "cartridges/2100010-m5-sparkle.imscc",
- "bytes": 92370,
- "version": "2026.11.21",
- "built": "2026-11-21T02:53:39",
+ "bytes": 105329,
+ "version": "2026.12.04",
+ "built": "2026-12-04T19:19:58",
  "front_page": "wiki_content/course-home.html",
- "items": 29,
+ "items": 32,
  "modules": [
   {
    "id": "m_sp_5",
    "title": "North and South Reject Compromise and Face Crisis",
    "gid": "ge22d2b9eb8c7dad652f1c50fc7c706cf",
    "published": true,
-   "items": 29,
+   "items": 32,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 12,
-  "assignments": 6,
+  "assignments": 9,
   "quizzes": 9,
   "discussions": 3,
   "files": 0,
   "modules": 1,
-  "items": 29
+  "items": 32
  },
  "weights": [
   {
@@ -166,6 +166,60 @@
    "points_editable": true,
    "graded": true,
    "group": "ge9b02d067b4890e1b131beaccd5e9670",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18442",
+   "type": "assignment",
+   "title": "VR (Lessons 4.4 and 5.1): The Road to 1850 and Three Ways to Fight Slavery",
+   "gid": "g46e5a47db53d722f6f8f6f931b447237",
+   "xml": "g46e5a47db53d722f6f8f6f931b447237/assignment_settings.xml",
+   "module": "m_sp_5",
+   "week": 28,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gc6d3fd9caf7c63fbd896c494da769d10",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18443",
+   "type": "assignment",
+   "title": "VR (Lessons 5.2 and 5.3): Two Governments in Kansas and Lincoln's Road Back",
+   "gid": "g4577d61b07fdb225179b4e7923a3c91a",
+   "xml": "g4577d61b07fdb225179b4e7923a3c91a/assignment_settings.xml",
+   "module": "m_sp_5",
+   "week": 29,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gc6d3fd9caf7c63fbd896c494da769d10",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18444",
+   "type": "assignment",
+   "title": "VR (Lessons 5.4 and 5.5): Three Views of John Brown and the Secession Winter",
+   "gid": "g6e8872d293f186db67524c7bca455ef3",
+   "xml": "g6e8872d293f186db67524c7bca455ef3/assignment_settings.xml",
+   "module": "m_sp_5",
+   "week": 30,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gc6d3fd9caf7c63fbd896c494da769d10",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -409,35 +463,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 43,
+   "resources": 46,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 19,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 22,
     "webcontent": 12,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 9,
     "imsdt_xmlv1p1": 3
    },
-   "organization_items": 29,
+   "organization_items": 32,
    "modules": 1,
-   "module_items": 29,
+   "module_items": 32,
    "module_item_types": {
     "Quizzes::Quiz": 9,
     "WikiPage": 11,
-    "Assignment": 6,
+    "Assignment": 9,
     "DiscussionTopic": 3
    },
    "default_view": "wiki",
    "pages": 12,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 3,
-   "group_refs": 15,
+   "group_refs": 18,
    "quizzes": 9,
-   "assignments": 6,
+   "assignments": 9,
    "discussions": 3,
    "files": 0,
-   "points_listed": 138.0
+   "points_listed": 168.0
   }
  },
  "status": "ready",
- "spec_sha": "ef5737f86b3995b8f347223e7548efcdc2fbc3c003590167a76bfd574ed864a2",
+ "spec_sha": "349de6aaee70ff1b550908b636199460c7779eec5bb9d62401c0ba882ff5b4b5",
  "art_pack": null
 }

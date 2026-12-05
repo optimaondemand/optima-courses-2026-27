@@ -4,29 +4,29 @@
  "code": "2109310",
  "title": "09 HS World Hist SP 2109310",
  "file": "cartridges/2109310-m20-sparkle.imscc",
- "bytes": 36109,
- "version": "2026.11.20",
- "built": "2026-11-20T21:32:23",
+ "bytes": 41357,
+ "version": "2026.12.04",
+ "built": "2026-12-04T21:01:42",
  "front_page": "wiki_content/course-home.html",
- "items": 9,
+ "items": 10,
  "modules": [
   {
    "id": "m_20",
    "title": "The Dutch Republic",
    "gid": "gae18d7db9a092d15f8c9d94fb505b35a",
    "published": true,
-   "items": 9,
+   "items": 10,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
-  "assignments": 0,
+  "assignments": 1,
   "quizzes": 3,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 9
+  "items": 10
  },
  "weights": [
   {
@@ -93,6 +93,24 @@
   }
  ],
  "graded_items": [
+  {
+   "id": "a_20_7",
+   "type": "assignment",
+   "title": "VR Activity: From Beggars to the Bourse: The Dutch Path",
+   "gid": "gc579ce7cf88f648fb0d15f05c83d534c",
+   "xml": "gc579ce7cf88f648fb0d15f05c83d534c/assignment_settings.xml",
+   "module": "m_20",
+   "week": 20,
+   "kind": "vr-activity",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g1daad3edb10362f5d0a996d2b452084d",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
   {
    "id": "q_20_0",
    "type": "quiz",
@@ -181,34 +199,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 15,
+   "resources": 16,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 5,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
     "webcontent": 6,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 9,
+   "organization_items": 10,
    "modules": 1,
-   "module_items": 9,
+   "module_items": 10,
    "module_item_types": {
     "Quizzes::Quiz": 3,
     "WikiPage": 5,
-    "DiscussionTopic": 1
+    "DiscussionTopic": 1,
+    "Assignment": 1
    },
    "default_view": "wiki",
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 6,
-   "group_refs": 3,
+   "group_refs": 4,
    "quizzes": 3,
-   "assignments": 0,
+   "assignments": 1,
    "discussions": 1,
    "files": 0,
-   "points_listed": 28.0
+   "points_listed": 38.0
   }
  },
  "status": "ready",
- "spec_sha": "75479e78877fe84cef9066e4af6a2670639f81c3812a58235a52e5da11edec84",
+ "spec_sha": "9bf34f164b431f1ee8c3bfad75ae5c1b31dd9af2ce929321554d5a42ab494578",
  "art_pack": null
 }

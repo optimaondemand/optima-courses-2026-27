@@ -8,7 +8,22 @@
  "assignment_groups": [
   {
    "id": "ag_assignments",
-   "title": "Assignments",
+   "title": "Practice and Skill",
+   "weight": 0
+  },
+  {
+   "id": "ag_discussion",
+   "title": "Discussion and Reflection",
+   "weight": 0
+  },
+  {
+   "id": "ag_challenges",
+   "title": "Module Challenges",
+   "weight": 0
+  },
+  {
+   "id": "ag_finals",
+   "title": "Semester Finals",
    "weight": 0
   }
  ],
@@ -703,7 +718,7 @@
    "points": 16.0,
    "grading_type": "points",
    "submission_types": "online_upload,online_text_entry",
-   "group": "ag_assignments",
+   "group": "ag_challenges",
    "rubric": "r_module_challenge",
    "rubric_use_for_grading": true,
    "published": true,
@@ -748,7 +763,7 @@
    "points": 16.0,
    "grading_type": "points",
    "submission_types": "online_upload,online_text_entry",
-   "group": "ag_assignments",
+   "group": "ag_challenges",
    "rubric": "r_module_challenge",
    "rubric_use_for_grading": true,
    "published": true,
@@ -793,7 +808,7 @@
    "points": 16.0,
    "grading_type": "points",
    "submission_types": "online_upload,online_text_entry",
-   "group": "ag_assignments",
+   "group": "ag_challenges",
    "rubric": "r_module_challenge",
    "rubric_use_for_grading": true,
    "published": true,
@@ -838,7 +853,7 @@
    "points": 16.0,
    "grading_type": "points",
    "submission_types": "online_upload,online_text_entry",
-   "group": "ag_assignments",
+   "group": "ag_challenges",
    "rubric": "r_module_challenge",
    "rubric_use_for_grading": true,
    "published": true,
@@ -883,7 +898,7 @@
    "points": 16.0,
    "grading_type": "points",
    "submission_types": "online_upload,online_text_entry",
-   "group": "ag_assignments",
+   "group": "ag_challenges",
    "rubric": "r_module_challenge",
    "rubric_use_for_grading": true,
    "published": true,
@@ -928,7 +943,7 @@
    "points": 16.0,
    "grading_type": "points",
    "submission_types": "online_upload,online_text_entry",
-   "group": "ag_assignments",
+   "group": "ag_challenges",
    "rubric": "r_module_challenge",
    "rubric_use_for_grading": true,
    "published": true,
@@ -973,7 +988,7 @@
    "points": 16.0,
    "grading_type": "points",
    "submission_types": "online_upload,online_text_entry",
-   "group": "ag_assignments",
+   "group": "ag_challenges",
    "rubric": "r_module_challenge",
    "rubric_use_for_grading": true,
    "published": true,
@@ -988,7 +1003,7 @@
    "points": 20.0,
    "grading_type": "points",
    "submission_types": "online_upload",
-   "group": "ag_assignments",
+   "group": "ag_finals",
    "rubric": null,
    "rubric_use_for_grading": false,
    "published": true,
@@ -1003,7 +1018,7 @@
    "points": 60.0,
    "grading_type": "points",
    "submission_types": "online_upload",
-   "group": "ag_assignments",
+   "group": "ag_finals",
    "rubric": "r_s2_final",
    "rubric_use_for_grading": true,
    "published": true,
@@ -1063,7 +1078,7 @@
    "points": 16.0,
    "grading_type": "points",
    "submission_types": "online_upload,online_text_entry",
-   "group": "ag_assignments",
+   "group": "ag_challenges",
    "rubric": "r_module_challenge",
    "rubric_use_for_grading": true,
    "published": true,
@@ -7893,6 +7908,6 @@
   }
  ],
  "source": {
-  "note": "Built 2026-10-14, revised 2026-10-15: Module 12 runs three weeks (course weeks 24-26); Modules 13-16 and Semester 2 finals sit one week later (finals = course week 35). Modules 9-16 and the finals were authored in this build (lessons in https://optimaondemand.github.io/hs-calculus-honors/, graded items only in this spec). Titles use course weeks 18-35; item weeks are semester weeks 1-18 (course week - 17)."
+  "note": "Plain (original) edition of Calculus Honors Semester 2: page, assignment and discussion html and quiz intros restored on 2026-12-05 from the 2026-10-15 kit (commit 7093c24, lessons at https://optimaondemand.github.io/hs-calculus-honors/); the 2026-12-04 gradebook groups are kept. The sparkled edition is 1202300-s2-sparkle. | Built 2026-10-14, revised 2026-10-15: Module 12 runs three weeks (course weeks 24-26); Modules 13-16 and Semester 2 finals sit one week later (finals = course week 35). Modules 9-16 and the finals were authored in this build (lessons in https://optimaondemand.github.io/hs-calculus-honors/, graded items only in this spec). Titles use course weeks 18-35; item weeks are semester weeks 1-18 (course week - 17). | 2026-12-04: student-module page/assignment/discussion html and quiz intros edited in place from the sparkled shell (Canvas course 376, lessons at optimaondemand.github.io/hs-calculus-honors-s2-sparkle); ids, points, groups, weeks and questions unchanged. | Gradebook groups follow the course syllabus categories (Practice and Skill; Discussion and Reflection; Module Challenges) plus Semester Finals, which the syllabus leaves to the teacher. Weights left at 0; the syllabus recommends 50/20/30 and says sections may adjust. Discussions and reflections are ungraded in this build, so that group is empty."
  }
 }

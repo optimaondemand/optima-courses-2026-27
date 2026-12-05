@@ -4,29 +4,29 @@
  "code": "2106010",
  "title": "08 MJ Civics 2106010",
  "file": "cartridges/2106010-m7-sparkle.imscc",
- "bytes": 108581,
- "version": "2026.11.20",
- "built": "2026-11-20T15:47:36",
+ "bytes": 121678,
+ "version": "2026.12.04",
+ "built": "2026-12-04T18:48:54",
  "front_page": "wiki_content/course-home.html",
- "items": 30,
+ "items": 33,
  "modules": [
   {
    "id": "m_7",
    "title": "Money and Markets",
    "gid": "ga6d4383585ea7036f404e477354cb2b0",
    "published": false,
-   "items": 30,
+   "items": 33,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 14,
-  "assignments": 1,
+  "assignments": 4,
   "quizzes": 13,
   "discussions": 3,
   "files": 0,
   "modules": 1,
-  "items": 30
+  "items": 33
  },
  "weights": [
   {
@@ -44,6 +44,10 @@
   {
    "title": "Sync Activities",
    "weight": 10.0
+  },
+  {
+   "title": "VR",
+   "weight": 0
   }
  ],
  "groups": [
@@ -70,6 +74,12 @@
    "title": "Sync Activities",
    "weight": 10.0,
    "position": 4
+  },
+  {
+   "id": "g6e5143b01b4c9b20e0e01908ae0832c7",
+   "title": "VR",
+   "weight": 0.0,
+   "position": 5
   }
  ],
  "graded_items": [
@@ -86,6 +96,60 @@
    "points_editable": true,
    "graded": true,
    "group": "g32121e992833b8a6241fba40fe9fbc9e",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18413",
+   "type": "assignment",
+   "title": "VR: Hamilton's Plan and Who Pays",
+   "gid": "gdf2ca494cadf7cfcef8966d90731d3fd",
+   "xml": "gdf2ca494cadf7cfcef8966d90731d3fd/assignment_settings.xml",
+   "module": "m_7",
+   "week": 24,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6e5143b01b4c9b20e0e01908ae0832c7",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18414",
+   "type": "assignment",
+   "title": "VR: Markets, Monopolies, and Competition",
+   "gid": "gdedd45788dd50d5acb4301956d6a2de7",
+   "xml": "gdedd45788dd50d5acb4301956d6a2de7/assignment_settings.xml",
+   "module": "m_7",
+   "week": 25,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6e5143b01b4c9b20e0e01908ae0832c7",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18415",
+   "type": "assignment",
+   "title": "VR: Command and Market",
+   "gid": "g0d7a9b0835821b0e40fd2c7272af1ee2",
+   "xml": "g0d7a9b0835821b0e40fd2c7272af1ee2/assignment_settings.xml",
+   "module": "m_7",
+   "week": 26,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6e5143b01b4c9b20e0e01908ae0832c7",
    "published": false,
    "due_at": null,
    "unlock_at": null,
@@ -405,35 +469,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 48,
+   "resources": 51,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 18,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 21,
     "webcontent": 14,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 13,
     "imsdt_xmlv1p1": 3
    },
-   "organization_items": 30,
+   "organization_items": 33,
    "modules": 1,
-   "module_items": 30,
+   "module_items": 33,
    "module_item_types": {
     "WikiPage": 13,
     "Quizzes::Quiz": 13,
     "DiscussionTopic": 3,
-    "Assignment": 1
+    "Assignment": 4
    },
    "default_view": "wiki",
    "pages": 14,
    "front_page": "wiki_content/course-home.html",
-   "assignment_groups": 4,
-   "group_refs": 26,
+   "assignment_groups": 5,
+   "group_refs": 29,
    "quizzes": 13,
-   "assignments": 1,
+   "assignments": 4,
    "discussions": 3,
    "files": 0,
-   "points_listed": 124.0
+   "points_listed": 154.0
   }
  },
  "status": "ready",
- "spec_sha": "0d712962fdfb9bd8dc2d4ae16cb392a6309c61bcbfdb6088c11d94ff2268dc64",
+ "spec_sha": "bedc8d4535469d420bcc47fffb46032b4155241e5a67ba624d2d86c8be448bef",
  "art_pack": null
 }

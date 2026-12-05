@@ -4,29 +4,29 @@
  "code": "2106010",
  "title": "08 MJ Civics 2106010",
  "file": "cartridges/2106010-m6-sparkle.imscc",
- "bytes": 170583,
- "version": "2026.11.20",
- "built": "2026-11-20T15:47:29",
+ "bytes": 191879,
+ "version": "2026.12.04",
+ "built": "2026-12-04T18:48:43",
  "front_page": "wiki_content/course-home.html",
- "items": 48,
+ "items": 53,
  "modules": [
   {
    "id": "m_6",
    "title": "The Citizen",
    "gid": "g19c537d6475a84083949e2293ea9ba46",
    "published": false,
-   "items": 48,
+   "items": 53,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 22,
-  "assignments": 2,
+  "assignments": 7,
   "quizzes": 20,
   "discussions": 5,
   "files": 0,
   "modules": 1,
-  "items": 48
+  "items": 53
  },
  "weights": [
   {
@@ -44,6 +44,10 @@
   {
    "title": "Sync Activities",
    "weight": 10.0
+  },
+  {
+   "title": "VR",
+   "weight": 0
   }
  ],
  "groups": [
@@ -70,6 +74,12 @@
    "title": "Sync Activities",
    "weight": 10.0,
    "position": 4
+  },
+  {
+   "id": "g6e5143b01b4c9b20e0e01908ae0832c7",
+   "title": "VR",
+   "weight": 0.0,
+   "position": 5
   }
  ],
  "graded_items": [
@@ -104,6 +114,96 @@
    "points_editable": true,
    "graded": true,
    "group": "g32121e992833b8a6241fba40fe9fbc9e",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18408",
+   "type": "assignment",
+   "title": "VR: Who Counts as a Citizen",
+   "gid": "gd64e6eb91215aa122f959873f984cc2e",
+   "xml": "gd64e6eb91215aa122f959873f984cc2e/assignment_settings.xml",
+   "module": "m_6",
+   "week": 19,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6e5143b01b4c9b20e0e01908ae0832c7",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18409",
+   "type": "assignment",
+   "title": "VR: Amendments That Widened the Republic",
+   "gid": "gce0295140cba1fded75be7f818f6c088",
+   "xml": "gce0295140cba1fded75be7f818f6c088/assignment_settings.xml",
+   "module": "m_6",
+   "week": 20,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6e5143b01b4c9b20e0e01908ae0832c7",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18410",
+   "type": "assignment",
+   "title": "VR: Who Votes for What",
+   "gid": "g70a238a1465065c9f1959bccc799e630",
+   "xml": "g70a238a1465065c9f1959bccc799e630/assignment_settings.xml",
+   "module": "m_6",
+   "week": 21,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6e5143b01b4c9b20e0e01908ae0832c7",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18411",
+   "type": "assignment",
+   "title": "VR: The Jury and the Press",
+   "gid": "gfee0999080b5592436eea677e19573f9",
+   "xml": "gfee0999080b5592436eea677e19573f9/assignment_settings.xml",
+   "module": "m_6",
+   "week": 22,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6e5143b01b4c9b20e0e01908ae0832c7",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18412",
+   "type": "assignment",
+   "title": "VR: Who Holds Which Power",
+   "gid": "gac1cad9536c8f8d7405b2ae947b8614c",
+   "xml": "gac1cad9536c8f8d7405b2ae947b8614c/assignment_settings.xml",
+   "module": "m_6",
+   "week": 23,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6e5143b01b4c9b20e0e01908ae0832c7",
    "published": false,
    "due_at": null,
    "unlock_at": null,
@@ -592,35 +692,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 75,
+   "resources": 80,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 28,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 33,
     "webcontent": 22,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 20,
     "imsdt_xmlv1p1": 5
    },
-   "organization_items": 48,
+   "organization_items": 53,
    "modules": 1,
-   "module_items": 48,
+   "module_items": 53,
    "module_item_types": {
     "WikiPage": 21,
     "Quizzes::Quiz": 20,
     "DiscussionTopic": 5,
-    "Assignment": 2
+    "Assignment": 7
    },
    "default_view": "wiki",
    "pages": 22,
    "front_page": "wiki_content/course-home.html",
-   "assignment_groups": 4,
-   "group_refs": 43,
+   "assignment_groups": 5,
+   "group_refs": 48,
    "quizzes": 20,
-   "assignments": 2,
+   "assignments": 7,
    "discussions": 5,
    "files": 0,
-   "points_listed": 210.0
+   "points_listed": 260.0
   }
  },
  "status": "ready",
- "spec_sha": "cb1ce87a0e2e88c85f3a8daef5298f517e15b27004aebadacff7f0bd75494bb3",
+ "spec_sha": "3d63d4c828f9ca2e0f5b5fd8000649bd497cafa13cc42628d1d21fce9baea5b5",
  "art_pack": null
 }

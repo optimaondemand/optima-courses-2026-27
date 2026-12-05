@@ -4,11 +4,11 @@
  "code": "2106320",
  "title": "11 HS Civics US Govt Honors 2106320",
  "file": "cartridges/2106320-full.imscc",
- "bytes": 499846,
- "version": "2026.10.15",
- "built": "2026-10-15T23:17:14",
+ "bytes": 578638,
+ "version": "2026.12.05",
+ "built": "2026-12-05T13:46:22",
  "front_page": "wiki_content/course-home.html",
- "items": 175,
+ "items": 191,
  "modules": [
   {
    "id": "m658",
@@ -23,7 +23,7 @@
    "title": "Teacher Resources",
    "gid": "g56b1d8f7ada1c4088a5f73d7f86bdbaf",
    "published": false,
-   "items": 2,
+   "items": 5,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -31,7 +31,7 @@
    "title": "Greco-Roman Foundations",
    "gid": "g1f0d8fa570bac171a060bf1083391ad1",
    "published": true,
-   "items": 19,
+   "items": 20,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -39,7 +39,7 @@
    "title": "Enlightenment & Natural Law",
    "gid": "ge2c64acb37076b834fec430c1de578f8",
    "published": true,
-   "items": 19,
+   "items": 21,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -47,7 +47,7 @@
    "title": "Founding Documents",
    "gid": "g07cf8bf3f553f0db7331c5aab7c3f313",
    "published": true,
-   "items": 12,
+   "items": 13,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -55,7 +55,7 @@
    "title": "Constitutional Convention & Federalist Papers",
    "gid": "g8d962379c862ffdb99c33230abb13f7a",
    "published": true,
-   "items": 27,
+   "items": 29,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -63,7 +63,7 @@
    "title": "Article I: The Legislative Branch",
    "gid": "g821b627e758ddd8f5704540176e1eb04",
    "published": true,
-   "items": 11,
+   "items": 12,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -71,7 +71,7 @@
    "title": "Article II & III: Executive & Judicial",
    "gid": "g4be431b1ffe5b5db87e60012599d217b",
    "published": true,
-   "items": 17,
+   "items": 19,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -79,7 +79,7 @@
    "title": "Bill of Rights & Civil Liberties",
    "gid": "gc25f90c70c9737bec4f3e14b1cab026b",
    "published": true,
-   "items": 27,
+   "items": 30,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -87,7 +87,7 @@
    "title": "Civil Rights",
    "gid": "ga913ed9b4887feae53891632484f8cfc",
    "published": true,
-   "items": 11,
+   "items": 12,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -100,15 +100,19 @@
   }
  ],
  "counts": {
-  "pages": 96,
-  "assignments": 17,
+  "pages": 97,
+  "assignments": 30,
   "quizzes": 39,
   "discussions": 15,
-  "files": 0,
+  "files": 2,
   "modules": 11,
-  "items": 175
+  "items": 191
  },
  "weights": [
+  {
+   "title": "Assignments",
+   "weight": 0
+  },
   {
    "title": "Tier 1: Student & Material",
    "weight": 0
@@ -128,28 +132,34 @@
  ],
  "groups": [
   {
+   "id": "g366195249fcbeaed334946130048789f",
+   "title": "Assignments",
+   "weight": 0.0,
+   "position": 1
+  },
+  {
    "id": "gb44a02793a72f7a595f4715fd6864bda",
    "title": "Tier 1: Student & Material",
    "weight": 0.0,
-   "position": 1
+   "position": 2
   },
   {
    "id": "g4d937e1de66ad782a7d3d0ce402dc96a",
    "title": "Tier 2: Student & Community",
    "weight": 0.0,
-   "position": 2
+   "position": 3
   },
   {
    "id": "g3149940ad916afe8e57023ab09e365a0",
    "title": "Tier 3: Student & Teacher",
    "weight": 0.0,
-   "position": 3
+   "position": 4
   },
   {
    "id": "g8f61b9ac4beb7e4e8cba12fef154a96a",
    "title": "Tier 4: Ungraded Scaffolding",
    "weight": 0.0,
-   "position": 4
+   "position": 5
   }
  ],
  "graded_items": [
@@ -172,11 +182,29 @@
    "lock_at": null
   },
   {
-   "id": "a3072",
+   "id": "a18703",
    "type": "assignment",
-   "title": "Walk the Roman Forum: Modeling the Mixed Constitution",
-   "gid": "ge15bc39a230cc5eb9631802be95e088c",
-   "xml": "ge15bc39a230cc5eb9631802be95e088c/assignment_settings.xml",
+   "title": "Walking the Reforms of Solon and Cleisthenes",
+   "gid": "ga4209472566df05ba3d38c63143a203e",
+   "xml": "ga4209472566df05ba3d38c63143a203e/assignment_settings.xml",
+   "module": "m647",
+   "week": 1,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18702",
+   "type": "assignment",
+   "title": "The Roman Powers and Polybius's Cycle",
+   "gid": "gfaf48991f65500df3b9194de1396c5f3",
+   "xml": "gfaf48991f65500df3b9194de1396c5f3/assignment_settings.xml",
    "module": "m647",
    "week": 2,
    "kind": null,
@@ -226,6 +254,42 @@
    "lock_at": null
   },
   {
+   "id": "a18705",
+   "type": "assignment",
+   "title": "Hobbes's War of All Against All and Locke's Broken Trust",
+   "gid": "g4775ee53b56ac1b5d9fbfc3844b7c64a",
+   "xml": "g4775ee53b56ac1b5d9fbfc3844b7c64a/assignment_settings.xml",
+   "module": "m650",
+   "week": 3,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18704",
+   "type": "assignment",
+   "title": "Montesquieu's Fused Powers and Four Voices on Government",
+   "gid": "gde8e97c9a59c9c637bb8b14702f17192",
+   "xml": "gde8e97c9a59c9c637bb8b14702f17192/assignment_settings.xml",
+   "module": "m650",
+   "week": 4,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "a3081",
    "type": "assignment",
    "title": "Primary Source Report 3.9",
@@ -244,13 +308,13 @@
    "lock_at": null
   },
   {
-   "id": "a3084",
+   "id": "a18706",
    "type": "assignment",
-   "title": "The Convention Floor: Virginia Plan or New Jersey Plan?",
-   "gid": "gb97712e5d536d6d6c460e37df4718292",
-   "xml": "gb97712e5d536d6d6c460e37df4718292/assignment_settings.xml",
-   "module": "m652",
-   "week": 6,
+   "title": "The Declaration's Three Voices and the Articles' Four Walls",
+   "gid": "g58378a7dedf23c697a15ec81c8f22a9c",
+   "xml": "g58378a7dedf23c697a15ec81c8f22a9c/assignment_settings.xml",
+   "module": "m651",
+   "week": 5,
    "kind": null,
    "points": 15.0,
    "points_editable": true,
@@ -298,6 +362,60 @@
    "lock_at": null
   },
   {
+   "id": "a18709",
+   "type": "assignment",
+   "title": "Two Plans and Four Deals at the Convention",
+   "gid": "gf680f9c781c8bfedb5d2c111f985c75e",
+   "xml": "gf680f9c781c8bfedb5d2c111f985c75e/assignment_settings.xml",
+   "module": "m652",
+   "week": 6,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18708",
+   "type": "assignment",
+   "title": "Publius on Faction and Two Layers of Defense",
+   "gid": "g371eecbe3c9df0526454cc2e723f2798",
+   "xml": "g371eecbe3c9df0526454cc2e723f2798/assignment_settings.xml",
+   "module": "m652",
+   "week": 7,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18707",
+   "type": "assignment",
+   "title": "Hamilton's Electors, the Courts, and Aristotle's Constitutions",
+   "gid": "gef4f89c3145d07b12bbcc7efa203aedd",
+   "xml": "gef4f89c3145d07b12bbcc7efa203aedd/assignment_settings.xml",
+   "module": "m652",
+   "week": 8,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "a3093",
    "type": "assignment",
    "title": "From Theory to Text: One Source's Argument in the Constitution",
@@ -310,6 +428,60 @@
    "points_editable": true,
    "graded": true,
    "group": "g3149940ad916afe8e57023ab09e365a0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18710",
+   "type": "assignment",
+   "title": "Two Chambers and the Powers of Congress",
+   "gid": "g7114dd012b32388e9d4dd1446f78f494",
+   "xml": "g7114dd012b32388e9d4dd1446f78f494/assignment_settings.xml",
+   "module": "m653",
+   "week": 9,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18756",
+   "type": "assignment",
+   "title": "The President's Powers and the Fate of a Bill",
+   "gid": "gf530eea2d31e5b611f2acd020509b222",
+   "xml": "gf530eea2d31e5b611f2acd020509b222/assignment_settings.xml",
+   "module": "m654",
+   "week": 10,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18755",
+   "type": "assignment",
+   "title": "Cases for the Federal Courts and Marshall's Argument",
+   "gid": "g30907d16833837b1d0f0605b905d1d04",
+   "xml": "g30907d16833837b1d0f0605b905d1d04/assignment_settings.xml",
+   "module": "m654",
+   "week": 11,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -370,11 +542,83 @@
    "lock_at": null
   },
   {
+   "id": "a18759",
+   "type": "assignment",
+   "title": "Four Amendments and Two Readings of the Second",
+   "gid": "g825c63b7a8cbcf743efb194aa115b2e2",
+   "xml": "g825c63b7a8cbcf743efb194aa115b2e2/assignment_settings.xml",
+   "module": "m655",
+   "week": 12,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18758",
+   "type": "assignment",
+   "title": "Why Speech Is Protected and Where the Religion Clauses Apply",
+   "gid": "g85101506a713cae7061af7d0b8bf8121",
+   "xml": "g85101506a713cae7061af7d0b8bf8121/assignment_settings.xml",
+   "module": "m655",
+   "week": 13,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18757",
+   "type": "assignment",
+   "title": "Fifth Amendment Protections and the Sixth Amendment's Guarantees",
+   "gid": "g6a52c627d01ece0f5fa70e34bc221fe5",
+   "xml": "g6a52c627d01ece0f5fa70e34bc221fe5/assignment_settings.xml",
+   "module": "m655",
+   "week": 14,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "a3115",
    "type": "assignment",
    "title": "Primary Source Report 8.8",
    "gid": "g782ccbb27bf5ff813f7203165216ff89",
    "xml": "g782ccbb27bf5ff813f7203165216ff89/assignment_settings.xml",
+   "module": "m656",
+   "week": 15,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18760",
+   "type": "assignment",
+   "title": "Four Voices in Plessy and the Road to Brown",
+   "gid": "gf6c73204416282014c5dbe1f5a1b91e8",
+   "xml": "gf6c73204416282014c5dbe1f5a1b91e8/assignment_settings.xml",
    "module": "m656",
    "week": 15,
    "kind": null,
@@ -1483,35 +1727,36 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 222,
+   "resources": 238,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 72,
-    "webcontent": 96,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 85,
+    "webcontent": 99,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 39,
     "imsdt_xmlv1p1": 15
    },
-   "organization_items": 175,
+   "organization_items": 191,
    "modules": 11,
-   "module_items": 175,
+   "module_items": 191,
    "module_item_types": {
-    "WikiPage": 104,
+    "WikiPage": 105,
+    "Attachment": 2,
     "Quizzes::Quiz": 39,
     "DiscussionTopic": 15,
-    "Assignment": 17
+    "Assignment": 30
    },
    "default_view": "wiki",
-   "pages": 96,
+   "pages": 97,
    "front_page": "wiki_content/course-home.html",
-   "assignment_groups": 4,
-   "group_refs": 74,
+   "assignment_groups": 5,
+   "group_refs": 87,
    "quizzes": 39,
-   "assignments": 17,
+   "assignments": 30,
    "discussions": 15,
-   "files": 0,
-   "points_listed": 605.0
+   "files": 2,
+   "points_listed": 800.0
   }
  },
  "status": "ready",
- "spec_sha": "f15c86954d781c32c09f45d9ee0ca2fd2e0fd21f029850a9b3cfa6b1a1b599f1",
+ "spec_sha": "d6ed119ed9dd75f3e7c4df286d04ac543af271fbd633f01404ff84365de32f2e",
  "art_pack": null
 }

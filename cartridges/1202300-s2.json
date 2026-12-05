@@ -4,9 +4,9 @@
  "code": "1202300",
  "title": "Calculus Honors Sem 2",
  "file": "cartridges/1202300-s2.imscc",
- "bytes": 444798,
- "version": "2026.10.15",
- "built": "2026-10-15T08:46:57",
+ "bytes": 443352,
+ "version": "2026.12.05",
+ "built": "2026-12-05T13:45:57",
  "front_page": "wiki_content/course-home.html",
  "items": 139,
  "modules": [
@@ -102,16 +102,46 @@
  },
  "weights": [
   {
-   "title": "Assignments",
+   "title": "Practice and Skill",
+   "weight": 0
+  },
+  {
+   "title": "Discussion and Reflection",
+   "weight": 0
+  },
+  {
+   "title": "Module Challenges",
+   "weight": 0
+  },
+  {
+   "title": "Semester Finals",
    "weight": 0
   }
  ],
  "groups": [
   {
    "id": "g1bc0f9838f6269a07762d67aa8f38a1b",
-   "title": "Assignments",
+   "title": "Practice and Skill",
    "weight": 0.0,
    "position": 1
+  },
+  {
+   "id": "g113c01be89dfedabfe54a2a38a368469",
+   "title": "Discussion and Reflection",
+   "weight": 0.0,
+   "position": 2
+  },
+  {
+   "id": "g6a179ec7453e9b658d795be3324e1e01",
+   "title": "Module Challenges",
+   "weight": 0.0,
+   "position": 3
+  },
+  {
+   "id": "g76de3097d91ed8236f4004da540b79fc",
+   "title": "Semester Finals",
+   "weight": 0.0,
+   "position": 4
   }
  ],
  "graded_items": [
@@ -163,7 +193,7 @@
    "points": 16.0,
    "points_editable": true,
    "graded": true,
-   "group": "g1bc0f9838f6269a07762d67aa8f38a1b",
+   "group": "g6a179ec7453e9b658d795be3324e1e01",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -217,7 +247,7 @@
    "points": 16.0,
    "points_editable": true,
    "graded": true,
-   "group": "g1bc0f9838f6269a07762d67aa8f38a1b",
+   "group": "g6a179ec7453e9b658d795be3324e1e01",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -271,7 +301,7 @@
    "points": 16.0,
    "points_editable": true,
    "graded": true,
-   "group": "g1bc0f9838f6269a07762d67aa8f38a1b",
+   "group": "g6a179ec7453e9b658d795be3324e1e01",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -325,7 +355,7 @@
    "points": 16.0,
    "points_editable": true,
    "graded": true,
-   "group": "g1bc0f9838f6269a07762d67aa8f38a1b",
+   "group": "g6a179ec7453e9b658d795be3324e1e01",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -379,7 +409,7 @@
    "points": 16.0,
    "points_editable": true,
    "graded": true,
-   "group": "g1bc0f9838f6269a07762d67aa8f38a1b",
+   "group": "g6a179ec7453e9b658d795be3324e1e01",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -433,7 +463,7 @@
    "points": 16.0,
    "points_editable": true,
    "graded": true,
-   "group": "g1bc0f9838f6269a07762d67aa8f38a1b",
+   "group": "g6a179ec7453e9b658d795be3324e1e01",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -487,7 +517,7 @@
    "points": 16.0,
    "points_editable": true,
    "graded": true,
-   "group": "g1bc0f9838f6269a07762d67aa8f38a1b",
+   "group": "g6a179ec7453e9b658d795be3324e1e01",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -505,7 +535,7 @@
    "points": 20.0,
    "points_editable": true,
    "graded": true,
-   "group": "g1bc0f9838f6269a07762d67aa8f38a1b",
+   "group": "g76de3097d91ed8236f4004da540b79fc",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -523,7 +553,7 @@
    "points": 60.0,
    "points_editable": true,
    "graded": true,
-   "group": "g1bc0f9838f6269a07762d67aa8f38a1b",
+   "group": "g76de3097d91ed8236f4004da540b79fc",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -595,7 +625,7 @@
    "points": 16.0,
    "points_editable": true,
    "graded": true,
-   "group": "g1bc0f9838f6269a07762d67aa8f38a1b",
+   "group": "g6a179ec7453e9b658d795be3324e1e01",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -1405,7 +1435,7 @@
    "default_view": "wiki",
    "pages": 69,
    "front_page": "wiki_content/course-home.html",
-   "assignment_groups": 1,
+   "assignment_groups": 4,
    "group_refs": 61,
    "quizzes": 33,
    "assignments": 27,
@@ -1415,6 +1445,6 @@
   }
  },
  "status": "ready",
- "spec_sha": "2859459357ec67b43030f8286b7ba39cfc49f2c2c8508e06c8996fd921eae310",
+ "spec_sha": "3b8d5f43b60bfbf2b1a69e9fe52e529f801040f9d853a771cd23884f621833ed",
  "art_pack": null
 }

@@ -4,29 +4,29 @@
  "code": "2109310",
  "title": "09 HS World Hist SP 2109310",
  "file": "cartridges/2109310-m33-sparkle.imscc",
- "bytes": 26996,
- "version": "2026.11.20",
- "built": "2026-11-20T21:32:27",
+ "bytes": 32175,
+ "version": "2026.12.04",
+ "built": "2026-12-04T21:03:16",
  "front_page": "wiki_content/course-home.html",
- "items": 9,
+ "items": 10,
  "modules": [
   {
    "id": "m_33",
    "title": "World War II and the Holocaust",
    "gid": "g7b824da6b0eaf66b96208bab9d3cc40b",
    "published": true,
-   "items": 9,
+   "items": 10,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
-  "assignments": 1,
+  "assignments": 2,
   "quizzes": 2,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 9
+  "items": 10
  },
  "weights": [
   {
@@ -112,6 +112,24 @@
    "lock_at": null
   },
   {
+   "id": "a_33_7",
+   "type": "assignment",
+   "title": "VR Activity: Turning Points of the War",
+   "gid": "g9427f1bbd1616ffdd67f3c7aac183dac",
+   "xml": "g9427f1bbd1616ffdd67f3c7aac183dac/assignment_settings.xml",
+   "module": "m_33",
+   "week": 33,
+   "kind": "vr-activity",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g1daad3edb10362f5d0a996d2b452084d",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "q_33_0",
    "type": "quiz",
    "title": "Module Intro: World War II and the Holocaust",
@@ -180,35 +198,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 14,
+   "resources": 15,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 5,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
     "webcontent": 6,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 9,
+   "organization_items": 10,
    "modules": 1,
-   "module_items": 9,
+   "module_items": 10,
    "module_item_types": {
     "Quizzes::Quiz": 2,
     "WikiPage": 5,
-    "Assignment": 1,
+    "Assignment": 2,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 6,
-   "group_refs": 2,
+   "group_refs": 3,
    "quizzes": 2,
-   "assignments": 1,
+   "assignments": 2,
    "discussions": 1,
    "files": 0,
-   "points_listed": 26.0
+   "points_listed": 36.0
   }
  },
  "status": "ready",
- "spec_sha": "2a8439e4b96d71b3840696a72c51b9beb09c3b800d11fa39f85a64ec13886475",
+ "spec_sha": "56cd2d32babe124238bcc8f229245c1b774ef778bbfed5fce91eb8ca9c327df4",
  "art_pack": null
 }
