@@ -4,9 +4,9 @@
  "code": "mswhist10",
  "title": "World History: Age of Enlightenment to Present (Mississippi), Spring Semester (Weeks 19-36)",
  "file": "cartridges/mswhist10-m16-sparkle.imscc",
- "bytes": 25644,
- "version": "2026.11.23",
- "built": "2026-11-23T15:22:14",
+ "bytes": 26677,
+ "version": "2026.12.05",
+ "built": "2026-12-05T15:58:16",
  "front_page": "wiki_content/course-home.html",
  "items": 9,
  "modules": [
@@ -44,6 +44,10 @@
   {
    "title": "Quarterly Exams",
    "weight": 30.0
+  },
+  {
+   "title": "VR",
+   "weight": 0.0
   }
  ],
  "groups": [
@@ -70,6 +74,12 @@
    "title": "Quarterly Exams",
    "weight": 30.0,
    "position": 4
+  },
+  {
+   "id": "g4679da428e3da4fa576f6b8f67f205b4",
+   "title": "VR",
+   "weight": 0.0,
+   "position": 5
   }
  ],
  "graded_items": [
@@ -85,7 +95,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "ge273aa2f3ca1bfa2c77cc0c88b7b7221",
+   "group": "g4679da428e3da4fa576f6b8f67f205b4",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -158,9 +168,7 @@
  "source": "spec mswhist10-m16-sparkle.spec.json",
  "verify": {
   "ok": true,
-  "warnings": [
-   "\"facilitator\" appears 1 time(s) in student-facing text"
-  ],
+  "warnings": [],
   "stats": {
    "resources": 14,
    "resource_types": {
@@ -181,7 +189,7 @@
    "default_view": "wiki",
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
-   "assignment_groups": 4,
+   "assignment_groups": 5,
    "group_refs": 2,
    "quizzes": 2,
    "assignments": 1,
@@ -191,6 +199,6 @@
   }
  },
  "status": "ready",
- "spec_sha": "16df2bdae7bcb4a9b44d475ff9af98634bdf9f290289df5b84a2f2109dc19f9e",
+ "spec_sha": "aa0a21e4b6ea4deb2c89f80b376d3549fe01ebd06735441b9d3784bdd6a6f999",
  "art_pack": null
 }

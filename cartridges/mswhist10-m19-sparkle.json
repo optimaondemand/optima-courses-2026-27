@@ -4,29 +4,29 @@
  "code": "mswhist10",
  "title": "World History: Age of Enlightenment to Present (Mississippi), Spring Semester (Weeks 19-36)",
  "file": "cartridges/mswhist10-m19-sparkle.imscc",
- "bytes": 44180,
- "version": "2026.11.23",
- "built": "2026-11-23T15:22:33",
+ "bytes": 47791,
+ "version": "2026.12.05",
+ "built": "2026-12-05T15:58:17",
  "front_page": "wiki_content/course-home.html",
- "items": 10,
+ "items": 11,
  "modules": [
   {
    "id": "m_19",
    "title": "Module 19: The Road to War: Quarter 3 Capstone",
    "gid": "gd0773fd1a0b8ba1a813b5a4a1ecbb762",
    "published": true,
-   "items": 10,
+   "items": 11,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
-  "assignments": 1,
+  "assignments": 2,
   "quizzes": 3,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 10
+  "items": 11
  },
  "weights": [
   {
@@ -44,6 +44,10 @@
   {
    "title": "Quarterly Exams",
    "weight": 30.0
+  },
+  {
+   "title": "VR",
+   "weight": 0.0
   }
  ],
  "groups": [
@@ -70,6 +74,12 @@
    "title": "Quarterly Exams",
    "weight": 30.0,
    "position": 4
+  },
+  {
+   "id": "g4679da428e3da4fa576f6b8f67f205b4",
+   "title": "VR",
+   "weight": 0.0,
+   "position": 5
   }
  ],
  "graded_items": [
@@ -86,6 +96,24 @@
    "points_editable": true,
    "graded": true,
    "group": "ge273aa2f3ca1bfa2c77cc0c88b7b7221",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_m19_9",
+   "type": "assignment",
+   "title": "19.9 VR Activity: The Road to Munich",
+   "gid": "g651300511d3691f96046fb9e83537f78",
+   "xml": "g651300511d3691f96046fb9e83537f78/assignment_settings.xml",
+   "module": "m_19",
+   "week": 27,
+   "kind": "vr-activity",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4679da428e3da4fa576f6b8f67f205b4",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -113,7 +141,7 @@
   {
    "id": "q_m19_9",
    "type": "quiz",
-   "title": "19.9 Module 19 Review: The Road to War: Quarter 3 Capstone",
+   "title": "19.10 Module 19 Review: The Road to War: Quarter 3 Capstone",
    "gid": "gfb365fde920a65b5fe45917d81b735a7",
    "xml": "gfb365fde920a65b5fe45917d81b735a7/assessment_meta.xml",
    "module": "m_19",
@@ -132,7 +160,7 @@
   {
    "id": "q_m19_10",
    "type": "quiz",
-   "title": "19.10 Quarter 3 Exam",
+   "title": "19.11 Quarter 3 Exam",
    "gid": "ga0823ec587fa923c22180a648649f01f",
    "xml": "ga0823ec587fa923c22180a648649f01f/assessment_meta.xml",
    "module": "m_19",
@@ -179,35 +207,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 16,
+   "resources": 17,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 7,
     "webcontent": 6,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 10,
+   "organization_items": 11,
    "modules": 1,
-   "module_items": 10,
+   "module_items": 11,
    "module_item_types": {
     "Quizzes::Quiz": 3,
     "WikiPage": 5,
-    "Assignment": 1,
+    "Assignment": 2,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
-   "assignment_groups": 4,
-   "group_refs": 4,
+   "assignment_groups": 5,
+   "group_refs": 5,
    "quizzes": 3,
-   "assignments": 1,
+   "assignments": 2,
    "discussions": 1,
    "files": 0,
-   "points_listed": 110.0
+   "points_listed": 120.0
   }
  },
  "status": "ready",
- "spec_sha": "fc3bf0e34ee34fe0a27d17a12f5e43e97d192d33f5c6c6f4a220e394cf84e842",
+ "spec_sha": "5be8e4936c56eed3ccc98a78d561d40d5d393b26106c3323f8a400186fc4584f",
  "art_pack": null
 }

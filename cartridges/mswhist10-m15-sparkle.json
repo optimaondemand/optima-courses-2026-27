@@ -4,29 +4,29 @@
  "code": "mswhist10",
  "title": "World History: Age of Enlightenment to Present (Mississippi), Spring Semester (Weeks 19-36)",
  "file": "cartridges/mswhist10-m15-sparkle.imscc",
- "bytes": 31798,
- "version": "2026.11.23",
- "built": "2026-11-23T15:22:08",
+ "bytes": 35567,
+ "version": "2026.12.05",
+ "built": "2026-12-05T15:58:16",
  "front_page": "wiki_content/course-home.html",
- "items": 9,
+ "items": 10,
  "modules": [
   {
    "id": "m_15",
    "title": "Module 15: Fascism and the Slump",
    "gid": "gf43e967addcf301068dcfca995bd502e",
    "published": true,
-   "items": 9,
+   "items": 10,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
-  "assignments": 0,
+  "assignments": 1,
   "quizzes": 3,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 9
+  "items": 10
  },
  "weights": [
   {
@@ -44,6 +44,10 @@
   {
    "title": "Quarterly Exams",
    "weight": 30.0
+  },
+  {
+   "title": "VR",
+   "weight": 0.0
   }
  ],
  "groups": [
@@ -70,9 +74,33 @@
    "title": "Quarterly Exams",
    "weight": 30.0,
    "position": 4
+  },
+  {
+   "id": "g4679da428e3da4fa576f6b8f67f205b4",
+   "title": "VR",
+   "weight": 0.0,
+   "position": 5
   }
  ],
  "graded_items": [
+  {
+   "id": "a_m15_9",
+   "type": "assignment",
+   "title": "15.9 VR Activity: Two Ways a Republic Bends",
+   "gid": "gcbcebe16e47a48f90a2a1466b3039a8a",
+   "xml": "gcbcebe16e47a48f90a2a1466b3039a8a/assignment_settings.xml",
+   "module": "m_15",
+   "week": 23,
+   "kind": "vr-activity",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4679da428e3da4fa576f6b8f67f205b4",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
   {
    "id": "q_m15_1",
    "type": "quiz",
@@ -114,7 +142,7 @@
   {
    "id": "q_m15_9",
    "type": "quiz",
-   "title": "15.9 Module 15 Review: Fascism and the Slump",
+   "title": "15.10 Module 15 Review: Fascism and the Slump",
    "gid": "g0818b682e97bbd0d281d69e2bc743845",
    "xml": "g0818b682e97bbd0d281d69e2bc743845/assessment_meta.xml",
    "module": "m_15",
@@ -161,34 +189,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 15,
+   "resources": 16,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 5,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
     "webcontent": 6,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 9,
+   "organization_items": 10,
    "modules": 1,
-   "module_items": 9,
+   "module_items": 10,
    "module_item_types": {
     "Quizzes::Quiz": 3,
     "WikiPage": 5,
-    "DiscussionTopic": 1
+    "DiscussionTopic": 1,
+    "Assignment": 1
    },
    "default_view": "wiki",
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
-   "assignment_groups": 4,
-   "group_refs": 3,
+   "assignment_groups": 5,
+   "group_refs": 4,
    "quizzes": 3,
-   "assignments": 0,
+   "assignments": 1,
    "discussions": 1,
    "files": 0,
-   "points_listed": 24.0
+   "points_listed": 34.0
   }
  },
  "status": "ready",
- "spec_sha": "7b9be5b25fcf26eeae053c724af972f6ad4dacd316b8e7b2fc0c2132d8f19a30",
+ "spec_sha": "d6f0b2e1ae734cf16dcbf6c6419e299ced5761520a095be47f5c4495a6fe2395",
  "art_pack": null
 }

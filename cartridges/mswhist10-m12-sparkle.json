@@ -4,29 +4,29 @@
  "code": "mswhist10",
  "title": "World History: Age of Enlightenment to Present (Mississippi), Spring Semester (Weeks 19-36)",
  "file": "cartridges/mswhist10-m12-sparkle.imscc",
- "bytes": 28952,
- "version": "2026.11.23",
- "built": "2026-11-23T15:21:49",
+ "bytes": 32590,
+ "version": "2026.12.05",
+ "built": "2026-12-05T15:58:15",
  "front_page": "wiki_content/course-home.html",
- "items": 9,
+ "items": 10,
  "modules": [
   {
    "id": "m_12",
    "title": "Module 12: The People's War",
    "gid": "g62d99b7468fb57183008fc5b3ab650eb",
    "published": true,
-   "items": 9,
+   "items": 10,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
-  "assignments": 1,
+  "assignments": 2,
   "quizzes": 2,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 9
+  "items": 10
  },
  "weights": [
   {
@@ -44,6 +44,10 @@
   {
    "title": "Quarterly Exams",
    "weight": 30.0
+  },
+  {
+   "title": "VR",
+   "weight": 0.0
   }
  ],
  "groups": [
@@ -70,6 +74,12 @@
    "title": "Quarterly Exams",
    "weight": 30.0,
    "position": 4
+  },
+  {
+   "id": "g4679da428e3da4fa576f6b8f67f205b4",
+   "title": "VR",
+   "weight": 0.0,
+   "position": 5
   }
  ],
  "graded_items": [
@@ -86,6 +96,24 @@
    "points_editable": true,
    "graded": true,
    "group": "ge273aa2f3ca1bfa2c77cc0c88b7b7221",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_m12_9",
+   "type": "assignment",
+   "title": "12.9 VR Activity: The Home Front Newsroom",
+   "gid": "gc0484a5c9592c2636b081e668de32b20",
+   "xml": "gc0484a5c9592c2636b081e668de32b20/assignment_settings.xml",
+   "module": "m_12",
+   "week": 20,
+   "kind": "vr-activity",
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4679da428e3da4fa576f6b8f67f205b4",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -113,7 +141,7 @@
   {
    "id": "q_m12_9",
    "type": "quiz",
-   "title": "12.9 Module 12 Review: The People's War",
+   "title": "12.10 Module 12 Review: The People's War",
    "gid": "g66636fa6da728e9c61b308d5cfbb426e",
    "xml": "g66636fa6da728e9c61b308d5cfbb426e/assessment_meta.xml",
    "module": "m_12",
@@ -160,35 +188,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 14,
+   "resources": 15,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 5,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
     "webcontent": 6,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 9,
+   "organization_items": 10,
    "modules": 1,
-   "module_items": 9,
+   "module_items": 10,
    "module_item_types": {
     "Quizzes::Quiz": 2,
     "WikiPage": 5,
-    "Assignment": 1,
+    "Assignment": 2,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
-   "assignment_groups": 4,
-   "group_refs": 2,
+   "assignment_groups": 5,
+   "group_refs": 3,
    "quizzes": 2,
-   "assignments": 1,
+   "assignments": 2,
    "discussions": 1,
    "files": 0,
-   "points_listed": 26.0
+   "points_listed": 36.0
   }
  },
  "status": "ready",
- "spec_sha": "e528f1e902b4b328c0e0e5ce21151b6b115b2aa24624e462806c9d7ce824cceb",
+ "spec_sha": "94e7e11316264cd878cdc4c25b0911005a792c4e11ebb47842bedd05bd34c4c9",
  "art_pack": null
 }
