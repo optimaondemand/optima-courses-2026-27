@@ -4,29 +4,29 @@
  "code": "2106010",
  "title": "08 MJ Civics 2106010",
  "file": "cartridges/2106010-m5-sparkle.imscc",
- "bytes": 105903,
- "version": "2026.11.20",
- "built": "2026-11-20T15:47:22",
+ "bytes": 118291,
+ "version": "2026.12.07",
+ "built": "2026-12-07T11:54:32",
  "front_page": "wiki_content/course-home.html",
- "items": 34,
+ "items": 37,
  "modules": [
   {
    "id": "m_5",
    "title": "Civic Participation, Foreign Policy & Comparative Government",
    "gid": "g6c24b06042c53399423d4ece47841e22",
    "published": false,
-   "items": 34,
+   "items": 37,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 14,
-  "assignments": 15,
+  "assignments": 18,
   "quizzes": 6,
   "discussions": 0,
   "files": 0,
   "modules": 1,
-  "items": 34
+  "items": 37
  },
  "weights": [
   {
@@ -334,6 +334,60 @@
    "lock_at": null
   },
   {
+   "id": "a18430",
+   "type": "assignment",
+   "title": "VR: Jury Duty and Three Drafts",
+   "gid": "g09a02481a68271c066e342d9b589aa33",
+   "xml": "g09a02481a68271c066e342d9b589aa33/assignment_settings.xml",
+   "module": "m_5",
+   "week": 18,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gdb5721b18a7f26f95a538e09e76c6f5c",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18431",
+   "type": "assignment",
+   "title": "VR: Containment, NATO, and a Coalition",
+   "gid": "gc72fbde69ed959074cf755296517b2fc",
+   "xml": "gc72fbde69ed959074cf755296517b2fc/assignment_settings.xml",
+   "module": "m_5",
+   "week": 18,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gdb5721b18a7f26f95a538e09e76c6f5c",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18432",
+   "type": "assignment",
+   "title": "VR: Famine and the Gulag",
+   "gid": "g25886a327f196801a98fee56a0dd3d18",
+   "xml": "g25886a327f196801a98fee56a0dd3d18/assignment_settings.xml",
+   "module": "m_5",
+   "week": 18,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gdb5721b18a7f26f95a538e09e76c6f5c",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "q361",
    "type": "quiz",
    "title": "Intro Wrapper",
@@ -431,7 +485,7 @@
   {
    "id": "q365",
    "type": "quiz",
-   "title": "Outro Wrapper: Course Closing Reflection",
+   "title": "Module 5 Outro Wrapper: Course Closing Reflection",
    "gid": "g5ad46e59a0ccd0e5db480603432cf469",
    "xml": "g5ad46e59a0ccd0e5db480603432cf469/assessment_meta.xml",
    "module": "m_5",
@@ -462,33 +516,33 @@
    "\"facilitator\" appears 4 time(s) in student-facing text"
   ],
   "stats": {
-   "resources": 42,
+   "resources": 45,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 22,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 25,
     "webcontent": 14,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 6
    },
-   "organization_items": 34,
+   "organization_items": 37,
    "modules": 1,
-   "module_items": 34,
+   "module_items": 37,
    "module_item_types": {
     "Quizzes::Quiz": 6,
     "WikiPage": 13,
-    "Assignment": 15
+    "Assignment": 18
    },
    "default_view": "wiki",
    "pages": 14,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 3,
-   "group_refs": 23,
+   "group_refs": 26,
    "quizzes": 6,
-   "assignments": 15,
+   "assignments": 18,
    "discussions": 0,
    "files": 0,
-   "points_listed": 212.0
+   "points_listed": 242.0
   }
  },
  "status": "ready",
- "spec_sha": "a19d9cd088c2b7a3ebd2404ed3e4db278f4fc192bb31d4ef03290c61a2c19880",
+ "spec_sha": "d759c4e50a6f105ef4f3cf2bb6a4dff6af4dcd26c92de1da37a9c88cc5575cf2",
  "art_pack": null
 }
