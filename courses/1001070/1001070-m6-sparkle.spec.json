@@ -1,0 +1,1435 @@
+{
+ "course": {
+  "title": "M/J Language Arts 3 · To Kill a Mockingbird (Sparkle)",
+  "code": "1001070",
+  "default_view": "wiki",
+  "weighted": true
+ },
+ "assignment_groups": [
+  {
+   "id": "tkm_ag_homework",
+   "title": "Homework and Completion",
+   "weight": 60
+  },
+  {
+   "id": "tkm_ag_projects",
+   "title": "Projects and Assessments",
+   "weight": 40
+  }
+ ],
+ "rubrics": [
+  {
+   "id": "tkm_r_an",
+   "title": "Analysis Project: How Lee Builds One Chapter Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Textual Analysis",
+     "long_description": "annotations + textual evidence",
+     "points": 40,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Three or more exact, well-chosen details, each quoted briefly and explained; annotations show careful attention to craft.",
+       "points": 40.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "At least three details, most explained; annotations are present and relevant.",
+       "points": 32.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Few details, thin or unexplained; annotations sparse or mostly plot summary.",
+       "points": 20.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No details or no annotations.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Analytical Claim",
+     "long_description": "how Lee builds it, not what happens",
+     "points": 35,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "A clear, focused claim about how Lee builds the chosen character, setting, or moral argument guides the whole essay.",
+       "points": 35.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "A clear claim is present; the essay mostly follows it.",
+       "points": 28.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Claim is vague, or the essay mainly retells the chapter.",
+       "points": 18.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No claim.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Clarity and Conventions",
+     "long_description": "organization, grammar, spelling",
+     "points": 25,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Clear, well-organized prose; clean grammar, capitalization, and spelling; quotations punctuated correctly.",
+       "points": 25.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Generally clear and organized; few errors that do not distract.",
+       "points": 20.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Understandable but uneven; errors begin to distract the reader.",
+       "points": 12.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Not readable as an essay.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tkm_r_d_w5",
+   "title": "A Room That Takes a Side Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Post, notes and reply",
+     "long_description": "YES/NO first line; a clear claim about how the setting takes a side; one specific detail of the setting from Chapters 13 to 17; the strongest objection stated fairly and answered in the closing sentence; one substantive, courteous reply to a classmate who chose a different detail",
+     "points": 10.0,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "YES/NO first line; a clear claim about how the setting takes a side; one specific detail of the setting from Chapters 13 to 17; the strongest objection stated fairly and answered in the closing sentence; one substantive, courteous reply to a classmate who chose a different detail",
+       "points": 10.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "One part missing or thin (no objection, no specific detail, or no reply)",
+       "points": 6.0
+      },
+      {
+       "description": "No post",
+       "long_description": "Nothing posted",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tkm_r_cs",
+   "title": "Creative Scene: A Scene in Maycomb Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Voice",
+     "long_description": "Voice",
+     "points": 40,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Reads as Scout from first line to last: plain, observant, lightly humorous, and aware of more than she names; the gap between what she sees and what she understands carries the scene.",
+       "points": 40.0
+      },
+      {
+       "description": "Strong",
+       "long_description": "Reads convincingly as Scout: plain, observant, lightly humorous, aware of more than she names. The voice holds throughout.",
+       "points": 34.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "The voice is present but slips, turns too adult, or loses Scout's tone in places.",
+       "points": 26.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Not yet Scout's voice: third person, an adult explaining, or no clear narrator.",
+       "points": 15.0
+      }
+     ]
+    },
+    {
+     "description": "Setting and Detail",
+     "long_description": "Setting and Detail",
+     "points": 35,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Concrete, well-chosen detail makes the scene feel like Maycomb and does work in the moment (a detail that also carries an idea, or sets the pace).",
+       "points": 35.0
+      },
+      {
+       "description": "Strong",
+       "long_description": "Concrete, well-chosen detail makes the scene feel like Maycomb; the moment is specific, not generic.",
+       "points": 30.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Some sense of place, but the detail is thin, vague, or could be set anywhere.",
+       "points": 22.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Little or no sense of place; the moment is not a scene.",
+       "points": 12.0
+      }
+     ]
+    },
+    {
+     "description": "Conventions",
+     "long_description": "Conventions",
+     "points": 25,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Clean sentences and dialogue punctuation throughout.",
+       "points": 25.0
+      },
+      {
+       "description": "Strong",
+       "long_description": "Clean sentences and dialogue punctuation; errors are rare and do not distract.",
+       "points": 21.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Errors in punctuation, dialogue formatting, or grammar begin to slow the reader.",
+       "points": 16.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Frequent errors make the scene hard to follow.",
+       "points": 8.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tkm_r_lt",
+   "title": "Letter to the Editor Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Business structure",
+     "long_description": "all six parts, in order",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "all six parts, in order",
+       "points": 2.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "one or two parts missing",
+       "points": 1.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "0 points.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Position",
+     "long_description": "one clear position stated in the opening two sentences",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "one clear position stated in the opening two sentences",
+       "points": 2.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "position appears later or is vague",
+       "points": 1.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "0 points.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Evidence",
+     "long_description": "one specific moment from the novel, cited by chapter",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "one specific moment from the novel, cited by chapter",
+       "points": 2.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "moment named but no chapter, or only feeling",
+       "points": 1.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "0 points.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Register",
+     "long_description": "civil and formal throughout, in the writer's own voice, not a character's",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "civil and formal throughout, in the writer's own voice, not a character's",
+       "points": 2.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "lapses",
+       "points": 1.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "0 points.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Length",
+     "long_description": "one page, about 250-350 words in the body",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "one page, about 250-350 words in the body",
+       "points": 2.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "well over or under",
+       "points": 1.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "0 points.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tkm_r_fe",
+   "title": "Final Essay: What Justice Costs Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Thesis",
+     "long_description": "Thesis",
+     "points": 25,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "A clear, arguable thesis answers the central question and guides the whole essay.",
+       "points": 25.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "A clear thesis answers the question; the essay mostly follows it.",
+       "points": 20.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "A position is present but vague, or it drifts as the essay goes on.",
+       "points": 15.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "No clear position, or the essay only summarizes the plot.",
+       "points": 8.0
+      }
+     ]
+    },
+    {
+     "description": "Evidence",
+     "long_description": "text, chapter study, scene",
+     "points": 25,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Three or more well-chosen, accurate moments, each explained; the chapter study and the scene are woven in convincingly.",
+       "points": 25.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "At least three pieces of evidence, most explained well; both are referenced.",
+       "points": 20.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Some evidence, but thin or unexplained; one or more required sources is missing.",
+       "points": 15.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Little or no evidence; claims unsupported and neither the chapter study nor the scene is used.",
+       "points": 8.0
+      }
+     ]
+    },
+    {
+     "description": "Counterargument",
+     "long_description": "states AND answers two strong objections",
+     "points": 25,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Two strong objections stated fairly and answered convincingly with evidence.",
+       "points": 25.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Two objections stated and answered, though one may be weaker.",
+       "points": 20.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Only one objection, or objections named but not really answered.",
+       "points": 15.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "No genuine objection considered; only the writer's own side appears.",
+       "points": 8.0
+      }
+     ]
+    },
+    {
+     "description": "Clarity",
+     "long_description": "Clarity",
+     "points": 25,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Clear, well-organized prose; clean grammar, capitalization, and spelling.",
+       "points": 25.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Generally clear and organized; few errors that do not distract.",
+       "points": 20.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Understandable but uneven; errors begin to distract the reader.",
+       "points": 15.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Hard to follow; frequent errors obscure the meaning.",
+       "points": 8.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [],
+ "assignments": [
+  {
+   "id": "tkm_a_w0_l1",
+   "title": "Meet the Speaker",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w0-lesson1-meet-the-speaker.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 10,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w0_l2",
+   "title": "The Night and the Clutch",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w0-lesson2-the-night-and-the-clutch.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 10,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w0_l3",
+   "title": "The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w0-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 10,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w0_l4",
+   "title": "The Last Stanza",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w0-lesson4-the-last-stanza.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 10,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w1_l1",
+   "title": "Who Is Telling This?",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w1-lesson1-who-is-telling-this.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 11,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w1_l2",
+   "title": "The Street She Knows",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w1-lesson2-the-street-she-knows.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 11,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w1_l3",
+   "title": "The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w1-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 11,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w1_l4",
+   "title": "From His Point of View",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w1-lesson4-from-his-point-of-view.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 11,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w2_l1",
+   "title": "A Place That Acts",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w2-lesson1-a-place-that-acts.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 12,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w2_l2",
+   "title": "What the Senses Catch",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w2-lesson2-what-the-senses-catch.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 12,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w2_l3",
+   "title": "The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w2-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 12,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w2_l4",
+   "title": "Shown or Invented?",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w2-lesson4-shown-or-invented.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 12,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w3_l1",
+   "title": "Reasons No One Gives",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w3-lesson1-reasons-no-one-gives.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 13,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w3_l2",
+   "title": "A Character's Mirror",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w3-lesson2-a-characters-mirror.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 13,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w3_l3",
+   "title": "The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w3-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 13,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w3_l4",
+   "title": "What Doing Right Costs",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w3-lesson4-what-doing-right-costs.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 13,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w4_l1",
+   "title": "What Maycomb Admires",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w4-lesson1-what-maycomb-admires.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 14,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w4_l2",
+   "title": "A Harder Courage",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w4-lesson2-a-harder-courage.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 14,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w4_l3",
+   "title": "The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w4-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 14,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w4_l4",
+   "title": "Seeing It Through",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w4-lesson4-seeing-it-through.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 14,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_analysis",
+   "title": "Analysis Project: How Lee Builds One Chapter",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#2B3440;border-bottom:5px solid #E8A57C;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Analysis Project: How Lee Builds One Chapter</span><div style=\"color:#F4DCCB;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">8th Grade ELA &middot; To Kill a Mockingbird</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #DDD5C4;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#4F5660;background:#ffffff;\">100 points</span><span style=\"display:inline-block;border:1px solid #DDD5C4;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#4F5660;background:#ffffff;\">Major Work</span><span style=\"display:inline-block;border:1px solid #DDD5C4;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#4F5660;background:#ffffff;\">500 to 800 words</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Task</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"background:#2B3440;border-left:9px solid #E8A57C;padding:30px 32px;margin:4px 0 16px 0;\"><div style=\"font-size:25px;color:#ffffff;line-height:1.45;\">Choose one chapter of <em>To Kill a Mockingbird</em> you have read.</div></div><div style=\"font-size:16px;color:#1E242B;line-height:1.6;margin:0 0 8px 0;\">Write an essay of about two to three typed pages (500 to 800 words) on how Harper Lee builds one thing in that chapter: a character, a setting, or a moral argument. The essay explains how the chapter is built. It does not retell it.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">What to turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Your finished essay. It is printed in the PDF of the lesson \"Seeing It Through\". Upload that PDF. (If you wrote your essay somewhere else, upload that file instead.)</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Your annotated chapter. Take clear photos of the pages you marked in your own copy and upload them too. Do not retype the chapter.</div></td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Your essay needs</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">A clear claim. One sentence naming your chapter, your focus, and how Lee builds it. Shape: \"In Chapter ___, Lee builds ___ by ___.\"</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Close-reading evidence. At least three short, exact details from the chapter, each quoted in a few words from your own copy, cited like this: (Lee, Ch. 6), and explained in your own words. Use the craft terms you have learned where they fit: point of view, voice and tone, setting, sensory detail, characterization, dialogue, diction, sentence variation, pacing.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">A short close. Connect your chapter to the question: what does justice cost in Maycomb, and what does it ask of the few who serve it?</div></td></tr></tbody></table><div style=\"font-size:16px;color:#1E242B;line-height:1.6;margin:0 0 8px 0;\">When you quote, put quotation marks around the few words you borrow, so it is clear what is Lee's and what is yours.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;min-width:560px;margin:0;\"><thead><tr><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Criterion</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Excellent</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Proficient</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Developing</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Not yet</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>Textual Analysis</strong><br><span style=\"font-size:12px;color:#4F5660;\">(annotations + textual evidence)</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>40</strong> &middot; Three or more exact, well-chosen details, each quoted briefly and explained; annotations show careful attention to craft.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>32</strong> &middot; At least three details, most explained; annotations are present and relevant.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>20</strong> &middot; Few details, thin or unexplained; annotations sparse or mostly plot summary.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>0</strong> &middot; No details or no annotations.</td></tr><tr style=\"background:#FBF1EA;\"><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>Analytical Claim</strong><br><span style=\"font-size:12px;color:#4F5660;\">(how Lee builds it, not what happens)</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>35</strong> &middot; A clear, focused claim about how Lee builds the chosen character, setting, or moral argument guides the whole essay.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>28</strong> &middot; A clear claim is present; the essay mostly follows it.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>18</strong> &middot; Claim is vague, or the essay mainly retells the chapter.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>0</strong> &middot; No claim.</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>Clarity and Conventions</strong><br><span style=\"font-size:12px;color:#4F5660;\">(organization, grammar, spelling)</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>25</strong> &middot; Clear, well-organized prose; clean grammar, capitalization, and spelling; quotations punctuated correctly.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>20</strong> &middot; Generally clear and organized; few errors that do not distract.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>12</strong> &middot; Understandable but uneven; errors begin to distract the reader.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>0</strong> &middot; Not readable as an essay.</td></tr></tbody></table></div><div style=\"font-size:14px;color:#4F5660;line-height:1.65;margin:6px 0 14px 0;\">Total 100 points.</div>",
+   "points": 100.0,
+   "group": "tkm_ag_projects",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf,jpg,jpeg,png,docx",
+   "published": true,
+   "week": 14,
+   "kind": "module-project",
+   "rubric": "tkm_r_an",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "tkm_a_w5_l1",
+   "title": "What a Name Is Worth",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w5-lesson1-what-a-name-is-worth.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 15,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w5_l2",
+   "title": "The Room Before a Word",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w5-lesson2-the-room-before-a-word.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 15,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w5_l3",
+   "title": "The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w5-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 15,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w5_l4",
+   "title": "A Scene in Scout's Voice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w5-lesson4-a-scene-in-scouts-voice.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 15,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w6_l1",
+   "title": "Two Accounts, One Afternoon",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w6-lesson1-two-accounts.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 16,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w6_l2",
+   "title": "A Plain Case, Plainly Made",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w6-lesson2-a-plain-case.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 16,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w6_l3",
+   "title": "The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w6-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 16,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w6_l4",
+   "title": "What Justice Costs",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w6-lesson4-what-justice-costs.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 16,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_creative_scene",
+   "title": "Creative Scene: A Scene in Maycomb",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#2B3440;border-bottom:5px solid #E8A57C;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Creative Scene: A Scene in Maycomb</span><div style=\"color:#F4DCCB;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">8th Grade ELA &middot; To Kill a Mockingbird</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #DDD5C4;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#4F5660;background:#ffffff;\">100 points</span><span style=\"display:inline-block;border:1px solid #DDD5C4;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#4F5660;background:#ffffff;\">Major Work</span><span style=\"display:inline-block;border:1px solid #DDD5C4;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#4F5660;background:#ffffff;\">400 to 700 words</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Task</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"background:#2B3440;border-left:9px solid #E8A57C;padding:30px 32px;margin:4px 0 16px 0;\"><div style=\"font-size:25px;color:#ffffff;line-height:1.45;\">Write a short scene set in Maycomb, told by Scout, in the way Lee writes her.</div></div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Your scene</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\"><strong>Length:</strong> about 400 to 700 words.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\"><strong>The moment:</strong> a small, ordinary moment of Maycomb life that the novel does not show, set during the chapters you have read: a porch conversation, an errand into town, a walk past a house you know. Keep it a moment of everyday life, conscience or courage. Nothing graphic belongs in it.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\"><strong>Scout's voice:</strong> first person, plain and direct, a little funny, noticing everything, and not yet understanding all of what she sees.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">4</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\"><strong>Maycomb:</strong> build the place with real detail: the heat, the dust, the porches, the names and habits of a small Alabama town in the 1930s.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">5</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\"><strong>Your own words:</strong> do not copy Lee's sentences or lift her dialogue. You may use her characters and places; the words and the moment are yours.</div></td></tr></tbody></table><div style=\"font-size:16px;color:#1E242B;line-height:1.6;margin:0 0 8px 0;\">Keep the moment small. Do not restage the trial, invent a new accusation against anyone, or put slurs or cruelty from that time into a character's mouth. The goal is Lee's voice, not her subject.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:16px;color:#1E242B;line-height:1.6;margin:0 0 8px 0;\">Upload the PDF of the lesson \"What Justice Costs\", which holds your finished scene, or upload your scene from your own document.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;min-width:560px;margin:0;\"><thead><tr><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Criterion</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Excellent</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Strong</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Developing</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Beginning</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>Voice</strong></td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>40</strong> &middot; Reads as Scout from first line to last: plain, observant, lightly humorous, and aware of more than she names; the gap between what she sees and what she understands carries the scene.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>34</strong> &middot; Reads convincingly as Scout: plain, observant, lightly humorous, aware of more than she names. The voice holds throughout.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>26</strong> &middot; The voice is present but slips, turns too adult, or loses Scout's tone in places.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>15</strong> &middot; Not yet Scout's voice: third person, an adult explaining, or no clear narrator.</td></tr><tr style=\"background:#FBF1EA;\"><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>Setting and Detail</strong></td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>35</strong> &middot; Concrete, well-chosen detail makes the scene feel like Maycomb and does work in the moment (a detail that also carries an idea, or sets the pace).</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>30</strong> &middot; Concrete, well-chosen detail makes the scene feel like Maycomb; the moment is specific, not generic.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>22</strong> &middot; Some sense of place, but the detail is thin, vague, or could be set anywhere.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>12</strong> &middot; Little or no sense of place; the moment is not a scene.</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>Conventions</strong></td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>25</strong> &middot; Clean sentences and dialogue punctuation throughout.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>21</strong> &middot; Clean sentences and dialogue punctuation; errors are rare and do not distract.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>16</strong> &middot; Errors in punctuation, dialogue formatting, or grammar begin to slow the reader.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>8</strong> &middot; Frequent errors make the scene hard to follow.</td></tr></tbody></table></div>",
+   "points": 100.0,
+   "group": "tkm_ag_projects",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf,docx,doc",
+   "published": true,
+   "week": 16,
+   "kind": "module-project",
+   "rubric": "tkm_r_cs",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "tkm_a_w7_l1",
+   "title": "A Lawyer's Child",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w7-lesson1-a-lawyers-child.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 17,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w7_l2",
+   "title": "Twelve Reasonable Men",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w7-lesson2-twelve-reasonable-men.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 17,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w7_l3",
+   "title": "The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w7-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 17,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w7_l4",
+   "title": "Who Pays?",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w7-lesson4-who-pays.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 17,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w8_l1",
+   "title": "What the Town Says",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w8-lesson1-what-the-town-says.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 18,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w8_l2",
+   "title": "Ordinary Days",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w8-lesson2-ordinary-days.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 18,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w8_l3",
+   "title": "The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w8-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 18,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w8_l4",
+   "title": "What Conscience Asks",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w8-lesson4-what-conscience-asks.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 18,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_letter",
+   "title": "Letter to the Editor",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#2B3440;border-bottom:5px solid #E8A57C;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Letter to the Editor</span><div style=\"color:#F4DCCB;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">8th Grade ELA &middot; To Kill a Mockingbird</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #DDD5C4;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#4F5660;background:#ffffff;\">10 points</span><span style=\"display:inline-block;border:1px solid #DDD5C4;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#4F5660;background:#ffffff;\">Major Work</span><span style=\"display:inline-block;border:1px solid #DDD5C4;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#4F5660;background:#ffffff;\">One page</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Overview</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:16px;color:#1E242B;line-height:1.6;margin:0 0 8px 0;\">A letter to the editor argues one position, to a general reader, in one page.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">The question</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"background:#2B3440;border-left:9px solid #E8A57C;padding:30px 32px;margin:4px 0 16px 0;\"><div style=\"font-size:25px;color:#ffffff;line-height:1.45;\">Is it worth doing the right thing when you already know it will not change the outcome?</div></div><div style=\"font-size:16px;color:#1E242B;line-height:1.6;margin:0 0 8px 0;\">Take a side: it is worth it, it is not, or it depends on something you can name precisely. Any of the three can earn full credit. Refusing to decide cannot.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Write as yourself</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:16px;color:#1E242B;line-height:1.6;margin:0 0 8px 0;\">Write in your own voice, to a newspaper of today. Do not write as a person in Maycomb in 1935, and do not invent a character. The novel supplies the evidence and the occasion.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">The form: a business letter, six parts, in this order</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Your town and state, and the date, at the top on the left.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">The recipient: The Editor, the paper's name, its city and state.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">A salutation: Dear Editor, or To the Editor:</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">4</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">The body, in three short paragraphs. Name your position in the first two sentences. Support it in the middle with one specific moment from the novel, naming its chapter. Close by saying what the reader should do or think differently about.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">5</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">A closing: Sincerely, or Respectfully,</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">6</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Your name and your town.</div></td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">What this form requires</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:16px;color:#1E242B;line-height:1.6;margin:0 0 8px 0;\">One issue only.</div><div style=\"font-size:16px;color:#1E242B;line-height:1.6;margin:0 0 8px 0;\">A formal register, and a civil one. The reader is a stranger who may disagree.</div><div style=\"font-size:16px;color:#1E242B;line-height:1.6;margin:0 0 8px 0;\">One page, no longer: roughly 250 to 350 words in the body.</div><div style=\"font-size:16px;color:#1E242B;line-height:1.6;margin:0 0 8px 0;\">Evidence, not just feeling. Name the chapter you draw on. Do not copy Lee's text; say what happens and where.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Check before you turn it in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:16px;color:#1E242B;line-height:1.6;margin:0 0 8px 0;\">your position is clear by the end of the second sentence, and no sentence runs so long that it needs splitting.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:16px;color:#1E242B;line-height:1.6;margin:0 0 8px 0;\">Upload the PDF of the lesson \"The Writer's Bench\", which prints your letter laid out in all six parts, or upload your own one-page document.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;min-width:560px;margin:0;\"><thead><tr><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Criterion</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Full</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Partial</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Not yet</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>Business structure</strong><br>all six parts, in order</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>2</strong></td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>1</strong> &middot; one or two parts missing</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>0</strong></td></tr><tr style=\"background:#FBF1EA;\"><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>Position</strong><br>one clear position stated in the opening two sentences</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>2</strong></td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>1</strong> &middot; position appears later or is vague</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>0</strong></td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>Evidence</strong><br>one specific moment from the novel, cited by chapter</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>2</strong></td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>1</strong> &middot; moment named but no chapter, or only feeling</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>0</strong></td></tr><tr style=\"background:#FBF1EA;\"><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>Register</strong><br>civil and formal throughout, in the writer's own voice, not a character's</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>2</strong></td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>1</strong> &middot; lapses</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>0</strong></td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>Length</strong><br>one page, about 250-350 words in the body</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>2</strong></td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>1</strong> &middot; well over or under</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>0</strong></td></tr></tbody></table></div>",
+   "points": 10.0,
+   "group": "tkm_ag_projects",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf,docx,doc",
+   "published": true,
+   "week": 18,
+   "kind": "module-project",
+   "rubric": "tkm_r_lt",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "tkm_a_w9_l1",
+   "title": "Where the Story Ends",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w9-lesson1-where-the-story-ends.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 19,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w9_l2",
+   "title": "In Another's Shoes",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w9-lesson2-in-anothers-shoes.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 19,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w9_l3",
+   "title": "The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w9-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 19,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_w9_l4",
+   "title": "The Last Word",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/w9-lesson4-the-last-word.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Finish the lesson.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Download this lesson's PDF.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 19,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "tkm_a_final_essay",
+   "title": "Final Essay: What Justice Costs",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#2B3440;border-bottom:5px solid #E8A57C;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Final Essay: What Justice Costs</span><div style=\"color:#F4DCCB;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">8th Grade ELA &middot; To Kill a Mockingbird</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #DDD5C4;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#4F5660;background:#ffffff;\">100 points</span><span style=\"display:inline-block;border:1px solid #DDD5C4;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#4F5660;background:#ffffff;\">Major Work</span><span style=\"display:inline-block;border:1px solid #DDD5C4;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#4F5660;background:#ffffff;\">750 to 1,250 words</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Your task</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:16px;color:#1E242B;line-height:1.6;margin:0 0 8px 0;\">Write an essay of about 750 to 1,250 words that answers this question:</div><div style=\"background:#2B3440;border-left:9px solid #E8A57C;padding:30px 32px;margin:4px 0 16px 0;\"><div style=\"font-size:25px;color:#ffffff;line-height:1.45;font-style:italic;\">What does justice cost in a community that does not yet want it, and what does it ask of the few who serve it?</div></div><div style=\"font-size:16px;color:#1E242B;line-height:1.6;margin:0 0 8px 0;\">Answer through <em>To Kill a Mockingbird</em>. You might argue that the cost falls hardest on those with the least power, that the few who serve justice pay in ways the town never repays, or that the trial changes Maycomb in ways the verdict alone does not show. Any clear position can earn full marks if you defend it well.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Your essay needs</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\"><strong>A clear thesis</strong> in the introduction: one sentence that answers the question and can be defended across the whole essay.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\"><strong>Evidence:</strong> at least three specific moments or short quotations from the novel, each explained in your own words. Draw at least once on your close reading of one chapter and at least once on what writing a scene in Scout's voice showed you. Quote only short phrases, and cite each one like this: (Lee, Ch. 30).</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\"><strong>Two strong objections, answered.</strong> For each, state the best case a thoughtful reader could make against your thesis, then answer it honestly with evidence.</div></td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:16px;color:#1E242B;line-height:1.6;margin:0 0 8px 0;\">Upload the PDF that holds your final essay, or your own document.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;min-width:560px;margin:0;\"><thead><tr><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Criterion</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Excellent &middot; 25</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Proficient &middot; 20</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Developing &middot; 15</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Beginning &middot; 8</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>Thesis</strong></td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">A clear, arguable thesis answers the central question and guides the whole essay.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">A clear thesis answers the question; the essay mostly follows it.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">A position is present but vague, or it drifts as the essay goes on.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">No clear position, or the essay only summarizes the plot.</td></tr><tr style=\"background:#FBF1EA;\"><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>Evidence</strong><br><span style=\"font-size:12px;color:#4F5660;\">(text, chapter study, scene)</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">Three or more well-chosen, accurate moments, each explained; the chapter study and the scene are woven in convincingly.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">At least three pieces of evidence, most explained well; both are referenced.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">Some evidence, but thin or unexplained; one or more required sources is missing.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">Little or no evidence; claims unsupported and neither the chapter study nor the scene is used.</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>Counterargument</strong><br><span style=\"font-size:12px;color:#4F5660;\">(states AND answers two strong objections)</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">Two strong objections stated fairly and answered convincingly with evidence.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">Two objections stated and answered, though one may be weaker.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">Only one objection, or objections named but not really answered.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">No genuine objection considered; only the writer's own side appears.</td></tr><tr style=\"background:#FBF1EA;\"><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>Clarity</strong></td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">Clear, well-organized prose; clean grammar, capitalization, and spelling.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">Generally clear and organized; few errors that do not distract.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">Understandable but uneven; errors begin to distract the reader.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">Hard to follow; frequent errors obscure the meaning.</td></tr></tbody></table></div>",
+   "points": 100.0,
+   "group": "tkm_ag_projects",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf,docx,doc",
+   "published": true,
+   "week": 19,
+   "kind": "module-project",
+   "rubric": "tkm_r_fe",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "tkm_a_recitation",
+   "title": "Year-End Recitation: Say It from Memory, One More Time",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#2B3440;border-bottom:5px solid #E8A57C;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Year-End Recitation: Say It from Memory, One More Time</span><div style=\"color:#F4DCCB;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">8th Grade ELA &middot; To Kill a Mockingbird</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #DDD5C4;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#4F5660;background:#ffffff;\">10 points</span><span style=\"display:inline-block;border:1px solid #DDD5C4;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#4F5660;background:#ffffff;\">Completion</span><span style=\"display:inline-block;border:1px solid #DDD5C4;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#4F5660;background:#ffffff;\">30 to 60 seconds</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Task</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"background:#2B3440;border-left:9px solid #E8A57C;padding:30px 32px;margin:4px 0 16px 0;\"><div style=\"font-size:25px;color:#ffffff;line-height:1.45;\">Recite from memory one passage from any text you read this year, said accurately, audibly and at a steady pace.</div></div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Your recitation</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\"><strong>Choose</strong> one passage you can say well from memory, about 30 to 60 seconds aloud.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\"><strong>Relearn it from the exact lines.</strong> For texts that are free to all (old enough to be in the public domain), any clean copy may be used. For books still under copyright, use your own copy. The passages are not printed here.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\"><strong>(Optional) Introduce it.</strong> Before you begin, say in two or three sentences which text it comes from and why you chose it: what it says about justice, conscience or courage.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">4</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\"><strong>Perform it.</strong> Record it here, or upload a short audio or video file, or recite it live for your teacher. Say it from memory; do not read it from a page or screen.</div></td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">What we listen for</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;min-width:560px;margin:0;\"><thead><tr><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">What we listen for</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Complete</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Almost there</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>Accurate</strong></td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">The words match the original, in order, from memory.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">A few words were swapped, dropped, or read off a page.</td></tr><tr style=\"background:#FBF1EA;\"><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>Audible</strong></td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">Clear and loud enough that every word is easy to hear.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">Voice dropped or trailed off so some words were lost.</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>Paced</strong></td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">Steady, unhurried, with pauses at the punctuation so the meaning carries.</td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">Rushed or halting, hard to follow the sense.</td></tr></tbody></table></div><div style=\"font-size:14px;color:#4F5660;line-height:1.65;margin:6px 0 14px 0;\">Full credit (10) for a genuine recitation from memory that meets the three qualities.</div>",
+   "points": 10.0,
+   "group": "tkm_ag_projects",
+   "grading_type": "pass_fail",
+   "submission_types": "media_recording,online_upload",
+   "allowed_extensions": "mp3,m4a,wav,mp4,mov,webm",
+   "published": true,
+   "week": 19,
+   "kind": "module-project"
+  }
+ ],
+ "quizzes": [],
+ "discussions": [
+  {
+   "id": "tkm_d_w5",
+   "title": "A Room That Takes a Side",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#2B3440;border-bottom:5px solid #E8A57C;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">A Room That Takes a Side</span><div style=\"color:#F4DCCB;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">8th Grade ELA &middot; To Kill a Mockingbird</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #DDD5C4;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#4F5660;background:#ffffff;\">10 points</span><span style=\"display:inline-block;border:1px solid #DDD5C4;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#4F5660;background:#ffffff;\">Class discussion</span><span style=\"display:inline-block;border:1px solid #DDD5C4;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#4F5660;background:#ffffff;\">A post and one reply</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Goal</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"background:#2B3440;border-left:9px solid #E8A57C;padding:30px 32px;margin:4px 0 16px 0;\"><div style=\"font-size:25px;color:#ffffff;line-height:1.45;\">Before a single witness speaks, the room is already divided by who sits where and who fills the square. Setting can carry an argument.</div></div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Your post (5 to 8 sentences)</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:16px;color:#1E242B;line-height:1.6;margin:0 0 8px 0;\"><strong>First line of your post:</strong> write YES or NO, answering: Does the courtroom take a side before a word is spoken?</div><div style=\"font-size:16px;color:#1E242B;line-height:1.6;margin:0 0 8px 0;\">Answer: How does the courtroom itself take a side before a word is spoken? Cite one specific detail of the setting from Chapters 13 to 17 (the balcony, the crowded square, the seating, the layout) and explain what it tells a reader about the verdict the town expects. Then name the strongest objection to the reading and answer it. Some readers argue the setting is just background and the verdict turns only on testimony and the law.</div><div style=\"font-size:16px;color:#1E242B;line-height:1.6;margin:0 0 8px 0;\">End your post with one sentence beginning: \"The strongest objection to my reading is… but I still think…\"</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Before you reply</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:16px;color:#1E242B;line-height:1.6;margin:0 0 8px 0;\">read three classmates' posts. In your own notes, write one line for each: the detail they chose and whether they answered YES or NO.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Your reply (2 to 4 sentences)</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:16px;color:#1E242B;line-height:1.6;margin:0 0 8px 0;\">Reply to a classmate who pointed to a different detail of the setting. Say what is strong in their reading, then add what else the detail shows, courteously.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">Discussion rules</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Post by the deadline your teacher sets; reply after you post.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">2</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Post: 5 to 8 sentences. Reply: 2 to 4 sentences.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">3</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Write about Chapters 13 to 17 only. Do not mention anything that happens later in the book.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">4</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Disagree with the reading, never with the person.</div></td></tr><tr><td style=\"width:44px;min-width:44px;color:#8E3B1A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">5</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1E242B;line-height:1.55;\">Your teacher will post the YES/NO tally after the deadline.</div></td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1E242B;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #8E3B1A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;min-width:560px;margin:0;\"><thead><tr><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">Score</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#2B3440;text-align:left;border:1px solid #1B222B;\">What it takes</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>10</strong></td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">YES/NO first line; a clear claim about how the setting takes a side; one specific detail of the setting from Chapters 13 to 17; the strongest objection stated fairly and answered in the closing sentence; one substantive, courteous reply to a classmate who chose a different detail</td></tr><tr style=\"background:#FBF1EA;\"><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>6</strong></td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">One part missing or thin (no objection, no specific detail, or no reply)</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\"><strong>0</strong></td><td style=\"padding:10px 12px;font-size:14px;color:#1E242B;border:1px solid #DDD5C4;vertical-align:top;\">Nothing posted</td></tr></tbody></table></div>",
+   "graded": true,
+   "points": 10.0,
+   "group": "tkm_ag_homework",
+   "rubric": "tkm_r_d_w5",
+   "rubric_use_for_grading": true,
+   "require_initial_post": true,
+   "discussion_type": "threaded",
+   "published": false,
+   "week": 15,
+   "kind": "module-discussion"
+  }
+ ],
+ "files": [],
+ "modules": [
+  {
+   "id": "tkm_m_w0",
+   "title": "To Kill a Mockingbird: Week 0",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w0_l1",
+     "week": 10,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w0_l2",
+     "week": 10,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w0_l3",
+     "week": 10,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w0_l4",
+     "week": 10,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "tkm_m_w1",
+   "title": "To Kill a Mockingbird: Week 1",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w1_l1",
+     "week": 11,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w1_l2",
+     "week": 11,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w1_l3",
+     "week": 11,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w1_l4",
+     "week": 11,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "tkm_m_w2",
+   "title": "To Kill a Mockingbird: Week 2",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w2_l1",
+     "week": 12,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w2_l2",
+     "week": 12,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w2_l3",
+     "week": 12,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w2_l4",
+     "week": 12,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "tkm_m_w3",
+   "title": "To Kill a Mockingbird: Week 3",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w3_l1",
+     "week": 13,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w3_l2",
+     "week": 13,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w3_l3",
+     "week": 13,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w3_l4",
+     "week": 13,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "tkm_m_w4",
+   "title": "To Kill a Mockingbird: Week 4",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w4_l1",
+     "week": 14,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w4_l2",
+     "week": 14,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w4_l3",
+     "week": 14,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w4_l4",
+     "week": 14,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_analysis",
+     "week": 14,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "tkm_m_w5",
+   "title": "To Kill a Mockingbird: Week 5",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w5_l1",
+     "week": 15,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w5_l2",
+     "week": 15,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w5_l3",
+     "week": 15,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w5_l4",
+     "week": 15,
+     "completion": "must_submit"
+    },
+    {
+     "type": "discussion",
+     "ref": "tkm_d_w5",
+     "week": 15,
+     "published": false
+    }
+   ]
+  },
+  {
+   "id": "tkm_m_w6",
+   "title": "To Kill a Mockingbird: Week 6",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w6_l1",
+     "week": 16,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w6_l2",
+     "week": 16,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w6_l3",
+     "week": 16,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w6_l4",
+     "week": 16,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_creative_scene",
+     "week": 16,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "tkm_m_w7",
+   "title": "To Kill a Mockingbird: Week 7",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w7_l1",
+     "week": 17,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w7_l2",
+     "week": 17,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w7_l3",
+     "week": 17,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w7_l4",
+     "week": 17,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "tkm_m_w8",
+   "title": "To Kill a Mockingbird: Week 8",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w8_l1",
+     "week": 18,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w8_l2",
+     "week": 18,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w8_l3",
+     "week": 18,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w8_l4",
+     "week": 18,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_letter",
+     "week": 18,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "tkm_m_w9",
+   "title": "To Kill a Mockingbird: Week 9",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w9_l1",
+     "week": 19,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w9_l2",
+     "week": 19,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w9_l3",
+     "week": 19,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_w9_l4",
+     "week": 19,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_final_essay",
+     "week": 19,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "tkm_a_recitation",
+     "week": 19,
+     "completion": "must_submit"
+    }
+   ]
+  }
+ ],
+ "source": {
+  "note": "Built 2026-12-07 by _src/canvas/make_kit_spec.py from OneDrive 8th Grade ELA Build (Canvas-Ready): the To Kill a Mockingbird Weeks 0-9 integrated build folder (_src/PLAN-00-shared.md, _src/canvas-native-drafts/*.md, _src/w0..w9/week.json). Lessons are served from https://optimaondemand.github.io/mj-english-language-arts-3/module-6-to-kill-a-mockingbird-sparkle/ (proposed hosting folder, to confirm at deploy). Every lesson is its own 10-pt PDF-upload assignment wrapping the GitHub lesson page. 40 lessons x 10 + Analysis Project 100 + Creative Scene 100 + Letter to the Editor 10 + Final Essay 100 + Year-End Recitation 10 = 720 published points; the optional Week 5 discussion (10) is unpublished (+10). No quizzes. Gradebook groups (weighted): Homework and Completion 60, Projects and Assessments 40. Sparkle = the integrated-week redesign of the To Kill a Mockingbird module; the original ships in 1001070-s2 (semester weeks 10 to 19). Independent Reading: Quarter 4 and Independent Reading Check: Q4 are NOT in this kit: they stay in the semester's Week 9 module."
+ }
+}
