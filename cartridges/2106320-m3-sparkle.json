@@ -1,0 +1,241 @@
+{
+ "id": "2106320-m3-sparkle",
+ "label": "Founding Documents · Sparkle",
+ "code": "2106320",
+ "title": "HS Civics: U.S. Government Honors, Founding Documents (Sparkle)",
+ "file": "cartridges/2106320-m3-sparkle.imscc",
+ "bytes": 45418,
+ "version": "2026.12.08",
+ "built": "2026-12-08T13:34:23",
+ "front_page": "wiki_content/course-home.html",
+ "items": 13,
+ "modules": [
+  {
+   "id": "m651",
+   "title": "Founding Documents",
+   "gid": "g07cf8bf3f553f0db7331c5aab7c3f313",
+   "published": true,
+   "items": 13,
+   "xml": "course_settings/module_meta.xml"
+  }
+ ],
+ "counts": {
+  "pages": 8,
+  "assignments": 2,
+  "quizzes": 3,
+  "discussions": 1,
+  "files": 0,
+  "modules": 1,
+  "items": 13
+ },
+ "weights": [
+  {
+   "title": "Assignments",
+   "weight": 0
+  },
+  {
+   "title": "Tier 1: Student & Material",
+   "weight": 0
+  },
+  {
+   "title": "Tier 2: Student & Community",
+   "weight": 0
+  },
+  {
+   "title": "Tier 3: Student & Teacher",
+   "weight": 0
+  },
+  {
+   "title": "Tier 4: Ungraded Scaffolding",
+   "weight": 0
+  }
+ ],
+ "groups": [
+  {
+   "id": "g366195249fcbeaed334946130048789f",
+   "title": "Assignments",
+   "weight": 0.0,
+   "position": 1
+  },
+  {
+   "id": "gb44a02793a72f7a595f4715fd6864bda",
+   "title": "Tier 1: Student & Material",
+   "weight": 0.0,
+   "position": 2
+  },
+  {
+   "id": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "title": "Tier 2: Student & Community",
+   "weight": 0.0,
+   "position": 3
+  },
+  {
+   "id": "g3149940ad916afe8e57023ab09e365a0",
+   "title": "Tier 3: Student & Teacher",
+   "weight": 0.0,
+   "position": 4
+  },
+  {
+   "id": "g8f61b9ac4beb7e4e8cba12fef154a96a",
+   "title": "Tier 4: Ungraded Scaffolding",
+   "weight": 0.0,
+   "position": 5
+  }
+ ],
+ "graded_items": [
+  {
+   "id": "a18706",
+   "type": "assignment",
+   "title": "The Declaration's Three Voices and the Articles' Four Walls",
+   "gid": "g58378a7dedf23c697a15ec81c8f22a9c",
+   "xml": "g58378a7dedf23c697a15ec81c8f22a9c/assignment_settings.xml",
+   "module": "m651",
+   "week": 5,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a3081",
+   "type": "assignment",
+   "title": "Primary Source Report 3.9",
+   "gid": "gdedcafc74a13f22493e660051dcccb79",
+   "xml": "gdedcafc74a13f22493e660051dcccb79/assignment_settings.xml",
+   "module": "m651",
+   "week": 5,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q2422",
+   "type": "quiz",
+   "title": "Module 3 Opener",
+   "gid": "g38867b78f2998d9fa3d03661666af9f4",
+   "xml": "g38867b78f2998d9fa3d03661666af9f4/assessment_meta.xml",
+   "module": "m651",
+   "week": 5,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q920",
+   "type": "quiz",
+   "title": "Reading Quiz 3.3: From Protest to Separation",
+   "gid": "g6f1a2869eda832bc5bbda25651a5004e",
+   "xml": "g6f1a2869eda832bc5bbda25651a5004e/assessment_meta.xml",
+   "module": "m651",
+   "week": 5,
+   "kind": null,
+   "points": 5.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "gb44a02793a72f7a595f4715fd6864bda",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q2423",
+   "type": "quiz",
+   "title": "Module 3 Closer",
+   "gid": "g1ed1fe4dbf709432c5bbb7be5eb29530",
+   "xml": "g1ed1fe4dbf709432c5bbb7be5eb29530/assessment_meta.xml",
+   "module": "m651",
+   "week": 5,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "d354",
+   "type": "discussion",
+   "title": "Critical Questions 3.5",
+   "gid": "gd30a83bab50f60c2716f771f276df15a",
+   "xml": "g59ae99ef097f5fe11cc9ef4508847c89.xml",
+   "module": "m651",
+   "week": 5,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  }
+ ],
+ "settings": {
+  "course_settings": "course_settings/course_settings.xml",
+  "assignment_groups": "course_settings/assignment_groups.xml",
+  "module_meta": "course_settings/module_meta.xml",
+  "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
+ },
+ "weighted": false,
+ "source": "spec 2106320-m3-sparkle.spec.json",
+ "verify": {
+  "ok": true,
+  "warnings": [],
+  "stats": {
+   "resources": 19,
+   "resource_types": {
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 7,
+    "webcontent": 8,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3,
+    "imsdt_xmlv1p1": 1
+   },
+   "organization_items": 13,
+   "modules": 1,
+   "module_items": 13,
+   "module_item_types": {
+    "Quizzes::Quiz": 3,
+    "WikiPage": 7,
+    "DiscussionTopic": 1,
+    "Assignment": 2
+   },
+   "default_view": "wiki",
+   "pages": 8,
+   "front_page": "wiki_content/course-home.html",
+   "assignment_groups": 5,
+   "group_refs": 5,
+   "quizzes": 3,
+   "assignments": 2,
+   "discussions": 1,
+   "files": 0,
+   "points_listed": 50.0
+  }
+ },
+ "status": "ready",
+ "spec_sha": "b59b126cc0864887e14e8833507b40b460f187b57dd8ccac527e64408311b549",
+ "art_pack": null
+}

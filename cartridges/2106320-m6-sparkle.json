@@ -1,0 +1,278 @@
+{
+ "id": "2106320-m6-sparkle",
+ "label": "Article II & III: Executive & Judicial · Sparkle",
+ "code": "2106320",
+ "title": "HS Civics: U.S. Government Honors, Article II & III: Executive & Judicial (Sparkle)",
+ "file": "cartridges/2106320-m6-sparkle.imscc",
+ "bytes": 75717,
+ "version": "2026.12.08",
+ "built": "2026-12-08T13:34:32",
+ "front_page": "wiki_content/course-home.html",
+ "items": 19,
+ "modules": [
+  {
+   "id": "m654",
+   "title": "Article II & III: Executive & Judicial",
+   "gid": "g4be431b1ffe5b5db87e60012599d217b",
+   "published": true,
+   "items": 19,
+   "xml": "course_settings/module_meta.xml"
+  }
+ ],
+ "counts": {
+  "pages": 12,
+  "assignments": 2,
+  "quizzes": 6,
+  "discussions": 0,
+  "files": 0,
+  "modules": 1,
+  "items": 19
+ },
+ "weights": [
+  {
+   "title": "Assignments",
+   "weight": 0
+  },
+  {
+   "title": "Tier 1: Student & Material",
+   "weight": 0
+  },
+  {
+   "title": "Tier 2: Student & Community",
+   "weight": 0
+  },
+  {
+   "title": "Tier 3: Student & Teacher",
+   "weight": 0
+  },
+  {
+   "title": "Tier 4: Ungraded Scaffolding",
+   "weight": 0
+  }
+ ],
+ "groups": [
+  {
+   "id": "g366195249fcbeaed334946130048789f",
+   "title": "Assignments",
+   "weight": 0.0,
+   "position": 1
+  },
+  {
+   "id": "gb44a02793a72f7a595f4715fd6864bda",
+   "title": "Tier 1: Student & Material",
+   "weight": 0.0,
+   "position": 2
+  },
+  {
+   "id": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "title": "Tier 2: Student & Community",
+   "weight": 0.0,
+   "position": 3
+  },
+  {
+   "id": "g3149940ad916afe8e57023ab09e365a0",
+   "title": "Tier 3: Student & Teacher",
+   "weight": 0.0,
+   "position": 4
+  },
+  {
+   "id": "g8f61b9ac4beb7e4e8cba12fef154a96a",
+   "title": "Tier 4: Ungraded Scaffolding",
+   "weight": 0.0,
+   "position": 5
+  }
+ ],
+ "graded_items": [
+  {
+   "id": "a18756",
+   "type": "assignment",
+   "title": "The President's Powers and the Fate of a Bill",
+   "gid": "gf530eea2d31e5b611f2acd020509b222",
+   "xml": "gf530eea2d31e5b611f2acd020509b222/assignment_settings.xml",
+   "module": "m654",
+   "week": 10,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18755",
+   "type": "assignment",
+   "title": "Cases for the Federal Courts and Marshall's Argument",
+   "gid": "g30907d16833837b1d0f0605b905d1d04",
+   "xml": "g30907d16833837b1d0f0605b905d1d04/assignment_settings.xml",
+   "module": "m654",
+   "week": 11,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q927",
+   "type": "quiz",
+   "title": "Module 6 Opener",
+   "gid": "gd34ef6f8afe1e9b6baf28a049b2ac26c",
+   "xml": "gd34ef6f8afe1e9b6baf28a049b2ac26c/assessment_meta.xml",
+   "module": "m654",
+   "week": 10,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q928",
+   "type": "quiz",
+   "title": "Reading Quiz 6.3: The President's Job Description",
+   "gid": "ge902b7b0528abe9378973e4280512007",
+   "xml": "ge902b7b0528abe9378973e4280512007/assessment_meta.xml",
+   "module": "m654",
+   "week": 10,
+   "kind": null,
+   "points": 5.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "gb44a02793a72f7a595f4715fd6864bda",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q929",
+   "type": "quiz",
+   "title": "Reading Quiz 6.7: The Veto and Federalist No. 70",
+   "gid": "g53a402b02e2d257c79b8d3fcb2ed8939",
+   "xml": "g53a402b02e2d257c79b8d3fcb2ed8939/assessment_meta.xml",
+   "module": "m654",
+   "week": 10,
+   "kind": null,
+   "points": 5.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "gb44a02793a72f7a595f4715fd6864bda",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q930",
+   "type": "quiz",
+   "title": "Reading Quiz 6.10: One Supreme Court and Whatever Congress Builds Beneath It",
+   "gid": "gf2e02ff834cb9a7efdc2c4860a2d9e74",
+   "xml": "gf2e02ff834cb9a7efdc2c4860a2d9e74/assessment_meta.xml",
+   "module": "m654",
+   "week": 11,
+   "kind": null,
+   "points": 5.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "gb44a02793a72f7a595f4715fd6864bda",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q931",
+   "type": "quiz",
+   "title": "Reading Quiz 6.14: Judicial Review and Federalist No. 78",
+   "gid": "gdd89fa01ed10c3c1d4629f3a1fc8f9db",
+   "xml": "gdd89fa01ed10c3c1d4629f3a1fc8f9db/assessment_meta.xml",
+   "module": "m654",
+   "week": 11,
+   "kind": null,
+   "points": 5.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "gb44a02793a72f7a595f4715fd6864bda",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q2428",
+   "type": "quiz",
+   "title": "Module 6 Closer",
+   "gid": "gc694af2ed1b60269cc7a728437299370",
+   "xml": "gc694af2ed1b60269cc7a728437299370/assessment_meta.xml",
+   "module": "m654",
+   "week": 11,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  }
+ ],
+ "settings": {
+  "course_settings": "course_settings/course_settings.xml",
+  "assignment_groups": "course_settings/assignment_groups.xml",
+  "module_meta": "course_settings/module_meta.xml",
+  "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
+ },
+ "weighted": false,
+ "source": "spec 2106320-m6-sparkle.spec.json",
+ "verify": {
+  "ok": true,
+  "warnings": [],
+  "stats": {
+   "resources": 27,
+   "resource_types": {
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 9,
+    "webcontent": 12,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 6
+   },
+   "organization_items": 19,
+   "modules": 1,
+   "module_items": 19,
+   "module_item_types": {
+    "Quizzes::Quiz": 6,
+    "WikiPage": 11,
+    "Assignment": 2
+   },
+   "default_view": "wiki",
+   "pages": 12,
+   "front_page": "wiki_content/course-home.html",
+   "assignment_groups": 5,
+   "group_refs": 10,
+   "quizzes": 6,
+   "assignments": 2,
+   "discussions": 0,
+   "files": 0,
+   "points_listed": 70.0
+  }
+ },
+ "status": "ready",
+ "spec_sha": "790e42d3783ff30642f410fcc7fc1cd7ccaea153179ea0c85d3bc43a7cabb511",
+ "art_pack": null
+}
