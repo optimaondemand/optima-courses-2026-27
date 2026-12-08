@@ -1,0 +1,241 @@
+{
+ "id": "2106320-m8-sparkle",
+ "label": "Civil Rights · Sparkle",
+ "code": "2106320",
+ "title": "HS Civics: U.S. Government Honors, Civil Rights (Sparkle)",
+ "file": "cartridges/2106320-m8-sparkle.imscc",
+ "bytes": 44084,
+ "version": "2026.12.08",
+ "built": "2026-12-08T13:34:38",
+ "front_page": "wiki_content/course-home.html",
+ "items": 12,
+ "modules": [
+  {
+   "id": "m656",
+   "title": "Civil Rights",
+   "gid": "ga913ed9b4887feae53891632484f8cfc",
+   "published": true,
+   "items": 12,
+   "xml": "course_settings/module_meta.xml"
+  }
+ ],
+ "counts": {
+  "pages": 7,
+  "assignments": 2,
+  "quizzes": 3,
+  "discussions": 1,
+  "files": 0,
+  "modules": 1,
+  "items": 12
+ },
+ "weights": [
+  {
+   "title": "Assignments",
+   "weight": 0
+  },
+  {
+   "title": "Tier 1: Student & Material",
+   "weight": 0
+  },
+  {
+   "title": "Tier 2: Student & Community",
+   "weight": 0
+  },
+  {
+   "title": "Tier 3: Student & Teacher",
+   "weight": 0
+  },
+  {
+   "title": "Tier 4: Ungraded Scaffolding",
+   "weight": 0
+  }
+ ],
+ "groups": [
+  {
+   "id": "g366195249fcbeaed334946130048789f",
+   "title": "Assignments",
+   "weight": 0.0,
+   "position": 1
+  },
+  {
+   "id": "gb44a02793a72f7a595f4715fd6864bda",
+   "title": "Tier 1: Student & Material",
+   "weight": 0.0,
+   "position": 2
+  },
+  {
+   "id": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "title": "Tier 2: Student & Community",
+   "weight": 0.0,
+   "position": 3
+  },
+  {
+   "id": "g3149940ad916afe8e57023ab09e365a0",
+   "title": "Tier 3: Student & Teacher",
+   "weight": 0.0,
+   "position": 4
+  },
+  {
+   "id": "g8f61b9ac4beb7e4e8cba12fef154a96a",
+   "title": "Tier 4: Ungraded Scaffolding",
+   "weight": 0.0,
+   "position": 5
+  }
+ ],
+ "graded_items": [
+  {
+   "id": "a18760",
+   "type": "assignment",
+   "title": "Four Voices in Plessy and the Road to Brown",
+   "gid": "gf6c73204416282014c5dbe1f5a1b91e8",
+   "xml": "gf6c73204416282014c5dbe1f5a1b91e8/assignment_settings.xml",
+   "module": "m656",
+   "week": 15,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a3115",
+   "type": "assignment",
+   "title": "Primary Source Report 8.8",
+   "gid": "g782ccbb27bf5ff813f7203165216ff89",
+   "xml": "g782ccbb27bf5ff813f7203165216ff89/assignment_settings.xml",
+   "module": "m656",
+   "week": 15,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q2431",
+   "type": "quiz",
+   "title": "Module 8 Opener",
+   "gid": "g1a71dd34a4f98f76a451ad737b8c8b16",
+   "xml": "g1a71dd34a4f98f76a451ad737b8c8b16/assessment_meta.xml",
+   "module": "m656",
+   "week": 15,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q941",
+   "type": "quiz",
+   "title": "Reading Quiz 8.3: The Reconstruction Amendments and Plessy v. Ferguson",
+   "gid": "gd24626d4dddd318d5947ad06e8d7c56a",
+   "xml": "gd24626d4dddd318d5947ad06e8d7c56a/assessment_meta.xml",
+   "module": "m656",
+   "week": 15,
+   "kind": null,
+   "points": 5.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "gb44a02793a72f7a595f4715fd6864bda",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q2432",
+   "type": "quiz",
+   "title": "Module 8 Closer",
+   "gid": "g7ac26f23db5ab94f06d92da72021b698",
+   "xml": "g7ac26f23db5ab94f06d92da72021b698/assessment_meta.xml",
+   "module": "m656",
+   "week": 15,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "d361",
+   "type": "discussion",
+   "title": "Critical Questions 8.5",
+   "gid": "g1a97e23f5502fb816760b605530d0229",
+   "xml": "gc890f2facacbedd5ee190e087ad5676d.xml",
+   "module": "m656",
+   "week": 15,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  }
+ ],
+ "settings": {
+  "course_settings": "course_settings/course_settings.xml",
+  "assignment_groups": "course_settings/assignment_groups.xml",
+  "module_meta": "course_settings/module_meta.xml",
+  "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
+ },
+ "weighted": false,
+ "source": "spec 2106320-m8-sparkle.spec.json",
+ "verify": {
+  "ok": true,
+  "warnings": [],
+  "stats": {
+   "resources": 18,
+   "resource_types": {
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 7,
+    "webcontent": 7,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3,
+    "imsdt_xmlv1p1": 1
+   },
+   "organization_items": 12,
+   "modules": 1,
+   "module_items": 12,
+   "module_item_types": {
+    "Quizzes::Quiz": 3,
+    "WikiPage": 6,
+    "DiscussionTopic": 1,
+    "Assignment": 2
+   },
+   "default_view": "wiki",
+   "pages": 7,
+   "front_page": "wiki_content/course-home.html",
+   "assignment_groups": 5,
+   "group_refs": 5,
+   "quizzes": 3,
+   "assignments": 2,
+   "discussions": 1,
+   "files": 0,
+   "points_listed": 50.0
+  }
+ },
+ "status": "ready",
+ "spec_sha": "c7749e66b1644b13db5e75b29282ccd685e97873cfe75eece748213020df9370",
+ "art_pack": null
+}
