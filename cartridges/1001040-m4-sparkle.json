@@ -4,18 +4,18 @@
  "code": "1001040",
  "title": "M/J Language Arts 2 · The Outsiders (Sparkle)",
  "file": "cartridges/1001040-m4-sparkle.imscc",
- "bytes": 150639,
- "version": "2026.12.04",
- "built": "2026-12-04T13:49:12",
+ "bytes": 152396,
+ "version": "2026.12.10",
+ "built": "2026-12-10T10:04:06",
  "front_page": "wiki_content/course-home.html",
- "items": 35,
+ "items": 36,
  "modules": [
   {
    "id": "out_m_w1",
    "title": "The Outsiders: Week 1",
    "gid": "gbe54f6640df56dea1cd5d12e3fa1fe6c",
    "published": true,
-   "items": 5,
+   "items": 6,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -68,13 +68,13 @@
   }
  ],
  "counts": {
-  "pages": 1,
+  "pages": 2,
   "assignments": 28,
   "quizzes": 6,
   "discussions": 1,
   "files": 0,
   "modules": 7,
-  "items": 35
+  "items": 36
  },
  "weights": [
   {
@@ -750,23 +750,24 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 44,
+   "resources": 45,
    "resource_types": {
     "associatedcontent/imscc_xmlv1p1/learning-application-resource": 36,
-    "webcontent": 1,
+    "webcontent": 2,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 6,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 35,
+   "organization_items": 36,
    "modules": 7,
-   "module_items": 35,
+   "module_items": 36,
    "module_item_types": {
+    "WikiPage": 1,
     "Assignment": 28,
     "Quizzes::Quiz": 6,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
-   "pages": 1,
+   "pages": 2,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 2,
    "group_refs": 41,
@@ -778,6 +779,6 @@
   }
  },
  "status": "ready",
- "spec_sha": "317dd74e8f51740d4370f66b930498d25ee0dba3ce02a203d472e14c9fdb9366",
+ "spec_sha": "1173a7c24195dd513e08c9be86172dc8a32e7eff10b7e46e22b1ef942635be87",
  "art_pack": null
 }

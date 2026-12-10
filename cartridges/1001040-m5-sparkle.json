@@ -4,29 +4,29 @@
  "code": "1001040",
  "title": "M/J Language Arts 2 · Short Stories (Sparkle)",
  "file": "cartridges/1001040-m5-sparkle.imscc",
- "bytes": 37892,
- "version": "2026.12.04",
- "built": "2026-12-04T13:49:13",
+ "bytes": 44148,
+ "version": "2026.12.10",
+ "built": "2026-12-10T10:04:53",
  "front_page": "wiki_content/course-home.html",
- "items": 8,
+ "items": 10,
  "modules": [
   {
    "id": "ss_m_w1",
    "title": "Short Stories · Week 1",
    "gid": "g9ee668d78bdb56813a508d5a6248ad9c",
    "published": true,
-   "items": 8,
+   "items": 10,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
-  "pages": 1,
-  "assignments": 6,
+  "pages": 2,
+  "assignments": 7,
   "quizzes": 1,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 8
+  "items": 10
  },
  "weights": [
   {
@@ -162,6 +162,24 @@
    "lock_at": null
   },
   {
+   "id": "ss_a_ir_q3",
+   "type": "assignment",
+   "title": "Independent Reading Check: Q3",
+   "gid": "g09b2bb680f0452f15c46f80743cb82f7",
+   "xml": "g09b2bb680f0452f15c46f80743cb82f7/assignment_settings.xml",
+   "module": "ss_m_w1",
+   "week": 15,
+   "kind": "ir-check",
+   "points": 20.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gc905bf018d2f0531fcf078c5ca551e44",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "ss_q_w1_quiz",
    "type": "quiz",
    "title": "Week 1 Quiz",
@@ -211,34 +229,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 12,
+   "resources": 14,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 9,
-    "webcontent": 1,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 10,
+    "webcontent": 2,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 1,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 8,
+   "organization_items": 10,
    "modules": 1,
-   "module_items": 8,
+   "module_items": 10,
    "module_item_types": {
-    "Assignment": 6,
+    "WikiPage": 1,
+    "Assignment": 7,
     "DiscussionTopic": 1,
     "Quizzes::Quiz": 1
    },
    "default_view": "wiki",
-   "pages": 1,
+   "pages": 2,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 2,
-   "group_refs": 9,
+   "group_refs": 10,
    "quizzes": 1,
-   "assignments": 6,
+   "assignments": 7,
    "discussions": 1,
    "files": 0,
-   "points_listed": 132.0
+   "points_listed": 152.0
   }
  },
  "status": "ready",
- "spec_sha": "b040686129335bdcd32ce3da72152b6e081cd165606577d182df9677f754844d",
+ "spec_sha": "32c989c6220f7151d730a28ef542955f9efe9c98801336c4c7277b8d5042498c",
  "art_pack": null
 }
