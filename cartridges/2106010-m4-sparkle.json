@@ -4,29 +4,29 @@
  "code": "2106010",
  "title": "08 MJ Civics 2106010",
  "file": "cartridges/2106010-m4-sparkle.imscc",
- "bytes": 93654,
- "version": "2026.11.20",
- "built": "2026-11-20T15:47:04",
+ "bytes": 110001,
+ "version": "2026.12.07",
+ "built": "2026-12-07T11:54:30",
  "front_page": "wiki_content/course-home.html",
- "items": 39,
+ "items": 43,
  "modules": [
   {
    "id": "m_4",
    "title": "Civil Liberties & Rights",
    "gid": "g86245cfc7d041833afa5f33401f74eaa",
    "published": false,
-   "items": 39,
+   "items": 43,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 18,
-  "assignments": 16,
+  "assignments": 20,
   "quizzes": 6,
   "discussions": 0,
   "files": 0,
   "modules": 1,
-  "items": 39
+  "items": 43
  },
  "weights": [
   {
@@ -352,6 +352,78 @@
    "lock_at": null
   },
   {
+   "id": "a18426",
+   "type": "assignment",
+   "title": "VR: Freedoms and the Militia",
+   "gid": "gc7d45e2a4dec4e4c5059283355999717",
+   "xml": "gc7d45e2a4dec4e4c5059283355999717/assignment_settings.xml",
+   "module": "m_4",
+   "week": 15,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gdb5721b18a7f26f95a538e09e76c6f5c",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18427",
+   "type": "assignment",
+   "title": "VR: Two Tests in the Courtroom",
+   "gid": "g649c262d694081343542458a55f71742",
+   "xml": "g649c262d694081343542458a55f71742/assignment_settings.xml",
+   "module": "m_4",
+   "week": 15,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gdb5721b18a7f26f95a538e09e76c6f5c",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18428",
+   "type": "assignment",
+   "title": "VR: Stops, Warnings, and Standards",
+   "gid": "ged7025e7c0a718543a264a8903f9e081",
+   "xml": "ged7025e7c0a718543a264a8903f9e081/assignment_settings.xml",
+   "module": "m_4",
+   "week": 15,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gdb5721b18a7f26f95a538e09e76c6f5c",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18429",
+   "type": "assignment",
+   "title": "VR: Who Did What in Plessy and Brown",
+   "gid": "gccd79f0559333c5655cef6f060db7ff4",
+   "xml": "gccd79f0559333c5655cef6f060db7ff4/assignment_settings.xml",
+   "module": "m_4",
+   "week": 15,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gdb5721b18a7f26f95a538e09e76c6f5c",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "q355",
    "type": "quiz",
    "title": "Intro Wrapper",
@@ -478,33 +550,33 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 47,
+   "resources": 51,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 23,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 27,
     "webcontent": 18,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 6
    },
-   "organization_items": 39,
+   "organization_items": 43,
    "modules": 1,
-   "module_items": 39,
+   "module_items": 43,
    "module_item_types": {
     "Quizzes::Quiz": 6,
     "WikiPage": 17,
-    "Assignment": 16
+    "Assignment": 20
    },
    "default_view": "wiki",
    "pages": 18,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 3,
-   "group_refs": 24,
+   "group_refs": 28,
    "quizzes": 6,
-   "assignments": 16,
+   "assignments": 20,
    "discussions": 0,
    "files": 0,
-   "points_listed": 220.0
+   "points_listed": 260.0
   }
  },
  "status": "ready",
- "spec_sha": "79e5179fa0188156124783cf0d83512a74f3de49407428bc25220224883c55f1",
+ "spec_sha": "0f837d6899fe984d4940e540c14ecd603012020336bc98e8a996a746f33ac6cd",
  "art_pack": null
 }

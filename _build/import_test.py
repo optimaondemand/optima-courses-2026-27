@@ -1,14 +1,37 @@
-"""import_test.py <cartridge> <course name> [canvas_cartridge_importer|common_cartridge_importer] [--new-quizzes]
-Creates a scratch course on optimaoaoteam, imports the cartridge, prints issues + quiz question counts."""
+"""import_test.py <cartridge> <course name> [importer] [--new-quizzes] [--keep]
+       import_test.py --delete <course id>
+
+Creates a scratch course on optimaoaoteam, imports the cartridge, prints issues and
+quiz question counts, then deletes the scratch course again. Pass --keep to leave it
+up; a migration that did not complete is always left up, so you can look at it.
+
+THE TOKEN is personal and never belongs in this repo. It is read from, in order:
+  1. the CANVAS_TOKEN environment variable
+  2. the file named by CANVAS_TOKEN_FILE
+  3. the maintainer's own tokens file, if you happen to be on that machine
+so on your own machine: set CANVAS_TOKEN, then run this."""
 import json,re,urllib.request,urllib.parse,time,os,uuid,sys
-path,name=sys.argv[1],sys.argv[2]
-mtype=sys.argv[3] if len(sys.argv)>3 and not sys.argv[3].startswith('--') else 'canvas_cartridge_importer'
+args=[a for a in sys.argv[1:] if not a.startswith('--')]
 newq='--new-quizzes' in sys.argv
-tok=None
-for line in open(r"C:/Users/JessicaDrexel/OneDrive - OptimaEd/Academic Design & Curriculum/Access tokens.txt",encoding='utf-8',errors='ignore'):
-    m=re.search(r'\b([0-9]+~[A-Za-z0-9]+)',line)
-    if m: tok=m.group(1)
+keep='--keep' in sys.argv
+
+tok=os.environ.get('CANVAS_TOKEN','').strip() or None
+if not tok:
+    for f in (os.environ.get('CANVAS_TOKEN_FILE'), r"C:/Users/JessicaDrexel/OneDrive - OptimaEd/Academic Design & Curriculum/Access tokens.txt"):
+        if not f or not os.path.exists(f): continue
+        for line in open(f,encoding='utf-8',errors='ignore'):
+            m=re.search(r'\b([0-9]+~[A-Za-z0-9]+)',line)
+            if m: tok=m.group(1)
+        if tok: break
+if not tok:
+    print('no Canvas token found.')
+    print('  set CANVAS_TOKEN to your own Canvas API token, or')
+    print('  set CANVAS_TOKEN_FILE to a file that holds one.')
+    print('It is personal: keep it out of this repo and out of commits.')
+    sys.exit(1)
+
 HOST='https://optimaoaoteam.instructure.com/api/v1/'; H={'Authorization':'Bearer '+tok}
+WEB=HOST.replace('/api/v1/','')
 def call(path,method='GET',data=None,**q):
     url=(path if path.startswith('http') else HOST+path)+('?'+urllib.parse.urlencode(q,doseq=True) if q else '')
     body=None; hdr=dict(H)
@@ -16,7 +39,22 @@ def call(path,method='GET',data=None,**q):
     try:
         with urllib.request.urlopen(urllib.request.Request(url,data=body,method=method,headers=hdr)) as r: return json.load(r)
     except urllib.error.HTTPError as e: return {'error':e.code,'body':e.read().decode()[:300]}
+def drop(cid):
+    d=call('courses/%s'%cid,'DELETE',None,event='delete')
+    print('scratch course %s deleted'%cid if 'error' not in d else 'could NOT delete %s: %s'%(cid,d))
+    return d
+
+if '--delete' in sys.argv:
+    if not args: sys.exit('--delete needs a course id')
+    drop(args[0]); raise SystemExit
+
+if len(args)<2: sys.exit(__doc__)
+path,name=args[0],args[1]
+mtype=args[2] if len(args)>2 else 'canvas_cartridge_importer'
+if not os.path.exists(path): sys.exit('no such cartridge: %s'%path)
+
 c=call('accounts/self/courses','POST',{'course':{'name':name,'course_code':'KIT-TEST'}}); cid=c.get('id'); print('scratch course',cid,c.get('name') or c)
+if not cid: sys.exit('could not create the scratch course: %s'%c)
 size=os.path.getsize(path)
 payload={'migration_type':mtype,'pre_attachment':{'name':os.path.basename(path),'size':size,'content_type':'application/zip'}}
 if newq: payload['settings']={'import_quizzes_next':True}
@@ -59,3 +97,13 @@ if isinstance(groups,list):
     print('weighted:',course.get('apply_assignment_group_weights'),'| groups:',[(g['name'],g.get('group_weight')) for g in groups])
 mods=call(f'courses/{cid}/modules',per_page=50)
 if isinstance(mods,list): print('modules:',[(m['name'][:30],m.get('published'),m.get('unlock_at')) for m in mods])
+
+print()
+print('scratch course: %s/courses/%s'%(WEB,cid))
+if keep:
+    print('left up (--keep). Delete it with:  py _build/import_test.py --delete %s'%cid)
+elif ws!='completed':
+    print('left up because the migration ended %s, so you can look at it.'%ws)
+    print('delete it with:  py _build/import_test.py --delete %s'%cid)
+else:
+    drop(cid)

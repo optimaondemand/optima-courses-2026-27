@@ -1,0 +1,5881 @@
+{
+ "schema": "optima-standards-tags/2",
+ "course": "5013090",
+ "title": "Music Intermediate 1 (S2)",
+ "frameworks": [
+  {
+   "id": "fl",
+   "state": "FL",
+   "label": "Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)",
+   "course_title": "Music - Intermediate 1",
+   "file": "us-fl/cpalms-course-standards/music/5013090-music-intermediate-1.json"
+  },
+  {
+   "id": "tx",
+   "state": "TX",
+   "label": "TEKS",
+   "course_title": "Music, Grade 3, Adopted 2013",
+   "file": "us-tx/teks/117-fine-arts/117.112-music-grade-3-adopted-2013.json"
+  },
+  {
+   "id": "al",
+   "state": "AL",
+   "label": "Alabama Course of Study",
+   "course_title": "General Music Grade 3",
+   "file": "us-al/al-cos/music/general-music-grade-3.json"
+  },
+  {
+   "id": "ar",
+   "state": "AR",
+   "label": "Arkansas Academic Standards",
+   "course_title": "General Music K-8",
+   "file": "us-ar/ar-academic-standards/music/general-music-k-8.json"
+  },
+  {
+   "id": "mo",
+   "state": "MO",
+   "label": "Missouri Learning Standards",
+   "course_title": "Music Scope - Grade 3",
+   "file": "us-mo/mls/music/general-music-grade-3.json"
+  }
+ ],
+ "tagged": "2026-12-09",
+ "method": "Claude-proposed at build time. Each tag names its framework, quotes verbatim evidence from its own block, and passed the tag validator. status stays proposed until a reviewer confirms it in the Standards Audit.",
+ "lessons": {
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w19-l1-treasure-hunt.html": {
+   "title": "Week 19 Lesson 1 · Treble Clef Treasure Hunt\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "ar",
+     "code": "PR.5",
+     "role": "assess",
+     "evidence": "Write the line names from bottom to top. Add the saying that helps you.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "072a7ef747a5",
+     "words": 43,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "the-staff-is-a-treasure-map",
+     "label": "🗺️ The staff is a treasure map",
+     "hash": "b3c9ec42c664",
+     "words": 125,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "015787ca3a48",
+     "words": 64,
+     "tags": []
+    },
+    {
+     "id": "f-a-c-e",
+     "label": "F  A  C  E",
+     "hash": "30147d209b1a",
+     "words": 65,
+     "tags": []
+    },
+    {
+     "id": "look-closely",
+     "label": "Look closely",
+     "hash": "da529b74babd",
+     "words": 55,
+     "tags": []
+    },
+    {
+     "id": "key-1-the-lines",
+     "label": "Key 1: the lines",
+     "hash": "5fb5326191c4",
+     "words": 40,
+     "tags": [
+      {
+       "fw": "ar",
+       "code": "PR.5",
+       "role": "practice",
+       "evidence": "Tap the five line names in order, from the bottom line to the top line.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "check-your-keys",
+     "label": "Check your keys",
+     "hash": "3fb5568d69d1",
+     "words": 59,
+     "tags": []
+    },
+    {
+     "id": "treasure-island",
+     "label": "🏝️ Treasure island",
+     "hash": "2ce38bbe73e1",
+     "words": 33,
+     "tags": []
+    },
+    {
+     "id": "find-the-treasure-note",
+     "label": "🏴‍☠️ Find the treasure note",
+     "hash": "9fd674a6736a",
+     "words": 34,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "892e2055a521",
+     "words": 38,
+     "tags": [
+      {
+       "fw": "ar",
+       "code": "PR.5",
+       "role": "assess",
+       "evidence": "Write the line names from bottom to top. Add the saying that helps you.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "82b2ab04e590",
+     "words": 75,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.S.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w19-l2-note-value-detectives.html": {
+   "title": "Week 19 Lesson 2 · Note Value Detectives\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(2)(A)",
+     "role": "practice",
+     "evidence": "Tap notes to add them. When the box has exactly 4 beats, press play and clap along.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "fl",
+     "code": "MU.3.S.3.5",
+     "role": "practice",
+     "evidence": "Tap notes to add them. When the box has exactly 4 beats, press play and clap along.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "al",
+     "code": "4",
+     "role": "practice",
+     "evidence": "Tap notes to add them. When the box has exactly 4 beats, press play and clap along.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "mo",
+     "code": "MU:Cr2A.3b",
+     "role": "practice",
+     "evidence": "Tap notes to add them. When the box has exactly 4 beats, press play and clap along.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(2)(C)",
+     "role": "assess",
+     "evidence": "What do p and f mean? Name one song moment that should be loud and one that should be soft.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "fl",
+     "code": "MU.3.O.1.1",
+     "role": "teach",
+     "evidence": "Music also tells you how loud to play. These signs are called dynamics.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "ar",
+     "code": "PR.5",
+     "role": "practice",
+     "evidence": "Tap the signs from the softest to the loudest.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "d723f967f8eb",
+     "words": 42,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "case-file-how-long-is-each-note",
+     "label": "🔎 Case file: how long is each note?",
+     "hash": "2badc221ba7e",
+     "words": 121,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "71c0dad408bf",
+     "words": 27,
+     "tags": []
+    },
+    {
+     "id": "tap-a-steady-beat",
+     "label": "Tap a steady beat",
+     "hash": "670a322f5a4a",
+     "words": 58,
+     "tags": []
+    },
+    {
+     "id": "fill-the-measure-to-4-beats",
+     "label": "Fill the measure to 4 beats",
+     "hash": "31278ce97b3a",
+     "words": 51,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(2)(A)",
+       "role": "practice",
+       "evidence": "Tap notes to add them. When the box has exactly 4 beats, press play and clap along.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "fl",
+       "code": "MU.3.S.3.5",
+       "role": "practice",
+       "evidence": "Tap notes to add them. When the box has exactly 4 beats, press play and clap along.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "al",
+       "code": "4",
+       "role": "practice",
+       "evidence": "Tap notes to add them. When the box has exactly 4 beats, press play and clap along.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "mo",
+       "code": "MU:Cr2A.3b",
+       "role": "practice",
+       "evidence": "Tap notes to add them. When the box has exactly 4 beats, press play and clap along.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "loud-and-soft-signs",
+     "label": "🔊 Loud and soft signs",
+     "hash": "dade4a90420c",
+     "words": 53,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(2)(C)",
+       "role": "teach",
+       "evidence": "Music also tells you how loud to play. These signs are called dynamics.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "fl",
+       "code": "MU.3.O.1.1",
+       "role": "teach",
+       "evidence": "Music also tells you how loud to play. These signs are called dynamics.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "put-the-signs-in-order",
+     "label": "Put the signs in order",
+     "hash": "b4439f4200d4",
+     "words": 33,
+     "tags": [
+      {
+       "fw": "ar",
+       "code": "PR.5",
+       "role": "practice",
+       "evidence": "Tap the signs from the softest to the loudest.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "f227f47d74eb",
+     "words": 27,
+     "tags": []
+    },
+    {
+     "id": "what-do-p-and-f-mean-name-one-song-momen",
+     "label": "What do p and f mean? Name one song moment that should be loud and one that should be soft.",
+     "hash": "5d935d06fbb0",
+     "words": 93,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(2)(C)",
+       "role": "assess",
+       "evidence": "What do p and f mean? Name one song moment that should be loud and one that should be soft.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    }
+   ],
+   "author_codes": [
+    "MU.3.S.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w19-l3-reading-challenge.html": {
+   "title": "Week 19 Lesson 3 · Reading Challenge\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(2)(C)",
+     "role": "practice",
+     "evidence": "5. The sign p tells you to play...",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(2)(B)",
+     "role": "practice",
+     "evidence": "Write the name of each note under it, using the letters A to G.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "mo",
+     "code": "MU:Pr4B.3b",
+     "role": "practice",
+     "evidence": "Press play. A note lights up as it sounds. Sing its name. Try to sing every note in order.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "8c69624d9076",
+     "words": 41,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "the-reading-challenge",
+     "label": "🏅 The reading challenge",
+     "hash": "82908b81219e",
+     "words": 114,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "9003c11803f4",
+     "words": 59,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(2)(C)",
+       "role": "practice",
+       "evidence": "5. The sign p tells you to play...",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "watch-and-read",
+     "label": "🎥 Watch and read",
+     "hash": "9bfec35fb6cc",
+     "words": 37,
+     "tags": []
+    },
+    {
+     "id": "watch-reading-challenge-1",
+     "label": "Watch: reading challenge 1",
+     "hash": "e35848864f0d",
+     "words": 25,
+     "tags": []
+    },
+    {
+     "id": "keep-the-beat",
+     "label": "Keep the beat",
+     "hash": "3fb26919bfa7",
+     "words": 36,
+     "tags": []
+    },
+    {
+     "id": "watch-reading-challenge-2",
+     "label": "Watch: reading challenge 2",
+     "hash": "e7793219340a",
+     "words": 75,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(2)(B)",
+       "role": "practice",
+       "evidence": "Write the name of each note under it, using the letters A to G.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "a-annotate-name-the-eight-notes",
+     "label": "A. Annotate: name the eight notes",
+     "hash": "2f2b5d5bd96a",
+     "words": 31,
+     "tags": [
+      {
+       "fw": "mo",
+       "code": "MU:Pr4B.3b",
+       "role": "practice",
+       "evidence": "Press play. A note lights up as it sounds. Sing its name. Try to sing every note in order.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "055e47085f65",
+     "words": 33,
+     "tags": []
+    },
+    {
+     "id": "reading-music-takes-perseverance-tell-ab",
+     "label": "Reading music takes perseverance. Tell about a time this week when you kept practicing instead of giving up.",
+     "hash": "dd300ea80134",
+     "words": 98,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.S.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w20-l1-rhythm-memory-tricks.html": {
+   "title": "Week 20 Lesson 1 · Rhythm Memory Tricks",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(2)(A)",
+     "role": "practice",
+     "evidence": "Clap each ta once, clap ti-ti twice and fast, then stay quiet on the rest.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "mo",
+     "code": "MU:Pr4B.3b",
+     "role": "practice",
+     "evidence": "Clap each ta once, clap ti-ti twice and fast, then stay quiet on the rest.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(4)(A)",
+     "role": "practice",
+     "evidence": "Add 4 beats of fruit. Pear and rest are 1 beat each.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "mo",
+     "code": "MU:Cr1A.3b",
+     "role": "practice",
+     "evidence": "Add 4 beats of fruit. Pear and rest are 1 beat each.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "fl",
+     "code": "MU.3.S.3.4",
+     "role": "practice",
+     "evidence": "Listen for single sounds (ta), double fast sounds (ti-ti), and quiet beats (rest).",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(6)(B)",
+     "role": "practice",
+     "evidence": "Listen for single sounds (ta), double fast sounds (ti-ti), and quiet beats (rest).",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "al",
+     "code": "4",
+     "role": "assess",
+     "evidence": "Write your own four-beat rhythm with ta, ti-ti and rest. Then clap it.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "mo",
+     "code": "MU:Cr2A.3b",
+     "role": "assess",
+     "evidence": "Write your own four-beat rhythm with ta, ti-ti and rest. Then clap it.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "0e41228d4410",
+     "words": 42,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "say-the-rhythm",
+     "label": "🧠 Say the rhythm",
+     "hash": "92c5fac4827d",
+     "words": 116,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "43cb31f30a91",
+     "words": 45,
+     "tags": []
+    },
+    {
+     "id": "clap-and-say-the-strip",
+     "label": "Clap and say the strip",
+     "hash": "cb3debeb757a",
+     "words": 34,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(2)(A)",
+       "role": "practice",
+       "evidence": "Clap each ta once, clap ti-ti twice and fast, then stay quiet on the rest.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "mo",
+       "code": "MU:Pr4B.3b",
+       "role": "practice",
+       "evidence": "Clap each ta once, clap ti-ti twice and fast, then stay quiet on the rest.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "which-word",
+     "label": "Which word?",
+     "hash": "b974d073f480",
+     "words": 105,
+     "tags": []
+    },
+    {
+     "id": "watch-rhythms-with-fruit-names",
+     "label": "Watch: rhythms with fruit names",
+     "hash": "7b1fec97178a",
+     "words": 25,
+     "tags": []
+    },
+    {
+     "id": "my-fruit-stand-rhythm",
+     "label": "🧺 My fruit stand rhythm",
+     "hash": "2c7203f8d42f",
+     "words": 42,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(4)(A)",
+       "role": "practice",
+       "evidence": "Add 4 beats of fruit. Pear and rest are 1 beat each.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "mo",
+       "code": "MU:Cr1A.3b",
+       "role": "practice",
+       "evidence": "Add 4 beats of fruit. Pear and rest are 1 beat each.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "echo-game",
+     "label": "👂 Echo game",
+     "hash": "428feff42e9f",
+     "words": 43,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.S.3.4",
+       "role": "practice",
+       "evidence": "Listen for single sounds (ta), double fast sounds (ti-ti), and quiet beats (rest).",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "tx",
+       "code": "117.112(b)(6)(B)",
+       "role": "practice",
+       "evidence": "Listen for single sounds (ta), double fast sounds (ti-ti), and quiet beats (rest).",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "round-1",
+     "label": "Round 1",
+     "hash": "c4f699b28757",
+     "words": 38,
+     "tags": [
+      {
+       "fw": "al",
+       "code": "4",
+       "role": "assess",
+       "evidence": "Write your own four-beat rhythm with ta, ti-ti and rest. Then clap it.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "mo",
+       "code": "MU:Cr2A.3b",
+       "role": "assess",
+       "evidence": "Write your own four-beat rhythm with ta, ti-ti and rest. Then clap it.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "be03fe320226",
+     "words": 72,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.S.1.1"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w20-l2-eighth-and-dotted-notes.html": {
+   "title": "Week 20 Lesson 2 · Eighth Notes and Dotted Notes\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(2)(A)",
+     "role": "teach",
+     "evidence": "An eighth note is short. It lasts half a beat. Two eighth notes join together to fill one beat.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "fl",
+     "code": "MU.3.S.3.5",
+     "role": "practice",
+     "evidence": "Add the dotted half note (3 beats). What small note finishes the measure?",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "al",
+     "code": "4",
+     "role": "practice",
+     "evidence": "Add the dotted half note (3 beats). What small note finishes the measure?",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(4)(A)",
+     "role": "assess",
+     "evidence": "Write your own four-beat rhythm with ta, ti-ti, ta-a-a and rest. Clap it.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "95f25d3740a3",
+     "words": 44,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "quick-eighth-notes",
+     "label": "🎵 Quick eighth notes",
+     "hash": "c49db43c5925",
+     "words": 113,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "d66ed07660fe",
+     "words": 39,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(2)(A)",
+       "role": "teach",
+       "evidence": "An eighth note is short. It lasts half a beat. Two eighth notes join together to fill one beat.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "count-the-quick-notes",
+     "label": "Count the quick notes",
+     "hash": "8356d4cd5904",
+     "words": 63,
+     "tags": []
+    },
+    {
+     "id": "hold-it-for-3-beats",
+     "label": "Hold it for 3 beats",
+     "hash": "a2fa3faa6f1b",
+     "words": 28,
+     "tags": []
+    },
+    {
+     "id": "practice-along",
+     "label": "🎥 Practice along",
+     "hash": "a7ea56720e16",
+     "words": 29,
+     "tags": []
+    },
+    {
+     "id": "watch-clap-and-say-the-rhythm-patterns",
+     "label": "Watch: clap and say the rhythm patterns",
+     "hash": "64cbe4f4bace",
+     "words": 28,
+     "tags": []
+    },
+    {
+     "id": "keep-your-own-beat",
+     "label": "Keep your own beat",
+     "hash": "3a7a3b57d26c",
+     "words": 47,
+     "tags": []
+    },
+    {
+     "id": "build-a-measure-with-ta-a-a",
+     "label": "Build a measure with ta-a-a",
+     "hash": "06317a172921",
+     "words": 25,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.S.3.5",
+       "role": "practice",
+       "evidence": "Add the dotted half note (3 beats). What small note finishes the measure?",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "al",
+       "code": "4",
+       "role": "practice",
+       "evidence": "Add the dotted half note (3 beats). What small note finishes the measure?",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "check",
+     "label": "Check",
+     "hash": "ceae153c3b7f",
+     "words": 25,
+     "tags": []
+    },
+    {
+     "id": "my-rhythm-journal",
+     "label": "📝 My rhythm journal",
+     "hash": "1d418bb80a38",
+     "words": 33,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(4)(A)",
+       "role": "assess",
+       "evidence": "Write your own four-beat rhythm with ta, ti-ti, ta-a-a and rest. Clap it.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "3ab97a22b435",
+     "words": 69,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.S.1.1"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w20-l3-rhythm-dictation.html": {
+   "title": "Week 20 Lesson 3 · Rhythm Dictation\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(2)(A)",
+     "role": "practice",
+     "evidence": "First, clap and say the words with the help of the lit-up notes.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "mo",
+     "code": "MU:Pr4B.3b",
+     "role": "practice",
+     "evidence": "First, clap and say the words with the help of the lit-up notes.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "fl",
+     "code": "MU.3.S.3.4",
+     "role": "practice",
+     "evidence": "Dictation means I play a rhythm and you write it down from what you hear.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "fl",
+     "code": "MU.3.S.3.5",
+     "role": "practice",
+     "evidence": "Then build what you heard in the box and press check.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(6)(B)",
+     "role": "practice",
+     "evidence": "Dictation means I play a rhythm and you write it down from what you hear.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "29d1101e6c3f",
+     "words": 41,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "pick-a-pattern",
+     "label": "🎤 Pick a pattern",
+     "hash": "4228dd033ae5",
+     "words": 101,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "226511b87b11",
+     "words": 31,
+     "tags": []
+    },
+    {
+     "id": "practice-and-perform",
+     "label": "👏 Practice and perform",
+     "hash": "ce1e471a9fd1",
+     "words": 43,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(2)(A)",
+       "role": "practice",
+       "evidence": "First, clap and say the words with the help of the lit-up notes.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "mo",
+       "code": "MU:Pr4B.3b",
+       "role": "practice",
+       "evidence": "First, clap and say the words with the help of the lit-up notes.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "clap-and-say-it-with-me",
+     "label": "Clap and say it with me",
+     "hash": "a0f44abc8372",
+     "words": 39,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "f8c4f2487e91",
+     "words": 43,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.S.3.4",
+       "role": "practice",
+       "evidence": "Dictation means I play a rhythm and you write it down from what you hear.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "fl",
+       "code": "MU.3.S.3.5",
+       "role": "practice",
+       "evidence": "Then build what you heard in the box and press check.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "tx",
+       "code": "117.112(b)(6)(B)",
+       "role": "practice",
+       "evidence": "Dictation means I play a rhythm and you write it down from what you hear.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "round-1",
+     "label": "Round 1",
+     "hash": "8918d4ab54d7",
+     "words": 31,
+     "tags": []
+    },
+    {
+     "id": "how-can-tricks-help-us-remember-rhythms",
+     "label": "How can tricks help us remember rhythms?",
+     "hash": "3676c032f6a5",
+     "words": 43,
+     "tags": []
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "a0babf98dd00",
+     "words": 71,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.S.1.1"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w21-l1-kpop-around-the-world.html": {
+   "title": "Week 21 Lesson 1 · K-Pop Around the World\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(5)(B)",
+     "role": "assess",
+     "evidence": "In your own words, what is K-Pop and where does it come from?",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(4)(A)",
+     "role": "practice",
+     "evidence": "Put kicks on beats 1 and 3, and claps on beats 2 and 4. Then make it your own!",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "mo",
+     "code": "MU:Cr1A.3b",
+     "role": "practice",
+     "evidence": "Put kicks on beats 1 and 3, and claps on beats 2 and 4. Then make it your own!",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "d90ba55c728f",
+     "words": 43,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "k-pop-around-the-world",
+     "label": "🌏 K-Pop around the world",
+     "hash": "4a04e525625b",
+     "words": 117,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "725e0cbca4fa",
+     "words": 64,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(5)(B)",
+       "role": "teach",
+       "evidence": "Short for Korean Pop. It is popular music from South Korea, a country in Asia.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "check",
+     "label": "Check",
+     "hash": "16bbaaeef25c",
+     "words": 52,
+     "tags": []
+    },
+    {
+     "id": "watch-what-k-pop-is-all-about",
+     "label": "Watch: what K-Pop is all about",
+     "hash": "302d6da7e516",
+     "words": 26,
+     "tags": []
+    },
+    {
+     "id": "old-music-from-korea",
+     "label": "Old music from Korea",
+     "hash": "48d21f3c7c0c",
+     "words": 68,
+     "tags": []
+    },
+    {
+     "id": "look-closely",
+     "label": "Look closely",
+     "hash": "ede4a2af0e9b",
+     "words": 82,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(4)(A)",
+       "role": "practice",
+       "evidence": "Put kicks on beats 1 and 3, and claps on beats 2 and 4. Then make it your own!",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "mo",
+       "code": "MU:Cr1A.3b",
+       "role": "practice",
+       "evidence": "Put kicks on beats 1 and 3, and claps on beats 2 and 4. Then make it your own!",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "my-dance-beat",
+     "label": "My dance beat",
+     "hash": "a76287663fa4",
+     "words": 30,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(5)(B)",
+       "role": "assess",
+       "evidence": "In your own words, what is K-Pop and where does it come from?",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "use-the-words-global-music-in-a-sentence",
+     "label": "Use the words global music in a sentence. Tell one thing you learned about music from another country.",
+     "hash": "9e56ececf89c",
+     "words": 94,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.H.2.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w21-l2-hooks-dance-and-visuals.html": {
+   "title": "Week 21 Lesson 2 · Hooks, Dance and Visuals\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "fl",
+     "code": "MU.3.S.2.1",
+     "role": "teach",
+     "evidence": "A hook is short. It repeats again and again, so you remember it.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(4)(B)",
+     "role": "practice",
+     "evidence": "Make your own hook below. Pick four notes.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "mo",
+     "code": "MU:Cr1A.3b",
+     "role": "practice",
+     "evidence": "Make your own hook below. Pick four notes.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "48c80f324926",
+     "words": 43,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "catchy-hooks",
+     "label": "🎤 Catchy hooks",
+     "hash": "d460edd36921",
+     "words": 110,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "d90c64442be6",
+     "words": 39,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.S.2.1",
+       "role": "teach",
+       "evidence": "A hook is short. It repeats again and again, so you remember it.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "tx",
+       "code": "117.112(b)(4)(B)",
+       "role": "practice",
+       "evidence": "Make your own hook below. Pick four notes.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "mo",
+       "code": "MU:Cr1A.3b",
+       "role": "practice",
+       "evidence": "Make your own hook below. Pick four notes.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "build-a-four-note-hook",
+     "label": "Build a four-note hook",
+     "hash": "c43bf7dbf41e",
+     "words": 60,
+     "tags": []
+    },
+    {
+     "id": "learn-the-dance",
+     "label": "Learn the dance",
+     "hash": "d65390cfcf98",
+     "words": 26,
+     "tags": []
+    },
+    {
+     "id": "check",
+     "label": "Check",
+     "hash": "10ee6ae4b2ad",
+     "words": 58,
+     "tags": []
+    },
+    {
+     "id": "my-k-pop-show",
+     "label": "🎆 My K-Pop show",
+     "hash": "6ee58fdc2812",
+     "words": 56,
+     "tags": []
+    },
+    {
+     "id": "watch-more-about-k-pop",
+     "label": "Watch: more about K-Pop",
+     "hash": "e3ae4cd6f237",
+     "words": 25,
+     "tags": []
+    },
+    {
+     "id": "what-did-you-notice",
+     "label": "What did you notice?",
+     "hash": "f785b83f6d42",
+     "words": 30,
+     "tags": []
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "34bbbb8e0dc3",
+     "words": 67,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.H.2.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w21-l3-kpop-reading-challenge.html": {
+   "title": "Week 21 Lesson 3 · K-Pop Reading Challenge\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(2)(B)",
+     "role": "practice",
+     "evidence": "Here are eight notes in a row, left to right. Name each one with a letter.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "ar",
+     "code": "PR.5",
+     "role": "practice",
+     "evidence": "I will show you one note. Tap its letter name.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "88e4dab80a7b",
+     "words": 42,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "music-is-a-language-everyone-shares",
+     "label": "🎼 Music is a language everyone shares",
+     "hash": "b5481c396bd2",
+     "words": 125,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "d14041ed837f",
+     "words": 30,
+     "tags": []
+    },
+    {
+     "id": "check",
+     "label": "Check",
+     "hash": "07e788e91b07",
+     "words": 27,
+     "tags": []
+    },
+    {
+     "id": "the-note-naming-game",
+     "label": "🎮 The note-naming game",
+     "hash": "2f3a73051c21",
+     "words": 44,
+     "tags": [
+      {
+       "fw": "ar",
+       "code": "PR.5",
+       "role": "practice",
+       "evidence": "I will show you one note. Tap its letter name.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "name-that-note",
+     "label": "Name that note",
+     "hash": "29a05899fe1e",
+     "words": 44,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "9224000b2899",
+     "words": 52,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(2)(B)",
+       "role": "practice",
+       "evidence": "Here are eight notes in a row, left to right. Name each one with a letter.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "read-these-eight-notes",
+     "label": "Read these eight notes",
+     "hash": "6a5f696e5c69",
+     "words": 30,
+     "tags": []
+    },
+    {
+     "id": "my-world-card",
+     "label": "📝 My world card",
+     "hash": "0c498922fa07",
+     "words": 54,
+     "tags": []
+    },
+    {
+     "id": "is-there-anything-from-this-week-that-st",
+     "label": "Is there anything from this week that still feels fuzzy?",
+     "hash": "666cb11f49c3",
+     "words": 27,
+     "tags": []
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "373277f26f7b",
+     "words": 83,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.H.2.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w22-l1-keeping-the-beat.html": {
+   "title": "Week 22 Lesson 1 · Keeping the Beat\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(6)(B)",
+     "role": "practice",
+     "evidence": "Each clock ticks 8 times. One is steady. One is wobbly.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "7961b750b408",
+     "words": 43,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "who-keeps-everyone-together",
+     "label": "🪄 Who keeps everyone together?",
+     "hash": "d0dab023d4b4",
+     "words": 112,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "3ad864f57a58",
+     "words": 98,
+     "tags": []
+    },
+    {
+     "id": "be-a-picture-detective",
+     "label": "Be a picture detective",
+     "hash": "863afa57162f",
+     "words": 31,
+     "tags": []
+    },
+    {
+     "id": "watch-keeping-the-beat-in-music",
+     "label": "Watch: Keeping the beat in music",
+     "hash": "bf5d8e0f8589",
+     "words": 26,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "7e10f7938b4d",
+     "words": 41,
+     "tags": []
+    },
+    {
+     "id": "which-clock-is-steady",
+     "label": "Which clock is steady?",
+     "hash": "4f40da0cece6",
+     "words": 48,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(6)(B)",
+       "role": "practice",
+       "evidence": "Each clock ticks 8 times. One is steady. One is wobbly.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "think-about-your-taps",
+     "label": "Think about your taps",
+     "hash": "92201e88443d",
+     "words": 48,
+     "tags": []
+    },
+    {
+     "id": "my-notes",
+     "label": "📝 My notes",
+     "hash": "7538a1f912f3",
+     "words": 101,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.S.3.4",
+    "MU.3.S.1.1"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w22-l2-patterns-for-2-3-and-4.html": {
+   "title": "Week 22 Lesson 2 · Patterns for 2/4, 3/4 and 4/4\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "fl",
+     "code": "MU.3.S.3.4",
+     "role": "practice",
+     "evidence": "Count how many beats are in each group, from one strong beat to the next strong beat.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(6)(B)",
+     "role": "practice",
+     "evidence": "Count how many beats are in each group, from one strong beat to the next strong beat.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "b1232c24d131",
+     "words": 46,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "listen-for-the-strong-beat",
+     "label": "👂 Listen for the strong beat",
+     "hash": "1615790e2c67",
+     "words": 136,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "210d3b0eb055",
+     "words": 27,
+     "tags": []
+    },
+    {
+     "id": "mystery-groups",
+     "label": "Mystery groups",
+     "hash": "eff0c8c8bcd7",
+     "words": 35,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.S.3.4",
+       "role": "practice",
+       "evidence": "Count how many beats are in each group, from one strong beat to the next strong beat.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "tx",
+       "code": "117.112(b)(6)(B)",
+       "role": "practice",
+       "evidence": "Count how many beats are in each group, from one strong beat to the next strong beat.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "watch-conducting-basic-time-signatures",
+     "label": "Watch: Conducting basic time signatures",
+     "hash": "4145ebc89134",
+     "words": 25,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "6b0c2d14e3e7",
+     "words": 70,
+     "tags": []
+    },
+    {
+     "id": "watch-more-conducting-patterns",
+     "label": "Watch: More conducting patterns",
+     "hash": "cdced639ecf1",
+     "words": 40,
+     "tags": []
+    },
+    {
+     "id": "draw-the-pattern-with-your-hand",
+     "label": "✏️ Draw the pattern with your hand",
+     "hash": "6203276a59c1",
+     "words": 48,
+     "tags": []
+    },
+    {
+     "id": "look-back-at-your-drawing",
+     "label": "Look back at your drawing",
+     "hash": "80ace6678c1a",
+     "words": 27,
+     "tags": []
+    },
+    {
+     "id": "which-pattern-felt-easiest-to-conduct-wh",
+     "label": "Which pattern felt easiest to conduct? Why?",
+     "hash": "e5755c090266",
+     "words": 81,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.S.3.4",
+    "MU.3.S.1.1"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w22-l3-conduct-more-music.html": {
+   "title": "Week 22 Lesson 3 · Conduct More Music\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(2)(A)",
+     "role": "practice",
+     "evidence": "Read ta-di · ta-di · ta · ta. How many sounds do you say in this measure?",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "mo",
+     "code": "MU:Pr4B.3b",
+     "role": "practice",
+     "evidence": "Each line is one measure of 4 beats. Press play. Say each word as it lights up.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(4)(A)",
+     "role": "practice",
+     "evidence": "Tap each box to switch it between ta and ta-di. Then play it.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "mo",
+     "code": "MU:Cr1A.3b",
+     "role": "practice",
+     "evidence": "Tap each box to switch it between ta and ta-di. Then play it.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "bc0c054ca26f",
+     "words": 43,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "say-the-rhythm",
+     "label": "🗣️ Say the rhythm",
+     "hash": "fea4215ddf98",
+     "words": 141,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "cb7c7991ab22",
+     "words": 51,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(2)(A)",
+       "role": "practice",
+       "evidence": "Read ta-di · ta-di · ta · ta. How many sounds do you say in this measure?",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "mo",
+       "code": "MU:Pr4B.3b",
+       "role": "practice",
+       "evidence": "Each line is one measure of 4 beats. Press play. Say each word as it lights up.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "build-your-own-measure",
+     "label": "Build your own measure",
+     "hash": "dff3070594d6",
+     "words": 101,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(4)(A)",
+       "role": "practice",
+       "evidence": "Tap each box to switch it between ta and ta-di. Then play it.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "mo",
+       "code": "MU:Cr1A.3b",
+       "role": "practice",
+       "evidence": "Tap each box to switch it between ta and ta-di. Then play it.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "step-onto-the-podium",
+     "label": "🎭 Step onto the podium",
+     "hash": "466aa7f3726b",
+     "words": 86,
+     "tags": []
+    },
+    {
+     "id": "watch-conducting-basic-time-signatures",
+     "label": "Watch: Conducting basic time signatures",
+     "hash": "4145ebc89134",
+     "words": 25,
+     "tags": []
+    },
+    {
+     "id": "my-notes",
+     "label": "📝 My notes",
+     "hash": "e43d9cb6d994",
+     "words": 28,
+     "tags": []
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "a5f9f7213729",
+     "words": 76,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.S.3.4",
+    "MU.3.S.1.1"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w23-l1-steady-tempo.html": {
+   "title": "Week 23 Lesson 1 · Steady Tempo\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "fl",
+     "code": "MU.3.O.1.1",
+     "role": "teach",
+     "evidence": "First, a new word: tempo. Tempo is how fast or slow the beat goes.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(2)(C)",
+     "role": "teach",
+     "evidence": "First, a new word: tempo. Tempo is how fast or slow the beat goes.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(6)(C)",
+     "role": "practice",
+     "evidence": "Each tune plays 8 notes. One keeps a steady tempo. One speeds up by accident.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "7aa46d4c52a5",
+     "words": 42,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "how-fast-is-the-beat",
+     "label": "🐢🐇 How fast is the beat?",
+     "hash": "cb82abac2800",
+     "words": 135,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.O.1.1",
+       "role": "teach",
+       "evidence": "First, a new word: tempo. Tempo is how fast or slow the beat goes.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "tx",
+       "code": "117.112(b)(2)(C)",
+       "role": "teach",
+       "evidence": "First, a new word: tempo. Tempo is how fast or slow the beat goes.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "d8ff6c0d4eba",
+     "words": 43,
+     "tags": []
+    },
+    {
+     "id": "be-a-metronome-detective",
+     "label": "Be a metronome detective",
+     "hash": "ad9da7f8d6e6",
+     "words": 37,
+     "tags": []
+    },
+    {
+     "id": "make-a-tempo",
+     "label": "Make a tempo",
+     "hash": "ea9be0c035bf",
+     "words": 33,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "77a3a39c7080",
+     "words": 47,
+     "tags": []
+    },
+    {
+     "id": "does-it-rush",
+     "label": "Does it rush?",
+     "hash": "b8f5e7b6c538",
+     "words": 69,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(6)(C)",
+       "role": "practice",
+       "evidence": "Each tune plays 8 notes. One keeps a steady tempo. One speeds up by accident.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "my-notes",
+     "label": "📝 My notes",
+     "hash": "931cbcd38801",
+     "words": 28,
+     "tags": []
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "79a66f6108d9",
+     "words": 80,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.S.1.1",
+    "MU.3.S.3.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w23-l2-marking-the-beat-patterns.html": {
+   "title": "Week 23 Lesson 2 · Marking the Beat Patterns\r",
+   "type": "lesson",
+   "tags": [],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "5cb190109c84",
+     "words": 44,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "remember-the-beat-patterns",
+     "label": "🔁 Remember the beat patterns",
+     "hash": "2d0097d3c7e7",
+     "words": 139,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "e5ccb806a478",
+     "words": 39,
+     "tags": []
+    },
+    {
+     "id": "watch-conducting-basic-time-signatures",
+     "label": "Watch: Conducting basic time signatures",
+     "hash": "8ac3f0ae68b6",
+     "words": 40,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "84af292af43c",
+     "words": 52,
+     "tags": []
+    },
+    {
+     "id": "listen-to-a-switch",
+     "label": "Listen to a switch",
+     "hash": "45e199ba36d8",
+     "words": 39,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "mirror-the-conductor",
+     "label": "🪞 Mirror the conductor",
+     "hash": "d8b47661f633",
+     "words": 68,
+     "tags": []
+    },
+    {
+     "id": "my-notes",
+     "label": "📝 My notes",
+     "hash": "fb5888518c5c",
+     "words": 34,
+     "tags": []
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "5ed82dc85392",
+     "words": 61,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.S.1.1",
+    "MU.3.S.3.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w23-l3-read-and-conduct-note-values.html": {
+   "title": "Week 23 Lesson 3 · Read and Conduct Note Values\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(2)(A)",
+     "role": "practice",
+     "evidence": "Here is one measure of 4/4. Each box is one beat wide.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "fl",
+     "code": "MU.3.S.3.5",
+     "role": "practice",
+     "evidence": "Pick a time signature. Tap notes to add them. The beats must add up to exactly the top number.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "al",
+     "code": "4",
+     "role": "practice",
+     "evidence": "Pick a time signature. Tap notes to add them. The beats must add up to exactly the top number.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "mo",
+     "code": "MU:Cr1A.3b",
+     "role": "practice",
+     "evidence": "Pick a time signature. Tap notes to add them. The beats must add up to exactly the top number.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "mo",
+     "code": "MU:Pr4B.3b",
+     "role": "practice",
+     "evidence": "Then follow the gold dot with your hand and read the notes as each box lights up.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "b81802ef1b7c",
+     "words": 45,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "how-long-is-each-note",
+     "label": "🎼 How long is each note?",
+     "hash": "7e2787a3c5a3",
+     "words": 142,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "2eca9e5cb8f7",
+     "words": 61,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(2)(A)",
+       "role": "practice",
+       "evidence": "Here is one measure of 4/4. Each box is one beat wide.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "2269353546d7",
+     "words": 75,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.S.3.5",
+       "role": "practice",
+       "evidence": "Pick a time signature. Tap notes to add them. The beats must add up to exactly the top number.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "al",
+       "code": "4",
+       "role": "practice",
+       "evidence": "Pick a time signature. Tap notes to add them. The beats must add up to exactly the top number.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "mo",
+       "code": "MU:Cr1A.3b",
+       "role": "practice",
+       "evidence": "Pick a time signature. Tap notes to add them. The beats must add up to exactly the top number.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "read-and-conduct",
+     "label": "🎶 Read and conduct",
+     "hash": "c6c200d23e76",
+     "words": 88,
+     "tags": [
+      {
+       "fw": "mo",
+       "code": "MU:Pr4B.3b",
+       "role": "practice",
+       "evidence": "Then follow the gold dot with your hand and read the notes as each box lights up.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "my-notes",
+     "label": "📝 My notes",
+     "hash": "228aad1d3cbf",
+     "words": 35,
+     "tags": []
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "e34d5b132f73",
+     "words": 73,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.S.1.1",
+    "MU.3.S.3.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w24-l1-backstage-pass.html": {
+   "title": "Week 24 Lesson 1 · Backstage Pass: Meet the String Family\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "fl",
+     "code": "MU.3.C.1.3",
+     "role": "practice",
+     "evidence": "1. Which group is the string family?",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(1)(B)",
+     "role": "practice",
+     "evidence": "Play each mystery. Was it bowed or plucked?",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "7c12cdf13f82",
+     "words": 46,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "your-backstage-pass-is-ready",
+     "label": "🎟️ Your backstage pass is ready",
+     "hash": "c4cecc0ecbab",
+     "words": 120,
+     "tags": []
+    },
+    {
+     "id": "write-your-name-on-your-pass",
+     "label": "Write your name on your pass",
+     "hash": "fff52cf059f3",
+     "words": 26,
+     "tags": []
+    },
+    {
+     "id": "four-sizes-one-family",
+     "label": "🎻 Four sizes, one family",
+     "hash": "0758eba2ee1e",
+     "words": 72,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.C.1.3",
+       "role": "teach",
+       "evidence": "The string family has four main instruments.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "tx",
+       "code": "117.112(b)(1)(B)",
+       "role": "teach",
+       "evidence": "The string family has four main instruments.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "what-do-your-ears-notice",
+     "label": "What do your ears notice?",
+     "hash": "ed9ca06dc990",
+     "words": 98,
+     "tags": []
+    },
+    {
+     "id": "the-sound-lab-bow-or-pluck",
+     "label": "🧪 The Sound Lab: bow or pluck?",
+     "hash": "8907fb19ed32",
+     "words": 80,
+     "tags": []
+    },
+    {
+     "id": "try-them",
+     "label": "Try them",
+     "hash": "c67a301829f4",
+     "words": 59,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.C.1.3",
+       "role": "practice",
+       "evidence": "1. Which group is the string family?",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "tx",
+       "code": "117.112(b)(1)(B)",
+       "role": "practice",
+       "evidence": "Play each mystery. Was it bowed or plucked?",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "fill-in-your-backstage-pass",
+     "label": "🎟️ Fill in your backstage pass",
+     "hash": "43695a902b92",
+     "words": 26,
+     "tags": []
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "f6485cc57a2e",
+     "words": 83,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.H.1.1"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w24-l2-vivaldi-and-the-podium.html": {
+   "title": "Week 24 Lesson 2 · On the Podium: Conduct the Strings\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "fl",
+     "code": "MU.3.H.1.2",
+     "role": "assess",
+     "evidence": "Tell one fun fact about Antonio Vivaldi or The Four Seasons.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "30ca8b4fb22f",
+     "words": 46,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "a-trip-to-venice-italy",
+     "label": "🚤 A trip to Venice, Italy",
+     "hash": "a4436a1915e5",
+     "words": 159,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "4b2f69dd3f13",
+     "words": 67,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.H.1.2",
+       "role": "teach",
+       "evidence": "His most famous music is called The Four Seasons.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "the-real-music-book-from-1725",
+     "label": "The real music book from 1725",
+     "hash": "34637cf97aeb",
+     "words": 68,
+     "tags": []
+    },
+    {
+     "id": "be-a-music-book-detective",
+     "label": "Be a music-book detective",
+     "hash": "2ed07dd11161",
+     "words": 111,
+     "tags": []
+    },
+    {
+     "id": "watch-antonio-vivaldi",
+     "label": "Watch: Antonio Vivaldi",
+     "hash": "101e7fe1813b",
+     "words": 37,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "33ed4884822e",
+     "words": 50,
+     "tags": []
+    },
+    {
+     "id": "watch-conducting-basic-time-signatures",
+     "label": "Watch: conducting basic time signatures",
+     "hash": "8d4f1823a8b3",
+     "words": 39,
+     "tags": []
+    },
+    {
+     "id": "step-onto-the-podium",
+     "label": "🎭 Step onto the podium",
+     "hash": "be3ec2d574b9",
+     "words": 71,
+     "tags": []
+    },
+    {
+     "id": "my-concert-card",
+     "label": "🎫 My concert card",
+     "hash": "485529fa6405",
+     "words": 33,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.H.1.2",
+       "role": "assess",
+       "evidence": "Tell one fun fact about Antonio Vivaldi or The Four Seasons.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "how-did-it-feel-to-be-the-conductor",
+     "label": "How did it feel to be the conductor?",
+     "hash": "64a37738468e",
+     "words": 79,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.H.1.1"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w25-l1-violin-and-viola.html": {
+   "title": "Week 25 Lesson 1 · Violin and Viola: The Sister Instruments\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(1)(B)",
+     "role": "assess",
+     "evidence": "How can you tell a violin from a viola? Use your eyes and your ears.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "45d5753fce43",
+     "words": 46,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "up-close-with-the-two-smallest-strings",
+     "label": "🔎 Up close with the two smallest strings",
+     "hash": "5907558d9db7",
+     "words": 128,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "8101b824cdca",
+     "words": 83,
+     "tags": []
+    },
+    {
+     "id": "look-closely",
+     "label": "Look closely",
+     "hash": "cb89611bc5e0",
+     "words": 79,
+     "tags": []
+    },
+    {
+     "id": "violin-or-viola",
+     "label": "🎧 Violin or viola?",
+     "hash": "7d4958505ab5",
+     "words": 36,
+     "tags": []
+    },
+    {
+     "id": "who-s-playing",
+     "label": "Who's playing?",
+     "hash": "363e16bfc84a",
+     "words": 35,
+     "tags": []
+    },
+    {
+     "id": "watch-the-viola",
+     "label": "Watch: the viola",
+     "hash": "008e6748be3d",
+     "words": 69,
+     "tags": []
+    },
+    {
+     "id": "note-namer-get-5-in-a-row",
+     "label": "Note namer: get 5 in a row",
+     "hash": "36c80c1fbd43",
+     "words": 38,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(1)(B)",
+       "role": "assess",
+       "evidence": "How can you tell a violin from a viola? Use your eyes and your ears.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "why-does-a-string-player-use-rosin",
+     "label": "Why does a string player use rosin?",
+     "hash": "9ebd373b957f",
+     "words": 69,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w25-l2-treble-clef-lines-and-spaces.html": {
+   "title": "Week 25 Lesson 2 · Treble Clef Lines and Spaces\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "ar",
+     "code": "PR.5",
+     "role": "assess",
+     "evidence": "Write your own saying for E G B D F, or tell how you remember FACE.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "5e10a6bc9fb9",
+     "words": 45,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "five-lines-four-spaces",
+     "label": "🎼 Five lines, four spaces",
+     "hash": "4aec38c1e86f",
+     "words": 140,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "525be10244d8",
+     "words": 47,
+     "tags": []
+    },
+    {
+     "id": "be-a-music-page-detective",
+     "label": "Be a music-page detective",
+     "hash": "148460f0a2d5",
+     "words": 84,
+     "tags": []
+    },
+    {
+     "id": "see-and-hear-the-staff",
+     "label": "See and hear the staff",
+     "hash": "25d8796e51c7",
+     "words": 80,
+     "tags": []
+    },
+    {
+     "id": "on-a-line-or-in-a-space-get-5-in-a-row",
+     "label": "On a line or in a space? Get 5 in a row",
+     "hash": "37bf890c5e43",
+     "words": 62,
+     "tags": [
+      {
+       "fw": "ar",
+       "code": "PR.5",
+       "role": "practice",
+       "evidence": "The four spaces from the bottom up spell what word?",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "climb-the-staff-and-spell-words",
+     "label": "🪜 Climb the staff and spell words",
+     "hash": "4cfd00389e99",
+     "words": 53,
+     "tags": []
+    },
+    {
+     "id": "four-staircase-missions",
+     "label": "Four staircase missions",
+     "hash": "7013bcb43673",
+     "words": 33,
+     "tags": []
+    },
+    {
+     "id": "face",
+     "label": "Face",
+     "hash": "ace764586038",
+     "words": 37,
+     "tags": [
+      {
+       "fw": "ar",
+       "code": "PR.5",
+       "role": "assess",
+       "evidence": "Write your own saying for E G B D F, or tell how you remember FACE.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "722097fd18f5",
+     "words": 79,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w26-l1-cello-and-bass.html": {
+   "title": "Week 26 Lesson 1 · Cello and Double Bass: Build the Foundation\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(1)(B)",
+     "role": "practice",
+     "evidence": "Lowest instrument on the bottom floor, highest on top!",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(4)(A)",
+     "role": "practice",
+     "evidence": "Make a 4-beat bass line. Tap a box to switch between a quarter note",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "mo",
+     "code": "MU:Cr1A.3b",
+     "role": "practice",
+     "evidence": "Make a 4-beat bass line. Tap a box to switch between a quarter note",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(2)(A)",
+     "role": "practice",
+     "evidence": "How many beats does a quarter note get?",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "d79159d838cf",
+     "words": 47,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "meet-the-giants",
+     "label": "🏔️ Meet the giants",
+     "hash": "04418987ab4d",
+     "words": 111,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "178c629af727",
+     "words": 61,
+     "tags": []
+    },
+    {
+     "id": "watch-the-cello",
+     "label": "Watch: the cello",
+     "hash": "ce66856bf8fd",
+     "words": 47,
+     "tags": []
+    },
+    {
+     "id": "build-the-sound-tower",
+     "label": "🧱 Build the sound tower",
+     "hash": "78464d95f6a5",
+     "words": 71,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(1)(B)",
+       "role": "practice",
+       "evidence": "Lowest instrument on the bottom floor, highest on top!",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "what-happens-without-the-foundation",
+     "label": "What happens without the foundation?",
+     "hash": "254112c15957",
+     "words": 58,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(4)(A)",
+       "role": "practice",
+       "evidence": "Make a 4-beat bass line. Tap a box to switch between a quarter note",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "mo",
+       "code": "MU:Cr1A.3b",
+       "role": "practice",
+       "evidence": "Make a 4-beat bass line. Tap a box to switch between a quarter note",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "read-the-rhythm",
+     "label": "Read the rhythm",
+     "hash": "4db961521b90",
+     "words": 25,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(2)(A)",
+       "role": "practice",
+       "evidence": "How many beats does a quarter note get?",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "my-foundation-notes",
+     "label": "📝 My foundation notes",
+     "hash": "45f22dd77e21",
+     "words": 87,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w26-l2-treble-clef-reading-challenge.html": {
+   "title": "Week 26 Lesson 2 · Treble Clef Reading Challenge and Gaudeamus Igitur\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(2)(B)",
+     "role": "practice",
+     "evidence": "Name each note in order, left to right.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(3)(A)",
+     "role": "practice",
+     "evidence": "Listen to the recording, then sing the first verse out loud, a little at a time.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "mo",
+     "code": "MU:Pr6A.3a",
+     "role": "practice",
+     "evidence": "Listen to the recording, then sing the first verse out loud, a little at a time.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "b703271087f3",
+     "words": 47,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "warm-up-your-reading",
+     "label": "🔥 Warm up your reading",
+     "hash": "4abec18fd6ce",
+     "words": 137,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "37cb22c8ca16",
+     "words": 45,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "d5a19d94be81",
+     "words": 57,
+     "tags": []
+    },
+    {
+     "id": "read-the-tune",
+     "label": "Read the tune",
+     "hash": "be25e4440ef4",
+     "words": 52,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(2)(B)",
+       "role": "practice",
+       "evidence": "Name each note in order, left to right.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "watch-more-cello-a-listening-break",
+     "label": "Watch: More cello (a listening break)",
+     "hash": "fdf8f2ac2da1",
+     "words": 26,
+     "tags": []
+    },
+    {
+     "id": "a-very-old-song-gaudeamus-igitur",
+     "label": "🎓 A very old song: Gaudeamus Igitur",
+     "hash": "b543012aaada",
+     "words": 63,
+     "tags": []
+    },
+    {
+     "id": "the-first-words",
+     "label": "The first words",
+     "hash": "b03a2ea35e77",
+     "words": 46,
+     "tags": []
+    },
+    {
+     "id": "say-the-words-on-a-steady-beat",
+     "label": "Say the words on a steady beat",
+     "hash": "81d3c8cccd63",
+     "words": 38,
+     "tags": []
+    },
+    {
+     "id": "sing-the-first-verse",
+     "label": "Sing the first verse",
+     "hash": "f2f88b081e2c",
+     "words": 47,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(3)(A)",
+       "role": "practice",
+       "evidence": "Listen to the recording, then sing the first verse out loud, a little at a time.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "mo",
+       "code": "MU:Pr6A.3a",
+       "role": "practice",
+       "evidence": "Listen to the recording, then sing the first verse out loud, a little at a time.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "my-notes",
+     "label": "📝 My notes",
+     "hash": "1e77d3f1ffdd",
+     "words": 39,
+     "tags": []
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "7b3a4c049c5b",
+     "words": 67,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w27-l1-the-flute.html": {
+   "title": "Week 27 Lesson 1 · The Flute: Bright Bird of the Forest\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "fl",
+     "code": "MU.3.C.1.3",
+     "role": "teach",
+     "evidence": "The orchestra has families of instruments that play together. One family is the woodwinds.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(1)(B)",
+     "role": "teach",
+     "evidence": "The orchestra has families of instruments that play together. One family is the woodwinds.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(4)(B)",
+     "role": "practice",
+     "evidence": "Tap four notes to fill the four boxes. Then press play.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "e80af3e5f383",
+     "words": 47,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "welcome-to-the-woodwind-forest",
+     "label": "🌲 Welcome to the Woodwind Forest",
+     "hash": "20e53f410877",
+     "words": 110,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "758410e8b24a",
+     "words": 26,
+     "tags": []
+    },
+    {
+     "id": "the-woodwind-family",
+     "label": "The woodwind family",
+     "hash": "5fe25725c174",
+     "words": 40,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.C.1.3",
+       "role": "teach",
+       "evidence": "The orchestra has families of instruments that play together. One family is the woodwinds.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "tx",
+       "code": "117.112(b)(1)(B)",
+       "role": "teach",
+       "evidence": "The orchestra has families of instruments that play together. One family is the woodwinds.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "the-bright-bird-of-the-forest",
+     "label": "🪈 The bright bird of the forest",
+     "hash": "7b93c8e54643",
+     "words": 84,
+     "tags": []
+    },
+    {
+     "id": "look-closely",
+     "label": "Look closely",
+     "hash": "3413a0015a20",
+     "words": 48,
+     "tags": []
+    },
+    {
+     "id": "the-flute-sound-lab",
+     "label": "🎶 The flute sound lab",
+     "hash": "abb87e95cd75",
+     "words": 34,
+     "tags": []
+    },
+    {
+     "id": "climb-the-flute",
+     "label": "Climb the flute",
+     "hash": "0bebef307455",
+     "words": 36,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(4)(B)",
+       "role": "practice",
+       "evidence": "Tap four notes to fill the four boxes. Then press play.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "f0682bab59c9",
+     "words": 29,
+     "tags": []
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "9e1dfa7ac601",
+     "words": 92,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.H.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w27-l2-the-oboe.html": {
+   "title": "Week 27 Lesson 2 · The Oboe: The Sweet, Reedy Voice\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(1)(B)",
+     "role": "assess",
+     "evidence": "Tell one way the flute and the oboe are different.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "70bdbfa0221a",
+     "words": 46,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "a-new-voice-in-the-forest",
+     "label": "🌿 A new voice in the forest",
+     "hash": "50b0b62d18ec",
+     "words": 107,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "3c91bcd23c39",
+     "words": 25,
+     "tags": []
+    },
+    {
+     "id": "the-sweet-reedy-oboe",
+     "label": "🎵 The sweet, reedy oboe",
+     "hash": "c5699338f0a2",
+     "words": 79,
+     "tags": []
+    },
+    {
+     "id": "look-closely",
+     "label": "Look closely",
+     "hash": "85de5e685c0f",
+     "words": 46,
+     "tags": []
+    },
+    {
+     "id": "watch-the-oboe",
+     "label": "Watch: the oboe",
+     "hash": "d33218baaf25",
+     "words": 65,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(1)(B)",
+       "role": "practice",
+       "evidence": "I will play four mystery sounds. Is each one a flute or an oboe?",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "sound-detective",
+     "label": "Sound detective",
+     "hash": "cced1210c327",
+     "words": 40,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "fa41ede832b7",
+     "words": 35,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(1)(B)",
+       "role": "assess",
+       "evidence": "Tell one way the flute and the oboe are different.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "6a30d2f3aa76",
+     "words": 93,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.H.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w27-l3-peter-and-the-wolf.html": {
+   "title": "Week 27 Lesson 3 · Peter and the Wolf and Leaping by Thirds\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "fl",
+     "code": "MU.3.H.1.2",
+     "role": "practice",
+     "evidence": "True or false? Prokofiev gave each character in the story its own instrument.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(1)(B)",
+     "role": "practice",
+     "evidence": "Then I will hide a character, and you tell me who it is by the sound alone.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(2)(B)",
+     "role": "practice",
+     "evidence": "Say each note name out loud. Then fill in the letter that was skipped.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "7379de1a0d9c",
+     "words": 48,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "a-story-told-by-instruments",
+     "label": "🐦 A story told by instruments",
+     "hash": "633cfc452c49",
+     "words": 133,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.H.1.2",
+       "role": "teach",
+       "evidence": "He wrote a musical story called Peter and the Wolf.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "21e5fa8fe185",
+     "words": 53,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.H.1.2",
+       "role": "practice",
+       "evidence": "True or false? Prokofiev gave each character in the story its own instrument.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "watch-prokofiev",
+     "label": "Watch: Prokofiev",
+     "hash": "5a44b673688f",
+     "words": 34,
+     "tags": []
+    },
+    {
+     "id": "walk-into-the-story",
+     "label": "🌲 Walk into the story",
+     "hash": "c9935418c04d",
+     "words": 54,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(1)(B)",
+       "role": "practice",
+       "evidence": "Then I will hide a character, and you tell me who it is by the sound alone.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "who-is-hiding",
+     "label": "Who is hiding?",
+     "hash": "620bdf4ec287",
+     "words": 72,
+     "tags": []
+    },
+    {
+     "id": "c-to-e-skip-d",
+     "label": "C to E: skip D",
+     "hash": "09e9ef1f8c51",
+     "words": 28,
+     "tags": []
+    },
+    {
+     "id": "read-the-five-thirds-out-loud",
+     "label": "Read the five thirds out loud",
+     "hash": "b27381e25279",
+     "words": 31,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(2)(B)",
+       "role": "practice",
+       "evidence": "Say each note name out loud. Then fill in the letter that was skipped.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "go-further-more-of-peter-and-the-wolf",
+     "label": "▶ Go further: more of Peter and the Wolf",
+     "hash": "8debc2a1f495",
+     "words": 41,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "ccf3bb53f7da",
+     "words": 36,
+     "tags": []
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "82fc0e1593ff",
+     "words": 113,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.H.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w28-l1-the-clarinet.html": {
+   "title": "Week 28 Lesson 1 · The Clarinet: The Licorice Stick\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(1)(B)",
+     "role": "assess",
+     "evidence": "Write one thing about the clarinet. You could tell its reed, its sound, or something you noticed.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(4)(B)",
+     "role": "practice",
+     "evidence": "Tap four notes. Then press play.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "c84c16eeb3a9",
+     "words": 45,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "back-in-the-woodwind-forest",
+     "label": "🌿 Back in the Woodwind Forest",
+     "hash": "15a99f2ea906",
+     "words": 121,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "75525ecad08a",
+     "words": 116,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(1)(B)",
+       "role": "teach",
+       "evidence": "The clarinet makes its sound with a single reed.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "look-closely",
+     "label": "Look closely",
+     "hash": "be6743aefea8",
+     "words": 32,
+     "tags": []
+    },
+    {
+     "id": "watch-the-clarinet",
+     "label": "Watch: the clarinet",
+     "hash": "626813d129e0",
+     "words": 54,
+     "tags": []
+    },
+    {
+     "id": "from-low-to-high",
+     "label": "From low to high",
+     "hash": "5192c39f2189",
+     "words": 26,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(4)(B)",
+       "role": "practice",
+       "evidence": "Tap four notes. Then press play.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "my-clarinet-notes",
+     "label": "📝 My clarinet notes",
+     "hash": "d6831a0cfca3",
+     "words": 34,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(1)(B)",
+       "role": "assess",
+       "evidence": "Write one thing about the clarinet. You could tell its reed, its sound, or something you noticed.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "d97f65804ed5",
+     "words": 88,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w28-l2-the-bassoon.html": {
+   "title": "Week 28 Lesson 2 · The Bassoon: The Deep, Buzzy Voice\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "fl",
+     "code": "MU.3.C.1.3",
+     "role": "teach",
+     "evidence": "The bassoon is the lowest woodwind in the orchestra.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(1)(B)",
+     "role": "assess",
+     "evidence": "Write one thing about the bassoon. You could tell its reed, its sound, or something you noticed.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "123dcbac24a6",
+     "words": 46,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "the-deepest-voice-in-the-forest",
+     "label": "🌳 The deepest voice in the forest",
+     "hash": "3db7dfd35279",
+     "words": 122,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "2660c23564fe",
+     "words": 113,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.C.1.3",
+       "role": "teach",
+       "evidence": "The bassoon is the lowest woodwind in the orchestra.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "look-closely",
+     "label": "Look closely",
+     "hash": "15024ae26bc4",
+     "words": 45,
+     "tags": []
+    },
+    {
+     "id": "watch-the-bassoon",
+     "label": "Watch: the bassoon",
+     "hash": "08dac32a666e",
+     "words": 55,
+     "tags": []
+    },
+    {
+     "id": "single-reed-double-reed",
+     "label": "🎼 Single reed, double reed",
+     "hash": "a09e6732e96f",
+     "words": 38,
+     "tags": []
+    },
+    {
+     "id": "take-turns",
+     "label": "Take turns",
+     "hash": "29dce4fcd2ad",
+     "words": 31,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(1)(B)",
+       "role": "practice",
+       "evidence": "The bassoon uses a double reed. Which woodwind uses a single reed?",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "go-further-more-bassoon",
+     "label": "▶ Go further: more bassoon",
+     "hash": "7305b8e5c80d",
+     "words": 61,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "3cf1757a075b",
+     "words": 26,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(1)(B)",
+       "role": "assess",
+       "evidence": "Write one thing about the bassoon. You could tell its reed, its sound, or something you noticed.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "which-sound-did-you-like-better-the-clar",
+     "label": "Which sound did you like better, the clarinet or the bassoon? Why?",
+     "hash": "88427e7ce287",
+     "words": 106,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w28-l3-intervals-2nds-and-3rds.html": {
+   "title": "Week 28 Lesson 3 · Intervals: 2nds and 3rds\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "ar",
+     "code": "PR.5",
+     "role": "assess",
+     "evidence": "Pictures A, B and C: tell which is a 2nd and which is a 3rd. How did you know?",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "b4f4bc41ef2f",
+     "words": 44,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "notes-are-like-stairs",
+     "label": "🪜 Notes are like stairs",
+     "hash": "50ba4856e472",
+     "words": 134,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "f9e9125acd2a",
+     "words": 34,
+     "tags": []
+    },
+    {
+     "id": "watch-intervals",
+     "label": "Watch: intervals",
+     "hash": "ddc0e9eb45b8",
+     "words": 80,
+     "tags": [
+      {
+       "fw": "ar",
+       "code": "PR.5",
+       "role": "practice",
+       "evidence": "Look at the two notes in each picture. Count the letter names.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "make-your-own",
+     "label": "Make your own",
+     "hash": "0de40ec0c328",
+     "words": 73,
+     "tags": []
+    },
+    {
+     "id": "plan-your-four-moves",
+     "label": "Plan your four moves",
+     "hash": "91f4ddba3c68",
+     "words": 36,
+     "tags": [
+      {
+       "fw": "ar",
+       "code": "PR.5",
+       "role": "assess",
+       "evidence": "Pictures A, B and C: tell which is a 2nd and which is a 3rd. How did you know?",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "which-woodwind-did-you-like-best-this-we",
+     "label": "Which woodwind did you like best this week? Why?",
+     "hash": "cc90a8812ae3",
+     "words": 112,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w29-l1-the-trumpet.html": {
+   "title": "Week 29 Lesson 1 · The Trumpet: Buzz, Press and Play\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(1)(B)",
+     "role": "assess",
+     "evidence": "Why does the trumpet sound higher than the tuba?",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "a95e00e16751",
+     "words": 46,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "the-brass-parade-begins",
+     "label": "🎺 The Brass Parade begins",
+     "hash": "eac9ace1703c",
+     "words": 115,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "d060fbcf5c4c",
+     "words": 27,
+     "tags": []
+    },
+    {
+     "id": "listen-to-the-parade",
+     "label": "Listen to the parade",
+     "hash": "0387ffd8f09e",
+     "words": 77,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "try-a-lip-buzz",
+     "label": "Try a lip buzz",
+     "hash": "2a724b32cf26",
+     "words": 43,
+     "tags": []
+    },
+    {
+     "id": "match-each-part-to-its-job",
+     "label": "Match each part to its job",
+     "hash": "78175a03de06",
+     "words": 103,
+     "tags": []
+    },
+    {
+     "id": "watch-the-trumpet",
+     "label": "Watch: the trumpet",
+     "hash": "52c876740560",
+     "words": 37,
+     "tags": []
+    },
+    {
+     "id": "valve-lab",
+     "label": "Valve lab",
+     "hash": "3c09e0f6d9d7",
+     "words": 42,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "fddb5a597c68",
+     "words": 38,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(1)(B)",
+       "role": "practice",
+       "evidence": "2. Which brass instrument is the smallest and highest?",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "my-brass-notes",
+     "label": "📝 My brass notes",
+     "hash": "dad980979094",
+     "words": 27,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(1)(B)",
+       "role": "assess",
+       "evidence": "Why does the trumpet sound higher than the tuba?",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "ac1f18254f3f",
+     "words": 95,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w29-l2-sharps-flats-naturals.html": {
+   "title": "Week 29 Lesson 2 · Sharps, Flats and Naturals\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "ar",
+     "code": "PR.5",
+     "role": "assess",
+     "evidence": "Show a sharp, a flat and a natural. Tell what each one does.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "520f49e08769",
+     "words": 44,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "three-tiny-symbols",
+     "label": "♯ ♭ ♮ Three tiny symbols",
+     "hash": "c5af9f213e4f",
+     "words": 133,
+     "tags": [
+      {
+       "fw": "ar",
+       "code": "PR.5",
+       "role": "teach",
+       "evidence": "An accidental is a tiny symbol that changes a note.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "af3cb6f41c14",
+     "words": 51,
+     "tags": []
+    },
+    {
+     "id": "watch-how-sharps-flats-and-naturals-chan",
+     "label": "Watch: how sharps, flats and naturals change a note",
+     "hash": "f22f63bd8658",
+     "words": 35,
+     "tags": []
+    },
+    {
+     "id": "keyboard-lab",
+     "label": "🎹 Keyboard lab",
+     "hash": "eea2d4322812",
+     "words": 58,
+     "tags": []
+    },
+    {
+     "id": "change-a-note",
+     "label": "Change a note",
+     "hash": "d741a9e40e59",
+     "words": 36,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "63ab9b299fa0",
+     "words": 35,
+     "tags": []
+    },
+    {
+     "id": "which-symbol-is-it",
+     "label": "Which symbol is it?",
+     "hash": "a8c02acb5fee",
+     "words": 45,
+     "tags": [
+      {
+       "fw": "ar",
+       "code": "PR.5",
+       "role": "practice",
+       "evidence": "We write a sharp with # and a flat with b.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "check-point",
+     "label": "✅ Check point",
+     "hash": "fd8e1f5ad6e2",
+     "words": 31,
+     "tags": []
+    },
+    {
+     "id": "my-accidentals-notes",
+     "label": "📝 My accidentals notes",
+     "hash": "e8e675bfcf73",
+     "words": 43,
+     "tags": [
+      {
+       "fw": "ar",
+       "code": "PR.5",
+       "role": "assess",
+       "evidence": "Show a sharp, a flat and a natural. Tell what each one does.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "e017cf2813d3",
+     "words": 95,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w30-l1-the-french-horn.html": {
+   "title": "Week 30 Lesson 1 · The French Horn\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(1)(B)",
+     "role": "teach",
+     "evidence": "The trumpet is bright and ringing. The horn is soft and round.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "7ecb5ea644d0",
+     "words": 43,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "the-curly-horn",
+     "label": "📯 The curly horn",
+     "hash": "33318f51c00a",
+     "words": 107,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "c80ba2e4dff3",
+     "words": 50,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(1)(B)",
+       "role": "teach",
+       "evidence": "The trumpet is bright and ringing. The horn is soft and round.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "walk-inside-the-horn",
+     "label": "🌀 Walk inside the horn",
+     "hash": "2dff59a376a5",
+     "words": 50,
+     "tags": []
+    },
+    {
+     "id": "where-does-the-sound-go",
+     "label": "Where does the sound go?",
+     "hash": "3ba30b1728ef",
+     "words": 67,
+     "tags": []
+    },
+    {
+     "id": "watch-the-french-horn",
+     "label": "Watch: the French horn",
+     "hash": "9b1a3cc86d60",
+     "words": 58,
+     "tags": []
+    },
+    {
+     "id": "check-what-you-heard",
+     "label": "Check what you heard",
+     "hash": "dd867ab4f9d3",
+     "words": 32,
+     "tags": []
+    },
+    {
+     "id": "tell-one-thing-that-makes-it-tricky",
+     "label": "Tell one thing that makes it tricky.",
+     "hash": "b1ca826512fb",
+     "words": 102,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w30-l2-accidentals-review.html": {
+   "title": "Week 30 Lesson 2 · Accidentals Review\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "ar",
+     "code": "PR.5",
+     "role": "assess",
+     "evidence": "Label the five notes the American way.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "11f01c5a567c",
+     "words": 42,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "accidentals-review",
+     "label": "♯ ♭ ♮ Accidentals review",
+     "hash": "ee978c84608c",
+     "words": 122,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "7471d16ffac5",
+     "words": 26,
+     "tags": []
+    },
+    {
+     "id": "watch-sharps-flats-and-naturals",
+     "label": "Watch: sharps, flats and naturals",
+     "hash": "3b5a69e4c792",
+     "words": 32,
+     "tags": []
+    },
+    {
+     "id": "quick-check",
+     "label": "Quick check",
+     "hash": "5a4059ade5c2",
+     "words": 49,
+     "tags": [
+      {
+       "fw": "ar",
+       "code": "PR.5",
+       "role": "practice",
+       "evidence": "We write A# for A sharp and Bb for B flat. Now name these five notes.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "label-each-note",
+     "label": "Label each note",
+     "hash": "63a88f2a5e06",
+     "words": 33,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "5c92a19fc79a",
+     "words": 43,
+     "tags": []
+    },
+    {
+     "id": "my-accidentals-notes",
+     "label": "📝 My accidentals notes",
+     "hash": "e0becac5de43",
+     "words": 30,
+     "tags": [
+      {
+       "fw": "ar",
+       "code": "PR.5",
+       "role": "assess",
+       "evidence": "Label the five notes the American way.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "tell-what-a-sharp-a-flat-and-a-natural-d",
+     "label": "Tell what a sharp, a flat and a natural do.",
+     "hash": "368cb18f0030",
+     "words": 98,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w31-l1-the-trombone.html": {
+   "title": "Week 31 Lesson 1 · The Trombone: The Slide Instrument\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(1)(B)",
+     "role": "teach",
+     "evidence": "The farther out you go, the lower the note.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "7421d9662eb0",
+     "words": 45,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "the-slide",
+     "label": "🎺 The slide!",
+     "hash": "47672f26c3d6",
+     "words": 109,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "9101d3314006",
+     "words": 28,
+     "tags": []
+    },
+    {
+     "id": "predict",
+     "label": "Predict",
+     "hash": "b8e95867c5d5",
+     "words": 70,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(1)(B)",
+       "role": "teach",
+       "evidence": "The farther out you go, the lower the note.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "what-did-you-hear",
+     "label": "What did you hear?",
+     "hash": "a99724723f17",
+     "words": 26,
+     "tags": []
+    },
+    {
+     "id": "glissando",
+     "label": "🌈 Glissando",
+     "hash": "a24de9d661cb",
+     "words": 39,
+     "tags": []
+    },
+    {
+     "id": "watch-the-trombone",
+     "label": "Watch: the trombone",
+     "hash": "9918bdec3263",
+     "words": 36,
+     "tags": []
+    },
+    {
+     "id": "glissando-or-steps",
+     "label": "Glissando or steps?",
+     "hash": "594ecd58d3f3",
+     "words": 36,
+     "tags": []
+    },
+    {
+     "id": "how-is-the-trombone-different-from-every",
+     "label": "How is the trombone different from every other brass instrument?",
+     "hash": "466a294c3d79",
+     "words": 98,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w31-l2-reading-notes-accidentals.html": {
+   "title": "Week 31 Lesson 2 · Reading Notes with Accidentals\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "ar",
+     "code": "PR.5",
+     "role": "practice",
+     "evidence": "Write the row from memory. Use # for sharp and b for flat.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "51b66f45e234",
+     "words": 44,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "read-the-notes-out-loud",
+     "label": "📖 Read the notes out loud",
+     "hash": "72506746045c",
+     "words": 148,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "b921d1b4fe8a",
+     "words": 118,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "957c6757afd3",
+     "words": 60,
+     "tags": [
+      {
+       "fw": "ar",
+       "code": "PR.5",
+       "role": "practice",
+       "evidence": "Write the row from memory. Use # for sharp and b for flat.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "check-yourself",
+     "label": "Check yourself",
+     "hash": "0994a37cdda7",
+     "words": 47,
+     "tags": []
+    },
+    {
+     "id": "my-reading-notes",
+     "label": "📝 My reading notes",
+     "hash": "5f5ab79a6ed2",
+     "words": 26,
+     "tags": []
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "b0bc21b5c9da",
+     "words": 89,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w32-l1-the-tuba.html": {
+   "title": "Week 32 Lesson 1 · The Tuba: The Brass Foundation\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "fl",
+     "code": "MU.3.C.1.3",
+     "role": "teach",
+     "evidence": "The tuba is the biggest and lowest instrument in the brass family.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(1)(B)",
+     "role": "teach",
+     "evidence": "The tuba is the biggest and lowest instrument in the brass family.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "05a9031d0280",
+     "words": 45,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "the-biggest-brass-instrument",
+     "label": "🎺 The biggest brass instrument",
+     "hash": "4420dcd9c07c",
+     "words": 115,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.C.1.3",
+       "role": "teach",
+       "evidence": "The tuba is the biggest and lowest instrument in the brass family.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "tx",
+       "code": "117.112(b)(1)(B)",
+       "role": "teach",
+       "evidence": "The tuba is the biggest and lowest instrument in the brass family.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "9347a8b1f330",
+     "words": 29,
+     "tags": []
+    },
+    {
+     "id": "watch-the-tuba",
+     "label": "Watch: the tuba",
+     "hash": "e9f1e3d5ab10",
+     "words": 57,
+     "tags": []
+    },
+    {
+     "id": "build-the-brass-foundation",
+     "label": "🏢 Build the brass foundation",
+     "hash": "3346f3289dbb",
+     "words": 51,
+     "tags": []
+    },
+    {
+     "id": "foundation-test",
+     "label": "Foundation test",
+     "hash": "0103c02a6088",
+     "words": 27,
+     "tags": []
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "9f814fd01fc7",
+     "words": 87,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.S.3.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w32-l2-major-or-minor.html": {
+   "title": "Week 32 Lesson 2 · Major or Minor? Ear Training\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(6)(B)",
+     "role": "practice",
+     "evidence": "Does it sound major (happy) or minor (sad)?",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(3)(A)",
+     "role": "practice",
+     "evidence": "Tap a pair. Listen. Then you sing it back",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "8d0857329c1f",
+     "words": 45,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "train-your-ears",
+     "label": "👂 Train your ears",
+     "hash": "f97e412082aa",
+     "words": 126,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "2725db173257",
+     "words": 29,
+     "tags": []
+    },
+    {
+     "id": "listening-lab",
+     "label": "🎧 Listening lab",
+     "hash": "aa683ec893a3",
+     "words": 43,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(6)(B)",
+       "role": "practice",
+       "evidence": "Does it sound major (happy) or minor (sad)?",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "3413c0372267",
+     "words": 47,
+     "tags": []
+    },
+    {
+     "id": "watch-ear-training-major-and-minor-inter",
+     "label": "Watch: ear training: major and minor intervals",
+     "hash": "ec31e730447f",
+     "words": 35,
+     "tags": []
+    },
+    {
+     "id": "sing-it-back",
+     "label": "Sing it back",
+     "hash": "826fb55b19ad",
+     "words": 29,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(3)(A)",
+       "role": "practice",
+       "evidence": "Tap a pair. Listen. Then you sing it back",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "check-point",
+     "label": "✅ Check point",
+     "hash": "fd7db165bc05",
+     "words": 37,
+     "tags": []
+    },
+    {
+     "id": "my-listening-notes",
+     "label": "📝 My listening notes",
+     "hash": "633a939e0caa",
+     "words": 117,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.S.3.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w33-l1-pitched-and-unpitched-percussion.html": {
+   "title": "Week 33 Lesson 1 · Pitched and Unpitched Percussion",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "fl",
+     "code": "MU.3.C.1.3",
+     "role": "teach",
+     "evidence": "The percussion family is anything you hit, shake, or scrape.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(1)(B)",
+     "role": "assess",
+     "evidence": "How can you tell pitched from unpitched?",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(4)(A)",
+     "role": "practice",
+     "evidence": "Then build a beat of your own with three unpitched instruments.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "8bc6c7aa728d",
+     "words": 44,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "welcome-to-the-percussion-workshop",
+     "label": "🥁 Welcome to the Percussion Workshop",
+     "hash": "bfdd7e533e96",
+     "words": 107,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "dbd05677c2cc",
+     "words": 35,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.C.1.3",
+       "role": "teach",
+       "evidence": "The percussion family is anything you hit, shake, or scrape.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "watch-percussion-instruments",
+     "label": "Watch: Percussion Instruments",
+     "hash": "7934a7c19921",
+     "words": 87,
+     "tags": []
+    },
+    {
+     "id": "visit-all-seven-stations",
+     "label": "Visit all seven stations",
+     "hash": "c19d75f342f6",
+     "words": 31,
+     "tags": []
+    },
+    {
+     "id": "what-did-you-notice",
+     "label": "What did you notice?",
+     "hash": "066c09e7cc24",
+     "words": 62,
+     "tags": []
+    },
+    {
+     "id": "pitched-or-unpitched",
+     "label": "🧺 Pitched or unpitched?",
+     "hash": "ff7b29071159",
+     "words": 44,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(1)(B)",
+       "role": "practice",
+       "evidence": "Tap an instrument to hear it, then tap the group it belongs to.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "sort-the-instruments",
+     "label": "Sort the instruments",
+     "hash": "87ccddabd6d4",
+     "words": 40,
+     "tags": []
+    },
+    {
+     "id": "tune-or-beat",
+     "label": "🎧 Tune or beat?",
+     "hash": "709093aaa8f5",
+     "words": 29,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(4)(A)",
+       "role": "practice",
+       "evidence": "Then build a beat of your own with three unpitched instruments.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "listen-to-two-players",
+     "label": "Listen to two players",
+     "hash": "d750e08a1846",
+     "words": 31,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "my-percussion-notes",
+     "label": "📝 My percussion notes",
+     "hash": "e2e39d98e823",
+     "words": 75,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(1)(B)",
+       "role": "assess",
+       "evidence": "How can you tell pitched from unpitched?",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "65cb14f404f6",
+     "words": 37,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w33-l2-the-c-major-scale.html": {
+   "title": "Week 33 Lesson 2 · The C Major Scale\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(3)(A)",
+     "role": "practice",
+     "evidence": "Press play and sing along. Each note lights up when it is its turn.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "5b2a51b49ce4",
+     "words": 44,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "a-staircase-of-sound",
+     "label": "🎹 A staircase of sound",
+     "hash": "2268d421f35c",
+     "words": 127,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "b880c4324e68",
+     "words": 42,
+     "tags": []
+    },
+    {
+     "id": "build-the-c-major-scale",
+     "label": "🔨 Build the C major scale",
+     "hash": "82212721b3e1",
+     "words": 39,
+     "tags": []
+    },
+    {
+     "id": "tap-c-d-e-f-g-a-b-c-in-order",
+     "label": "Tap C, D, E, F, G, A, B, C in order",
+     "hash": "c8d468f3f2e7",
+     "words": 64,
+     "tags": []
+    },
+    {
+     "id": "big-steps-and-small-steps",
+     "label": "👣 Big steps and small steps",
+     "hash": "35f67cb4d43f",
+     "words": 42,
+     "tags": []
+    },
+    {
+     "id": "find-the-small-steps",
+     "label": "Find the small steps",
+     "hash": "e937b5257271",
+     "words": 41,
+     "tags": []
+    },
+    {
+     "id": "sing-it-and-play-it",
+     "label": "🎤 Sing it and play it",
+     "hash": "291f0f754bca",
+     "words": 38,
+     "tags": []
+    },
+    {
+     "id": "sing-the-scale",
+     "label": "Sing the scale",
+     "hash": "fabf25801ad3",
+     "words": 49,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(3)(A)",
+       "role": "practice",
+       "evidence": "Press play and sing along. Each note lights up when it is its turn.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "play-a-tune-on-the-scale",
+     "label": "Play a tune on the scale",
+     "hash": "be04c3381d6f",
+     "words": 32,
+     "tags": []
+    },
+    {
+     "id": "my-scale-card",
+     "label": "📝 My scale card",
+     "hash": "31aa80135d10",
+     "words": 28,
+     "tags": []
+    },
+    {
+     "id": "singing-a-whole-scale-takes-perseverance",
+     "label": "Singing a whole scale takes perseverance. Tell about a time you kept trying until you got it.",
+     "hash": "81b16274851f",
+     "words": 58,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "65cb14f404f6",
+     "words": 37,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w34-l1-rhythm-review.html": {
+   "title": "Week 34 Lesson 1 · Rhythm Review",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "fl",
+     "code": "MU.3.S.3.5",
+     "role": "practice",
+     "evidence": "Tap the blocks to add them. A gray block is a rest, a silence.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(2)(A)",
+     "role": "practice",
+     "evidence": "Pick the one that adds up to exactly 4 beats.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "fl",
+     "code": "MU.3.S.3.4",
+     "role": "practice",
+     "evidence": "Listen carefully, then pick the pattern you heard.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(6)(B)",
+     "role": "practice",
+     "evidence": "Listen carefully, then pick the pattern you heard.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "21b3571f15de",
+     "words": 42,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "the-beat-bank",
+     "label": "🏦 The Beat Bank",
+     "hash": "544bc6e10e56",
+     "words": 129,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "0a9e06f444d7",
+     "words": 73,
+     "tags": []
+    },
+    {
+     "id": "watch-rhythm-and-notation",
+     "label": "Watch: Rhythm and Notation",
+     "hash": "30c3ef8d69a4",
+     "words": 59,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.S.3.5",
+       "role": "practice",
+       "evidence": "Tap the blocks to add them. A gray block is a rest, a silence.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "build-a-measure-that-adds-up-to-4",
+     "label": "Build a measure that adds up to 4",
+     "hash": "3c0c24369a0d",
+     "words": 35,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(2)(A)",
+       "role": "practice",
+       "evidence": "Pick the one that adds up to exactly 4 beats.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "echo-the-rhythm",
+     "label": "👂 Echo the rhythm",
+     "hash": "e9b3aee2da92",
+     "words": 32,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.S.3.4",
+       "role": "practice",
+       "evidence": "Listen carefully, then pick the pattern you heard.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "tx",
+       "code": "117.112(b)(6)(B)",
+       "role": "practice",
+       "evidence": "Listen carefully, then pick the pattern you heard.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "round-1",
+     "label": "Round 1",
+     "hash": "ecd7c08896d9",
+     "words": 77,
+     "tags": []
+    },
+    {
+     "id": "keep-the-beat-for-four-measures",
+     "label": "Keep the beat for four measures",
+     "hash": "311faec11a38",
+     "words": 47,
+     "tags": []
+    },
+    {
+     "id": "count-it-out",
+     "label": "Count it out",
+     "hash": "5978ad437612",
+     "words": 29,
+     "tags": []
+    },
+    {
+     "id": "my-rhythm-notes",
+     "label": "📝 My rhythm notes",
+     "hash": "07a07a458d22",
+     "words": 42,
+     "tags": []
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "6412904e6eff",
+     "words": 48,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "65cb14f404f6",
+     "words": 37,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.S.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w34-l2-notation-review.html": {
+   "title": "Week 34 Lesson 2 · Notation Review\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(2)(B)",
+     "role": "practice",
+     "evidence": "These four notes spell a word. Read them from left to right.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "ar",
+     "code": "PR.5",
+     "role": "assess",
+     "evidence": "Write the names of the lines and the spaces, from the bottom up.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "a2d84d366f01",
+     "words": 42,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "lines-and-spaces",
+     "label": "📏 Lines and spaces",
+     "hash": "f65ae1cc7a02",
+     "words": 113,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "ab9114cb6acc",
+     "words": 26,
+     "tags": []
+    },
+    {
+     "id": "the-four-spaces",
+     "label": "The four spaces",
+     "hash": "c912185e874e",
+     "words": 46,
+     "tags": []
+    },
+    {
+     "id": "name-that-note",
+     "label": "🔍 Name that note",
+     "hash": "a022c8389cfb",
+     "words": 37,
+     "tags": []
+    },
+    {
+     "id": "read-the-notes",
+     "label": "Read the notes",
+     "hash": "27ad7bbf44ee",
+     "words": 51,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(2)(B)",
+       "role": "practice",
+       "evidence": "These four notes spell a word. Read them from left to right.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "ar",
+       "code": "PR.5",
+       "role": "practice",
+       "evidence": "I will tell you which note to write. Tap the staff where it belongs.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "place-the-note",
+     "label": "Place the note",
+     "hash": "95f9e482a627",
+     "words": 30,
+     "tags": []
+    },
+    {
+     "id": "and-steps",
+     "label": "♯ ♭ ♮ and steps",
+     "hash": "96ef39a7d922",
+     "words": 43,
+     "tags": []
+    },
+    {
+     "id": "plain-f-and-sharp-f",
+     "label": "Plain F and sharp F",
+     "hash": "54e879548794",
+     "words": 60,
+     "tags": []
+    },
+    {
+     "id": "my-staff-notes",
+     "label": "📝 My staff notes",
+     "hash": "7a99f345c62f",
+     "words": 40,
+     "tags": [
+      {
+       "fw": "ar",
+       "code": "PR.5",
+       "role": "assess",
+       "evidence": "Write the names of the lines and the spaces, from the bottom up.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "c761a5a87896",
+     "words": 49,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "65cb14f404f6",
+     "words": 37,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.S.1.1",
+    "MU.3.S.1.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w35-l1-parameters-and-expression-review.html": {
+   "title": "Week 35 Lesson 1 · Parameters and Expression Review\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "fl",
+     "code": "MU.3.O.1.1",
+     "role": "assess",
+     "evidence": "Write the four parts of music and what each one means.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(6)(C)",
+     "role": "practice",
+     "evidence": "Something changed the second time. Which part of music was it?",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(2)(C)",
+     "role": "teach",
+     "evidence": "A crescendo slowly gets louder. A decrescendo slowly gets softer.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "mo",
+     "code": "MU:Pr4C.3a",
+     "role": "practice",
+     "evidence": "Set the notes so the music slowly gets LOUDER.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "6af8d8c65a0c",
+     "words": 44,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "the-four-big-parts-of-music",
+     "label": "🎛️ The four big parts of music",
+     "hash": "e46641facb99",
+     "words": 111,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "009fbb2a7869",
+     "words": 65,
+     "tags": []
+    },
+    {
+     "id": "what-changed",
+     "label": "🕵️ What changed?",
+     "hash": "db02bb18ec35",
+     "words": 30,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.O.1.1",
+       "role": "practice",
+       "evidence": "Something changed the second time. Which part of music was it?",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "tx",
+       "code": "117.112(b)(6)(C)",
+       "role": "practice",
+       "evidence": "Something changed the second time. Which part of music was it?",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "case-1",
+     "label": "Case 1",
+     "hash": "986fedc7bcb3",
+     "words": 56,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(2)(C)",
+       "role": "teach",
+       "evidence": "A crescendo slowly gets louder. A decrescendo slowly gets softer.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "make-a-crescendo",
+     "label": "Make a crescendo",
+     "hash": "42dfb3983610",
+     "words": 26,
+     "tags": [
+      {
+       "fw": "mo",
+       "code": "MU:Pr4C.3a",
+       "role": "practice",
+       "evidence": "Set the notes so the music slowly gets LOUDER.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "tempo-and-music-words",
+     "label": "⏱️ Tempo and music words",
+     "hash": "ca66b63af729",
+     "words": 31,
+     "tags": []
+    },
+    {
+     "id": "which-is-faster",
+     "label": "Which is faster?",
+     "hash": "8697a1e94ea3",
+     "words": 29,
+     "tags": []
+    },
+    {
+     "id": "my-music-parts-notes",
+     "label": "📝 My music-parts notes",
+     "hash": "db8b589e0d77",
+     "words": 43,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.O.1.1",
+       "role": "assess",
+       "evidence": "Write the four parts of music and what each one means.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "1086eea99b9e",
+     "words": 39,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "65cb14f404f6",
+     "words": 37,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.C.1.2",
+    "MU.3.H.1.1"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w35-l2-composers-review.html": {
+   "title": "Week 35 Lesson 2 · Composers Review\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "fl",
+     "code": "MU.3.H.1.2",
+     "role": "practice",
+     "evidence": "I lived in Venice and wrote music about the four seasons.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "8f8864972eb6",
+     "words": 42,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "the-hall-of-musicians",
+     "label": "🏛️ The Hall of Musicians",
+     "hash": "2317cf9f15dc",
+     "words": 110,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "5ee8b54f04e3",
+     "words": 63,
+     "tags": []
+    },
+    {
+     "id": "look-closely",
+     "label": "🔎 Look closely",
+     "hash": "50a5c44e851e",
+     "words": 25,
+     "tags": []
+    },
+    {
+     "id": "beethoven",
+     "label": "Beethoven",
+     "hash": "b76d9bcc239a",
+     "words": 26,
+     "tags": []
+    },
+    {
+     "id": "mozart",
+     "label": "Mozart",
+     "hash": "2dad3e4d08a8",
+     "words": 58,
+     "tags": []
+    },
+    {
+     "id": "who-am-i",
+     "label": "🕵️ Who am I?",
+     "hash": "be6973bc27af",
+     "words": 25,
+     "tags": []
+    },
+    {
+     "id": "clue-1",
+     "label": "Clue 1",
+     "hash": "099a2f75b39b",
+     "words": 25,
+     "tags": []
+    },
+    {
+     "id": "clue-3",
+     "label": "Clue 3",
+     "hash": "511e6e35d98c",
+     "words": 34,
+     "tags": []
+    },
+    {
+     "id": "clue-5",
+     "label": "Clue 5",
+     "hash": "3abd05a3d502",
+     "words": 31,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.H.1.2",
+       "role": "practice",
+       "evidence": "I lived in Venice and wrote music about the four seasons.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "notes-have-names",
+     "label": "🔤 Notes have names",
+     "hash": "39aadbb88782",
+     "words": 37,
+     "tags": []
+    },
+    {
+     "id": "do-re-mi-and-letters",
+     "label": "Do-Re-Mi and letters",
+     "hash": "1f34cce126cf",
+     "words": 57,
+     "tags": []
+    },
+    {
+     "id": "watch-more-on-reading-music",
+     "label": "Watch: More on reading music",
+     "hash": "b6869c8357f5",
+     "words": 25,
+     "tags": []
+    },
+    {
+     "id": "my-musician-notes",
+     "label": "📝 My musician notes",
+     "hash": "c6dd21f5fb37",
+     "words": 39,
+     "tags": []
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "7a71b667a16c",
+     "words": 46,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "65cb14f404f6",
+     "words": 37,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.C.1.2",
+    "MU.3.H.1.1"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w36-l1-instrument-families-review.html": {
+   "title": "Week 36 Lesson 1 · Instrument Families Review\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "fl",
+     "code": "MU.3.C.1.3",
+     "role": "assess",
+     "evidence": "Write the four families and one instrument from each.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(1)(B)",
+     "role": "practice",
+     "evidence": "Each button plays a sound from one family. Which family is it?",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "4a98af460623",
+     "words": 43,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "the-four-families",
+     "label": "🎻 The four families",
+     "hash": "46f5c04d6139",
+     "words": 104,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "61f4a8b31e3a",
+     "words": 98,
+     "tags": []
+    },
+    {
+     "id": "watch-music-review-part-3",
+     "label": "Watch: Music Review Part 3",
+     "hash": "da7bcf46f499",
+     "words": 25,
+     "tags": []
+    },
+    {
+     "id": "inside-the-orchestra",
+     "label": "🏟️ Inside the orchestra",
+     "hash": "a705e6559bfe",
+     "words": 36,
+     "tags": []
+    },
+    {
+     "id": "visit-all-four-sections",
+     "label": "Visit all four sections",
+     "hash": "953c3fd09fad",
+     "words": 32,
+     "tags": []
+    },
+    {
+     "id": "where-do-they-sit",
+     "label": "Where do they sit?",
+     "hash": "81d7286e1797",
+     "words": 28,
+     "tags": []
+    },
+    {
+     "id": "sort-the-orchestra",
+     "label": "🧺 Sort the orchestra",
+     "hash": "75471ec7ed18",
+     "words": 26,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.C.1.3",
+       "role": "practice",
+       "evidence": "Tap an instrument, then tap its family.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "strings",
+     "label": "🎻 Strings",
+     "hash": "0bfdeccab108",
+     "words": 44,
+     "tags": []
+    },
+    {
+     "id": "name-that-sound",
+     "label": "🎧 Name that sound",
+     "hash": "c86f66090040",
+     "words": 28,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(1)(B)",
+       "role": "practice",
+       "evidence": "Each button plays a sound from one family. Which family is it?",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "mystery-sound-2",
+     "label": "Mystery sound 2",
+     "hash": "0e7e2a548df0",
+     "words": 33,
+     "tags": []
+    },
+    {
+     "id": "write-the-four-families-and-one-instrume",
+     "label": "Write the four families and one instrument from each.",
+     "hash": "da26ead7ae95",
+     "words": 51,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.C.1.3",
+       "role": "assess",
+       "evidence": "Write the four families and one instrument from each.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "65cb14f404f6",
+     "words": 37,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.S.1.1",
+    "MU.3.S.1.4",
+    "MU.3.S.3.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w36-l2-ears-accidentals-and-conducting-review.html": {
+   "title": "Week 36 Lesson 2 · Ears, Accidentals and Conducting Review\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "tx",
+     "code": "117.112(b)(6)(B)",
+     "role": "practice",
+     "evidence": "Does it sound happy (major) or sad (minor)?",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "ar",
+     "code": "PR.5",
+     "role": "assess",
+     "evidence": "Write the three accidentals and what each one does.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "3f9e231f61b3",
+     "words": 45,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "happy-or-sad",
+     "label": "👂 Happy or sad?",
+     "hash": "107ae9b4a395",
+     "words": 123,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "1c3bbbc3fbd9",
+     "words": 55,
+     "tags": []
+    },
+    {
+     "id": "mystery-tunes",
+     "label": "🔮 Mystery tunes",
+     "hash": "fae0134f449a",
+     "words": 26,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(6)(B)",
+       "role": "practice",
+       "evidence": "Does it sound happy (major) or sad (minor)?",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "tune-2",
+     "label": "Tune 2",
+     "hash": "234ef979e3f1",
+     "words": 63,
+     "tags": []
+    },
+    {
+     "id": "find-the-key",
+     "label": "Find the key",
+     "hash": "103735f2d129",
+     "words": 42,
+     "tags": [
+      {
+       "fw": "ar",
+       "code": "PR.5",
+       "role": "practice",
+       "evidence": "Which accidental makes a note a little higher?",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "the-conductor-s-baton",
+     "label": "🎼 The conductor's baton",
+     "hash": "0d40165deded",
+     "words": 37,
+     "tags": []
+    },
+    {
+     "id": "draw-the-pattern",
+     "label": "Draw the pattern",
+     "hash": "ad023c137ddd",
+     "words": 28,
+     "tags": []
+    },
+    {
+     "id": "watch-music-review-part-3-more-practice",
+     "label": "Watch: Music Review Part 3, more practice",
+     "hash": "0695bb9758b6",
+     "words": 27,
+     "tags": []
+    },
+    {
+     "id": "my-review-notes",
+     "label": "📝 My review notes",
+     "hash": "2a67d910bef0",
+     "words": 25,
+     "tags": []
+    },
+    {
+     "id": "write-the-three-accidentals-and-what-eac",
+     "label": "Write the three accidentals and what each one does.",
+     "hash": "4678f0b6e5f8",
+     "words": 30,
+     "tags": [
+      {
+       "fw": "ar",
+       "code": "PR.5",
+       "role": "assess",
+       "evidence": "Write the three accidentals and what each one does.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "before-you-turn-in",
+     "label": "Before you turn in",
+     "hash": "c9a4a30ef1cb",
+     "words": 44,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "65cb14f404f6",
+     "words": 37,
+     "tags": []
+    }
+   ],
+   "author_codes": [
+    "MU.3.C.1.1",
+    "MU.3.S.1.1",
+    "MU.3.S.1.4",
+    "MU.3.S.3.4"
+   ]
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w37-l1-final-review.html": {
+   "title": "Week 37 Lesson 1 · Final Review",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "fl",
+     "code": "MU.3.C.1.3",
+     "role": "practice",
+     "evidence": "Which family do you hit, shake, or scrape?",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "ar",
+     "code": "PR.5",
+     "role": "practice",
+     "evidence": "What does a sharp do to a note?",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "117.112(b)(4)(B)",
+     "role": "practice",
+     "evidence": "Tap a box to change its note.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "mo",
+     "code": "MU:Cr1A.3b",
+     "role": "practice",
+     "evidence": "Tap a box to change its note.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "febc2571d9a2",
+     "words": 42,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "look-how-far-you-came",
+     "label": "🏆 Look how far you came",
+     "hash": "82a5395e3aa6",
+     "words": 116,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "9595bcdefd50",
+     "words": 80,
+     "tags": []
+    },
+    {
+     "id": "the-first-half-of-your-year",
+     "label": "The first half of your year",
+     "hash": "38b7b5cab2d8",
+     "words": 32,
+     "tags": []
+    },
+    {
+     "id": "the-challenge-round",
+     "label": "🧠 The challenge round",
+     "hash": "9819b101a2f9",
+     "words": 49,
+     "tags": [
+      {
+       "fw": "fl",
+       "code": "MU.3.C.1.3",
+       "role": "practice",
+       "evidence": "Which family do you hit, shake, or scrape?",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "reading-music",
+     "label": "Reading music",
+     "hash": "2004abf44c8a",
+     "words": 50,
+     "tags": [
+      {
+       "fw": "ar",
+       "code": "PR.5",
+       "role": "practice",
+       "evidence": "What does a sharp do to a note?",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "the-grand-finale-stage",
+     "label": "🎭 The Grand Finale stage",
+     "hash": "ca87e51ebe51",
+     "words": 73,
+     "tags": []
+    },
+    {
+     "id": "bring-in-the-families",
+     "label": "Bring in the families",
+     "hash": "d75e98a0029d",
+     "words": 48,
+     "tags": []
+    },
+    {
+     "id": "echo-the-tune",
+     "label": "Echo the tune",
+     "hash": "76e5d3d032c5",
+     "words": 25,
+     "tags": []
+    },
+    {
+     "id": "write-your-own-finale-tune",
+     "label": "Write your own finale tune",
+     "hash": "60c20b44ee9b",
+     "words": 40,
+     "tags": [
+      {
+       "fw": "tx",
+       "code": "117.112(b)(4)(B)",
+       "role": "practice",
+       "evidence": "Tap a box to change its note.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "mo",
+       "code": "MU:Cr1A.3b",
+       "role": "practice",
+       "evidence": "Tap a box to change its note.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "my-favorites",
+     "label": "📝 My favorites",
+     "hash": "7fb135ce3fff",
+     "words": 31,
+     "tags": []
+    },
+    {
+     "id": "what-was-your-favorite-instrument-compos",
+     "label": "What was your favorite instrument, composer, song or music word this year? These ideas can go in your final project.",
+     "hash": "6b9a54724873",
+     "words": 70,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "65cb14f404f6",
+     "words": 37,
+     "tags": []
+    }
+   ],
+   "author_codes": []
+  },
+  "https://optimaondemand.github.io/music-intermediate-1-s2-sparkle/w37-l2-my-final-music-project.html": {
+   "title": "Week 37 Lesson 2 · My Final Music Project\r",
+   "type": "lesson",
+   "tags": [
+    {
+     "fw": "mo",
+     "code": "MU:Cr2A.3b",
+     "role": "assess",
+     "evidence": "Write down the melody or rhythm you will perform.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "al",
+     "code": "4",
+     "role": "assess",
+     "evidence": "Write down the melody or rhythm you will perform.",
+     "source": "claude",
+     "status": "proposed"
+    }
+   ],
+   "blocks": [
+    {
+     "id": "opening",
+     "label": "opening",
+     "hash": "8e20188f18d0",
+     "words": 44,
+     "chrome": true,
+     "tags": []
+    },
+    {
+     "id": "your-year-end-music-showcase",
+     "label": "🌟 Your Year-End Music Showcase",
+     "hash": "8c471763ce89",
+     "words": 123,
+     "tags": []
+    },
+    {
+     "id": "your-name",
+     "label": "Your name",
+     "hash": "28df35dfdd71",
+     "words": 66,
+     "tags": []
+    },
+    {
+     "id": "why-did-you-pick-this-way",
+     "label": "Why did you pick this way?",
+     "hash": "23f461652452",
+     "words": 56,
+     "tags": []
+    },
+    {
+     "id": "stop-1",
+     "label": "Stop 1",
+     "hash": "e54781a4c02a",
+     "words": 47,
+     "tags": []
+    },
+    {
+     "id": "a-music-word-i-will-use-at-this-stop",
+     "label": "A music word I will use at this stop",
+     "hash": "1f253eb8e100",
+     "words": 57,
+     "tags": []
+    },
+    {
+     "id": "a-music-word-i-will-use-at-this-stop-2",
+     "label": "A music word I will use at this stop",
+     "hash": "edfe99b6efea",
+     "words": 57,
+     "tags": []
+    },
+    {
+     "id": "a-music-word-i-will-use-at-this-stop-3",
+     "label": "A music word I will use at this stop",
+     "hash": "9841178799d0",
+     "words": 57,
+     "tags": []
+    },
+    {
+     "id": "a-music-word-i-will-use-at-this-stop-4",
+     "label": "A music word I will use at this stop",
+     "hash": "8ce246c2df62",
+     "words": 49,
+     "tags": []
+    },
+    {
+     "id": "keyboard-and-drums",
+     "label": "Keyboard and drums",
+     "hash": "16f3f6aeba5c",
+     "words": 30,
+     "tags": [
+      {
+       "fw": "mo",
+       "code": "MU:Cr2A.3b",
+       "role": "assess",
+       "evidence": "Write down the melody or rhythm you will perform.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "al",
+       "code": "4",
+       "role": "assess",
+       "evidence": "Write down the melody or rhythm you will perform.",
+       "source": "claude",
+       "status": "proposed"
+      }
+     ]
+    },
+    {
+     "id": "check-your-plan",
+     "label": "✅ Check your plan",
+     "hash": "abc2dc97b740",
+     "words": 33,
+     "tags": []
+    },
+    {
+     "id": "what-your-teacher-looks-for",
+     "label": "What your teacher looks for",
+     "hash": "8a4984d1eca6",
+     "words": 47,
+     "tags": []
+    },
+    {
+     "id": "my-plan-checklist",
+     "label": "My plan checklist",
+     "hash": "cb3f01dabf9a",
+     "words": 36,
+     "tags": []
+    },
+    {
+     "id": "the-live-finale-in-vr",
+     "label": "The live finale in VR",
+     "hash": "039473e55184",
+     "words": 66,
+     "tags": []
+    },
+    {
+     "id": "practice-one-sentence-about-what-you-wil",
+     "label": "Practice one sentence about what you will do in VR. Use a music word, like rhythm, melody or harmony.",
+     "hash": "5b6de4596e90",
+     "words": 40,
+     "tags": []
+    },
+    {
+     "id": "what-are-you-most-proud-of-learning-in-m",
+     "label": "What are you most proud of learning in music this year?",
+     "hash": "1dcc145a455b",
+     "words": 67,
+     "tags": []
+    },
+    {
+     "id": "ask-ms-melody",
+     "label": "💬 Ask Ms. Melody",
+     "hash": "65cb14f404f6",
+     "words": 37,
+     "tags": []
+    }
+   ],
+   "author_codes": []
+  }
+ },
+ "graded": {}
+}

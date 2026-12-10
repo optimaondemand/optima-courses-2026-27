@@ -1,0 +1,296 @@
+{
+ "id": "2106320-m1-sparkle",
+ "label": "Greco-Roman Foundations · Sparkle",
+ "code": "2106320",
+ "title": "HS Civics: U.S. Government Honors, Greco-Roman Foundations (Sparkle)",
+ "file": "cartridges/2106320-m1-sparkle.imscc",
+ "bytes": 65646,
+ "version": "2026.12.08",
+ "built": "2026-12-08T13:34:14",
+ "front_page": "wiki_content/course-home.html",
+ "items": 20,
+ "modules": [
+  {
+   "id": "m647",
+   "title": "Greco-Roman Foundations",
+   "gid": "g1f0d8fa570bac171a060bf1083391ad1",
+   "published": true,
+   "items": 20,
+   "xml": "course_settings/module_meta.xml"
+  }
+ ],
+ "counts": {
+  "pages": 12,
+  "assignments": 3,
+  "quizzes": 4,
+  "discussions": 2,
+  "files": 0,
+  "modules": 1,
+  "items": 20
+ },
+ "weights": [
+  {
+   "title": "Assignments",
+   "weight": 0
+  },
+  {
+   "title": "Tier 1: Student & Material",
+   "weight": 0
+  },
+  {
+   "title": "Tier 2: Student & Community",
+   "weight": 0
+  },
+  {
+   "title": "Tier 3: Student & Teacher",
+   "weight": 0
+  },
+  {
+   "title": "Tier 4: Ungraded Scaffolding",
+   "weight": 0
+  }
+ ],
+ "groups": [
+  {
+   "id": "g366195249fcbeaed334946130048789f",
+   "title": "Assignments",
+   "weight": 0.0,
+   "position": 1
+  },
+  {
+   "id": "gb44a02793a72f7a595f4715fd6864bda",
+   "title": "Tier 1: Student & Material",
+   "weight": 0.0,
+   "position": 2
+  },
+  {
+   "id": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "title": "Tier 2: Student & Community",
+   "weight": 0.0,
+   "position": 3
+  },
+  {
+   "id": "g3149940ad916afe8e57023ab09e365a0",
+   "title": "Tier 3: Student & Teacher",
+   "weight": 0.0,
+   "position": 4
+  },
+  {
+   "id": "g8f61b9ac4beb7e4e8cba12fef154a96a",
+   "title": "Tier 4: Ungraded Scaffolding",
+   "weight": 0.0,
+   "position": 5
+  }
+ ],
+ "graded_items": [
+  {
+   "id": "a18703",
+   "type": "assignment",
+   "title": "Walking the Reforms of Solon and Cleisthenes",
+   "gid": "ga4209472566df05ba3d38c63143a203e",
+   "xml": "ga4209472566df05ba3d38c63143a203e/assignment_settings.xml",
+   "module": "m647",
+   "week": 1,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a7350",
+   "type": "assignment",
+   "title": "Primary Source Report 1.8",
+   "gid": "g3954b4710d4334c4aac7669a867f3ae2",
+   "xml": "g3954b4710d4334c4aac7669a867f3ae2/assignment_settings.xml",
+   "module": "m647",
+   "week": 1,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18702",
+   "type": "assignment",
+   "title": "The Roman Powers and Polybius's Cycle",
+   "gid": "gfaf48991f65500df3b9194de1396c5f3",
+   "xml": "gfaf48991f65500df3b9194de1396c5f3/assignment_settings.xml",
+   "module": "m647",
+   "week": 2,
+   "kind": null,
+   "points": 15.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q915",
+   "type": "quiz",
+   "title": "Module 1 Opener",
+   "gid": "ga8bda7acf1329c9ceda0c3bf238036b9",
+   "xml": "ga8bda7acf1329c9ceda0c3bf238036b9/assessment_meta.xml",
+   "module": "m647",
+   "week": 1,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q2417",
+   "type": "quiz",
+   "title": "Reading Quiz 1.3: Solon and the Birth of Athenian Democracy",
+   "gid": "g40de6d5060db44afb9f6ae4c227dd8bc",
+   "xml": "g40de6d5060db44afb9f6ae4c227dd8bc/assessment_meta.xml",
+   "module": "m647",
+   "week": 1,
+   "kind": null,
+   "points": 5.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "gb44a02793a72f7a595f4715fd6864bda",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q2418",
+   "type": "quiz",
+   "title": "Reading Quiz 1.11: The Founding of the Republic and the Mixed Constitution",
+   "gid": "g75523f93d4ffbe3e0fe21f91b78aeedb",
+   "xml": "g75523f93d4ffbe3e0fe21f91b78aeedb/assessment_meta.xml",
+   "module": "m647",
+   "week": 2,
+   "kind": null,
+   "points": 5.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "gb44a02793a72f7a595f4715fd6864bda",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q926",
+   "type": "quiz",
+   "title": "Module 1 Closer",
+   "gid": "g076274a7b9eba767612c67eedd7587e7",
+   "xml": "g076274a7b9eba767612c67eedd7587e7/assessment_meta.xml",
+   "module": "m647",
+   "week": 2,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "d350",
+   "type": "discussion",
+   "title": "Critical Questions 1.5",
+   "gid": "gb416f6ab2303febefdb01a4d97ffc1d9",
+   "xml": "g9e43b89ff4ce00793cb80bc8a21c7c60.xml",
+   "module": "m647",
+   "week": 1,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "d351",
+   "type": "discussion",
+   "title": "Critical Questions 1.13",
+   "gid": "g00a46e8af3608ca57db76c6c09bfe68a",
+   "xml": "g027aefaf6432a20dd71a77d8617c7aca.xml",
+   "module": "m647",
+   "week": 2,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4d937e1de66ad782a7d3d0ce402dc96a",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  }
+ ],
+ "settings": {
+  "course_settings": "course_settings/course_settings.xml",
+  "assignment_groups": "course_settings/assignment_groups.xml",
+  "module_meta": "course_settings/module_meta.xml",
+  "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
+ },
+ "weighted": false,
+ "source": "spec 2106320-m1-sparkle.spec.json",
+ "verify": {
+  "ok": true,
+  "warnings": [],
+  "stats": {
+   "resources": 28,
+   "resource_types": {
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 10,
+    "webcontent": 12,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 4,
+    "imsdt_xmlv1p1": 2
+   },
+   "organization_items": 20,
+   "modules": 1,
+   "module_items": 20,
+   "module_item_types": {
+    "Quizzes::Quiz": 4,
+    "WikiPage": 11,
+    "DiscussionTopic": 2,
+    "Assignment": 3
+   },
+   "default_view": "wiki",
+   "pages": 12,
+   "front_page": "wiki_content/course-home.html",
+   "assignment_groups": 5,
+   "group_refs": 9,
+   "quizzes": 4,
+   "assignments": 3,
+   "discussions": 2,
+   "files": 0,
+   "points_listed": 85.0
+  }
+ },
+ "status": "ready",
+ "spec_sha": "74573bb661890b562098caf370f02e642a8c8dc1366941de17f242825ff2459e",
+ "art_pack": null
+}

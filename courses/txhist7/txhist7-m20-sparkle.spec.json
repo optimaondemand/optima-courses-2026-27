@@ -1,0 +1,703 @@
+{
+ "course": {
+  "title": "Grade 7 Texas History, Week 20: The Secession Crisis (Sparkle)",
+  "code": "txhist7",
+  "default_view": "wiki",
+  "weighted": true,
+  "announcements_on_home": false
+ },
+ "assignment_groups": [
+  {
+   "id": "ag_homework",
+   "title": "Homework",
+   "weight": 60.0
+  },
+  {
+   "id": "ag_projects",
+   "title": "Projects & Milestones",
+   "weight": 30.0
+  },
+  {
+   "id": "ag_vr",
+   "title": "VR",
+   "weight": 10.0
+  }
+ ],
+ "rubrics": [
+  {
+   "id": "r_primary_source",
+   "title": "Primary Source Assessment Rubric",
+   "free_form_comments": false,
+   "criteria": [
+    {
+     "description": "Understanding of the material",
+     "long_description": "Shows accurate, specific knowledge from the lessons and the source.",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "Accurate and specific, with details from both the lessons and the source.",
+       "long_description": "",
+       "points": 6.0
+      },
+      {
+       "description": "Mostly accurate, with some detail.",
+       "long_description": "",
+       "points": 4.5
+      },
+      {
+       "description": "Some accurate ideas, but vague or incomplete.",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Little accurate knowledge shown, or the source is ignored.",
+       "long_description": "",
+       "points": 1.5
+      }
+     ]
+    },
+    {
+     "description": "Quality of reasoning",
+     "long_description": "Explains how and why, and connects the evidence to the question.",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "Clear explanation that connects evidence to a conclusion.",
+       "long_description": "",
+       "points": 6.0
+      },
+      {
+       "description": "Some explanation; the connection is partly stated.",
+       "long_description": "",
+       "points": 4.5
+      },
+      {
+       "description": "States a conclusion with little explanation.",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "No reasoning shown, or reasoning does not fit the question.",
+       "long_description": "",
+       "points": 1.5
+      }
+     ]
+    },
+    {
+     "description": "Clarity and precision of expression",
+     "long_description": "Writes clearly, in the student&#39;s own words, with precise terms.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Clear, organized, in own words, with correct terms.",
+       "long_description": "",
+       "points": 4.0
+      },
+      {
+       "description": "Mostly clear; some vague or misused terms.",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Hard to follow in places.",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Unclear, or copied from the source.",
+       "long_description": "",
+       "points": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r_vr",
+   "title": "VR Rubric",
+   "free_form_comments": false,
+   "criteria": [
+    {
+     "description": "Displays built and placed",
+     "long_description": "Every label is made and placed with the name it belongs to.",
+     "points": 3.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 1.5
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Spoken reasons use facts from the lessons",
+     "long_description": "On the recording, each placed label gets a reason that uses facts from the lessons.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 4.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Recording and snapshot submitted",
+     "long_description": "Both the walk-through recording and the snapshot are submitted.",
+     "points": 1.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 1.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 0.5
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Reflection",
+     "long_description": "The reflection says which label was hardest to place and what in the lessons settled it.",
+     "points": 2.0,
+     "ratings": [
+      {
+       "description": "Full marks",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Partly",
+       "long_description": "",
+       "points": 1.0
+      },
+      {
+       "description": "Not shown",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "id": "p_w20_module_map",
+   "title": "Week 20 Module Map: The Secession Crisis",
+   "slug": "week-20-module-map-the-secession-crisis",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#3B1F2B; border-bottom:4px dashed #D4A63A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>WEEK 20 · MODULE MAP</strong></div><div style=\"font-family:'Abril Fatface',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Week 20 Module Map: The Secession Crisis</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">Quarter 3: The Price of Union · Anchor date: 1861</div></div><div style=\"text-align:center; margin:0 0 18px; color:#D4A63A; font-size:20px; line-height:1;\">— ★ —<div style=\"border-top:1px solid #8A3B12; margin-top:6px;\"></div></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #8A3B12; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><p style=\"font-size:17px; color:#2A1A20; line-height:1.6; margin:0 0 10px;\">The national quarrel over slavery reaches Texas, and the state's most famous hero refuses to go along with where it leads.</p></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #3B1F2B; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#3B1F2B; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Your lessons this week</strong></div><ul style=\"font-size:17px; color:#2A1A20; line-height:1.7; margin:0;\"><li><strong>Lesson 1:</strong> The Sectional Crisis Reaches Texas</li><li><strong>Lesson 2:</strong> Sam Houston and the Texas Secession Convention</li></ul></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #8A3B12; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A3B12; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What to turn in</strong></div><ul style=\"font-size:17px; color:#2A1A20; line-height:1.7; margin:0;\"><li><strong>Reading quiz:</strong> Week 20 Reading Quiz</li><li><strong>Primary source assessment:</strong> Week 20 Primary Source Assessment</li><li><strong>VR write-up:</strong> Week 20 VR Write-Up, based on your immersive session</li></ul></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #D4A63A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#D4A63A; color:#2A1A20; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Keep going all quarter</strong></div><p style=\"font-size:17px; color:#2A1A20; line-height:1.6; margin:0 0 10px;\">Read each lesson all the way through before you start the quiz. The read-aloud player at the top of each lesson can help you follow along, and the speaker button next to each vocabulary word plays its pronunciation.</p></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #D4A63A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#D4A63A; color:#2A1A20; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Something to watch for</strong></div><p style=\"font-size:17px; color:#2A1A20; line-height:1.6; margin:0 0 10px;\">Honesty: notice Sam Houston's sober look at the facts, and how it cost him his office.</p></div></div>",
+   "front_page": false,
+   "published": true
+  },
+  {
+   "id": "p_w20_lesson_1",
+   "title": "Week 20 Lesson 1: The Sectional Crisis Reaches Texas",
+   "slug": "week-20-lesson-1-the-sectional-crisis-reaches-texas",
+   "html": "<p style=\"font-size: 16px; color: #1a2340; line-height: 1.6; margin: 0 0 12px 0;\">Read the lesson below. When you finish, mark this page as done.</p>\n<iframe src=\"https://optimaondemand.github.io/optima-history/american-civil-war/the-sectional-crisis-reaches-texas.html\" title=\"The Sectional Crisis Reaches Texas\" width=\"100%\" height=\"2800\" style=\"border: 1px solid #D0D9E8; border-radius: 8px; display: block;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>\n<p style=\"font-size: 14px; color: #6b7a99; line-height: 1.5; margin: 12px 0 0 0;\">If the lesson does not load, <a href=\"https://optimaondemand.github.io/optima-history/american-civil-war/the-sectional-crisis-reaches-texas.html\" target=\"_blank\">open it in a new tab</a>.</p>\n",
+   "front_page": false,
+   "published": true
+  },
+  {
+   "id": "p_w20_lesson_2",
+   "title": "Week 20 Lesson 2: Sam Houston and the Texas Secession Convention",
+   "slug": "week-20-lesson-2-sam-houston-and-the-texas-secession-convention",
+   "html": "<p style=\"font-size: 16px; color: #1a2340; line-height: 1.6; margin: 0 0 12px 0;\">Read the lesson below. When you finish, mark this page as done.</p>\n<iframe src=\"https://optimaondemand.github.io/optima-history/texas-annexation-reconstruction/sam-houston-and-the-texas-secession-convention.html\" title=\"Sam Houston and the Texas Secession Convention\" width=\"100%\" height=\"2800\" style=\"border: 1px solid #D0D9E8; border-radius: 8px; display: block;\" allowfullscreen=\"\" loading=\"lazy\"></iframe>\n<p style=\"font-size: 14px; color: #6b7a99; line-height: 1.5; margin: 12px 0 0 0;\">If the lesson does not load, <a href=\"https://optimaondemand.github.io/optima-history/texas-annexation-reconstruction/sam-houston-and-the-texas-secession-convention.html\" target=\"_blank\">open it in a new tab</a>.</p>\n",
+   "front_page": false,
+   "published": true
+  }
+ ],
+ "assignments": [
+  {
+   "id": "a_w20_primary_source",
+   "title": "Week 20 Primary Source Assessment",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#3B1F2B; border-bottom:4px dashed #D4A63A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>PRIMARY SOURCE ASSESSMENT</strong></div><div style=\"font-family:'Abril Fatface',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Primary Source Assessment</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">16 points · written answers · one turn-in</div></div><div style=\"text-align:center; margin:0 0 18px; color:#D4A63A; font-size:20px; line-height:1;\">— ★ —<div style=\"border-top:1px solid #8A3B12; margin-top:6px;\"></div></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #8A3B12; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A3B12; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#2A1A20; line-height:1.6; margin:0 0 10px;\">Read the sources below. Then answer both questions in 3 to 5 sentences each, in your own words. Use what you learned in the lessons as well as what the source says. Your teacher will score your answers with the rubric on this page.</p><p style=\"font-size:17px; color:#2A1A20; line-height:1.6; margin:0 0 10px;\">Open the lessons The Sectional Crisis Reaches Texas and Sam Houston and the Texas Secession Convention, and use your highlights and notes in My Notebook to help you. Type your answers in the text box, and write the question number before each one. Read the rubric at the bottom, check your answers against it, then submit.</p></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #D4A63A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#D4A63A; color:#2A1A20; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Source A</strong></div><div style=\"font-size:15px; color:#5B4750; font-style:italic; margin-bottom:10px;\">John C. Calhoun, South Carolina Exposition and Protest, 1828 (excerpt)</div><blockquote style=\"margin:0 0 8px; padding:10px 16px; border-left:4px solid #D4A63A; background:#F6EBD3; font-size:17px; line-height:1.65; color:#2A1A20;\">[T]o divide power, and to give to one of the parties the exclusive right of judging of the portion allotted to each, is in reality not to divide at all; and to reserve such exclusive right to the general government, (it matters not by what department it be exercised,) is in fact to constitute it one great consolidated government, with unlimited powers, and to reduce the states to mere corporations.</blockquote></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #D4A63A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#D4A63A; color:#2A1A20; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Source B</strong></div><div style=\"font-size:15px; color:#5B4750; font-style:italic; margin-bottom:10px;\">Sam Houston, protest to the Secession Convention, March 16, 1861 (excerpt)</div><blockquote style=\"margin:0 0 8px; padding:10px 16px; border-left:4px solid #D4A63A; background:#F6EBD3; font-size:17px; line-height:1.65; color:#2A1A20;\">Fellow-Citizens, in the name of your rights and liberties, which I believe have been trampled upon, I refuse to take this oath. In the name of the nationality of Texas, which has been betrayed by the Convention, I refuse to take this oath. In the name of the Constitution of Texas, I refuse to take this oath. In the name of my own conscience and manhood, which this Convention would degrade by dragging me before it, to pander to the malice of my enemies, I refuse to take this oath. I deny the power of this Convention to speak for Texas . . . I protest . . . against all the acts and doings of this convention and I declare them null and void.</blockquote></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #8A3B12; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A3B12; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Question 1</strong></div><p style=\"font-size:17px; color:#2A1A20; line-height:1.6; margin:0 0 10px;\">Calhoun warns that giving the national government the sole right to judge its own powers would \"reduce the states to mere corporations.\" What idea about the Union is he defending, and how could secession leaders in 1861 use the same idea?</p></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #8A3B12; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A3B12; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Question 2</strong></div><p style=\"font-size:17px; color:#2A1A20; line-height:1.6; margin:0 0 10px;\">Houston refused the oath and said the Convention could not speak for Texas, yet the Convention declared his office empty. Explain why his refusal cost him the governorship even though he believed the Convention had no power.</p></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #3B1F2B; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#3B1F2B; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Rubric</strong></div><table style=\"border-collapse:collapse; width:100%; margin-top:6px;\"><tbody><tr><th style=\"border:1px solid #E6D8C6; padding:8px; text-align:left; vertical-align:top; background:#F6EBD3; font-size:14px; width:22%;\">Understanding of the material<br><span style=\" color:#5B4750;\">Shows accurate, specific knowledge from the lessons and the source.</span><br><span style=\"color:#8A3B12;\">6.0 pts</span></th><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>6.0 pts</strong><br>Accurate and specific, with details from both the lessons and the source.</td><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.5 pts</strong><br>Mostly accurate, with some detail.</td><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>Some accurate ideas, but vague or incomplete.</td><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>Little accurate knowledge shown, or the source is ignored.</td></tr><tr><th style=\"border:1px solid #E6D8C6; padding:8px; text-align:left; vertical-align:top; background:#F6EBD3; font-size:14px; width:22%;\">Quality of reasoning<br><span style=\" color:#5B4750;\">Explains how and why, and connects the evidence to the question.</span><br><span style=\"color:#8A3B12;\">6.0 pts</span></th><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>6.0 pts</strong><br>Clear explanation that connects evidence to a conclusion.</td><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.5 pts</strong><br>Some explanation; the connection is partly stated.</td><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>States a conclusion with little explanation.</td><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>No reasoning shown, or reasoning does not fit the question.</td></tr><tr><th style=\"border:1px solid #E6D8C6; padding:8px; text-align:left; vertical-align:top; background:#F6EBD3; font-size:14px; width:22%;\">Clarity and precision of expression<br><span style=\" color:#5B4750;\">Writes clearly, in the student's own words, with precise terms.</span><br><span style=\"color:#8A3B12;\">4.0 pts</span></th><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.0 pts</strong><br>Clear, organized, in own words, with correct terms.</td><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>Mostly clear; some vague or misused terms.</td><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>2.0 pts</strong><br>Hard to follow in places.</td><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.0 pts</strong><br>Unclear, or copied from the source.</td></tr></tbody></table></div></div>",
+   "points": 16.0,
+   "grading_type": "points",
+   "submission_types": "online_text_entry",
+   "group": "ag_homework",
+   "rubric": "r_primary_source",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "allowed_extensions": "",
+   "week": 20
+  },
+  {
+   "id": "a_w20_vr",
+   "title": "Week 20 VR: The Road to Secession",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#3B1F2B; border-bottom:4px dashed #D4A63A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>WEEK 20 · VR SESSION</strong></div><div style=\"font-family:'Abril Fatface',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">The Road to Secession</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">Week 20 · Secession · about 30 minutes (about 25 in your headset) · 10 points</div></div><div style=\"text-align:center; margin:0 0 18px; color:#D4A63A; font-size:20px; line-height:1;\">— ★ —<div style=\"border-top:1px solid #8A3B12; margin-top:6px;\"></div></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #3B1F2B; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#3B1F2B; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Before you start</strong></div><p style=\"font-size:17px; color:#2A1A20; line-height:1.6; margin:0 0 10px;\">Look back at this week's two lessons, and use your highlights and notes in My Notebook to help you with your labels. Then follow the parts below, and submit your recording, your snapshot and your reflection. Read the rubric at the bottom before you submit.</p></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #8A3B12; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A3B12; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What you're doing</strong></div><p style=\"font-size:17px; color:#2A1A20; line-height:1.6; margin:0 0 10px;\">You will lay out seven steps toward secession along a long hall, in the order they happened. Then you will build a second display about the vote in Texas. You will walk both and explain them out loud. Your recording is the work.</p></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #3B1F2B; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#3B1F2B; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What you'll need</strong></div><ul style=\"font-size:17px; color:#2A1A20; line-height:1.7; margin:0 0 10px;\"><li>Your VR headset (a desktop screen also works)</li><li>The label list below, written on paper</li><li>About 30 minutes</li></ul></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #3B1F2B; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#3B1F2B; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>How to join</strong></div><table style=\"border-collapse:collapse; width:100%; margin:0 0 10px;\"><tbody><tr><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:15px; color:#2A1A20; background:#F6EBD3; width:22%;\"><strong>Platform</strong></td><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:15px; color:#2A1A20;\">Arthur</td></tr><tr><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:15px; color:#2A1A20; background:#F6EBD3; width:22%;\"><strong>Device</strong></td><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:15px; color:#2A1A20;\">VR headset or desktop</td></tr><tr><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:15px; color:#2A1A20; background:#F6EBD3; width:22%;\"><strong>Room</strong></td><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:15px; color:#2A1A20;\">United States Capitol</td></tr><tr><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:15px; color:#2A1A20; background:#F6EBD3; width:22%;\"><strong>Start</strong></td><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:15px; color:#2A1A20;\">Wherever you arrive. The room has no signs, so everything you need is on this page.</td></tr></tbody></table></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #8A3B12; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A3B12; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 1: Before you go in (5 minutes)</strong></div><p style=\"font-size:17px; color:#2A1A20; line-height:1.6; margin:0 0 10px;\">Write each short label on paper.</p><p style=\"font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:16px; color:#8A3B12; margin:14px 0 6px;\"><strong>Set A: Seven steps (a line)</strong></p><ul style=\"font-size:17px; color:#2A1A20; line-height:1.7; margin:0 0 10px;\"><li>Start label: START</li><li>Event labels, listed here in no order:<ol style=\"margin:4px 0;\"><li>Dred Scott decision</li><li>Lincoln elected</li><li>Kansas-Nebraska Act</li><li>Missouri Compromise</li><li>Harpers Ferry attack</li><li>Wilmot asks for a ban</li><li>Compromise of 1850</li></ol></li></ul><p style=\"font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:16px; color:#8A3B12; margin:14px 0 6px;\"><strong>Set B: Reading the vote</strong></p><ul style=\"font-size:17px; color:#2A1A20; line-height:1.7; margin:0 0 10px;\"><li>Name labels: Vote of the people / Hill Country counties / Declaration of Causes / The February 1 votes against</li><li>Item labels:<ol style=\"margin:4px 0;\"><li>Slavery, named again and again</li><li>About 3 in 4 said yes</li><li>Texas was never of one mind</li><li>German settlements said no</li></ol></li></ul><p style=\"font-size:17px; color:#2A1A20; line-height:1.6; margin:0 0 10px;\">Also write one sentence: Which step on the line made the next one harder to avoid?</p></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #8A3B12; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A3B12; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 2: Build your displays (about 15 minutes)</strong></div><ol style=\"font-size:17px; color:#2A1A20; line-height:1.7; margin:0 0 10px;\"><li>Pick a long open stretch. Make a START label and put it at one end.</li><li>Make the seven event labels. Place them along the stretch, earliest first, with a few steps between each.</li><li>Choose four objects, seats or spots in a different part of the hall for Set B. Make a label for each name and attach it.</li><li>Make the four item labels. Place each next to the name it belongs with.</li></ol></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #8A3B12; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A3B12; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 3: Walk and explain (about 7 minutes)</strong></div><ol style=\"font-size:17px; color:#2A1A20; line-height:1.7; margin:0 0 10px;\"><li>Start your walk-through recording.</li><li>Walk Set A from START. At each label, say the event and one thing from the lesson that links it to the next.</li><li>Walk Set B. At each name, read the item next to it and say how you know.</li><li>Stop the recording. Take a snapshot of the finished hall and save it as <code>W20_LastName</code>.</li></ol></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #8A3B12; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A3B12; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 4: After you take the headset off (3 minutes)</strong></div><p style=\"font-size:17px; color:#2A1A20; line-height:1.6; margin:0 0 10px;\">In 3 or 4 sentences, say which label was hardest to place and what in the lessons settled it. Add your sentence from Part 1.</p></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #D4A63A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#D4A63A; color:#2A1A20; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What to submit</strong></div><p style=\"font-size:17px; color:#2A1A20; line-height:1.6; margin:0 0 10px;\">Your recording, your snapshot, and your reflection in the text box.</p></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #D4A63A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#D4A63A; color:#2A1A20; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>If you get stuck</strong></div><p style=\"font-size:17px; color:#2A1A20; line-height:1.6; margin:0 0 10px;\">Submit what you have with a note about what stopped you.</p></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #3B1F2B; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#3B1F2B; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Rubric</strong></div><table style=\"border-collapse:collapse; width:100%; margin-top:6px;\"><tbody><tr><th style=\"border:1px solid #E6D8C6; padding:8px; text-align:left; vertical-align:top; background:#F6EBD3; font-size:14px; width:22%;\">Displays built and placed<br><span style=\"color:#5B4750;\">Every label is made and placed with the name it belongs to.</span><br><span style=\"color:#8A3B12;\">3.0 pts</span></th><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>3.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5 pts</strong><br>Partly</td><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr><tr><th style=\"border:1px solid #E6D8C6; padding:8px; text-align:left; vertical-align:top; background:#F6EBD3; font-size:14px; width:22%;\">Spoken reasons use facts from the lessons<br><span style=\"color:#5B4750;\">On the recording, each placed label gets a reason that uses facts from the lessons.</span><br><span style=\"color:#8A3B12;\">4.0 pts</span></th><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>4.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>2.0 pts</strong><br>Partly</td><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr><tr><th style=\"border:1px solid #E6D8C6; padding:8px; text-align:left; vertical-align:top; background:#F6EBD3; font-size:14px; width:22%;\">Recording and snapshot submitted<br><span style=\"color:#5B4750;\">Both the walk-through recording and the snapshot are submitted.</span><br><span style=\"color:#8A3B12;\">1.0 pts</span></th><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.5 pts</strong><br>Partly</td><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr><tr><th style=\"border:1px solid #E6D8C6; padding:8px; text-align:left; vertical-align:top; background:#F6EBD3; font-size:14px; width:22%;\">Reflection<br><span style=\"color:#5B4750;\">The reflection says which label was hardest to place and what in the lessons settled it.</span><br><span style=\"color:#8A3B12;\">2.0 pts</span></th><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>2.0 pts</strong><br>Full marks</td><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.0 pts</strong><br>Partly</td><td style=\"border:1px solid #E6D8C6; padding:8px; vertical-align:top; font-size:14px;\"><strong>0.0 pts</strong><br>Not shown</td></tr></tbody></table></div></div>",
+   "points": 10.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag_vr",
+   "rubric": "r_vr",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "allowed_extensions": "",
+   "week": 20
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "q_w20_intro",
+   "title": "Week 20 Module Intro",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#3B1F2B; border-bottom:4px dashed #D4A63A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>MODULE INTRO</strong></div><div style=\"font-family:'Abril Fatface',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Module Intro</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">2 questions · survey · one attempt</div></div><div style=\"text-align:center; margin:0 0 18px; color:#D4A63A; font-size:20px; line-height:1;\">— ★ —<div style=\"border-top:1px solid #8A3B12; margin-top:6px;\"></div></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #3B1F2B; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#3B1F2B; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Essential question</strong></div><p style=\"font-family:'Abril Fatface',Georgia,'Times New Roman',serif; font-size:22px; color:#2A1A20; line-height:1.4; margin:0;\">Why did Texas leave the Union in 1861, and why did Sam Houston refuse to go along?</p></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #8A3B12; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A3B12; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#2A1A20; line-height:1.6; margin:0 0 10px;\">Before you open this week's lessons, read the Module Map, then answer these two questions. This survey is not graded, and a guess is fine. Your teacher reads the answers to see what the class already thinks.</p></div></div>",
+   "quiz_type": "survey",
+   "allowed_attempts": 1,
+   "shuffle_answers": false,
+   "show_correct_answers": true,
+   "published": true,
+   "week": 20,
+   "questions": [
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">This week's essential question is: Why did Texas leave the Union in 1861, and why did Sam Houston refuse to go along? Write two or three sentences with your best first answer, even if it is a guess.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Have you read this week's Module Map, and do you know what you need to turn in?</p>",
+     "points": 0,
+     "answers": [
+      {
+       "text": "Yes, I have read it and I know what is due.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "I read it, but I have a question about what is due.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Not yet. I will read it now.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "q_w20_reading",
+   "title": "Week 20 Reading Quiz",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#3B1F2B; border-bottom:4px dashed #D4A63A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>READING QUIZ</strong></div><div style=\"font-family:'Abril Fatface',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Reading Quiz</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">7 questions · 7 points · 2 attempts</div></div><div style=\"text-align:center; margin:0 0 18px; color:#D4A63A; font-size:20px; line-height:1;\">— ★ —<div style=\"border-top:1px solid #8A3B12; margin-top:6px;\"></div></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #3B1F2B; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#3B1F2B; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Before you start</strong></div><p style=\"font-size:17px; color:#2A1A20; line-height:1.6; margin:0 0 10px;\">Read both lessons before you start. Choose the best answer for each question. You may take this quiz twice, and your higher score counts.</p></div></div>",
+   "quiz_type": "assignment",
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": false,
+   "published": true,
+   "week": 20,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Calhoun argued that the states made the Union like an agreement among separate parties. Which statement would Calhoun most likely agree with?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "A state may refuse to obey a national law that it believes breaks the Constitution.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The United States is one nation, and no single state may overrule the whole country.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Only the President can decide whether a law is allowed by the Constitution.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "States must always obey Congress, even when a tariff hurts their own farmers.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">In the 1850s the number of enslaved people in Texas grew very fast as cotton farming spread west. Which conclusion best explains why Texans watched the national fight over slavery so closely?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "A large part of the state's wealth was tied to slavery and cotton.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Texas had no connection to the new lands being added in the West.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Most Texans were abolitionists who wanted Congress to take action.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Texas was a free state that feared the power of the South.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Many white Southerners were horrified by John Brown's raid, even though it failed in two days. What best explains their reaction?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "They thought Brown had acted for the Southern states and that Southern leaders had planned the raid.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "They thought Brown had acted on behalf of the Southern states.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "They hoped the raid would help Lincoln win the coming election.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "They feared that many Northerners wanted slave revolts and would excuse them.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Lincoln won the presidency in 1860 with fewer than 40 of every 100 votes. Which two facts from the lesson explain how that was possible?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Texas voted for him, and the Democratic Party was united behind one candidate.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "He won every Southern state, and the Supreme Court declared him the winner.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "He ran without any opponents, and the Senate chose him as president.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The vote was split four ways, and the Northern states had more electoral votes.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Sam Houston owned enslaved people and defended slavery, yet he opposed secession. What was his main argument?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Slavery was wrong and had to be ended in Texas at once.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Leaving the Union would bring a long war, and Texas would lose it.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The Declaration of Causes was too short to explain the decision.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Texas had no right to join the Confederacy as a new state.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">The convention voted 166 to 8, but only about three of every four voters said yes in the later referendum, and some places, such as the German settlements, voted no. What can be concluded?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Texas voters were unanimous that the state should leave the Union.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Secession was never put to a popular vote of any kind.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Texans were not all of one mind about secession.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Only the Hill Country opposed leaving the United States.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Texas leaders often spoke of states' rights, but the Declaration of Causes named one issue again and again. What does this suggest about the main cause of secession?</p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "The Tariff of 1828 and the cost of imported goods.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Slavery and the threat to its spread into new land.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "A dispute with Mexico over the Río Grande border.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The cost of keeping up the forts along the frontier.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ],
+   "group": "ag_homework"
+  },
+  {
+   "id": "q_w20_outro",
+   "title": "Week 20 Module Outro",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#3B1F2B; border-bottom:4px dashed #D4A63A; border-radius:10px; padding:18px 22px; margin-bottom:12px;\"><div style=\"font-size:12px; color:#FFFFFF; margin-bottom:6px;\"><strong>MODULE OUTRO</strong></div><div style=\"font-family:'Abril Fatface',Georgia,'Times New Roman',serif; font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px;\">Module Outro</div><div style=\"font-size:15px; color:#FFFFFF; margin-top:2px;\">4 questions · survey · one attempt</div></div><div style=\"text-align:center; margin:0 0 18px; color:#D4A63A; font-size:20px; line-height:1;\">— ★ —<div style=\"border-top:1px solid #8A3B12; margin-top:6px;\"></div></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #3B1F2B; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#3B1F2B; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Essential question</strong></div><p style=\"font-family:'Abril Fatface',Georgia,'Times New Roman',serif; font-size:22px; color:#2A1A20; line-height:1.4; margin:0;\">Why did Texas leave the Union in 1861, and why did Sam Houston refuse to go along?</p></div><div style=\"background:#FFFAF2; border:1px solid #E6D8C6; border-top:4px solid #8A3B12; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#8A3B12; color:#FFFFFF; font-family:'Alfa Slab One',Georgia,'Times New Roman',serif; font-size:12px; padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#2A1A20; line-height:1.6; margin:0 0 10px;\">When you have finished this week's lessons, quiz, and primary source assessment, answer these four questions. This survey is not graded. Your teacher reads the answers to see what is clear and what needs more work.</p></div></div>",
+   "quiz_type": "survey",
+   "allowed_attempts": 1,
+   "shuffle_answers": false,
+   "show_correct_answers": true,
+   "published": true,
+   "week": 20,
+   "questions": [
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Here is the question again: Why did Texas leave the Union in 1861, and why did Sam Houston refuse to go along? Answer it now in three or four sentences, using what you learned this week.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">How well do you understand this week's material?</p>",
+     "points": 0,
+     "answers": [
+      {
+       "text": "5: I could explain this week to a friend, with examples.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "4: I understand most of it and could explain the main events.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "3: I understand some of it, but parts are fuzzy.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "2: I understand only a little of it.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "1: I am lost and need help.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">What is one thing from this week that is still unclear? If everything is clear, write what you found most interesting.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "essay",
+     "text": "<p style=\"font-size: 17px; color: #1a2340; line-height: 1.65; margin: 0 0 10px 0;\">Choose one person from this week's lessons. Which of these virtues did you see in what that person did: courage, courtesy, honesty, perseverance, self-government, service, or responsibility? Name the person, the virtue, and what they did.</p>",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  }
+ ],
+ "discussions": [],
+ "files": [],
+ "modules": [
+  {
+   "id": "m_20",
+   "title": "Week 20: The Secession Crisis",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "page",
+     "published": true,
+     "ref": "p_w20_module_map",
+     "title": "Week 20 Module Map: The Secession Crisis"
+    },
+    {
+     "type": "quiz",
+     "published": true,
+     "ref": "q_w20_intro",
+     "title": "Week 20 Module Intro",
+     "week": 20,
+     "completion": "must_submit"
+    },
+    {
+     "type": "page",
+     "published": true,
+     "ref": "p_w20_lesson_1",
+     "title": "Week 20 Lesson 1: The Sectional Crisis Reaches Texas",
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "published": true,
+     "ref": "p_w20_lesson_2",
+     "title": "Week 20 Lesson 2: Sam Houston and the Texas Secession Convention",
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "quiz",
+     "published": true,
+     "ref": "q_w20_reading",
+     "title": "Week 20 Reading Quiz",
+     "week": 20,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "published": true,
+     "ref": "a_w20_primary_source",
+     "title": "Week 20 Primary Source Assessment",
+     "week": 20,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "published": true,
+     "ref": "a_w20_vr",
+     "title": "Week 20 VR: The Road to Secession",
+     "week": 20,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "published": true,
+     "ref": "q_w20_outro",
+     "title": "Week 20 Module Outro",
+     "week": 20,
+     "completion": "must_submit"
+    }
+   ]
+  }
+ ],
+ "source": {
+  "note": "Sparkled edition of one week of Grade 7 Texas History, Spring Semester. Read from Canvas course 275 (optimaoaoteam.instructure.com, naming authority; titles, order, quiz questions) with _build/pull_canvas.py on 2026-12-05; the sparkled module, not its \"(Unsparkled)\" twin. Ids, points, groups, rubrics and weeks match the semester kit so importing an edition updates items in place; the VR write-up is new (id a_w20_vr, group ag_vr, rubric r_vr). Lessons are iframe pages on https://optimaondemand.github.io/optima-history/."
+ }
+}

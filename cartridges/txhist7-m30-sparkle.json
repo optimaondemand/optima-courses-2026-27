@@ -1,0 +1,201 @@
+{
+ "id": "txhist7-m30-sparkle",
+ "label": "Oil and Urbanization · Sparkle",
+ "code": "txhist7",
+ "title": "Grade 7 Texas History, Week 30: Oil and Urbanization (Sparkle)",
+ "file": "cartridges/txhist7-m30-sparkle.imscc",
+ "bytes": 33730,
+ "version": "2026.12.05",
+ "built": "2026-12-05T16:10:10",
+ "front_page": "wiki_content/course-home.html",
+ "items": 8,
+ "modules": [
+  {
+   "id": "m_30",
+   "title": "Week 30: Oil and Urbanization",
+   "gid": "g1159beb7e6b40d1b29514bccba2b525b",
+   "published": true,
+   "items": 8,
+   "xml": "course_settings/module_meta.xml"
+  }
+ ],
+ "counts": {
+  "pages": 4,
+  "assignments": 2,
+  "quizzes": 3,
+  "discussions": 0,
+  "files": 0,
+  "modules": 1,
+  "items": 8
+ },
+ "weights": [
+  {
+   "title": "Homework",
+   "weight": 60.0
+  },
+  {
+   "title": "Projects & Milestones",
+   "weight": 30.0
+  },
+  {
+   "title": "VR",
+   "weight": 10.0
+  }
+ ],
+ "groups": [
+  {
+   "id": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "title": "Homework",
+   "weight": 60.0,
+   "position": 1
+  },
+  {
+   "id": "gb374eaeb0fa1ea024219b80e09dc4449",
+   "title": "Projects & Milestones",
+   "weight": 30.0,
+   "position": 2
+  },
+  {
+   "id": "g4150e2a79ce07c44a3d6c926b7fc28d0",
+   "title": "VR",
+   "weight": 10.0,
+   "position": 3
+  }
+ ],
+ "graded_items": [
+  {
+   "id": "a_w30_primary_source",
+   "type": "assignment",
+   "title": "Week 30 Primary Source Assessment",
+   "gid": "g68c0651b34fc0bd1eb9ca3f50b2822a3",
+   "xml": "g68c0651b34fc0bd1eb9ca3f50b2822a3/assignment_settings.xml",
+   "module": "m_30",
+   "week": 30,
+   "kind": null,
+   "points": 16.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_w30_vr",
+   "type": "assignment",
+   "title": "Week 30 VR: Too Much Oil, and a City of Commerce",
+   "gid": "g7a3ec74e618c7441e1ac365cac320218",
+   "xml": "g7a3ec74e618c7441e1ac365cac320218/assignment_settings.xml",
+   "module": "m_30",
+   "week": 30,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4150e2a79ce07c44a3d6c926b7fc28d0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w30_intro",
+   "type": "quiz",
+   "title": "Week 30 Module Intro",
+   "gid": "gb76f5d8b82d165525a55c9dd26ab4bc8",
+   "xml": "gb76f5d8b82d165525a55c9dd26ab4bc8/assessment_meta.xml",
+   "module": "m_30",
+   "week": 30,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w30_reading",
+   "type": "quiz",
+   "title": "Week 30 Reading Quiz",
+   "gid": "g66702004686923c120ab56eaf0f42edc",
+   "xml": "g66702004686923c120ab56eaf0f42edc/assessment_meta.xml",
+   "module": "m_30",
+   "week": 30,
+   "kind": null,
+   "points": 7.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w30_outro",
+   "type": "quiz",
+   "title": "Week 30 Module Outro",
+   "gid": "g494a3ec0e699f213079c3b8052d51780",
+   "xml": "g494a3ec0e699f213079c3b8052d51780/assessment_meta.xml",
+   "module": "m_30",
+   "week": 30,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  }
+ ],
+ "settings": {
+  "course_settings": "course_settings/course_settings.xml",
+  "assignment_groups": "course_settings/assignment_groups.xml",
+  "module_meta": "course_settings/module_meta.xml",
+  "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
+ },
+ "weighted": true,
+ "source": "spec txhist7-m30-sparkle.spec.json",
+ "verify": {
+  "ok": true,
+  "warnings": [],
+  "stats": {
+   "resources": 13,
+   "resource_types": {
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
+    "webcontent": 4,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3
+   },
+   "organization_items": 8,
+   "modules": 1,
+   "module_items": 8,
+   "module_item_types": {
+    "WikiPage": 3,
+    "Quizzes::Quiz": 3,
+    "Assignment": 2
+   },
+   "default_view": "wiki",
+   "pages": 4,
+   "front_page": "wiki_content/course-home.html",
+   "assignment_groups": 3,
+   "group_refs": 4,
+   "quizzes": 3,
+   "assignments": 2,
+   "discussions": 0,
+   "files": 0,
+   "points_listed": 40.0
+  }
+ },
+ "status": "ready",
+ "spec_sha": "69f02a6ce231f30abb6ffd0158c9ab33c34e4e20150d6de00aa75e50303f7f83",
+ "art_pack": null
+}

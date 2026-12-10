@@ -1,0 +1,201 @@
+{
+ "id": "txhist7-m19-sparkle",
+ "label": "The Mexican-American War · Sparkle",
+ "code": "txhist7",
+ "title": "Grade 7 Texas History, Week 19: The Mexican-American War (Sparkle)",
+ "file": "cartridges/txhist7-m19-sparkle.imscc",
+ "bytes": 33935,
+ "version": "2026.12.05",
+ "built": "2026-12-05T16:10:03",
+ "front_page": "wiki_content/course-home.html",
+ "items": 8,
+ "modules": [
+  {
+   "id": "m_19",
+   "title": "Week 19: The Mexican-American War",
+   "gid": "g1b0153a9adeb1598009bc0c461c27a33",
+   "published": true,
+   "items": 8,
+   "xml": "course_settings/module_meta.xml"
+  }
+ ],
+ "counts": {
+  "pages": 4,
+  "assignments": 2,
+  "quizzes": 3,
+  "discussions": 0,
+  "files": 0,
+  "modules": 1,
+  "items": 8
+ },
+ "weights": [
+  {
+   "title": "Homework",
+   "weight": 60.0
+  },
+  {
+   "title": "Projects & Milestones",
+   "weight": 30.0
+  },
+  {
+   "title": "VR",
+   "weight": 10.0
+  }
+ ],
+ "groups": [
+  {
+   "id": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "title": "Homework",
+   "weight": 60.0,
+   "position": 1
+  },
+  {
+   "id": "gb374eaeb0fa1ea024219b80e09dc4449",
+   "title": "Projects & Milestones",
+   "weight": 30.0,
+   "position": 2
+  },
+  {
+   "id": "g4150e2a79ce07c44a3d6c926b7fc28d0",
+   "title": "VR",
+   "weight": 10.0,
+   "position": 3
+  }
+ ],
+ "graded_items": [
+  {
+   "id": "a_w19_primary_source",
+   "type": "assignment",
+   "title": "Week 19 Primary Source Assessment",
+   "gid": "ga185213e5f353eff4d90f8dd72ae8245",
+   "xml": "ga185213e5f353eff4d90f8dd72ae8245/assignment_settings.xml",
+   "module": "m_19",
+   "week": 19,
+   "kind": null,
+   "points": 16.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_w19_vr",
+   "type": "assignment",
+   "title": "Week 19 VR: The Road to Mexico City",
+   "gid": "g8e98d82227c94e7ee313da9cc121a29c",
+   "xml": "g8e98d82227c94e7ee313da9cc121a29c/assignment_settings.xml",
+   "module": "m_19",
+   "week": 19,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g4150e2a79ce07c44a3d6c926b7fc28d0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w19_intro",
+   "type": "quiz",
+   "title": "Week 19 Module Intro",
+   "gid": "gb130d24a0a88ad53aab2db8e7a62cceb",
+   "xml": "gb130d24a0a88ad53aab2db8e7a62cceb/assessment_meta.xml",
+   "module": "m_19",
+   "week": 19,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w19_reading",
+   "type": "quiz",
+   "title": "Week 19 Reading Quiz",
+   "gid": "gab4e2aca55067e8c5a6f263648e54cec",
+   "xml": "gab4e2aca55067e8c5a6f263648e54cec/assessment_meta.xml",
+   "module": "m_19",
+   "week": 19,
+   "kind": null,
+   "points": 6.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g6d29605a3713e53013d7c528eb1e5fbf",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_w19_outro",
+   "type": "quiz",
+   "title": "Week 19 Module Outro",
+   "gid": "g6ef48b554ffb774097cb95ec815dc084",
+   "xml": "g6ef48b554ffb774097cb95ec815dc084/assessment_meta.xml",
+   "module": "m_19",
+   "week": 19,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "survey",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  }
+ ],
+ "settings": {
+  "course_settings": "course_settings/course_settings.xml",
+  "assignment_groups": "course_settings/assignment_groups.xml",
+  "module_meta": "course_settings/module_meta.xml",
+  "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
+ },
+ "weighted": true,
+ "source": "spec txhist7-m19-sparkle.spec.json",
+ "verify": {
+  "ok": true,
+  "warnings": [],
+  "stats": {
+   "resources": 13,
+   "resource_types": {
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
+    "webcontent": 4,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3
+   },
+   "organization_items": 8,
+   "modules": 1,
+   "module_items": 8,
+   "module_item_types": {
+    "WikiPage": 3,
+    "Quizzes::Quiz": 3,
+    "Assignment": 2
+   },
+   "default_view": "wiki",
+   "pages": 4,
+   "front_page": "wiki_content/course-home.html",
+   "assignment_groups": 3,
+   "group_refs": 4,
+   "quizzes": 3,
+   "assignments": 2,
+   "discussions": 0,
+   "files": 0,
+   "points_listed": 38.0
+  }
+ },
+ "status": "ready",
+ "spec_sha": "ea513c8446d0ab2761687faad66a1d62d2d28d7679898717ea6edc06a3ee76e5",
+ "art_pack": null
+}

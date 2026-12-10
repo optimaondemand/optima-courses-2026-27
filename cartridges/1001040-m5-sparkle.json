@@ -4,52 +4,72 @@
  "code": "1001040",
  "title": "M/J Language Arts 2 · Short Stories (Sparkle)",
  "file": "cartridges/1001040-m5-sparkle.imscc",
- "bytes": 37892,
- "version": "2026.12.04",
- "built": "2026-12-04T13:49:13",
+ "bytes": 33044,
+ "version": "2026.12.10",
+ "built": "2026-12-10T12:01:15",
  "front_page": "wiki_content/course-home.html",
- "items": 8,
+ "items": 7,
  "modules": [
   {
    "id": "ss_m_w1",
    "title": "Short Stories · Week 1",
    "gid": "g9ee668d78bdb56813a508d5a6248ad9c",
    "published": true,
-   "items": 8,
+   "items": 7,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 1,
-  "assignments": 6,
+  "assignments": 5,
   "quizzes": 1,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 8
+  "items": 7
  },
  "weights": [
   {
-   "title": "Homework and Completion",
-   "weight": 60
+   "title": "Lessons",
+   "weight": 0
   },
   {
-   "title": "Projects and Assessments",
-   "weight": 40
+   "title": "Quizzes",
+   "weight": 0
+  },
+  {
+   "title": "Project",
+   "weight": 0
+  },
+  {
+   "title": "Discussions",
+   "weight": 0
   }
  ],
  "groups": [
   {
-   "id": "g97ca83e1d7c4e85fd7f7621f047cd1a8",
-   "title": "Homework and Completion",
-   "weight": 60.0,
+   "id": "g9d1b3cab113cf4fdb87867922057735f",
+   "title": "Lessons",
+   "weight": 0.0,
    "position": 1
   },
   {
-   "id": "gc905bf018d2f0531fcf078c5ca551e44",
-   "title": "Projects and Assessments",
-   "weight": 40.0,
+   "id": "g0e38523b5280dfc1b9e55ce178c26187",
+   "title": "Quizzes",
+   "weight": 0.0,
    "position": 2
+  },
+  {
+   "id": "g9c716b21d81a24f10a77cbaa49f1fa66",
+   "title": "Project",
+   "weight": 0.0,
+   "position": 3
+  },
+  {
+   "id": "g0cd63ea8882cae1b097b9f02bf4622a7",
+   "title": "Discussions",
+   "weight": 0.0,
+   "position": 4
   }
  ],
  "graded_items": [
@@ -65,7 +85,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g97ca83e1d7c4e85fd7f7621f047cd1a8",
+   "group": "g9d1b3cab113cf4fdb87867922057735f",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -83,7 +103,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g97ca83e1d7c4e85fd7f7621f047cd1a8",
+   "group": "g9d1b3cab113cf4fdb87867922057735f",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -101,7 +121,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g97ca83e1d7c4e85fd7f7621f047cd1a8",
+   "group": "g9d1b3cab113cf4fdb87867922057735f",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -119,25 +139,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g97ca83e1d7c4e85fd7f7621f047cd1a8",
-   "published": true,
-   "due_at": null,
-   "unlock_at": null,
-   "lock_at": null
-  },
-  {
-   "id": "ss_a_w1_l5",
-   "type": "assignment",
-   "title": "Write Your Story",
-   "gid": "g73beae6d5f1031b5e4618b412c94e598",
-   "xml": "g73beae6d5f1031b5e4618b412c94e598/assignment_settings.xml",
-   "module": "ss_m_w1",
-   "week": 15,
-   "kind": "lesson-assignment",
-   "points": 10.0,
-   "points_editable": true,
-   "graded": true,
-   "group": "g97ca83e1d7c4e85fd7f7621f047cd1a8",
+   "group": "g9d1b3cab113cf4fdb87867922057735f",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -155,7 +157,7 @@
    "points": 40.0,
    "points_editable": true,
    "graded": true,
-   "group": "gc905bf018d2f0531fcf078c5ca551e44",
+   "group": "g9c716b21d81a24f10a77cbaa49f1fa66",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -174,7 +176,7 @@
    "points_editable": false,
    "quiz_type": "assignment",
    "graded": true,
-   "group": "gc905bf018d2f0531fcf078c5ca551e44",
+   "group": "g0e38523b5280dfc1b9e55ce178c26187",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -192,7 +194,7 @@
    "points": 10.0,
    "points_editable": true,
    "graded": true,
-   "group": "g97ca83e1d7c4e85fd7f7621f047cd1a8",
+   "group": "g0cd63ea8882cae1b097b9f02bf4622a7",
    "published": false,
    "due_at": null,
    "unlock_at": null,
@@ -205,40 +207,40 @@
   "module_meta": "course_settings/module_meta.xml",
   "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
  },
- "weighted": true,
+ "weighted": false,
  "source": "spec 1001040-m5-sparkle.spec.json",
  "verify": {
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 12,
+   "resources": 11,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 9,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 8,
     "webcontent": 1,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 1,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 8,
+   "organization_items": 7,
    "modules": 1,
-   "module_items": 8,
+   "module_items": 7,
    "module_item_types": {
-    "Assignment": 6,
+    "Assignment": 5,
     "DiscussionTopic": 1,
     "Quizzes::Quiz": 1
    },
    "default_view": "wiki",
    "pages": 1,
    "front_page": "wiki_content/course-home.html",
-   "assignment_groups": 2,
-   "group_refs": 9,
+   "assignment_groups": 4,
+   "group_refs": 8,
    "quizzes": 1,
-   "assignments": 6,
+   "assignments": 5,
    "discussions": 1,
    "files": 0,
-   "points_listed": 132.0
+   "points_listed": 122.0
   }
  },
  "status": "ready",
- "spec_sha": "b040686129335bdcd32ce3da72152b6e081cd165606577d182df9677f754844d",
+ "spec_sha": "c0be0c8b6c8439f63b90ef5c5a40cec30207990bb43d40ef2c048f90b65df282",
  "art_pack": null
 }

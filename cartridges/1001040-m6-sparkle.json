@@ -4,18 +4,18 @@
  "code": "1001040",
  "title": "M/J Language Arts 2 · The Scarlet Pimpernel (Sparkle)",
  "file": "cartridges/1001040-m6-sparkle.imscc",
- "bytes": 173204,
- "version": "2026.12.04",
- "built": "2026-12-04T13:49:14",
+ "bytes": 179459,
+ "version": "2026.12.10",
+ "built": "2026-12-10T10:05:13",
  "front_page": "wiki_content/course-home.html",
- "items": 43,
+ "items": 45,
  "modules": [
   {
    "id": "sp_m_w1",
    "title": "The Scarlet Pimpernel: Week 1",
    "gid": "g8e0d578c44702e4b8449dc885e4aca1d",
    "published": true,
-   "items": 5,
+   "items": 6,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -79,18 +79,18 @@
    "title": "The Scarlet Pimpernel: Week 9",
    "gid": "ga2a16bcc7c8a3f8e72c65aacec101244",
    "published": true,
-   "items": 3,
+   "items": 4,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
-  "pages": 1,
-  "assignments": 35,
+  "pages": 2,
+  "assignments": 36,
   "quizzes": 7,
   "discussions": 1,
   "files": 0,
   "modules": 9,
-  "items": 43
+  "items": 45
  },
  "weights": [
   {
@@ -748,6 +748,24 @@
    "lock_at": null
   },
   {
+   "id": "sp_a_ir_q4",
+   "type": "assignment",
+   "title": "Independent Reading Check: Q4",
+   "gid": "g5cc209ac3b173e658dc562d0a4ead536",
+   "xml": "g5cc209ac3b173e658dc562d0a4ead536/assignment_settings.xml",
+   "module": "sp_m_w9",
+   "week": 24,
+   "kind": "ir-check",
+   "points": 20.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gefc5c6439c28c481eb0a6271819b3328",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "sp_q_w1_quiz",
    "type": "quiz",
    "title": "Week 1 Quiz",
@@ -911,34 +929,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 53,
+   "resources": 55,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 44,
-    "webcontent": 1,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 45,
+    "webcontent": 2,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 7,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 43,
+   "organization_items": 45,
    "modules": 9,
-   "module_items": 43,
+   "module_items": 45,
    "module_item_types": {
-    "Assignment": 35,
+    "WikiPage": 1,
+    "Assignment": 36,
     "Quizzes::Quiz": 7,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
-   "pages": 1,
+   "pages": 2,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 2,
-   "group_refs": 50,
+   "group_refs": 51,
    "quizzes": 7,
-   "assignments": 35,
+   "assignments": 36,
    "discussions": 1,
    "files": 0,
-   "points_listed": 629.0
+   "points_listed": 649.0
   }
  },
  "status": "ready",
- "spec_sha": "d71a9c70bb6b9fc276de28acf63ab1bb1461a97db5fa557a31f0ef77cab8c976",
+ "spec_sha": "3dc9b96b28d9dbced9c5634f6a57ea235aaeca289d92a7d1dbfeddabe3b09ac7",
  "art_pack": null
 }

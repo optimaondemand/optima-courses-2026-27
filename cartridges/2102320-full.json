@@ -4,18 +4,18 @@
  "code": "2102320",
  "title": "HS Civics: Economics Honors",
  "file": "cartridges/2102320-full.imscc",
- "bytes": 933137,
- "version": "2026.10.26",
- "built": "2026-10-26T16:28:43",
+ "bytes": 996615,
+ "version": "2026.12.05",
+ "built": "2026-12-05T13:46:13",
  "front_page": "wiki_content/course-home.html",
- "items": 292,
+ "items": 311,
  "modules": [
   {
    "id": "m_teacher",
    "title": "Teacher Resources",
    "gid": "g77a6dff50c78dc87fcd0cffebc70d643",
    "published": false,
-   "items": 4,
+   "items": 5,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -31,7 +31,7 @@
    "title": "Module 1 - Introduction to Economics and Production",
    "gid": "ged3c1fc67d275a2e3fd1188cb2af0350",
    "published": true,
-   "items": 23,
+   "items": 25,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -39,7 +39,7 @@
    "title": "Module 2 - Supply, Demand, and Market Structures",
    "gid": "gd0b7d35de06a5d54c583367f81f663ad",
    "published": true,
-   "items": 27,
+   "items": 29,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -47,7 +47,7 @@
    "title": "Module 3 - Money, Banking, and Financial Markets",
    "gid": "gdb879273f68103020abf0b91f70e043a",
    "published": true,
-   "items": 18,
+   "items": 20,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -55,7 +55,7 @@
    "title": "Module 4 - Government Policy and Economic Stability",
    "gid": "gd3a058b5ccfa04c0ec3685ad2e9bd6df",
    "published": true,
-   "items": 19,
+   "items": 22,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -63,7 +63,7 @@
    "title": "Module 5 - International Economics and Trade",
    "gid": "gc73929ca87d2b1e1a63eed7ea0cda960",
    "published": true,
-   "items": 22,
+   "items": 24,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -71,7 +71,7 @@
    "title": "Module 6 - The Great Depression: Deep Dive",
    "gid": "g65a05e196080b34216181ea8da846dff",
    "published": true,
-   "items": 28,
+   "items": 31,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -79,7 +79,7 @@
    "title": "Module 7 - Communism",
    "gid": "gb60b46944e7611e3d3e20cf5e5c7dd84",
    "published": true,
-   "items": 19,
+   "items": 21,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -87,7 +87,7 @@
    "title": "Module 8 - Personal Finance and the Price of Money",
    "gid": "ged31e8c41320a2f2f6e995a3eafe93e5",
    "published": true,
-   "items": 22,
+   "items": 24,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -156,13 +156,13 @@
   }
  ],
  "counts": {
-  "pages": 156,
-  "assignments": 48,
+  "pages": 157,
+  "assignments": 66,
   "quizzes": 54,
   "discussions": 0,
   "files": 0,
   "modules": 18,
-  "items": 292
+  "items": 311
  },
  "weights": [
   {
@@ -171,23 +171,27 @@
   },
   {
    "title": "Reading Quizzes",
-   "weight": 25.0
+   "weight": 25
   },
   {
    "title": "Writing Assignments",
-   "weight": 25.0
+   "weight": 25
   },
   {
    "title": "Module Projects",
-   "weight": 10.0
+   "weight": 10
   },
   {
    "title": "Module Tests",
-   "weight": 20.0
+   "weight": 20
   },
   {
    "title": "Exams",
-   "weight": 20.0
+   "weight": 20
+  },
+  {
+   "title": "VR",
+   "weight": 0
   }
  ],
  "groups": [
@@ -226,6 +230,12 @@
    "title": "Exams",
    "weight": 20.0,
    "position": 6
+  },
+  {
+   "id": "g747badd386f4af15154e907e0a0b4007",
+   "title": "VR",
+   "weight": 0.0,
+   "position": 7
   }
  ],
  "graded_items": [
@@ -1094,6 +1104,330 @@
    "lock_at": null
   },
   {
+   "id": "a18604",
+   "type": "assignment",
+   "title": "Week 1 VR: Three Questions, Four Inputs",
+   "gid": "g8278749701ddde0957871e0f4a8af3db",
+   "xml": "g8278749701ddde0957871e0f4a8af3db/assignment_settings.xml",
+   "module": "m_1",
+   "week": 1,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g747badd386f4af15154e907e0a0b4007",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18605",
+   "type": "assignment",
+   "title": "Week 2 VR: Systems and Goals on Main Street",
+   "gid": "gb2f74d6142fe31c19c29621beaeebbc4",
+   "xml": "gb2f74d6142fe31c19c29621beaeebbc4/assignment_settings.xml",
+   "module": "m_1",
+   "week": 2,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g747badd386f4af15154e907e0a0b4007",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18606",
+   "type": "assignment",
+   "title": "Week 3 VR: Curves, Shifts, and Market Structures",
+   "gid": "g7bfd804b385b1af242185e641b3e2ac8",
+   "xml": "g7bfd804b385b1af242185e641b3e2ac8/assignment_settings.xml",
+   "module": "m_2",
+   "week": 3,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g747badd386f4af15154e907e0a0b4007",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18607",
+   "type": "assignment",
+   "title": "Week 4 VR: Business Structures and the Next Loaf",
+   "gid": "gf1c29757cb500f7213d99d16071fcc78",
+   "xml": "gf1c29757cb500f7213d99d16071fcc78/assignment_settings.xml",
+   "module": "m_2",
+   "week": 4,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g747badd386f4af15154e907e0a0b4007",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18608",
+   "type": "assignment",
+   "title": "Week 5 VR: What Money Does and Which Way the Fed Pushes",
+   "gid": "g95b9920122fe1b4cf4b6368c6b16e0cc",
+   "xml": "g95b9920122fe1b4cf4b6368c6b16e0cc/assignment_settings.xml",
+   "module": "m_3",
+   "week": 5,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g747badd386f4af15154e907e0a0b4007",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18609",
+   "type": "assignment",
+   "title": "Week 6 VR: Risk, Return, and Who Helps You Borrow",
+   "gid": "ge8be78ea568a6e746739430525aa9608",
+   "xml": "ge8be78ea568a6e746739430525aa9608/assignment_settings.xml",
+   "module": "m_3",
+   "week": 6,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g747badd386f4af15154e907e0a0b4007",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18610",
+   "type": "assignment",
+   "title": "Week 7 VR: Who Pays the Tax and Where the Money Goes",
+   "gid": "g5b2ba89b8125af066ff5b1f58679917e",
+   "xml": "g5b2ba89b8125af066ff5b1f58679917e/assignment_settings.xml",
+   "module": "m_4",
+   "week": 7,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g747badd386f4af15154e907e0a0b4007",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18611",
+   "type": "assignment",
+   "title": "Week 8 VR: The Cycle and the Spillovers",
+   "gid": "g189f74c20508bccb8ba9a33b4884b627",
+   "xml": "g189f74c20508bccb8ba9a33b4884b627/assignment_settings.xml",
+   "module": "m_4",
+   "week": 8,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g747badd386f4af15154e907e0a0b4007",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18612",
+   "type": "assignment",
+   "title": "Week 9 VR: Four Modules, One Walk",
+   "gid": "g852020c12d46eb7a8b23744430db8df3",
+   "xml": "g852020c12d46eb7a8b23744430db8df3/assignment_settings.xml",
+   "module": "m_4",
+   "week": 9,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g747badd386f4af15154e907e0a0b4007",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18613",
+   "type": "assignment",
+   "title": "Week 10 VR: Trade Advantages and Trade Tools",
+   "gid": "g556328408c87256d33ddb3b76be9f9d6",
+   "xml": "g556328408c87256d33ddb3b76be9f9d6/assignment_settings.xml",
+   "module": "m_5",
+   "week": 10,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g747badd386f4af15154e907e0a0b4007",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18614",
+   "type": "assignment",
+   "title": "Week 11 VR: Rich and Poor Economies, Old Arguments",
+   "gid": "g30f259908e5c3c9279381bea99e4c093",
+   "xml": "g30f259908e5c3c9279381bea99e4c093/assignment_settings.xml",
+   "module": "m_5",
+   "week": 11,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g747badd386f4af15154e907e0a0b4007",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18615",
+   "type": "assignment",
+   "title": "Week 12 VR: Borrowing, Panic, and the First Rescues",
+   "gid": "g45d774f519e9a8ebfb85bcf8d1bbdfa6",
+   "xml": "g45d774f519e9a8ebfb85bcf8d1bbdfa6/assignment_settings.xml",
+   "module": "m_6",
+   "week": 12,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g747badd386f4af15154e907e0a0b4007",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18616",
+   "type": "assignment",
+   "title": "Week 13 VR: One Town, Many Counts, and the Dust",
+   "gid": "gad7d0a8cc46119201be634c731852b61",
+   "xml": "gad7d0a8cc46119201be634c731852b61/assignment_settings.xml",
+   "module": "m_6",
+   "week": 13,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g747badd386f4af15154e907e0a0b4007",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18617",
+   "type": "assignment",
+   "title": "Week 14 VR: Which Lever, and What the Court Said",
+   "gid": "g17fafcbf14897dd43753321faf688720",
+   "xml": "g17fafcbf14897dd43753321faf688720/assignment_settings.xml",
+   "module": "m_6",
+   "week": 14,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g747badd386f4af15154e907e0a0b4007",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18618",
+   "type": "assignment",
+   "title": "Week 15 VR: The Argument and the Farmer",
+   "gid": "g3f9dbb00ac462532b9a36164f85f250f",
+   "xml": "g3f9dbb00ac462532b9a36164f85f250f/assignment_settings.xml",
+   "module": "m_7",
+   "week": 15,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g747badd386f4af15154e907e0a0b4007",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18619",
+   "type": "assignment",
+   "title": "Week 16 VR: The Plan and the Price",
+   "gid": "gf6542d75a074f262380d39ba22edf75b",
+   "xml": "gf6542d75a074f262380d39ba22edf75b/assignment_settings.xml",
+   "module": "m_7",
+   "week": 16,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g747badd386f4af15154e907e0a0b4007",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18620",
+   "type": "assignment",
+   "title": "Week 17 VR: Price of the Promise and the Price of Money",
+   "gid": "gc050d50c8a329365c42261999e3ed30b",
+   "xml": "gc050d50c8a329365c42261999e3ed30b/assignment_settings.xml",
+   "module": "m_8",
+   "week": 17,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g747badd386f4af15154e907e0a0b4007",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18621",
+   "type": "assignment",
+   "title": "Week 18 VR: The Payment, the Tipping Point, and the Plan",
+   "gid": "g98f764bc93be02dd2f995562440e3b17",
+   "xml": "g98f764bc93be02dd2f995562440e3b17/assignment_settings.xml",
+   "module": "m_8",
+   "week": 18,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g747badd386f4af15154e907e0a0b4007",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "q_m1_l1",
    "type": "quiz",
    "title": "Lesson 1.01 - Reading Quiz",
@@ -1531,6 +1865,25 @@
    "lock_at": null
   },
   {
+   "id": "q_m4_exam_q1",
+   "type": "quiz",
+   "title": "Module 4 - Quarter 1 Exam",
+   "gid": "gdd62bee17cc9f6619e91f4436cb81860",
+   "xml": "gdd62bee17cc9f6619e91f4436cb81860/assessment_meta.xml",
+   "module": "m_4",
+   "week": 9,
+   "kind": null,
+   "points": 40.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "gfd7fc2fb7756b2379b8bb202e1f1127b",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "q_m5_l1",
    "type": "quiz",
    "title": "Lesson 5.01 - Reading Quiz",
@@ -1639,25 +1992,6 @@
    "quiz_type": "assignment",
    "graded": true,
    "group": "ge01e326ad587c691471f1ef2c44f9a5e",
-   "published": true,
-   "due_at": null,
-   "unlock_at": null,
-   "lock_at": null
-  },
-  {
-   "id": "q_m4_exam_q1",
-   "type": "quiz",
-   "title": "Module 4 - Quarter 1 Exam",
-   "gid": "gdd62bee17cc9f6619e91f4436cb81860",
-   "xml": "gdd62bee17cc9f6619e91f4436cb81860/assessment_meta.xml",
-   "module": "m_4",
-   "week": 9,
-   "kind": null,
-   "points": 40.0,
-   "points_editable": false,
-   "quiz_type": "assignment",
-   "graded": true,
-   "group": "gfd7fc2fb7756b2379b8bb202e1f1127b",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -2132,34 +2466,34 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 313,
+   "resources": 332,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 103,
-    "webcontent": 156,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 121,
+    "webcontent": 157,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 54
    },
-   "organization_items": 257,
+   "organization_items": 276,
    "modules": 18,
-   "module_items": 292,
+   "module_items": 311,
    "module_item_types": {
-    "WikiPage": 155,
+    "WikiPage": 156,
     "Quizzes::Quiz": 54,
-    "Assignment": 48,
+    "Assignment": 66,
     "ContextModuleSubHeader": 35
    },
    "default_view": "wiki",
-   "pages": 156,
+   "pages": 157,
    "front_page": "wiki_content/course-home.html",
-   "assignment_groups": 6,
-   "group_refs": 156,
+   "assignment_groups": 7,
+   "group_refs": 174,
    "quizzes": 54,
-   "assignments": 48,
+   "assignments": 66,
    "discussions": 0,
    "files": 0,
-   "points_listed": 2160.0
+   "points_listed": 2340.0
   }
  },
  "status": "ready",
- "spec_sha": "2cb13c7dbca27b7b7dced52c545096f6204d359cd352b69d10c9a60dc1333528",
+ "spec_sha": "1a55e04394f072d7253ab0544ee2db013905b80bdc81a67ce69435d130348a25",
  "art_pack": null
 }

@@ -1,0 +1,962 @@
+{
+ "course": {
+  "title": "HS Civics: U.S. Government Honors, Article I: The Legislative Branch (Sparkle)",
+  "code": "2106320",
+  "default_view": "modules",
+  "canvas_id": 69,
+  "canvas_code": "11 2106320",
+  "weighted": false
+ },
+ "assignment_groups": [
+  {
+   "id": "ag170",
+   "title": "Assignments",
+   "weight": 0,
+   "canvas_id": 170
+  },
+  {
+   "id": "ag431",
+   "title": "Tier 1: Student & Material",
+   "weight": 0,
+   "canvas_id": 431
+  },
+  {
+   "id": "ag432",
+   "title": "Tier 2: Student & Community",
+   "weight": 0,
+   "canvas_id": 432
+  },
+  {
+   "id": "ag433",
+   "title": "Tier 3: Student & Teacher",
+   "weight": 0,
+   "canvas_id": 433
+  },
+  {
+   "id": "ag434",
+   "title": "Tier 4: Ungraded Scaffolding",
+   "weight": 0,
+   "canvas_id": 434
+  }
+ ],
+ "rubrics": [
+  {
+   "id": "r2137",
+   "title": "VR Rubric",
+   "free_form_comments": false,
+   "criteria": [
+    {
+     "description": "Displays built and placed",
+     "long_description": "",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "",
+       "points": 4.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "None",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Spoken reasons use facts from the lessons",
+     "long_description": "",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "",
+       "points": 6.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "None",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Recording and snapshot submitted",
+     "long_description": "",
+     "points": 2.0,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "",
+       "points": 2.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "",
+       "points": 1.0
+      },
+      {
+       "description": "None",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Reflection",
+     "long_description": "",
+     "points": 3.0,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "",
+       "points": 3.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "",
+       "points": 1.5
+      },
+      {
+       "description": "None",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "r351",
+   "title": "From Theory to Text: One Source's Argument in the Constitution Rubric",
+   "free_form_comments": false,
+   "criteria": [
+    {
+     "description": "Understanding of the material",
+     "long_description": "",
+     "points": 0.0,
+     "ratings": [
+      {
+       "description": "Beginning: Misrepresents the source, the constitutional text, or both",
+       "long_description": "",
+       "points": 0.0
+      },
+      {
+       "description": "Developing: Represents one accurately; the other is vague or partially misstated",
+       "long_description": "",
+       "points": 0.0
+      },
+      {
+       "description": "Strong: Accurately and specifically represents both the chosen primary source's argument and the relevant constitutional text",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Quality of reasoning",
+     "long_description": "",
+     "points": 0.0,
+     "ratings": [
+      {
+       "description": "Beginning: Asserts a connection without meaningful reasoning or evidence",
+       "long_description": "",
+       "points": 0.0
+      },
+      {
+       "description": "Developing: States a connection between source and text with thin or generic support",
+       "long_description": "",
+       "points": 0.0
+      },
+      {
+       "description": "Strong: Builds a clearly defended argument tracing influence or transformation, supported by specific evidence",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Clarity and precision of expression",
+     "long_description": "",
+     "points": 0.0,
+     "ratings": [
+      {
+       "description": "Beginning: Difficult to follow; directions substantially unmet",
+       "long_description": "",
+       "points": 0.0
+      },
+      {
+       "description": "Developing: Generally clear but uneven organization or imprecise language in places",
+       "long_description": "",
+       "points": 0.0
+      },
+      {
+       "description": "Strong: Well-organized, precise prose; quotations integrated smoothly; meets the length and directions",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Intellectual honesty",
+     "long_description": "",
+     "points": 0.0,
+     "ratings": [
+      {
+       "description": "Beginning: Presents the relationship as clean and uncomplicated throughout",
+       "long_description": "",
+       "points": 0.0
+      },
+      {
+       "description": "Developing: Acknowledges complexity briefly or in passing",
+       "long_description": "",
+       "points": 0.0
+      },
+      {
+       "description": "Strong: Directly and substantively addresses a place where the Constitution complicates or falls short of the source's argument",
+       "long_description": "",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "id": "p_m365-setup-and-file-organization-guide",
+   "title": "M365 Setup & File Organization Guide",
+   "slug": "m365-setup-and-file-organization-guide",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#12304A; border-bottom:4px solid #B59A3C; border-radius:10px; padding:18px 22px; margin-bottom:6px;\"><div style=\"font-size:12px;  color:#55C8E8; margin-bottom:6px;\"><strong>MODULE 1 · M365 SETUP</strong></div><div style=\"font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px; font-family:Marcellus, Georgia, 'Times New Roman', serif;\">M365 Setup &amp; File Organization Guide</div></div>\n<div style=\"text-align:center; color:#B59A3C; font-size:20px; line-height:18px; margin:4px 0 14px;  border-top:1px solid #9B2D30; padding-top:6px;\">❦ ❧ ❦</div>\n<div style=\"background:#FFFDF8; border:1px solid #DCD4C4; border-top:4px solid #B59A3C; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#B59A3C; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>How to Sign In</strong></div><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">Go to <strong>office.com</strong> and sign in with your <strong>school Microsoft account</strong>: not a personal Microsoft account. If you don't know your school account credentials, contact your teacher before your first Word/PowerPoint/Excel assignment is due.</p></div>\n<div style=\"background:#FFFDF8; border:1px solid #DCD4C4; border-top:4px solid #12304A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#12304A; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>This Course's OneDrive Folder Path</strong></div><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">Create (or confirm you already have) this folder path in your school OneDrive:</p><p style=\"font-family:Consolas, monospace; font-size:16px; background:#F4F0E7; padding:10px 14px; border-radius:6px; color:#1C1B1A; margin:0 0 10px;\">Optima → History → USGovtHon_Fall</p><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">Save every Word document you create for this course inside that folder.</p></div>\n<div style=\"background:#FFFDF8; border:1px solid #DCD4C4; border-top:4px solid #12304A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#12304A; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>File Naming Rule</strong></div><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">Every file you submit for this course follows the same pattern:</p><p style=\"font-family:Consolas, monospace; font-size:16px; background:#F4F0E7; padding:10px 14px; border-radius:6px; color:#1C1B1A; margin:0 0 10px;\">LastName_FirstName_AssignmentShortName_USGH11</p><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">Example: <code style=\"background:#F4F0E7; padding:1px 5px; border-radius:4px; font-size:15px;\">Smith_Jane_PSReport3_USGH11</code>. If an assignment requires drafts, add <code style=\"background:#F4F0E7; padding:1px 5px; border-radius:4px; font-size:15px;\">_Draft1</code>, <code style=\"background:#F4F0E7; padding:1px 5px; border-radius:4px; font-size:15px;\">_Draft2</code>, and so on, with the final version always labeled <code style=\"background:#F4F0E7; padding:1px 5px; border-radius:4px; font-size:15px;\">_Final</code>. Never overwrite a previous draft; each is its own saved file, so your teacher can see your revision process.</p></div>\n<div style=\"background:#FFFDF8; border:1px solid #DCD4C4; border-top:4px solid #B59A3C; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#B59A3C; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>How to Submit via Canvas</strong></div><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\"><span style=\"display:inline-block; width:26px; height:26px; line-height:26px; text-align:center; border-radius:50%; background:#9B2D30; color:#FFFFFF; font-size:13px; margin-right:10px;\"><strong>1</strong></span>Open the assignment in Canvas.</p><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\"><span style=\"display:inline-block; width:26px; height:26px; line-height:26px; text-align:center; border-radius:50%; background:#9B2D30; color:#FFFFFF; font-size:13px; margin-right:10px;\"><strong>2</strong></span>Choose the <strong>OneDrive</strong> submission tab (not a generic file upload) where available.</p><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\"><span style=\"display:inline-block; width:26px; height:26px; line-height:26px; text-align:center; border-radius:50%; background:#9B2D30; color:#FFFFFF; font-size:13px; margin-right:10px;\"><strong>3</strong></span>Select your saved file from your course OneDrive folder and submit.</p></div>\n<div style=\"background:#FFFDF8; border:1px solid #DCD4C4; border-top:4px solid #12304A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#12304A; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>I Joined Mid-Year; What Do I Do?</strong></div><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\"><span style=\"display:inline-block; width:26px; height:26px; line-height:26px; text-align:center; border-radius:50%; background:#12304A; color:#FFFFFF; font-size:13px; margin-right:10px;\"><strong>▶</strong></span>Confirm you have a school M365 account. If not, contact your teacher.</p><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\"><span style=\"display:inline-block; width:26px; height:26px; line-height:26px; text-align:center; border-radius:50%; background:#12304A; color:#FFFFFF; font-size:13px; margin-right:10px;\"><strong>▶</strong></span>Create your <code style=\"background:#F4F0E7; padding:1px 5px; border-radius:4px; font-size:15px;\">Optima → History → USGovtHon_Fall</code> OneDrive folder if it doesn't already exist.</p><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\"><span style=\"display:inline-block; width:26px; height:26px; line-height:26px; text-align:center; border-radius:50%; background:#12304A; color:#FFFFFF; font-size:13px; margin-right:10px;\"><strong>▶</strong></span>Review the file naming rule above and bookmark this page.</p><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\"><span style=\"display:inline-block; width:26px; height:26px; line-height:26px; text-align:center; border-radius:50%; background:#12304A; color:#FFFFFF; font-size:13px; margin-right:10px;\"><strong>▶</strong></span>Ask your teacher whether any prior assignments need to be resubmitted in M365 format.</p></div>\n<div style=\"background:#FFFDF8; border:1px solid #DCD4C4; border-top:4px solid #12304A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#12304A; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Where to Get Help</strong></div><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">Ask your teacher during office hours, or consult Microsoft's own beginner tutorials at <strong>support.microsoft.com</strong>.</p></div></div>",
+   "front_page": false,
+   "published": true
+  },
+  {
+   "id": "p_5-dot-1-article-i-the-legislative-branch",
+   "title": "5.1 Article I: The Legislative Branch",
+   "slug": "5-dot-1-article-i-the-legislative-branch",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#5B2333; border-bottom:4px solid #BFA05A; border-radius:10px; padding:18px 22px; margin-bottom:6px;\"><div style=\"font-size:12px;  color:#55C8E8; margin-bottom:6px;\"><strong>MODULE 5 · ARTICLE I: THE LEGISLATIVE BRANCH · 5.1</strong></div><div style=\"font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px; font-family:Marcellus, Georgia, 'Times New Roman', serif;\">Article I: The Legislative Branch</div><div style=\"font-size:15px; color:#D9BA71;\">House and Senate Powers · Reading Quiz</div></div>\n<div style=\"text-align:center; color:#BFA05A; font-size:20px; line-height:18px; margin:4px 0 14px;  border-top:1px solid #1F6F78; padding-top:6px;\">★ ❖ ★</div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #5B2333; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#5B2333; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>This Session at a Glance</strong></div><table style=\"width:100%; border-collapse:collapse;\"><tbody><tr><th style=\"padding:7px 10px; text-align:left; background:#5B2333; color:#FFFFFF; font-size:14px;\">Content</th><th style=\"padding:7px 10px; text-align:left; background:#5B2333; color:#FFFFFF; font-size:14px;\">To Turn In</th></tr><tr><td style=\"padding:7px 10px; border:1px solid #DBD2C5; font-size:15px; color:#1C1B1A; vertical-align:top;\">Lesson 5.2: A Congress of Two Minds: House, Senate, and the Powers of Foreign Policy</td><td style=\"padding:7px 10px; border:1px solid #DBD2C5; font-size:15px; color:#1C1B1A; vertical-align:top;\">Reading Quiz 5.3</td></tr><tr><td style=\"padding:7px 10px; border:1px solid #DBD2C5; font-size:15px; color:#1C1B1A; vertical-align:top; background:#F3EFE8;\">Primary Source; The Constitution, Article I (general structure)</td><td style=\"padding:7px 10px; border:1px solid #DBD2C5; font-size:15px; color:#1C1B1A; vertical-align:top; background:#F3EFE8;\">Check Your Understanding (ungraded)</td></tr><tr><td style=\"padding:7px 10px; border:1px solid #DBD2C5; font-size:15px; color:#1C1B1A; vertical-align:top;\">Lesson 5.5: Enumerated Powers, and the Compromise Written Into the Text</td><td style=\"padding:7px 10px; border:1px solid #DBD2C5; font-size:15px; color:#1C1B1A; vertical-align:top;\">–</td></tr><tr><td style=\"padding:7px 10px; border:1px solid #DBD2C5; font-size:15px; color:#1C1B1A; vertical-align:top; background:#F3EFE8;\">Primary Source; Article I, §8, §9, §2 (enumerated powers and the slavery clauses)</td><td style=\"padding:7px 10px; border:1px solid #DBD2C5; font-size:15px; color:#1C1B1A; vertical-align:top; background:#F3EFE8;\">Reading Quiz 5.7</td></tr><tr><td style=\"padding:7px 10px; border:1px solid #DBD2C5; font-size:15px; color:#1C1B1A; vertical-align:top;\">Module 1 Outro &amp; Quarter 1 Extended Analysis Project assigned</td><td style=\"padding:7px 10px; border:1px solid #DBD2C5; font-size:15px; color:#1C1B1A; vertical-align:top;\">Module 1 Outro Survey</td></tr></tbody></table></div>\n<div style=\"background:#FAF4E7; border:1px solid #DBD2C5; border-top:4px solid #BFA05A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"font-size:12px; color:#1F6F78; margin-bottom:10px;\"><strong>📁 M365 Accountability Note</strong></div><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">Name your file <code style=\"background:#F3EFE8; padding:1px 5px; border-radius:4px; font-size:15px;\">LastName_FirstName_Q1Project_USGH11</code>, save to your OneDrive History folder, and submit via Canvas.</p></div></div>",
+   "front_page": false,
+   "published": true
+  },
+  {
+   "id": "p_5-dot-2-a-congress-of-two-minds-house-senate-and-the-powers-of-foreign-policy",
+   "title": "5.2 A Congress of Two Minds: House, Senate, and the Powers of Foreign Policy",
+   "slug": "5-dot-2-a-congress-of-two-minds-house-senate-and-the-powers-of-foreign-policy",
+   "html": "<div id=\"sparkled-frame\" style=\"margin:20px 0;\"><div style=\"background:#5B2333; border-bottom:4px solid #BFA05A; border-radius:10px; padding:18px 22px; margin-bottom:6px;\"><div style=\"font-size:12px; color:#F1E7C0; margin-bottom:6px;\"><strong>MODULE 5 · ARTICLE I: THE LEGISLATIVE BRANCH · 5.2</strong></div><div style=\"font-size:24px; color:#FFFFFF; line-height:1.25; font-family:Marcellus, Georgia, 'Times New Roman', serif;\">A Congress of Two Minds: House, Senate, and the Powers of Foreign Policy</div></div><div style=\"text-align:center; color:#BFA05A; font-size:20px; line-height:18px; margin:4px 0 14px; border-top:1px solid #1F6F78; padding-top:6px;\">★ ❖ ★</div><div style=\"background:#FFFDF8; border:1px solid #DCD4C4; border-top:4px solid #5B2333; border-radius:12px; overflow:hidden;\"><iframe src=\"https://optimaondemand.github.io/hscivics-lessons/weeks/week-09/lesson-9-1.html\" width=\"100%\" height=\"3307\" style=\"border: none; display: block;\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div></div>",
+   "front_page": false,
+   "published": true
+  },
+  {
+   "id": "p_5-dot-4-the-constitution-article-i-general-structure",
+   "title": "5.4 The Constitution, Article I; General Structure",
+   "slug": "5-dot-4-the-constitution-article-i-general-structure",
+   "html": "<div id=\"sparkled-frame\" style=\"margin:20px 0;\"><div style=\"background:#5B2333; border-bottom:4px solid #BFA05A; border-radius:10px; padding:18px 22px; margin-bottom:6px;\"><div style=\"font-size:12px; color:#F1E7C0; margin-bottom:6px;\"><strong>MODULE 5 · ARTICLE I: THE LEGISLATIVE BRANCH · 5.4</strong></div><div style=\"font-size:24px; color:#FFFFFF; line-height:1.25; font-family:Marcellus, Georgia, 'Times New Roman', serif;\">The Constitution, Article I; General Structure</div></div><div style=\"text-align:center; color:#BFA05A; font-size:20px; line-height:18px; margin:4px 0 14px; border-top:1px solid #1F6F78; padding-top:6px;\">★ ❖ ★</div><div style=\"background:#FFFDF8; border:1px solid #DCD4C4; border-top:4px solid #5B2333; border-radius:12px; overflow:hidden;\"><iframe src=\"https://optimaondemand.github.io/hscivics-lessons/weeks/week-09/primary-source-1.html\" width=\"100%\" height=\"2814\" style=\"border: none; display: block;\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div></div>",
+   "front_page": false,
+   "published": true
+  },
+  {
+   "id": "p_5-dot-5-enumerated-powers-and-the-compromise-written-into-the-text",
+   "title": "5.5 Enumerated Powers, and the Compromise Written Into the Text",
+   "slug": "5-dot-5-enumerated-powers-and-the-compromise-written-into-the-text",
+   "html": "<div id=\"sparkled-frame\" style=\"margin:20px 0;\"><div style=\"background:#5B2333; border-bottom:4px solid #BFA05A; border-radius:10px; padding:18px 22px; margin-bottom:6px;\"><div style=\"font-size:12px; color:#F1E7C0; margin-bottom:6px;\"><strong>MODULE 5 · ARTICLE I: THE LEGISLATIVE BRANCH · 5.5</strong></div><div style=\"font-size:24px; color:#FFFFFF; line-height:1.25; font-family:Marcellus, Georgia, 'Times New Roman', serif;\">Enumerated Powers, and the Compromise Written Into the Text</div></div><div style=\"text-align:center; color:#BFA05A; font-size:20px; line-height:18px; margin:4px 0 14px; border-top:1px solid #1F6F78; padding-top:6px;\">★ ❖ ★</div><div style=\"background:#FFFDF8; border:1px solid #DCD4C4; border-top:4px solid #5B2333; border-radius:12px; overflow:hidden;\"><iframe src=\"https://optimaondemand.github.io/hscivics-lessons/weeks/week-09/lesson-9-2.html\" width=\"100%\" height=\"3330\" style=\"border: none; display: block;\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div></div>",
+   "front_page": false,
+   "published": true
+  },
+  {
+   "id": "p_5-dot-6-the-constitution-article-i-enumerated-powers-and-the-slavery-clauses",
+   "title": "5.6 The Constitution, Article I; Enumerated Powers and the Slavery Clauses",
+   "slug": "5-dot-6-the-constitution-article-i-enumerated-powers-and-the-slavery-clauses",
+   "html": "<div id=\"sparkled-frame\" style=\"margin:20px 0;\"><div style=\"background:#5B2333; border-bottom:4px solid #BFA05A; border-radius:10px; padding:18px 22px; margin-bottom:6px;\"><div style=\"font-size:12px; color:#F1E7C0; margin-bottom:6px;\"><strong>MODULE 5 · ARTICLE I: THE LEGISLATIVE BRANCH · 5.6</strong></div><div style=\"font-size:24px; color:#FFFFFF; line-height:1.25; font-family:Marcellus, Georgia, 'Times New Roman', serif;\">The Constitution, Article I; Enumerated Powers and the Slavery Clauses</div></div><div style=\"text-align:center; color:#BFA05A; font-size:20px; line-height:18px; margin:4px 0 14px; border-top:1px solid #1F6F78; padding-top:6px;\">★ ❖ ★</div><div style=\"background:#FFFDF8; border:1px solid #DCD4C4; border-top:4px solid #5B2333; border-radius:12px; overflow:hidden;\"><iframe src=\"https://optimaondemand.github.io/hscivics-lessons/weeks/week-09/primary-source-2.html\" width=\"100%\" height=\"2842\" style=\"border: none; display: block;\" allowfullscreen=\"\" loading=\"lazy\"></iframe></div></div>",
+   "front_page": false,
+   "published": true
+  }
+ ],
+ "assignments": [
+  {
+   "id": "a18710",
+   "title": "Two Chambers and the Powers of Congress",
+   "html": "<div id=\"sparkled-assessment\">\n<div style=\"background:#5B2333; border-bottom:4px solid #BFA05A; border-radius:10px; padding:18px 22px; margin-bottom:6px;\"><div style=\"font-size:12px;  color:#55C8E8; margin-bottom:6px;\"><strong>MODULE 5 · VR LESSON</strong></div><div style=\"font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px; font-family:Marcellus, Georgia, 'Times New Roman', serif;\">Two Chambers and the Powers of Congress</div><div style=\"font-size:15px; color:#D9BA71;\">15 points · recording, snapshot and reflection · one turn-in</div></div>\n<div style=\"text-align:center; color:#BFA05A; font-size:20px; line-height:18px; margin:4px 0 14px;  border-top:1px solid #1F6F78; padding-top:6px;\">★ ❖ ★</div>\n<div style=\"margin:0 0 14px; color:#1C1B1A;\"><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\"><em>Module 5 · Article I: The Legislative Branch · about 30 minutes in your headset · 15 points</em></p></div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #5B2333; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#5B2333; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What you're doing</strong></div><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">You will build two displays in an Arthur room. The first sets four features of Congress in the House, the Senate, or both chambers. The second sets four quoted lines of the Constitution beside the three kinds of line you met in the lessons. Then you walk both displays and explain each placement aloud. The recording is the work.</p></div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #5B2333; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#5B2333; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What you'll need</strong></div><ul style=\"margin:0 0 10px; padding-left:26px;\"><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">Your VR headset (a desktop screen also works)</li><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">The label lists below, written on paper or copied somewhere you can see them</li><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">About 30 minutes in the room, plus a few minutes before and after</li></ul></div>\n<div style=\"background:#FAF4E7; border:1px solid #DBD2C5; border-top:4px solid #BFA05A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"font-size:12px; color:#1F6F78; margin-bottom:10px;\"><strong>How to join</strong></div><table style=\"width:100%; border-collapse:collapse;\"><tbody><tr><td style=\"padding:7px 10px; border:1px solid #DBD2C5; background:#F2E8D8; font-size:15px; color:#1C1B1A; width:22%; vertical-align:top;\"><strong>Platform</strong></td><td style=\"padding:7px 10px; border:1px solid #DBD2C5; font-size:15px; color:#1C1B1A; vertical-align:top;\">Arthur</td></tr><tr><td style=\"padding:7px 10px; border:1px solid #DBD2C5; background:#F2E8D8; font-size:15px; color:#1C1B1A; width:22%; vertical-align:top;\"><strong>Device</strong></td><td style=\"padding:7px 10px; border:1px solid #DBD2C5; font-size:15px; color:#1C1B1A; vertical-align:top;\">VR headset or desktop</td></tr><tr><td style=\"padding:7px 10px; border:1px solid #DBD2C5; background:#F2E8D8; font-size:15px; color:#1C1B1A; width:22%; vertical-align:top;\"><strong>Room</strong></td><td style=\"padding:7px 10px; border:1px solid #DBD2C5; font-size:15px; color:#1C1B1A; vertical-align:top;\">United States Capitol</td></tr><tr><td style=\"padding:7px 10px; border:1px solid #DBD2C5; background:#F2E8D8; font-size:15px; color:#1C1B1A; width:22%; vertical-align:top;\"><strong>Start</strong></td><td style=\"padding:7px 10px; border:1px solid #DBD2C5; font-size:15px; color:#1C1B1A; vertical-align:top;\">Wherever you arrive. The room has no signs, so everything you need is on this page.</td></tr></tbody></table></div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #1F6F78; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#1F6F78; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 1: Before you go in (about 5 minutes)</strong></div><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">Write each short label below on paper. You will make them in the room. The item labels are listed in no particular order. Working out where each one goes is the task. A name may take more than one item.</p><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\"><em>Set A: The two chambers (from Lesson 5.2)</em></p><ul style=\"margin:0 0 10px; padding-left:26px;\"><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">Name labels: House; Senate; Both chambers</li><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">Item labels:<ol style=\"margin:0 0 10px; padding-left:26px;\"><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">A third of seats at a time</li><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">Voters decide every second year</li><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">A declaration of war</li><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">Minimum age of thirty</li></ol></li></ul><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\"><em>Set B: Lines of Article I (from Lesson 5.5)</em></p><ul style=\"margin:0 0 10px; padding-left:26px;\"><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">Name labels: A power Congress has; A limit on Congress; A way to carry out a power</li><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">Item labels (quoted from the Constitution):<ol style=\"margin:0 0 10px; padding-left:26px;\"><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">\"Migration or Importation of such Persons\"</li><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">\"all Laws which shall be necessary and proper\"</li><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">\"To raise and support Armies\"</li><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">\"To coin Money\"</li></ol></li></ul><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">Also write one sentence: a question you hope Article I itself, the next reading, will answer about what Congress may and may not do.</p></div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #1F6F78; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#1F6F78; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 2: Build your displays (about 12 minutes)</strong></div><ol style=\"margin:0 0 10px; padding-left:26px;\"><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">Choose two spots well apart for Set A, one for \"House\" and one for \"Senate\", and a third spot between them for \"Both chambers\". They can be benches, pillars, desks, or places on the floor. Make a label for each name and attach it.</li><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">Make the four item labels and place each one next to the name it belongs with.</li><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">Choose three separate spots in a line for Set B. Make a label for each name and attach one to each.</li><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">Make the four item labels and place each one next to the name it belongs with.</li></ol></div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #1F6F78; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#1F6F78; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 3: Walk and explain (about 12 minutes)</strong></div><ol style=\"margin:0 0 10px; padding-left:26px;\"><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">Start your walk-through recording.</li><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">Walk Set A. At each name, say it, read each item label beside it, and give one reason from the lesson that the two belong together. At the Senate spot, also say what share of Senators a treaty needs, and what an ambassador needs.</li><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">Walk Set B the same way, in order. At the label for \"A limit on Congress\", read aloud the words of the clause that set the year before which Congress could not act.</li><li style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 4px;\">Stop the recording, then take a snapshot of the finished room and save it as <code>Capitol_LastName</code>.</li></ol></div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #1F6F78; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#1F6F78; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Part 4: After you take the headset off (about 3 minutes)</strong></div><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">In 3 or 4 sentences, say which label was hardest to place and what in the lesson settled it.</p></div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #5B2333; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#5B2333; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>What to submit</strong></div><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">Your recording, your snapshot, and your reflection in the text box.</p></div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #5B2333; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#5B2333; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>If you get stuck</strong></div><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">Submit what you have with a note about what stopped you.</p></div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #5B2333; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#5B2333; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Rubric</strong></div><table style=\"border-collapse:collapse; width:100%; margin-top:6px;\"><tbody><tr><th style=\"border:1px solid #DBD2C5; padding:8px; text-align:left; vertical-align:top; background:#F2E8D8; font-size:14px;\">Criterion</th><th style=\"border:1px solid #DBD2C5; padding:8px; text-align:left; vertical-align:top; background:#F2E8D8; font-size:14px;\">Rating 1</th><th style=\"border:1px solid #DBD2C5; padding:8px; text-align:left; vertical-align:top; background:#F2E8D8; font-size:14px;\">Rating 2</th><th style=\"border:1px solid #DBD2C5; padding:8px; text-align:left; vertical-align:top; background:#F2E8D8; font-size:14px;\">Rating 3</th></tr><tr><th style=\"border:1px solid #DBD2C5; padding:8px; text-align:left; vertical-align:top; background:#F2E8D8; font-size:14px; width:22%;\">Displays built and placed<br><span style=\"color:#1F6F78;\">4 pts</span></th><td style=\"border:1px solid #DBD2C5; padding:8px; vertical-align:top; font-size:14px;\"><strong>4</strong> Full</td><td style=\"border:1px solid #DBD2C5; padding:8px; vertical-align:top; font-size:14px;\"><strong>2</strong> Partial</td><td style=\"border:1px solid #DBD2C5; padding:8px; vertical-align:top; font-size:14px;\"><strong>0</strong> None</td></tr><tr><th style=\"border:1px solid #DBD2C5; padding:8px; text-align:left; vertical-align:top; background:#F2E8D8; font-size:14px; width:22%;\">Spoken reasons use facts from the lessons<br><span style=\"color:#1F6F78;\">6 pts</span></th><td style=\"border:1px solid #DBD2C5; padding:8px; vertical-align:top; font-size:14px;\"><strong>6</strong> Full</td><td style=\"border:1px solid #DBD2C5; padding:8px; vertical-align:top; font-size:14px;\"><strong>3</strong> Partial</td><td style=\"border:1px solid #DBD2C5; padding:8px; vertical-align:top; font-size:14px;\"><strong>0</strong> None</td></tr><tr><th style=\"border:1px solid #DBD2C5; padding:8px; text-align:left; vertical-align:top; background:#F2E8D8; font-size:14px; width:22%;\">Recording and snapshot submitted<br><span style=\"color:#1F6F78;\">2 pts</span></th><td style=\"border:1px solid #DBD2C5; padding:8px; vertical-align:top; font-size:14px;\"><strong>2</strong> Full</td><td style=\"border:1px solid #DBD2C5; padding:8px; vertical-align:top; font-size:14px;\"><strong>1</strong> Partial</td><td style=\"border:1px solid #DBD2C5; padding:8px; vertical-align:top; font-size:14px;\"><strong>0</strong> None</td></tr><tr><th style=\"border:1px solid #DBD2C5; padding:8px; text-align:left; vertical-align:top; background:#F2E8D8; font-size:14px; width:22%;\">Reflection<br><span style=\"color:#1F6F78;\">3 pts</span></th><td style=\"border:1px solid #DBD2C5; padding:8px; vertical-align:top; font-size:14px;\"><strong>3</strong> Full</td><td style=\"border:1px solid #DBD2C5; padding:8px; vertical-align:top; font-size:14px;\"><strong>1.5</strong> Partial</td><td style=\"border:1px solid #DBD2C5; padding:8px; vertical-align:top; font-size:14px;\"><strong>0</strong> None</td></tr></tbody></table></div>\n</div>",
+   "points": 15.0,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "group": "ag432",
+   "rubric": "r2137",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "allowed_extensions": "",
+   "omit_from_final_grade": false
+  },
+  {
+   "id": "a3093",
+   "title": "From Theory to Text: One Source's Argument in the Constitution",
+   "html": "<div id=\"sparkled-assessment\"><div style=\"background:#5B2333; border-bottom:4px solid #BFA05A; border-radius:10px; padding:18px 22px; margin-bottom:6px;\"><div style=\"font-size:12px;  color:#55C8E8; margin-bottom:6px;\"><strong>MODULE 5 · ASSIGNMENT</strong></div><div style=\"font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px; font-family:Marcellus, Georgia, 'Times New Roman', serif;\">From Theory to Text: One Source's Argument in the Constitution</div><div style=\"font-size:15px; color:#D9BA71;\">0 points</div></div>\n<div style=\"text-align:center; color:#BFA05A; font-size:20px; line-height:18px; margin:4px 0 14px;  border-top:1px solid #1F6F78; padding-top:6px;\">★ ❖ ★</div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #5B2333; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#5B2333; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Note</strong></div><div class=\"oa-header-row\"><div style=\"width:36px; height:36px; border-radius:50%; background:#FFFFFF; display:flex; align-items:center; justify-content:center; flex-shrink:0;\"><img alt=\"Optima Academy Online\" src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" style=\"width:32px; height:26px; \" loading=\"lazy\"></div><div class=\"oa-wordmark\">Optima Academy Online</div></div><div class=\"oa-course-name\">HS Civics: U.S. Government Honors</div></div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #5B2333; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#5B2333; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Note</strong></div><div class=\"cell\"><div class=\"label\">Quarter</div><div class=\"value\">Quarter 1</div></div><div class=\"cell\"><div class=\"label\">Module</div><div class=\"value\">Module 5</div><div class=\"subvalue\">Article I: The Legislative Branch</div></div><div class=\"cell\"><div class=\"label\">Item Type</div><div class=\"value\">Canvas Assignment + Rubric</div></div><div class=\"cell\"><div class=\"label\">Deliverable</div><div class=\"value\">M365 Word document</div></div></div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #5B2333; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#5B2333; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>📖 Overview</strong></div><div class=\"oa-titlestrip\"><div class=\"kicker\">Quarter 1 Extended Analysis Project</div><div class=\"title\">From Theory to Text: One Source's Argument in the Constitution</div></div><div class=\"oa-card gold-top\">\n<div class=\"oa-kicker\">📖 Overview</div>\n<p>Across Module 1, you have read a sequence of primary sources spanning over two thousand years: Aristotle and Plutarch on Athens, Polybius and Cicero on Rome, Hobbes, Locke, Montesquieu, and Rousseau on the origins and structure of legitimate authority, Machiavelli on the uses and limits of power, Thomas Paine's <em>Common Sense</em>, the Declaration of Independence, the Federalist Papers, and now the Constitution itself through Article I. None of these sources exists in isolation. Each one argued for a particular theory of legitimate government, and the framers who wrote the Constitution in Philadelphia had read many of them; directly or through the debates they had shaped; before they wrote a single clause.</p>\n<p>This project asks you to trace that inheritance directly: to pick up one thread from one source and follow it into the actual words of the Constitution.</p>\n</div><div class=\"oa-card\">\n<div class=\"oa-kicker\">📌 Focus Question</div>\n<p style=\"font-size:16px; font-style:italic;\">How does your chosen source's core argument about legitimate authority show up, and how is it transformed; in the actual text of the U.S. Constitution?</p>\n</div><div class=\"oa-card lesson-prose\">\n<div class=\"oa-kicker\" style=\"color:#BE8435;\">✎ Student Directions</div>\n<div class=\"oa-numbered\"><div class=\"circ\">1</div><div>Choose <strong>one</strong> primary source from Module 1 through Module 4 of this module: Aristotle, Cicero, Polybius, Locke, Hobbes, Montesquieu, Rousseau, the Declaration of Independence, Thomas Paine's <em>Common Sense</em>, the Constitution's earlier-studied provisions, Machiavelli, or the Federalist Papers.</div></div>\n<div class=\"oa-numbered\"><div class=\"circ\">2</div><div>Identify your source's core argument about what makes political authority legitimate; state it in your own words, in one or two sentences, before you begin drafting.</div></div>\n<div class=\"oa-numbered\"><div class=\"circ\">3</div><div>Locate at least two specific clauses or provisions in the Constitution's actual text (you may look beyond Article I to any article you have encountered) where you can show that argument being applied, adapted, or in some cases limited or compromised.</div></div>\n<div class=\"oa-numbered\"><div class=\"circ\">4</div><div>Write an extended essay of <strong>900–1200 words</strong> that traces this inheritance with specific textual evidence from both your chosen source and the Constitution. Quote directly from both.</div></div>\n<div class=\"oa-numbered\"><div class=\"circ\">5</div><div>Address at least one place where the Constitution's text complicates, limits, or falls short of your source's original argument; do not present the relationship as a clean, uncomplicated line from theory to practice.</div></div>\n<div class=\"oa-numbered\"><div class=\"circ\">6</div><div>Submit your essay as a Word document through Canvas, following the M365 Skill Step box below.</div></div>\n</div><div class=\"oa-card\">\n<div class=\"oa-kicker\">✅ Success Criteria</div>\n<p>A strong essay will: state your chosen source's argument accurately and specifically, rather than in vague generalities; quote and cite specific constitutional text rather than paraphrasing from memory; trace a real line of influence or transformation rather than asserting a connection without evidence; and honestly acknowledge complexity; places where the Constitution's actual text does not simply enact your source's theory but modifies, limits, or departs from it.</p>\n</div><div class=\"oa-callout-m365\">\n<div class=\"oa-kicker\" style=\"color:#856640;\">📁 M365 Skill Step (Full: Extended Deliverable)</div>\n<p>This is a substantial, likely multi-draft piece of writing. Before submitting your final draft:</p>\n<div class=\"oa-numbered\"><div class=\"circ\">1</div><div>Open <strong>Word</strong> from your school Microsoft account (office.com); not a personal account.</div></div>\n<div class=\"oa-numbered\"><div class=\"circ\">2</div><div>Name your file <code>LastName_FirstName_Q1Project_USGH11</code>. If you submit multiple drafts, label them <code>_Draft1</code>, <code>_Draft2</code>, and <code>_Final</code> as separate files; never overwrite a previous draft.</div></div>\n<div class=\"oa-numbered\"><div class=\"circ\">3</div><div>Save your file to your <code>Optima → History → USGovtHon_Fall</code> OneDrive folder.</div></div>\n<div class=\"oa-numbered\"><div class=\"circ\">4</div><div>If your teacher returns a draft with comments, turn on <strong>Track Changes</strong> (Review tab → Track Changes) before revising, so your teacher can see exactly what you changed when you accept or reject each suggestion.</div></div>\n<div class=\"oa-numbered\"><div class=\"circ\">5</div><div>Submit your final version through Canvas using the OneDrive tab.</div></div>\n<p style=\"font-size:13px; color:#856640; margin-top:4px;\"><strong>M365 Skill You're Practicing:</strong> Track Changes &amp; Accept/Reject Revisions (Word).</p>\n</div><div class=\"oa-rubric-table-wrap\">\n<div class=\"oa-kicker\" style=\"margin-top:10px;\">Grading Rubric</div>\n<table class=\"oa-rubric-table\">\n<tbody><tr><th>Criterion</th><th>Strong</th><th>Developing</th><th>Beginning</th></tr>\n<tr><td>Understanding of the material</td><td>Accurately and specifically represents both the chosen primary source's argument and the relevant constitutional text</td><td>Represents one accurately; the other is vague or partially misstated</td><td>Misrepresents the source, the constitutional text, or both</td></tr>\n<tr><td>Quality of reasoning</td><td>Builds a clearly defended argument tracing influence or transformation, supported by specific evidence</td><td>States a connection between source and text with thin or generic support</td><td>Asserts a connection without meaningful reasoning or evidence</td></tr>\n<tr><td>Clarity and precision of expression</td><td>Well-organized, precise prose; quotations integrated smoothly; meets the length and directions</td><td>Generally clear but uneven organization or imprecise language in places</td><td>Difficult to follow; directions substantially unmet</td></tr>\n<tr><td>Intellectual honesty</td><td>Directly and substantively addresses a place where the Constitution complicates or falls short of the source's argument</td><td>Acknowledges complexity briefly or in passing</td><td>Presents the relationship as clean and uncomplicated throughout</td></tr>\n</tbody></table>\n</div></div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #5B2333; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#5B2333; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Note</strong></div><div class=\"l1\">Optima Academy Online · HS CIVICS: U.S. GOVERNMENT HONORS · Quarter 1 · Extended Analysis Project</div><div class=\"l2\">Module 1 Closing · From Theory to Text</div></div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #5B2333; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#5B2333; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Rubric points</strong></div><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">In Canvas, each rubric criterion for this assignment carries 0 pts.</p></div></div>",
+   "points": 0,
+   "grading_type": "points",
+   "submission_types": "online_text_entry,online_upload",
+   "group": "ag433",
+   "rubric": "r351",
+   "rubric_use_for_grading": false,
+   "published": true,
+   "allowed_extensions": "",
+   "omit_from_final_grade": false
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "q2426",
+   "title": "Module 5 Opener",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#5B2333; border-bottom:4px solid #BFA05A; border-radius:10px; padding:18px 22px; margin-bottom:6px;\"><div style=\"font-size:12px;  color:#55C8E8; margin-bottom:6px;\"><strong>MODULE 5 · SURVEY</strong></div><div style=\"font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px; font-family:Marcellus, Georgia, 'Times New Roman', serif;\">Module 5 Opener</div><div style=\"font-size:15px; color:#D9BA71;\">4 questions · survey · one attempt</div></div>\n<div style=\"text-align:center; color:#BFA05A; font-size:20px; line-height:18px; margin:4px 0 14px;  border-top:1px solid #1F6F78; padding-top:6px;\">★ ❖ ★</div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #5B2333; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#5B2333; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Essential Question</strong></div><p style=\"font-size:19px; font-style:italic; color:#1C1B1A; line-height:1.5; margin:0 0 6px; font-family:Marcellus, Georgia, 'Times New Roman', serif;\">What makes a government legitimate, and who gets to decide?</p></div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #1F6F78; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#1F6F78; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">Answer the four questions below before you begin the module.</p></div>\n<div style=\"background:#FAF4E7; border:1px solid #DBD2C5; border-top:4px solid #BFA05A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"font-size:12px; color:#1F6F78; margin-bottom:10px;\"><strong>📁 M365 Setup &amp; File Organization Guide</strong></div><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">If you're joining this course mid-year, or if it's been a while since your last submission, revisit the <strong>M365 Setup &amp; File Organization Guide</strong> page pinned in this module before your Extended Analysis Project is due. It covers signing in to your school Microsoft account, your <code style=\"background:#F3EFE8; padding:1px 5px; border-radius:4px; font-size:15px;\">Optima → History → USGovtHon_Fall</code> OneDrive folder, and the file-naming rule you've been using all semester. This page stays pinned in every module so you can find it again whenever you need it.</p></div></div>",
+   "quiz_type": "survey",
+   "points": null,
+   "allowed_attempts": 1,
+   "shuffle_answers": false,
+   "show_correct_answers": true,
+   "group": null,
+   "published": true,
+   "questions": [
+    {
+     "type": "essay",
+     "text": "Module 4 studied the Convention's compromises and the Federalist Papers' argument for the Constitution in theory. This module, the last of the quarter, studies Article I itself: the actual text that structures Congress, from the split between House and Senate to the specific powers Congress was and was not given. Restate your current answer in two or three sentences, and predict: does putting a compromise directly into the constitutional text make it more legitimate, or does it just make the compromise permanent?",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "This module you'll study why Congress was split into a House and a Senate with different foreign-policy powers, Article I's enumerated powers, and the compromises over slavery written directly into the Constitution's text. Which are you most curious about right now?",
+     "points": 0,
+     "answers": [
+      {
+       "text": "House and Senate, and why they differ",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Congress's enumerated powers",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The slavery clauses written into Article I",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "How confident are you right now in your ability to read a specific clause of Article I and explain, in your own words, exactly what power it grants or what limit it imposes?",
+     "points": 0,
+     "answers": [
+      {
+       "text": "1 (Not at all confident)",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "2",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "3",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "4",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "5 (Very confident)",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "This module's Quarter 1 Extended Analysis Project offers an optional shared-work track. If you opt in, you'll sign the Group Covenant and may be paired with a classmate for the project. Would you like to opt in?",
+     "points": 0,
+     "answers": [
+      {
+       "text": "Yes, opt me in",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "No, I'll work independently",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ],
+   "canvas_question_count": 4
+  },
+  {
+   "id": "q924",
+   "title": "Reading Quiz 5.3: A Congress of Two Minds",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#5B2333; border-bottom:4px solid #BFA05A; border-radius:10px; padding:18px 22px; margin-bottom:6px;\"><div style=\"font-size:12px;  color:#55C8E8; margin-bottom:6px;\"><strong>MODULE 5 · READING QUIZ</strong></div><div style=\"font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px; font-family:Marcellus, Georgia, 'Times New Roman', serif;\">Reading Quiz 5.3: A Congress of Two Minds</div><div style=\"font-size:15px; color:#D9BA71;\">5 questions · 5 points · one attempt</div></div>\n<div style=\"text-align:center; color:#BFA05A; font-size:20px; line-height:18px; margin:4px 0 14px;  border-top:1px solid #1F6F78; padding-top:6px;\">★ ❖ ★</div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #5B2333; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#5B2333; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Before you start</strong></div><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">5 multiple-choice questions drawn from Lesson 9.1 and the Constitution excerpt. No question is answerable by locating a single sentence; each requires connecting two or more facts.</p><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">Choose the one best answer for each question.</p></div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #1F6F78; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#1F6F78; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">Read the lesson A Congress of Two Minds: House, Senate, and the Powers of Foreign Policy first. Open My Notebook in the lesson to review your highlights and notes, then take the quiz below.</p></div></div>",
+   "quiz_type": "assignment",
+   "points": 5.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": false,
+   "show_correct_answers": true,
+   "group": "ag431",
+   "published": true,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "A bill has just passed the House of Representatives after a wave of sudden public anger over a single news event. Based on the lesson's description of institutional temperament, what would you predict about how the Senate is likely to handle that same bill?",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "The Senate will pass it just as quickly, since both chambers respond to public opinion at the same speed",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The Senate is more likely to slow the bill down, since its longer terms and staggered elections were designed to insulate it from short-term public pressure",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The Senate cannot consider a bill the House has already passed",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The Senate will automatically reject any bill motivated by public anger",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": "<strong>Answer: (b).</strong> The lesson explains that the House's two-year terms make it responsive to immediate public sentiment, while the Senate's six-year, staggered terms were designed to insulate it from exactly that kind of short-term pressure. (c) and (d) are not supported anywhere in the lesson; (a) contradicts the lesson's central contrast."
+    },
+    {
+     "type": "multiple_choice",
+     "text": "Under the Constitution as originally ratified in 1788, a state's two Senators would have been chosen by which of the following?",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "A direct statewide popular vote, the same as Representatives",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The state legislature",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The Governor alone",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The Electoral College",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": "<strong>Answer: (b).</strong> Article I, Section 3 states Senators were \"chosen by the Legislature thereof.\" The lesson notes this changed only with the Seventeenth Amendment in 1913, which the student must connect to recognize that direct popular election (a) was not the original method."
+    },
+    {
+     "type": "multiple_choice",
+     "text": "The President has negotiated a treaty with a foreign nation. Based on the lesson, what must happen before that treaty binds the United States?",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "A simple majority of the full Congress, House and Senate together, must approve it",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Two-thirds of the Senators present must consent to it",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The House of Representatives must ratify it, since all matters of national import begin there",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "No further approval is needed once the President signs it",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": "<strong>Answer: (b).</strong> The lesson states the Senate's advice-and-consent power over treaties requires a two-thirds vote of Senators present. The House plays no formal ratifying role in treaties, ruling out (a) and (c); the President's signature alone is not sufficient, ruling out (d)."
+    },
+    {
+     "type": "multiple_choice",
+     "text": "Based on the lesson's explanation of why the Senate, rather than the House, received the treaty and ambassador-confirmation powers, which of the following best states the framers' underlying reasoning?",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "The House was considered too small to handle complex negotiations",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Foreign policy required the kind of continuity, discretion, and insulation from rapid electoral turnover that the Senate's design provided, while the House's speed made it ill-suited to this specific task",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The framers believed foreign policy was unimportant compared to domestic legislation",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The Senate demanded these powers as a condition of ratifying the Constitution",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": "<strong>Answer: (b).</strong> The lesson explicitly ties the Senate's staggered terms, institutional memory, and insulation from rapid public pressure to why it was judged the right chamber for treaty-making and ambassador confirmation. (a), (c), and (d) are not supported by the lesson."
+    },
+    {
+     "type": "multiple_choice",
+     "text": "A student claims: \"Declaring war and ratifying a treaty are handled by the same part of Congress, for the same reasons.\" Based on the lesson, what is the strongest evidence against this claim?",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Declarations of war require the full Congress, including the House, because the framers wanted the decision to start a war made slowly with the people's most direct representatives involved, while treaty ratification is a Senate-only power reflecting a different set of design priorities",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The Constitution does not mention declaring war at all",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Only the President can declare war, so the comparison is meaningless",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Treaties do not require any congressional involvement",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": "<strong>Answer: (a).</strong> The lesson distinguishes the full-Congress power to declare war from the Senate-only power to ratify treaties, and explains the framers had different reasons for each design choice. (b), (c), and (d) misstate facts established elsewhere in the module and this lesson."
+    }
+   ],
+   "canvas_question_count": 5
+  },
+  {
+   "id": "q925",
+   "title": "Reading Quiz 5.7: Enumerated Powers and the Slavery Clauses",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#5B2333; border-bottom:4px solid #BFA05A; border-radius:10px; padding:18px 22px; margin-bottom:6px;\"><div style=\"font-size:12px;  color:#55C8E8; margin-bottom:6px;\"><strong>MODULE 5 · READING QUIZ</strong></div><div style=\"font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px; font-family:Marcellus, Georgia, 'Times New Roman', serif;\">Reading Quiz 5.7: Enumerated Powers and the Slavery Clauses</div><div style=\"font-size:15px; color:#D9BA71;\">5 questions · 5 points · one attempt</div></div>\n<div style=\"text-align:center; color:#BFA05A; font-size:20px; line-height:18px; margin:4px 0 14px;  border-top:1px solid #1F6F78; padding-top:6px;\">★ ❖ ★</div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #5B2333; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#5B2333; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Before you start</strong></div><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">5 multiple-choice questions drawn from Lesson 9.2 and the Article I excerpts above. No question is answerable by locating a single sentence; each requires connecting two or more facts.</p><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">Choose the one best answer for each question.</p></div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #1F6F78; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#1F6F78; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Instructions</strong></div><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">Read the lesson Enumerated Powers, and the Compromise Written Into the Text first. Open My Notebook in the lesson to review your highlights and notes, then take the quiz below.</p></div></div>",
+   "quiz_type": "assignment",
+   "points": 5.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": false,
+   "show_correct_answers": true,
+   "group": "ag431",
+   "published": true,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "Congress passes a law creating a national agency to enforce copyright registration. No clause in Article I, Section 8 mentions \"copyright agencies\" by name. Based on the lesson, what is the strongest constitutional basis Congress could cite for this law?",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "The Necessary and Proper Clause, since Section 8 already grants Congress power over authors' and inventors' exclusive rights, and this agency is a means of executing that named power",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The Three-Fifths Compromise, since it concerns apportionment",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "No basis exists, since Congress may only exercise powers listed word-for-word",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The treaty power, since copyright involves foreign nations",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": "<strong>Answer: (a).</strong> The lesson explains the Necessary and Proper Clause grants Congress authority to choose the means of executing an already-enumerated power (here, the \"Science and useful Arts\" / authors-and-inventors clause), not an entirely new independent power. (c) misstates the enumeration principle; (b) and (d) are unrelated."
+    },
+    {
+     "type": "multiple_choice",
+     "text": "Under the Three-Fifths Compromise, how did a state's slave population affect that state's power in the House of Representatives?",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Slaves were counted equally with free people, giving slaveholding states full credit for their numbers",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Slaves were excluded entirely, giving slaveholding states no additional House seats for them",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Three-fifths of a state's total slave population was added to its free population for apportionment, increasing a slaveholding state's number of House seats without giving the slave population itself any vote",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Slaves could vote by proxy through their owners",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": "<strong>Answer: (c).</strong> The lesson explains the three-fifths ratio increased slaveholding states' representation relative to full exclusion, while the slaves themselves received no political voice whatsoever; this was the compromise point between the Southern position (a) and many Northern delegates' preferred position (b). (d) is not supported anywhere."
+    },
+    {
+     "type": "multiple_choice",
+     "text": "Based on the lesson, what specifically did Article I, Section 9, Clause 1 prevent Congress from doing before 1808?",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Taxing imported goods of any kind",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Prohibiting the international importation of slaves into the states that chose to admit them",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Declaring war on any nation that practiced the slave trade",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Amending the Constitution in any way",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": "<strong>Answer: (b).</strong> The clause specifically barred Congress from prohibiting the \"Migration or Importation\" of slaves before 1808, though it permitted a limited tax on such importation. (a), (c), and (d) are not what the clause addresses."
+    },
+    {
+     "type": "multiple_choice",
+     "text": "A student argues: \"The 1808 date in the slave-trade clause proves the framers had never thought about restricting the slave trade before the Constitutional Convention.\" Based on the lesson, what is the strongest evidence against this claim?",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "The 1774 Continental Association already included a pledge to halt the slave trade, and several states had independently restricted or banned slave importation in the 1770s and 1780s, well before 1787",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The Constitution was written in a single afternoon with no prior debate",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "No American colony ever discussed the slave trade before 1808",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The framers were legally required by Britain to keep the trade open",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": "<strong>Answer: (a).</strong> The lesson describes the Continental Association's 1774 pledge and the patchwork of earlier state action as evidence that the slave-trade question predated the Convention by over a decade; it was a matter of unresolved disagreement, not first contact. (b), (c), and (d) are unsupported or false."
+    },
+    {
+     "type": "multiple_choice",
+     "text": "Based on the lesson, which of the following best describes what happened after Congress banned the importation of slaves effective January 1, 1808?",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Slavery in the United States ended immediately and completely",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The ban had no effect of any kind and was never enforced",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "New importation from abroad stopped, but slavery itself continued, sustained by the existing slave population, for decades until the Thirteenth Amendment",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The ban was ruled unconstitutional by the Supreme Court within a year",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": "<strong>Answer: (c).</strong> The lesson is explicit that the 1808 law stopped new arrivals from abroad but did not end slavery, which persisted for fifty-seven more years until the Thirteenth Amendment. (a), (b), and (d) all contradict the lesson directly."
+    }
+   ],
+   "canvas_question_count": 5
+  },
+  {
+   "id": "q2419",
+   "title": "Module 5 Closer",
+   "description": "<div id=\"sparkled-assessment\"><div style=\"background:#5B2333; border-bottom:4px solid #BFA05A; border-radius:10px; padding:18px 22px; margin-bottom:6px;\"><div style=\"font-size:12px;  color:#55C8E8; margin-bottom:6px;\"><strong>MODULE 5 · SURVEY</strong></div><div style=\"font-size:26px; color:#FFFFFF; line-height:1.25; margin-bottom:6px; font-family:Marcellus, Georgia, 'Times New Roman', serif;\">Module 5 Closer</div><div style=\"font-size:15px; color:#D9BA71;\">4 questions · survey · one attempt</div></div>\n<div style=\"text-align:center; color:#BFA05A; font-size:20px; line-height:18px; margin:4px 0 14px;  border-top:1px solid #1F6F78; padding-top:6px;\">★ ❖ ★</div>\n<div style=\"background:#FFFDF8; border:1px solid #DBD2C5; border-top:4px solid #5B2333; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"display:inline-block; background:#5B2333; color:#FFFFFF; font-size:12px;  padding:4px 10px; border-radius:999px; margin-bottom:12px;\"><strong>Essential Question, Revisited</strong></div><p style=\"font-size:19px; font-style:italic; color:#1C1B1A; line-height:1.5; margin:0 0 6px; font-family:Marcellus, Georgia, 'Times New Roman', serif;\">What makes a government legitimate, and who gets to decide?</p></div>\n<div style=\"background:#FAF4E7; border:1px solid #DBD2C5; border-top:4px solid #BFA05A; border-radius:12px; padding:18px 22px; margin-bottom:18px;\"><div style=\"font-size:12px; color:#1F6F78; margin-bottom:10px;\"><strong>📁 Looking Ahead</strong></div><p style=\"font-size:17px; color:#1C1B1A; line-height:1.6; margin:0 0 10px;\">Module 5 closes this session. Your next major assignment, the <strong>Quarter 1 Extended Analysis Project</strong>, is due later this quarter and asks you to trace one primary source from this module all the way into the Constitution's actual text. See the assignment page below for full directions.</p></div></div>",
+   "quiz_type": "survey",
+   "points": null,
+   "allowed_attempts": 1,
+   "shuffle_answers": false,
+   "show_correct_answers": true,
+   "group": null,
+   "published": true,
+   "questions": [
+    {
+     "type": "essay",
+     "text": "Before this module began, you answered this same question in two or three sentences. Answer it again now, in light of everything you've read since; Athenian and Roman constitutions, Enlightenment theory from Hobbes, Locke, Montesquieu, and Rousseau, the Declaration of Independence, and the Constitution itself through Article I. What would you add, change, or complicate about your first answer?",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "How confident are you now in your ability to read a primary source document (a real historical or constitutional text, not a summary) and explain what its author is arguing or what a clause actually does?",
+     "points": 0,
+     "answers": [
+      {
+       "text": "1 (Not at all confident)",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "2",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "3",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "4",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "5 (Very confident)",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "essay",
+     "text": "What is still unclear to you from this module? Name a specific concept, document, or argument; from Greek and Roman antecedents, Enlightenment theory, the Declaration, or the Constitution's structure through Article I; that you would like revisited or explained again before the module officially closes.",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "essay",
+     "text": "Optima names seven virtues of citizenship: courage, courtesy, honesty, perseverance, self-government, service, and responsibility. Which one virtue do you think this module's material; Solon's refusal to become tyrant, the Convention's compromises, the honest reckoning with the Three-Fifths Compromise and the slave-trade clause, or any other episode you studied; called for most, and why? Name the virtue and explain your reasoning with a specific example from the module.",
+     "points": 0,
+     "answers": [],
+     "distractors": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ],
+   "canvas_question_count": 4
+  }
+ ],
+ "discussions": [],
+ "files": [],
+ "modules": [
+  {
+   "id": "m653",
+   "title": "Article I: The Legislative Branch",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "title": "Module 5 Opener",
+     "indent": 0,
+     "published": true,
+     "type": "quiz",
+     "ref": "q2426",
+     "week": 9
+    },
+    {
+     "title": "M365 Setup & File Organization Guide",
+     "indent": 0,
+     "published": true,
+     "type": "page",
+     "ref": "p_m365-setup-and-file-organization-guide",
+     "week": 1
+    },
+    {
+     "title": "5.1 Article I: The Legislative Branch",
+     "indent": 0,
+     "published": true,
+     "type": "page",
+     "ref": "p_5-dot-1-article-i-the-legislative-branch",
+     "week": 9,
+     "completion": "must_mark_done"
+    },
+    {
+     "title": "5.2 A Congress of Two Minds: House, Senate, and the Powers of Foreign Policy",
+     "indent": 0,
+     "published": true,
+     "type": "page",
+     "ref": "p_5-dot-2-a-congress-of-two-minds-house-senate-and-the-powers-of-foreign-policy",
+     "week": 9,
+     "completion": "must_mark_done"
+    },
+    {
+     "title": "Reading Quiz 5.3: A Congress of Two Minds",
+     "indent": 0,
+     "published": true,
+     "type": "quiz",
+     "ref": "q924",
+     "week": 9
+    },
+    {
+     "title": "5.4 The Constitution, Article I; General Structure",
+     "indent": 0,
+     "published": true,
+     "type": "page",
+     "ref": "p_5-dot-4-the-constitution-article-i-general-structure",
+     "week": 9,
+     "completion": "must_mark_done"
+    },
+    {
+     "title": "5.5 Enumerated Powers, and the Compromise Written Into the Text",
+     "indent": 0,
+     "published": true,
+     "type": "page",
+     "ref": "p_5-dot-5-enumerated-powers-and-the-compromise-written-into-the-text",
+     "week": 9,
+     "completion": "must_mark_done"
+    },
+    {
+     "title": "Two Chambers and the Powers of Congress",
+     "indent": 0,
+     "published": true,
+     "type": "assignment",
+     "ref": "a18710",
+     "week": 9
+    },
+    {
+     "title": "5.6 The Constitution, Article I; Enumerated Powers and the Slavery Clauses",
+     "indent": 0,
+     "published": true,
+     "type": "page",
+     "ref": "p_5-dot-6-the-constitution-article-i-enumerated-powers-and-the-slavery-clauses",
+     "week": 9,
+     "completion": "must_mark_done"
+    },
+    {
+     "title": "Reading Quiz 5.7: Enumerated Powers and the Slavery Clauses",
+     "indent": 0,
+     "published": true,
+     "type": "quiz",
+     "ref": "q925",
+     "week": 9
+    },
+    {
+     "title": "Module 5 Closer",
+     "indent": 0,
+     "published": true,
+     "type": "quiz",
+     "ref": "q2419",
+     "week": 9
+    },
+    {
+     "title": "From Theory to Text: One Source's Argument in the Constitution",
+     "indent": 0,
+     "published": true,
+     "type": "assignment",
+     "ref": "a3093",
+     "week": 9
+    }
+   ],
+   "canvas_id": 653
+  }
+ ],
+ "source": {
+  "note": "Sparkled edition of one module of HS Civics: U.S. Government Honors. Sliced on 2026-12-08 from 2106320-full-sparkle.spec.json (itself read from Canvas sandbox course 69, the sparkled module, not its \"(Unsparkled)\" twin). Items, ids, points, groups, rubrics and weeks are unchanged, so importing this edition updates items in place. Start Here, Teacher Resources and the syllabus files stay in 2106320-full."
+ }
+}

@@ -1,12 +1,12 @@
 {
- "id": "2003390-s2",
- "label": "Semester 2",
+ "id": "2003390-s2-sparkle",
+ "label": "Semester 2 · Sparkle",
  "code": "2003390",
  "title": "Physics 1 Honors Sem 2",
- "file": "cartridges/2003390-s2.imscc",
- "bytes": 331397,
- "version": "2026.11.30",
- "built": "2026-11-30T15:36:48",
+ "file": "cartridges/2003390-s2-sparkle.imscc",
+ "bytes": 328873,
+ "version": "2026.12.05",
+ "built": "2026-12-05T16:09:43",
  "front_page": "wiki_content/course-home.html",
  "items": 118,
  "modules": [
@@ -961,12 +961,10 @@
   "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
  },
  "weighted": true,
- "source": "spec 2003390-s2.spec.json",
+ "source": "spec 2003390-s2-sparkle.spec.json",
  "verify": {
   "ok": true,
-  "warnings": [
-   "\"facilitator\" appears 68 time(s) in student-facing text"
-  ],
+  "warnings": [],
   "stats": {
    "resources": 113,
    "resource_types": {
@@ -998,6 +996,6 @@
   }
  },
  "status": "ready",
- "spec_sha": "ed9bd6cf3574087d998ecaca63fe02a7ff5aafae5c98ffd94cb2519122f90c37",
+ "spec_sha": "44cd896437d6a4f9fce460744fe9b426bda554a7735257250f7c1526a181558f",
  "art_pack": null
 }

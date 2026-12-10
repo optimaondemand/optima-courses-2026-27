@@ -1,0 +1,72 @@
+{
+ "id": "2003350-m8-sparkle",
+ "label": "Electrochemistry, Redox & Kinetics · Sparkle",
+ "code": "2003350",
+ "title": "Chemistry I Honors · Electrochemistry, Redox & Kinetics (Sparkle)",
+ "file": "cartridges/2003350-m8-sparkle.imscc",
+ "bytes": 18887,
+ "version": "2026.12.06",
+ "built": "2026-12-06T07:30:49",
+ "front_page": "wiki_content/course-home.html",
+ "items": 20,
+ "modules": [
+  {
+   "id": "m_m8_sparkle",
+   "title": "Electrochemistry, Redox & Kinetics · Sparkle",
+   "gid": "ge9e4ca47aa433c5bd06412bd56876d1b",
+   "published": true,
+   "items": 20,
+   "xml": "course_settings/module_meta.xml"
+  }
+ ],
+ "counts": {
+  "pages": 21,
+  "assignments": 0,
+  "quizzes": 0,
+  "discussions": 0,
+  "files": 0,
+  "modules": 1,
+  "items": 20
+ },
+ "weights": [],
+ "groups": [],
+ "graded_items": [],
+ "settings": {
+  "course_settings": "course_settings/course_settings.xml",
+  "assignment_groups": "course_settings/assignment_groups.xml",
+  "module_meta": "course_settings/module_meta.xml",
+  "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
+ },
+ "weighted": false,
+ "source": "spec 2003350-m8-sparkle.spec.json",
+ "verify": {
+  "ok": true,
+  "warnings": [],
+  "stats": {
+   "resources": 22,
+   "resource_types": {
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 1,
+    "webcontent": 21
+   },
+   "organization_items": 20,
+   "modules": 1,
+   "module_items": 20,
+   "module_item_types": {
+    "WikiPage": 20
+   },
+   "default_view": "wiki",
+   "pages": 21,
+   "front_page": "wiki_content/course-home.html",
+   "assignment_groups": 0,
+   "group_refs": 0,
+   "quizzes": 0,
+   "assignments": 0,
+   "discussions": 0,
+   "files": 0,
+   "points_listed": 0
+  }
+ },
+ "status": "ready",
+ "spec_sha": "5d1cc20b417b525346a1daf2b98794d708794555aeb3e4baffb6d1ea143da064",
+ "art_pack": null
+}
