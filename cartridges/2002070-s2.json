@@ -4,9 +4,9 @@
  "code": "2002070",
  "title": "M/J Comprehensive Science 2 Sem 2",
  "file": "cartridges/2002070-s2.imscc",
- "bytes": 261004,
- "version": "2026.11.18",
- "built": "2026-11-18T15:40:03",
+ "bytes": 261030,
+ "version": "2026.12.10",
+ "built": "2026-12-10T09:59:03",
  "front_page": "wiki_content/course-home.html",
  "items": 191,
  "modules": [
@@ -207,15 +207,15 @@
  "weights": [
   {
    "title": "Quiz",
-   "weight": 0
+   "weight": 40
   },
   {
    "title": "Creative",
-   "weight": 0
+   "weight": 30
   },
   {
    "title": "VR",
-   "weight": 0
+   "weight": 30
   },
   {
    "title": "Imported Assignments",
@@ -226,19 +226,19 @@
   {
    "id": "g3678e2e7006785c4a8de0fc8a0b5cc31",
    "title": "Quiz",
-   "weight": 0.0,
+   "weight": 40.0,
    "position": 1
   },
   {
    "id": "g43d8cc60f38f6eb84a1369359860915c",
    "title": "Creative",
-   "weight": 0.0,
+   "weight": 30.0,
    "position": 2
   },
   {
    "id": "gb15ac679b3c175bed8d7cbe1012c65c5",
    "title": "VR",
-   "weight": 0.0,
+   "weight": 30.0,
    "position": 3
   },
   {
@@ -744,7 +744,7 @@
    "module": "m_q4-week-10-the-science-showcase-begins",
    "week": 19,
    "kind": null,
-   "points": 50.0,
+   "points": 60.0,
    "points_editable": true,
    "graded": true,
    "group": "gb15ac679b3c175bed8d7cbe1012c65c5",
@@ -1138,7 +1138,7 @@
   "module_meta": "course_settings/module_meta.xml",
   "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
  },
- "weighted": false,
+ "weighted": true,
  "source": "spec 2002070-s2.spec.json",
  "verify": {
   "ok": true,
@@ -1170,10 +1170,10 @@
    "assignments": 30,
    "discussions": 0,
    "files": 0,
-   "points_listed": 1205.0
+   "points_listed": 1215.0
   }
  },
  "status": "ready",
- "spec_sha": "a98c7ed5b206177f9d7bb33d9bcedac959bd38a8817884ba0d341372ce404541",
+ "spec_sha": "844dab55aec39233b1e5b9b7b2131f530f95ca863db54da8bc392aa7a3f6e3b2",
  "art_pack": null
 }
