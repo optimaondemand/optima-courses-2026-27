@@ -1,0 +1,152 @@
+{
+ "id": "2102320-m0-sparkle",
+ "label": "Start Here · Sparkle",
+ "code": "2102320",
+ "title": "HS Civics: Economics Honors, Start Here (Sparkle)",
+ "file": "cartridges/2102320-m0-sparkle.imscc",
+ "bytes": 17622,
+ "version": "2026.12.11",
+ "built": "2026-12-11T13:57:27",
+ "front_page": "wiki_content/course-home.html",
+ "items": 7,
+ "modules": [
+  {
+   "id": "m_start",
+   "title": "Start Here: Front Matter",
+   "gid": "gf60c152eafc1995f9e596cb8df645415",
+   "published": true,
+   "items": 2,
+   "xml": "course_settings/module_meta.xml"
+  },
+  {
+   "id": "m_teacher",
+   "title": "Teacher Resources",
+   "gid": "g77a6dff50c78dc87fcd0cffebc70d643",
+   "published": false,
+   "items": 5,
+   "xml": "course_settings/module_meta.xml"
+  }
+ ],
+ "counts": {
+  "pages": 8,
+  "assignments": 0,
+  "quizzes": 0,
+  "discussions": 0,
+  "files": 0,
+  "modules": 2,
+  "items": 7
+ },
+ "weights": [
+  {
+   "title": "Assignments",
+   "weight": 0
+  },
+  {
+   "title": "Reading Quizzes",
+   "weight": 25
+  },
+  {
+   "title": "Writing Assignments",
+   "weight": 25
+  },
+  {
+   "title": "Module Projects",
+   "weight": 10
+  },
+  {
+   "title": "Module Tests",
+   "weight": 20
+  },
+  {
+   "title": "Exams",
+   "weight": 20
+  },
+  {
+   "title": "VR",
+   "weight": 0
+  }
+ ],
+ "groups": [
+  {
+   "id": "gbbb38599d8bc0d85c5cd8dc8fb5ab532",
+   "title": "Assignments",
+   "weight": 0.0,
+   "position": 1
+  },
+  {
+   "id": "ge44d57356e2f58cffb23e4d9f2453434",
+   "title": "Reading Quizzes",
+   "weight": 25.0,
+   "position": 2
+  },
+  {
+   "id": "g0d8ceb8053f00b5004bae4723370eff6",
+   "title": "Writing Assignments",
+   "weight": 25.0,
+   "position": 3
+  },
+  {
+   "id": "g570aa594edb57538576101bf3bfce583",
+   "title": "Module Projects",
+   "weight": 10.0,
+   "position": 4
+  },
+  {
+   "id": "ge01e326ad587c691471f1ef2c44f9a5e",
+   "title": "Module Tests",
+   "weight": 20.0,
+   "position": 5
+  },
+  {
+   "id": "gfd7fc2fb7756b2379b8bb202e1f1127b",
+   "title": "Exams",
+   "weight": 20.0,
+   "position": 6
+  },
+  {
+   "id": "g747badd386f4af15154e907e0a0b4007",
+   "title": "VR",
+   "weight": 0.0,
+   "position": 7
+  }
+ ],
+ "graded_items": [],
+ "settings": {
+  "course_settings": "course_settings/course_settings.xml",
+  "assignment_groups": "course_settings/assignment_groups.xml",
+  "module_meta": "course_settings/module_meta.xml",
+  "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
+ },
+ "weighted": true,
+ "source": "spec 2102320-m0-sparkle.spec.json",
+ "verify": {
+  "ok": true,
+  "warnings": [],
+  "stats": {
+   "resources": 9,
+   "resource_types": {
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 1,
+    "webcontent": 8
+   },
+   "organization_items": 7,
+   "modules": 2,
+   "module_items": 7,
+   "module_item_types": {
+    "WikiPage": 7
+   },
+   "default_view": "wiki",
+   "pages": 8,
+   "front_page": "wiki_content/course-home.html",
+   "assignment_groups": 7,
+   "group_refs": 0,
+   "quizzes": 0,
+   "assignments": 0,
+   "discussions": 0,
+   "files": 0,
+   "points_listed": 0
+  }
+ },
+ "status": "ready",
+ "spec_sha": "aae45fb7ec357413232867bea7b82282f58b25bcd837d486e19beb5e6586fe43",
+ "art_pack": null
+}
