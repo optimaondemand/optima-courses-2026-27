@@ -1,0 +1,378 @@
+{
+ "id": "2102320-m3-sparkle",
+ "label": "Module 3 - Money, Banking, and Financial Markets · Sparkle",
+ "code": "2102320",
+ "title": "HS Civics: Economics Honors, Module 3 - Money, Banking, and Financial Markets (Sparkle)",
+ "file": "cartridges/2102320-m3-sparkle.imscc",
+ "bytes": 93755,
+ "version": "2026.12.11",
+ "built": "2026-12-11T13:15:23",
+ "front_page": "wiki_content/course-home.html",
+ "items": 31,
+ "modules": [
+  {
+   "id": "m_3",
+   "title": "Module 3 - Money, Banking, and Financial Markets",
+   "gid": "gdb879273f68103020abf0b91f70e043a",
+   "published": true,
+   "items": 20,
+   "xml": "course_settings/module_meta.xml"
+  },
+  {
+   "id": "m_3_tr",
+   "title": "Module 3 - Teacher Resources (DO NOT PUBLISH)",
+   "gid": "g69f1d9bf81dbd8aa0d5b8ebf221f5adf",
+   "published": false,
+   "items": 11,
+   "xml": "course_settings/module_meta.xml"
+  }
+ ],
+ "counts": {
+  "pages": 16,
+  "assignments": 7,
+  "quizzes": 5,
+  "discussions": 0,
+  "files": 0,
+  "modules": 2,
+  "items": 31
+ },
+ "weights": [
+  {
+   "title": "Assignments",
+   "weight": 0
+  },
+  {
+   "title": "Reading Quizzes",
+   "weight": 25
+  },
+  {
+   "title": "Writing Assignments",
+   "weight": 25
+  },
+  {
+   "title": "Module Projects",
+   "weight": 10
+  },
+  {
+   "title": "Module Tests",
+   "weight": 20
+  },
+  {
+   "title": "Exams",
+   "weight": 20
+  },
+  {
+   "title": "VR",
+   "weight": 0
+  }
+ ],
+ "groups": [
+  {
+   "id": "gbbb38599d8bc0d85c5cd8dc8fb5ab532",
+   "title": "Assignments",
+   "weight": 0.0,
+   "position": 1
+  },
+  {
+   "id": "ge44d57356e2f58cffb23e4d9f2453434",
+   "title": "Reading Quizzes",
+   "weight": 25.0,
+   "position": 2
+  },
+  {
+   "id": "g0d8ceb8053f00b5004bae4723370eff6",
+   "title": "Writing Assignments",
+   "weight": 25.0,
+   "position": 3
+  },
+  {
+   "id": "g570aa594edb57538576101bf3bfce583",
+   "title": "Module Projects",
+   "weight": 10.0,
+   "position": 4
+  },
+  {
+   "id": "ge01e326ad587c691471f1ef2c44f9a5e",
+   "title": "Module Tests",
+   "weight": 20.0,
+   "position": 5
+  },
+  {
+   "id": "gfd7fc2fb7756b2379b8bb202e1f1127b",
+   "title": "Exams",
+   "weight": 20.0,
+   "position": 6
+  },
+  {
+   "id": "g747badd386f4af15154e907e0a0b4007",
+   "title": "VR",
+   "weight": 0.0,
+   "position": 7
+  }
+ ],
+ "graded_items": [
+  {
+   "id": "a_m3_l1",
+   "type": "assignment",
+   "title": "Lesson 3.01 - Assignment: Money Matters",
+   "gid": "gaa38258b527932c71a4c226c9fdb0fc1",
+   "xml": "gaa38258b527932c71a4c226c9fdb0fc1/assignment_settings.xml",
+   "module": "m_3",
+   "week": 5,
+   "kind": null,
+   "points": 20.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g0d8ceb8053f00b5004bae4723370eff6",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_m3_l2",
+   "type": "assignment",
+   "title": "Lesson 3.02 - Assignment: Bank of Banks",
+   "gid": "gffebe9747853ed2b24b9bdb3d8353b3f",
+   "xml": "gffebe9747853ed2b24b9bdb3d8353b3f/assignment_settings.xml",
+   "module": "m_3",
+   "week": 5,
+   "kind": null,
+   "points": 20.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g0d8ceb8053f00b5004bae4723370eff6",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_m3_l3",
+   "type": "assignment",
+   "title": "Lesson 3.03 - Assignment: Financial Fundamentals",
+   "gid": "g55b470dcf7ce0685ad636847272ab003",
+   "xml": "g55b470dcf7ce0685ad636847272ab003/assignment_settings.xml",
+   "module": "m_3",
+   "week": 6,
+   "kind": null,
+   "points": 20.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g0d8ceb8053f00b5004bae4723370eff6",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_m3_l4",
+   "type": "assignment",
+   "title": "Lesson 3.04 - Assignment: Budget Simulator",
+   "gid": "ga5ffac398241bdf3c3c974b5a618d9a9",
+   "xml": "ga5ffac398241bdf3c3c974b5a618d9a9/assignment_settings.xml",
+   "module": "m_3",
+   "week": 6,
+   "kind": null,
+   "points": 20.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g0d8ceb8053f00b5004bae4723370eff6",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18608",
+   "type": "assignment",
+   "title": "Week 5 VR: What Money Does and Which Way the Fed Pushes",
+   "gid": "g95b9920122fe1b4cf4b6368c6b16e0cc",
+   "xml": "g95b9920122fe1b4cf4b6368c6b16e0cc/assignment_settings.xml",
+   "module": "m_3",
+   "week": 5,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g747badd386f4af15154e907e0a0b4007",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a18609",
+   "type": "assignment",
+   "title": "Week 6 VR: Risk, Return, and Who Helps You Borrow",
+   "gid": "ge8be78ea568a6e746739430525aa9608",
+   "xml": "ge8be78ea568a6e746739430525aa9608/assignment_settings.xml",
+   "module": "m_3",
+   "week": 6,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g747badd386f4af15154e907e0a0b4007",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_m3_project",
+   "type": "assignment",
+   "title": "Module 3 - Project: The Story of Money",
+   "gid": "g4880152bf594fb796f55eee645b1126f",
+   "xml": "g4880152bf594fb796f55eee645b1126f/assignment_settings.xml",
+   "module": "m_3",
+   "week": 6,
+   "kind": null,
+   "points": 50.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g570aa594edb57538576101bf3bfce583",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_m3_l1",
+   "type": "quiz",
+   "title": "Lesson 3.01 - Reading Quiz",
+   "gid": "gf2ec5b3f4518d64a51f9f7eac74e27ab",
+   "xml": "gf2ec5b3f4518d64a51f9f7eac74e27ab/assessment_meta.xml",
+   "module": "m_3",
+   "week": 5,
+   "kind": null,
+   "points": 5.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "ge44d57356e2f58cffb23e4d9f2453434",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_m3_l2",
+   "type": "quiz",
+   "title": "Lesson 3.02 - Reading Quiz",
+   "gid": "g10ab1ac1b9393a22b69f05cf4a1d03ab",
+   "xml": "g10ab1ac1b9393a22b69f05cf4a1d03ab/assessment_meta.xml",
+   "module": "m_3",
+   "week": 5,
+   "kind": null,
+   "points": 5.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "ge44d57356e2f58cffb23e4d9f2453434",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_m3_l3",
+   "type": "quiz",
+   "title": "Lesson 3.03 - Reading Quiz",
+   "gid": "g1a7a3dac970b908d84c1da07d37e6266",
+   "xml": "g1a7a3dac970b908d84c1da07d37e6266/assessment_meta.xml",
+   "module": "m_3",
+   "week": 6,
+   "kind": null,
+   "points": 5.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "ge44d57356e2f58cffb23e4d9f2453434",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_m3_l4",
+   "type": "quiz",
+   "title": "Lesson 3.04 - Reading Quiz",
+   "gid": "g1647142eb5e673a1101e184102f1fffc",
+   "xml": "g1647142eb5e673a1101e184102f1fffc/assessment_meta.xml",
+   "module": "m_3",
+   "week": 6,
+   "kind": null,
+   "points": 5.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "ge44d57356e2f58cffb23e4d9f2453434",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q_m3_test",
+   "type": "quiz",
+   "title": "Module 3 - Test",
+   "gid": "gd9f0fee3dc9067f1c309868b73d9f7a2",
+   "xml": "gd9f0fee3dc9067f1c309868b73d9f7a2/assessment_meta.xml",
+   "module": "m_3",
+   "week": 6,
+   "kind": null,
+   "points": 20.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "ge01e326ad587c691471f1ef2c44f9a5e",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  }
+ ],
+ "settings": {
+  "course_settings": "course_settings/course_settings.xml",
+  "assignment_groups": "course_settings/assignment_groups.xml",
+  "module_meta": "course_settings/module_meta.xml",
+  "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
+ },
+ "weighted": true,
+ "source": "spec 2102320-m3-sparkle.spec.json",
+ "verify": {
+  "ok": true,
+  "warnings": [],
+  "stats": {
+   "resources": 34,
+   "resource_types": {
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 13,
+    "webcontent": 16,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 5
+   },
+   "organization_items": 27,
+   "modules": 2,
+   "module_items": 31,
+   "module_item_types": {
+    "WikiPage": 15,
+    "Quizzes::Quiz": 5,
+    "Assignment": 7,
+    "ContextModuleSubHeader": 4
+   },
+   "default_view": "wiki",
+   "pages": 16,
+   "front_page": "wiki_content/course-home.html",
+   "assignment_groups": 7,
+   "group_refs": 17,
+   "quizzes": 5,
+   "assignments": 7,
+   "discussions": 0,
+   "files": 0,
+   "points_listed": 230.0
+  }
+ },
+ "status": "ready",
+ "spec_sha": "605c106682cdfbe6652430a4ea2ab2f24bff2d05c87e442460449d1a1eae821b",
+ "art_pack": null
+}
