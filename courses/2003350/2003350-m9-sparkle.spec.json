@@ -3,10 +3,31 @@
   "title": "Chemistry I Honors · Nuclear Chemistry & Its Applications (Sparkle)",
   "code": "2003350",
   "default_view": "wiki",
-  "weighted": false,
+  "weighted": true,
   "announcements_on_home": false
  },
- "assignment_groups": [],
+ "assignment_groups": [
+  {
+   "id": "ag_practice",
+   "title": "Reading Checks & Weekly Hands-On Work",
+   "weight": 35
+  },
+  {
+   "id": "ag_vr",
+   "title": "VR Activities & VR Projects",
+   "weight": 20
+  },
+  {
+   "id": "ag_assess",
+   "title": "Checkpoints & Exams",
+   "weight": 30
+  },
+  {
+   "id": "ag_writing",
+   "title": "Module Writing",
+   "weight": 15
+  }
+ ],
  "rubrics": [],
  "pages": [
   {
@@ -82,8 +103,1712 @@
    "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/sparkle/module-09/lesson-9-06/chem1h-9-06-guide.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/sparkle/module-09/lesson-9-06/chem1h-9-06-guide.html\" title=\"Quick Reference Guide: Biological Effects of Radiation\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\" loading=\"lazy\"></iframe>"
   }
  ],
- "assignments": [],
- "quizzes": [],
+ "assignments": [
+  {
+   "id": "a_m9_w1_handson",
+   "title": "Module 9 · Week 1 — Hands-On: Balancing Nuclear Equations",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/week-01/hands-on-assignment.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/week-01/hands-on-assignment.html\" title=\"Module 9 · Week 1 — Hands-On: Balancing Nuclear Equations\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 20,
+   "group": "ag_practice",
+   "submission_types": "online_text_entry,online_upload",
+   "published": true
+  },
+  {
+   "id": "a_m9_w1_vr",
+   "title": "Module 9 · Week 1 — VR: Build Your Nuclear Decay & Stability Model",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/week-01/vr-weekly.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/week-01/vr-weekly.html\" title=\"Module 9 · Week 1 — VR: Build Your Nuclear Decay &amp; Stability Model\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 20,
+   "group": "ag_vr",
+   "submission_types": "media_recording,online_upload",
+   "published": true
+  },
+  {
+   "id": "a_m9_w1_vr_alt",
+   "title": "Module 9 · Week 1 — VR Non-VR Alternate: Build a Nuclear Decay & Stability Model — No-Headset Pathway",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/week-01/vr-weekly-alternate.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/week-01/vr-weekly-alternate.html\" title=\"Module 9 · Week 1 — VR Non-VR Alternate: Build a Nuclear Decay &amp; Stability Model — No-Headset Pathway\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 20,
+   "group": "ag_vr",
+   "submission_types": "online_upload,online_text_entry",
+   "published": true
+  },
+  {
+   "id": "a_m9_w2_handson",
+   "title": "Module 9 · Week 2 — Hands-On: Half-Life & Decay Calculations",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/week-02/hands-on-assignment.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/week-02/hands-on-assignment.html\" title=\"Module 9 · Week 2 — Hands-On: Half-Life &amp; Decay Calculations\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 20,
+   "group": "ag_practice",
+   "submission_types": "online_text_entry,online_upload",
+   "published": true
+  },
+  {
+   "id": "a_m9_w2_vr",
+   "title": "Module 9 · Week 2 — VR: Build Your Half-Life & Energy Station",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/week-02/vr-weekly.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/week-02/vr-weekly.html\" title=\"Module 9 · Week 2 — VR: Build Your Half-Life &amp; Energy Station\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 20,
+   "group": "ag_vr",
+   "submission_types": "media_recording,online_upload",
+   "published": true
+  },
+  {
+   "id": "a_m9_w2_vr_alt",
+   "title": "Module 9 · Week 2 — VR Non-VR Alternate: Build a Half-Life & Energy Station — No-Headset Pathway",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/week-02/vr-weekly-alternate.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/week-02/vr-weekly-alternate.html\" title=\"Module 9 · Week 2 — VR Non-VR Alternate: Build a Half-Life &amp; Energy Station — No-Headset Pathway\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 20,
+   "group": "ag_vr",
+   "submission_types": "online_upload,online_text_entry",
+   "published": true
+  },
+  {
+   "id": "a_m9_w3_handson",
+   "title": "Module 9 · Week 3 — Hands-On: Radioisotope Application Analysis",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/week-03/hands-on-assignment.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/week-03/hands-on-assignment.html\" title=\"Module 9 · Week 3 — Hands-On: Radioisotope Application Analysis\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 20,
+   "group": "ag_practice",
+   "submission_types": "online_text_entry,online_upload",
+   "published": true
+  },
+  {
+   "id": "a_m9_w3_vr",
+   "title": "Module 9 · Week 3 — VR: Build Your Radioisotope Applications Exhibit",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/week-03/vr-weekly.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/week-03/vr-weekly.html\" title=\"Module 9 · Week 3 — VR: Build Your Radioisotope Applications Exhibit\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 20,
+   "group": "ag_vr",
+   "submission_types": "media_recording,online_upload",
+   "published": true
+  },
+  {
+   "id": "a_m9_w3_vr_alt",
+   "title": "Module 9 · Week 3 — VR Non-VR Alternate: Build a Radioisotope Applications Exhibit — No-Headset Pathway",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/week-03/vr-weekly-alternate.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/week-03/vr-weekly-alternate.html\" title=\"Module 9 · Week 3 — VR Non-VR Alternate: Build a Radioisotope Applications Exhibit — No-Headset Pathway\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 20,
+   "group": "ag_vr",
+   "submission_types": "online_upload,online_text_entry",
+   "published": true
+  },
+  {
+   "id": "a_m9_writing",
+   "title": "Module 9 — Writing Assignment: Marie Curie & the Atom Within: A Nuclear Case Study",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/writing-assignment.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/writing-assignment.html\" title=\"Module 9 — Writing Assignment: Marie Curie &amp; the Atom Within: A Nuclear Case Study\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 100,
+   "group": "ag_writing",
+   "submission_types": "online_upload,online_text_entry",
+   "published": true
+  },
+  {
+   "id": "a_m9_vr_project",
+   "title": "Module 9 — VR Project: Nuclear Decay & Applications Exhibit — Recorded Walkthrough",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/vr-project.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/vr-project.html\" title=\"Module 9 — VR Project: Nuclear Decay &amp; Applications Exhibit — Recorded Walkthrough\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 100,
+   "group": "ag_vr",
+   "submission_types": "media_recording,online_upload",
+   "published": true
+  },
+  {
+   "id": "a_m9_vr_project_alt",
+   "title": "Module 9 — VR Project Non-VR Alternate: Nuclear Decay & Applications Exhibit — Narrated Walkthrough (No-Headset Pathway)",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/vr-project-alternate.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-09/vr-project-alternate.html\" title=\"Module 9 — VR Project Non-VR Alternate: Nuclear Decay &amp; Applications Exhibit — Narrated Walkthrough (No-Headset Pathway)\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 100,
+   "group": "ag_vr",
+   "submission_types": "online_upload,online_text_entry",
+   "published": true
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "q_m9_rc_1",
+   "title": "Reading Check 9.01 — Nuclear Structure & Stability",
+   "quiz_type": "assignment",
+   "group": "ag_practice",
+   "points": 10,
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "published": true,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>In the nuclide notation ¹⁴₆C, what does the subscript <strong>6</strong> (the atomic number, Z) tell you?</p>",
+     "answers": [
+      {
+       "text": "The number of neutrons"
+      },
+      {
+       "text": "The number of protons, which identifies the element as carbon",
+       "correct": true
+      },
+      {
+       "text": "The total number of nucleons"
+      },
+      {
+       "text": "The mass of the atom in grams"
+      }
+     ],
+     "feedback_general": "<p>The atomic number Z is the number of protons, and it alone determines which element the atom is. The mass number A (the superscript) is protons + neutrons.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>Two atoms have the same number of protons but different numbers of neutrons. They are best described as:</p>",
+     "answers": [
+      {
+       "text": "Different elements"
+      },
+      {
+       "text": "Ions of each other"
+      },
+      {
+       "text": "Isotopes of the same element",
+       "correct": true
+      },
+      {
+       "text": "Two nucleons"
+      }
+     ],
+     "feedback_general": "<p>Isotopes share the same atomic number Z (same element) but differ in mass number A because they hold different numbers of neutrons.</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 1.67,
+     "text": "<p>The mass of a nucleus is exactly equal to the combined mass of its separate protons and neutrons.</p>",
+     "answers": [
+      {
+       "text": "True"
+      },
+      {
+       "text": "False",
+       "correct": true
+      }
+     ],
+     "feedback_general": "<p>A nucleus weighs slightly <strong>less</strong> than its separate nucleons. That missing mass (the mass defect) was converted into the nuclear binding energy that holds the nucleus together, via E = mc².</p>"
+    },
+    {
+     "type": "matching",
+     "text": "<p>Match each term to its correct description.</p>",
+     "points": 1.67,
+     "answers": [
+      {
+       "left": "Strong nuclear force",
+       "right": "Short-range attraction that overcomes proton repulsion"
+      },
+      {
+       "left": "Binding energy per nucleon",
+       "right": "Greatest near iron-56 (most stable)"
+      },
+      {
+       "left": "Band of stability",
+       "right": "Where stable nuclides cluster on an N-vs-Z plot"
+      }
+     ],
+     "distractors": [],
+     "feedback_general": "<p>The strong force holds nucleons together over a tiny range; binding energy per nucleon peaks near iron-56; stable nuclides fall within the band of stability.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>Which statement about nuclear stability is <strong>correct</strong>?</p>",
+     "answers": [
+      {
+       "text": "Every element has at least one stable isotope"
+      },
+      {
+       "text": "No nuclide beyond Z = 83 (bismuth) is stable; all heavier elements are radioactive",
+       "correct": true
+      },
+      {
+       "text": "Heavy stable nuclei have far fewer neutrons than protons"
+      },
+      {
+       "text": "Light and heavy stable nuclei both keep an N/Z ratio of exactly 1"
+      }
+     ],
+     "feedback_general": "<p>Nothing past Z = 83 is stable. Heavier stable nuclei actually need <em>more</em> neutrons (N/Z rising toward ~1.5) because extra neutrons add strong-force attraction without adding repulsion.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.65,
+     "text": "<p>Calcium-40 has 20 protons and 20 neutrons (N/Z = 1.0). A uranium nuclide has 92 protons and 146 neutrons (N/Z ≈ 1.6). Using the band of stability and the Z = 83 ceiling, which prediction is best supported?</p>",
+     "answers": [
+      {
+       "text": "The calcium nuclide is likely stable, and the uranium nuclide is radioactive",
+       "correct": true
+      },
+      {
+       "text": "Both are certainly stable, because both contain neutrons"
+      },
+      {
+       "text": "The uranium nuclide is stable because it has the most neutrons"
+      },
+      {
+       "text": "The calcium nuclide must be radioactive because its N/Z = 1"
+      }
+     ],
+     "feedback_general": "<p>Light stable nuclei sit near N/Z ≈ 1 (calcium-40 is in fact stable), while <strong>nothing beyond Z = 83 is stable</strong> — so the uranium nuclide is radioactive. Extra neutrons help heavy nuclei hold together, but they cannot rescue any nuclide past bismuth.</p>"
+    }
+   ]
+  },
+  {
+   "id": "q_m9_rc_2",
+   "title": "Reading Check 9.02 — Nuclear Equations & Decay Types",
+   "quiz_type": "assignment",
+   "group": "ag_practice",
+   "points": 10,
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "published": true,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>A balanced nuclear equation must conserve which two totals on both sides?</p>",
+     "answers": [
+      {
+       "text": "Total number of electrons and total charge of the electron cloud"
+      },
+      {
+       "text": "Total mass number (A) and total atomic number (Z)",
+       "correct": true
+      },
+      {
+       "text": "Total volume and total temperature"
+      },
+      {
+       "text": "Total number of molecules and total mass in grams"
+      }
+     ],
+     "feedback_general": "<p>In every nuclear equation the sum of the mass numbers (A) is equal on both sides, and the sum of the atomic numbers (Z) is equal on both sides.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>Complete the equation: ²³⁸₉₂U → ____ + ⁴₂He. What is the daughter nuclide?</p>",
+     "answers": [
+      {
+       "text": "²³⁸₉₀Th"
+      },
+      {
+       "text": "²³⁴₉₀Th",
+       "correct": true
+      },
+      {
+       "text": "²³⁴₉₂U"
+      },
+      {
+       "text": "²⁴²₉₄Pu"
+      }
+     ],
+     "feedback_general": "<p>This is alpha decay. The alpha particle carries A = 4 and Z = 2, so the daughter has A = 238 − 4 = 234 and Z = 92 − 2 = 90 — thorium-234.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>Which lists the three classic radiations from <strong>least to most</strong> penetrating?</p>",
+     "answers": [
+      {
+       "text": "Gamma < beta < alpha"
+      },
+      {
+       "text": "Beta < alpha < gamma"
+      },
+      {
+       "text": "Alpha < beta < gamma",
+       "correct": true
+      },
+      {
+       "text": "They all penetrate matter equally"
+      }
+     ],
+     "feedback_general": "<p>Alpha is stopped by paper or skin, beta by a few mm of aluminum, and gamma needs thick lead or concrete — so alpha &lt; beta &lt; gamma. (Ionizing power runs the opposite way: alpha is the most ionizing.)</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 1.67,
+     "text": "<p>In beta-minus (β⁻) decay, a neutron converts into a proton, so the mass number A stays the same while the atomic number Z increases by 1.</p>",
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False"
+      }
+     ],
+     "feedback_general": "<p>Correct. A neutron becomes a proton (still one nucleon, so A is unchanged), and the extra proton raises Z by 1 — for example, ¹⁴C → ¹⁴N + ⁰₋₁e.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>Which pairing of scientist and contribution is <strong>correct</strong>?</p>",
+     "answers": [
+      {
+       "text": "Henri Becquerel discovered radioactivity in 1896 when uranium salts fogged a photographic plate",
+       "correct": true
+      },
+      {
+       "text": "Marie Curie proved that atoms cannot be split"
+      },
+      {
+       "text": "Ernest Rutherford discovered the element radium"
+      },
+      {
+       "text": "The Curies invented the gamma ray"
+      }
+     ],
+     "feedback_general": "<p>Becquerel discovered radioactivity in 1896. The Curies isolated polonium and radium (1898), and Marie Curie won Nobels in Physics (1903) and Chemistry (1911). Rutherford named the alpha and beta rays.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.65,
+     "text": "<p>A nucleus decays and the daughter nuclide has a mass number (A) that is <strong>4 lower</strong> and an atomic number (Z) that is <strong>2 lower</strong> than the parent. Which decay type occurred?</p>",
+     "answers": [
+      {
+       "text": "Beta-minus decay"
+      },
+      {
+       "text": "Positron emission"
+      },
+      {
+       "text": "Alpha decay",
+       "correct": true
+      },
+      {
+       "text": "Gamma emission"
+      }
+     ],
+     "feedback_general": "<p>A drop of 4 in mass number and 2 in atomic number is exactly the loss of a helium-4 nucleus (⁴₂He) — that is alpha decay. Beta-minus leaves A unchanged and raises Z by 1; positron emission leaves A unchanged and lowers Z by 1; gamma changes neither.</p>"
+    }
+   ]
+  },
+  {
+   "id": "q_m9_rc_3",
+   "title": "Reading Check 9.03 — Radioactive Decay & Half-Life",
+   "quiz_type": "assignment",
+   "group": "ag_practice",
+   "points": 10,
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "published": true,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>Radioactive decay follows <strong>first-order kinetics</strong>. This means the rate of decay is proportional to:</p>",
+     "answers": [
+      {
+       "text": "the temperature of the sample"
+      },
+      {
+       "text": "the number of radioactive nuclei present (rate = kN)",
+       "correct": true
+      },
+      {
+       "text": "the chemical form the atoms are in"
+      },
+      {
+       "text": "the pressure on the sample"
+      }
+     ],
+     "feedback_general": "<p>Decay is first order — the more radioactive nuclei present, the more decays per second (rate = kN). It does not depend on temperature, pressure, or chemical form.</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 1.67,
+     "text": "<p>The half-life of a given nuclide stays the <strong>same</strong> whether you heat the sample, crush it, or start with more or less of it.</p>",
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False"
+      }
+     ],
+     "feedback_general": "<p>The half-life is a fixed property of the nuclide. It does not change with temperature, sample size, or chemical form — which is exactly why it works as a reliable clock.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>A sample starts with <strong>80.0 g</strong> of a nuclide whose half-life is <strong>8 days</strong>. How much remains after <strong>24 days</strong>?</p>",
+     "answers": [
+      {
+       "text": "26.7 g"
+      },
+      {
+       "text": "0 g (it has fully decayed)"
+      },
+      {
+       "text": "20.0 g"
+      },
+      {
+       "text": "10.0 g",
+       "correct": true
+      }
+     ],
+     "feedback_general": "<p>n = 24 days ÷ 8 days = 3 half-lives, so (1/2)³ = 1/8 remains: 80.0 g × 1/8 = 10.0 g. (Halve three times: 80 → 40 → 20 → 10.)</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>After <strong>4 half-lives</strong>, what fraction of the original radioactive sample remains?</p>",
+     "answers": [
+      {
+       "text": "1/4"
+      },
+      {
+       "text": "1/8"
+      },
+      {
+       "text": "1/16",
+       "correct": true
+      },
+      {
+       "text": "0"
+      }
+     ],
+     "feedback_general": "<p>The fraction remaining is (1/2)ⁿ. After 4 half-lives, (1/2)⁴ = 1/16. Halving never reaches exactly zero.</p>"
+    },
+    {
+     "type": "matching",
+     "text": "<p>Match each nuclide to its approximate <strong>half-life</strong>.</p>",
+     "points": 1.67,
+     "answers": [
+      {
+       "left": "Carbon-14 (dating once-living material)",
+       "right": "About 5730 years"
+      },
+      {
+       "left": "Iodine-131",
+       "right": "About 8 days"
+      },
+      {
+       "left": "Uranium-238 (dating rocks)",
+       "right": "About 4.5 billion years"
+      }
+     ],
+     "distractors": [],
+     "feedback_general": "<p>Half-lives span an enormous range — from days (I-131) to thousands of years (C-14) to billions of years (U-238). Carbon-14's ~5730-year half-life makes it ideal for dating archaeological material.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.65,
+     "text": "<p>A student graphs a decay curve for a sample. The curve shows the amount dropping from <strong>100%</strong> to <strong>25%</strong> of the original over <strong>10 days</strong>. What is the half-life of this nuclide?</p>",
+     "answers": [
+      {
+       "text": "2.5 days"
+      },
+      {
+       "text": "5 days",
+       "correct": true
+      },
+      {
+       "text": "10 days"
+      },
+      {
+       "text": "20 days"
+      }
+     ],
+     "feedback_general": "<p>Going from 100% to 25% means the sample halved twice (100% → 50% → 25%), so 2 half-lives fit into 10 days: t½ = 10 ÷ 2 = 5 days. Reading a decay curve means counting how many halvings have occurred, not subtracting linearly.</p>"
+    }
+   ]
+  },
+  {
+   "id": "q_m9_rc_4",
+   "title": "Reading Check 9.04 — Transmutation & Nuclear Energy",
+   "quiz_type": "assignment",
+   "group": "ag_practice",
+   "points": 10,
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "published": true,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>Which statement correctly distinguishes <strong>fission</strong> from <strong>fusion</strong>?</p>",
+     "answers": [
+      {
+       "text": "Fission combines light nuclei; fusion splits heavy nuclei"
+      },
+      {
+       "text": "Fission splits a heavy nucleus into lighter pieces; fusion combines light nuclei into a heavier one",
+       "correct": true
+      },
+      {
+       "text": "Both fission and fusion split heavy nuclei"
+      },
+      {
+       "text": "Fission and fusion are two names for the same process"
+      }
+     ],
+     "feedback_general": "<p>Fission splits a heavy nucleus (e.g., U-235) into lighter fragments plus neutrons; fusion joins light nuclei (e.g., hydrogen isotopes) into a heavier nucleus. Both release energy.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>In a nuclear reactor, what keeps the fission <strong>chain reaction</strong> controlled rather than runaway?</p>",
+     "answers": [
+      {
+       "text": "Raising the temperature as high as possible"
+      },
+      {
+       "text": "Adding extra fuel until critical mass is exceeded"
+      },
+      {
+       "text": "Control rods that absorb excess neutrons (and a moderator that slows them)",
+       "correct": true
+      },
+      {
+       "text": "Removing all the neutrons before they form"
+      }
+     ],
+     "feedback_general": "<p>Control rods absorb excess neutrons and a moderator slows them, holding the reaction steady. An uncontrolled chain reaction — with nothing absorbing the neutrons — is a fission bomb.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>Which equation represents the <strong>deuterium–tritium fusion</strong> reaction that researchers are trying to harness (and that powers stars)?</p>",
+     "answers": [
+      {
+       "text": "²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He"
+      },
+      {
+       "text": "²₁H + ³₁H → ⁴₂He + ¹₀n",
+       "correct": true
+      },
+      {
+       "text": "¹⁴₆C → ¹⁴₇N + ⁰₋₁e"
+      },
+      {
+       "text": "²³⁵₉₂U + ¹₀n → fragments + 3 ¹₀n"
+      }
+     ],
+     "feedback_general": "<p>²₁H + ³₁H → ⁴₂He + ¹₀n (deuterium + tritium → helium-4 + a neutron) is the D–T fusion reaction. Note A is alpha decay, C is beta decay, and D is fission.</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 1.67,
+     "text": "<p></p>",
+     "answers": [
+      {
+       "text": "True"
+      },
+      {
+       "text": "False",
+       "correct": true
+      }
+     ],
+     "feedback_general": "<p>Transmutation changes the number of protons in the nucleus, so it requires a nuclear change, not a chemical one. Chemistry only rearranges electrons. Rutherford achieved the first artificial transmutation in 1919 by bombarding nitrogen with alpha particles.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>Fission and fusion both release enormous energy because:</p>",
+     "answers": [
+      {
+       "text": "they create matter out of nothing"
+      },
+      {
+       "text": "a tiny amount of mass is converted to energy via E = mc², as products move toward the iron binding-energy peak",
+       "correct": true
+      },
+      {
+       "text": "they raise the temperature of the surroundings only"
+      },
+      {
+       "text": "electrons are transferred between atoms"
+      }
+     ],
+     "feedback_general": "<p>In both processes the products have slightly less mass than the starting nuclei; that missing mass becomes energy through E = mc². Both move products toward the most stable region (around iron), which is why both release energy.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.65,
+     "text": "<p>Both fission and fusion release energy, but they differ in what they require and produce. Which comparison is correct?</p>",
+     "answers": [
+      {
+       "text": "Fusion needs extreme temperature and pressure to force nuclei together, while a fission chain reaction can sustain itself once a critical mass is present",
+       "correct": true
+      },
+      {
+       "text": "Fission needs the temperature of the Sun's core, while fusion happens easily at room temperature"
+      },
+      {
+       "text": "Both fission and fusion combine light nuclei into heavier ones"
+      },
+      {
+       "text": "Fusion produces a chain reaction of neutrons, while fission powers the stars"
+      }
+     ],
+     "feedback_general": "<p>Fusion must overcome the repulsion between positively charged nuclei, so it needs star-like temperature and pressure; fission of U-235, once a critical mass is assembled, sustains its own chain reaction as released neutrons split more nuclei. (B, C, and D reverse or confuse the two processes.)</p>"
+    }
+   ]
+  },
+  {
+   "id": "q_m9_checkpoint_1",
+   "title": "Module 9 Checkpoint — Nuclear Structure, Decay, Half-Life & Energy (Lessons 9.01–9.04)",
+   "quiz_type": "assignment",
+   "group": "ag_assess",
+   "points": 30,
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "published": true,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "points": 2.5,
+     "text": "<p>In the nuclide notation ¹⁴₆C, the <strong>6</strong> (the subscript) tells you the:</p>",
+     "answers": [
+      {
+       "text": "Mass number"
+      },
+      {
+       "text": "Number of neutrons"
+      },
+      {
+       "text": "Atomic number — the number of protons",
+       "correct": true
+      },
+      {
+       "text": "Number of half-lives"
+      }
+     ],
+     "feedback_general": "<p>The subscript is the atomic number Z = number of protons (6 for carbon); the superscript is the mass number A = protons + neutrons (14). Neutrons = A − Z = 14 − 6 = 8.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.5,
+     "text": "<p>Which best describes the <strong>band of stability</strong>?</p>",
+     "answers": [
+      {
+       "text": "The region where all elements are radioactive"
+      },
+      {
+       "text": "The range of neutron-to-proton ratios where stable nuclei are found, with no stable nuclei beyond Z = 83",
+       "correct": true
+      },
+      {
+       "text": "The energy released during fusion"
+      },
+      {
+       "text": "The set of magic numbers"
+      }
+     ],
+     "feedback_general": "<p>Stable nuclei cluster in a band on a plot of neutrons vs protons; light nuclei sit near N/Z ≈ 1, heavier ones need more neutrons. Past Z = 83 (bismuth), no nucleus is stable — all heavier elements are radioactive.</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 2.5,
+     "text": "<p>The <strong>strong nuclear force</strong> holds protons and neutrons together in the nucleus and overcomes the electrical repulsion between the positively charged protons.</p>",
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False"
+      }
+     ],
+     "feedback_general": "<p>True. The strong force is very strong but acts only over an extremely short range; it binds nucleons and overcomes the proton–proton repulsion that would otherwise blow the nucleus apart.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.5,
+     "text": "<p>In <strong>alpha (α) decay</strong>, the parent nucleus emits a helium-4 nucleus. The daughter has:</p>",
+     "answers": [
+      {
+       "text": "A − 4 and Z − 2",
+       "correct": true
+      },
+      {
+       "text": "A unchanged and Z + 1"
+      },
+      {
+       "text": "A unchanged and Z − 1"
+      },
+      {
+       "text": "A − 2 and Z − 4"
+      }
+     ],
+     "feedback_general": "<p>An alpha particle is ⁴₂He, so the daughter loses 4 from the mass number and 2 from the atomic number. Example: ²³⁸₉₂U → ²³⁴₉₀Th + ⁴₂He.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.5,
+     "text": "<p>Complete and classify: ¹⁴₆C → ¹⁴₇N + <strong>?</strong></p>",
+     "answers": [
+      {
+       "text": "⁴₂He (alpha decay)"
+      },
+      {
+       "text": "⁰₋₁e (beta decay)",
+       "correct": true
+      },
+      {
+       "text": "⁰₊₁e (positron emission)"
+      },
+      {
+       "text": "⁰₀γ (gamma only)"
+      }
+     ],
+     "feedback_general": "<p>A and Z must each balance. Mass number: 14 = 14 + 0, so the particle has A = 0. Atomic number: 6 = 7 + (−1), so Z = −1 — an electron, ⁰₋₁e. This is <strong>beta (β⁻) decay</strong>: a neutron becomes a proton plus an emitted electron (A same, Z + 1).</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 2.5,
+     "text": "<p>In any balanced nuclear equation, the sum of the <strong>mass numbers (A)</strong> is equal on both sides, and the sum of the <strong>atomic numbers (Z)</strong> is equal on both sides.</p>",
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False"
+      }
+     ],
+     "feedback_general": "<p>True. Conservation of A and Z is how nuclear equations are balanced — set the missing particle's A and Z so that each total matches across the arrow.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.5,
+     "text": "<p>After <strong>3 half-lives</strong>, the fraction of a radioactive sample remaining is:</p>",
+     "answers": [
+      {
+       "text": "1/3"
+      },
+      {
+       "text": "1/6"
+      },
+      {
+       "text": "1/8",
+       "correct": true
+      },
+      {
+       "text": "3/4"
+      }
+     ],
+     "feedback_general": "<p>After n half-lives the fraction left is (1/2)ⁿ. For n = 3: (1/2)³ = 1/8. (One half-life → 1/2; two → 1/4; three → 1/8.)</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.5,
+     "text": "<p>A sample starts with <strong>80.0 g</strong> of a nuclide whose half-life is <strong>8 days</strong>. How much remains after <strong>24 days</strong>?</p>",
+     "answers": [
+      {
+       "text": "40.0 g"
+      },
+      {
+       "text": "20.0 g"
+      },
+      {
+       "text": "10.0 g",
+       "correct": true
+      },
+      {
+       "text": "0 g"
+      }
+     ],
+     "feedback_general": "<p>24 days ÷ 8 days = 3 half-lives, so (1/2)³ = 1/8 remains: 80.0 × 1/8 = <strong>10.0 g</strong>. Half-life is constant for a nuclide — it doesn't depend on sample size or temperature.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.5,
+     "text": "<p></p>",
+     "answers": [
+      {
+       "text": "Has a half-life of about 5730 years, so the fraction remaining in once-living material gives its age",
+       "correct": true
+      },
+      {
+       "text": "Never decays, so it stays constant forever"
+      },
+      {
+       "text": "Is only found in rocks and minerals"
+      },
+      {
+       "text": "Has a half-life of a few hours"
+      }
+     ],
+     "feedback_general": "<p>A living thing keeps a steady ¹⁴C level; after it dies, the ¹⁴C decays with a half-life of ≈ 5730 years. Measuring how much is left tells how long ago it died — useful up to roughly 50,000 years.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.5,
+     "text": "<p>Which statement correctly contrasts <strong>fission</strong> and <strong>fusion</strong>?</p>",
+     "answers": [
+      {
+       "text": "Fission combines light nuclei; fusion splits heavy nuclei"
+      },
+      {
+       "text": "Fission splits a heavy nucleus into lighter ones; fusion combines light nuclei into a heavier one; both release energy via E = mc²",
+       "correct": true
+      },
+      {
+       "text": "Only fission releases energy; fusion absorbs energy"
+      },
+      {
+       "text": "Neither changes the nucleus"
+      }
+     ],
+     "feedback_general": "<p>Fission <em>splits</em> a heavy nucleus (e.g., uranium-235) into lighter nuclei plus neutrons; fusion <em>combines</em> light nuclei (e.g., ²₁H + ³₁H → ⁴₂He + ¹₀n). Both convert a tiny lost mass into large energy through E = mc², moving products toward the iron (iron-56) peak of greatest stability.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.5,
+     "text": "<p>On a neutron-versus-proton plot, a nuclide sits <strong>above the band of stability</strong> — it has <strong>too many neutrons</strong> for its number of protons. It will most likely become more stable by:</p>",
+     "answers": [
+      {
+       "text": "Alpha decay"
+      },
+      {
+       "text": "Beta (β⁻) decay — a neutron becomes a proton, lowering the neutron-to-proton ratio",
+       "correct": true
+      },
+      {
+       "text": "Gaining another neutron"
+      },
+      {
+       "text": "Emitting a gamma ray only"
+      }
+     ],
+     "feedback_general": "<p>A neutron-rich nuclide lies above the band. Beta-minus decay converts a neutron into a proton (A unchanged, Z + 1), which lowers the N/Z ratio and moves the nuclide down toward the band of stability. Gamma emission alone changes neither A nor Z, so it can't fix an unstable N/Z ratio.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.5,
+     "text": "<p>A decay curve shows a sample starting at <strong>80 g</strong> and dropping to <strong>20 g after 12 days</strong>. From the graph, the <strong>half-life</strong> is:</p>",
+     "answers": [
+      {
+       "text": "3 days"
+      },
+      {
+       "text": "6 days",
+       "correct": true
+      },
+      {
+       "text": "12 days"
+      },
+      {
+       "text": "24 days"
+      }
+     ],
+     "feedback_general": "<p>20 g is 1/4 of 80 g, and 1/4 = (1/2)², so <strong>two</strong> half-lives passed in 12 days: t½ = 12 ÷ 2 = <strong>6 days</strong>. Reading the fraction remaining off a decay curve and converting it to a number of half-lives is the key skill.</p>"
+    }
+   ]
+  },
+  {
+   "id": "q_m9_rc_5",
+   "title": "Reading Check 9.05 — Uses of Radioisotopes",
+   "quiz_type": "assignment",
+   "group": "ag_practice",
+   "points": 10,
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "published": true,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "points": 2.0,
+     "text": "<p>Why can a <strong>radioactive tracer</strong> follow the same chemical or biological pathway as the normal, stable form of the element?</p>",
+     "answers": [
+      {
+       "text": "Because radioactive atoms are attracted to diseased tissue"
+      },
+      {
+       "text": "Because an isotope is chemically (almost) identical to its stable form, so it bonds and reacts the same way — but its radiation can be tracked",
+       "correct": true
+      },
+      {
+       "text": "Because radiation pulls the atom toward the organ that needs it"
+      },
+      {
+       "text": "Because tracers are made only of gamma rays, which travel in straight lines"
+      }
+     ],
+     "feedback_general": "<p>Isotopes share the same protons and electrons, so chemistry is unchanged; only the emitted radiation makes the tracer trackable.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.0,
+     "text": "<p>A medical isotope used for <strong>imaging</strong> is best if it has a <strong>short half-life</strong>. Which reasoning best explains why?</p>",
+     "answers": [
+      {
+       "text": "A short half-life means the isotope is more radioactive forever, giving a brighter image"
+      },
+      {
+       "text": "A short half-life lets it emit enough radiation to make the image, then decay away quickly so the patient's exposure ends soon",
+       "correct": true
+      },
+      {
+       "text": "A short half-life means it emits only alpha particles, which are safest"
+      },
+      {
+       "text": "A short half-life makes the isotope cheaper to store for years"
+      }
+     ],
+     "feedback_general": "<p>\"Bright then gone\" — technetium-99m's ~6-hour half-life images, then clears quickly, limiting lasting dose.</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 2.0,
+     "text": "<p>The <strong>same</strong> nuclear properties that make radioisotopes hazardous (penetrating radiation, ability to damage cells) are also what make them useful as tools.</p>",
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False"
+      }
+     ],
+     "feedback_general": "<p>Exactly the module's theme — gamma's penetration lets it image or treat; radiation's cell-killing power treats tumors; both are \"hazards\" turned to use.</p>"
+    },
+    {
+     "type": "matching",
+     "text": "<p>Match each <strong>radioisotope</strong> to its primary <strong>use</strong>.</p>",
+     "points": 2.0,
+     "answers": [
+      {
+       "left": "Technetium-99m",
+       "right": "Medical imaging"
+      },
+      {
+       "left": "Iodine-131",
+       "right": "Thyroid therapy"
+      },
+      {
+       "left": "Carbon-14",
+       "right": "Dating once-living material"
+      },
+      {
+       "left": "Americium-241",
+       "right": "Smoke detector"
+      }
+     ],
+     "distractors": [],
+     "feedback_general": "<p>Tc-99m (γ, ~6 h) images; I-131 self-targets the thyroid; C-14 (~5730 yr) dates organic material; Am-241 (α) sits in a sealed smoke detector.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.0,
+     "text": "<p>A factory needs a <strong>steady, penetrating radiation source</strong> to sterilize medical equipment for years. Which isotope best fits the job?</p>",
+     "answers": [
+      {
+       "text": "Technetium-99m, because its ~6-hour half-life is convenient"
+      },
+      {
+       "text": "Fluorine-18, because it is used in PET scans"
+      },
+      {
+       "text": "Cobalt-60, a gamma emitter with a multi-year half-life that lasts and penetrates packaging",
+       "correct": true
+      },
+      {
+       "text": "Carbon-14, because it dates old objects"
+      }
+     ],
+     "feedback_general": "<p>Sterilizing needs a long-lived, penetrating source — cobalt-60 (γ, ~5.3 yr) fits; a ~6-hour isotope would be gone within a day.</p>"
+    }
+   ]
+  },
+  {
+   "id": "q_m9_rc_6",
+   "title": "Reading Check 9.06 — Biological Effects of Radiation",
+   "quiz_type": "assignment",
+   "group": "ag_practice",
+   "points": 10,
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "published": true,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "points": 2.0,
+     "text": "<p>What makes radiation <strong>ionizing</strong>, and why is that the source of its biological danger?</p>",
+     "answers": [
+      {
+       "text": "It heats tissue until proteins melt"
+      },
+      {
+       "text": "It carries enough energy to knock electrons off atoms, breaking chemical bonds — and when it breaks DNA, it can kill cells, cause mutations, or lead to cancer",
+       "correct": true
+      },
+      {
+       "text": "It makes atoms radioactive so they spread the radiation to neighbors"
+      },
+      {
+       "text": "It changes the temperature of the body's water"
+      }
+     ],
+     "feedback_general": "<p>Ionizing radiation breaks bonds; damage to DNA is the most serious effect because it can persist as mutation and lead to cancer.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.0,
+     "text": "<p>A patient absorbs a certain amount of radiation energy. Which statement about <strong>gray (Gy)</strong> and <strong>sievert (Sv)</strong> is correct?</p>",
+     "answers": [
+      {
+       "text": "The gray and the sievert are two names for the same thing"
+      },
+      {
+       "text": "The gray measures energy absorbed (1 J/kg); the sievert is the gray weighted by a quality factor for how biologically damaging the radiation is",
+       "correct": true
+      },
+      {
+       "text": "The sievert measures only the number of decays per second"
+      },
+      {
+       "text": "The gray accounts for biological harm; the sievert only counts joules"
+      }
+     ],
+     "feedback_general": "<p>Gray = energy absorbed per kg; Sv = Gy × quality factor, so the sievert reflects actual biological risk. (1 Gy = 100 rad; 1 Sv = 100 rem.)</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 2.0,
+     "text": "<p>An <strong>alpha-emitting</strong> source is generally more dangerous if it is <strong>inhaled or swallowed</strong> than if it is held against the skin from outside.</p>",
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False"
+      }
+     ],
+     "feedback_general": "<p>From outside, skin stops alpha. Inhaled, the source sits against living cells with no shield, where alpha's high ionizing power (quality factor ~20) does serious damage. Hazard depends on radiation type AND internal vs. external.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.0,
+     "text": "<p>Which of the following is <strong>NOT</strong> a source of the everyday <strong>background radiation</strong> people normally receive?</p>",
+     "answers": [
+      {
+       "text": "Radon gas from the ground"
+      },
+      {
+       "text": "Cosmic rays from space"
+      },
+      {
+       "text": "Naturally radioactive isotopes in rocks, soil, and food"
+      },
+      {
+       "text": "A genetically engineered isotope unique to laboratories",
+       "correct": true
+      }
+     ],
+     "feedback_general": "<p>Background radiation comes from natural sources (radon, cosmic rays, rocks/soil, food) plus medical procedures — it is unavoidable, so the question is \"how much,\" not \"zero or some.\"</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.0,
+     "text": "<p>Which statement best reflects responsible, <strong>evidence-based cost–benefit reasoning</strong> about a recommended diagnostic scan?</p>",
+     "answers": [
+      {
+       "text": "Refuse all radiation, since any dose at all is unacceptable"
+      },
+      {
+       "text": "Ignore the dose entirely, since radiation is everywhere anyway"
+      },
+      {
+       "text": "Weigh the small radiation risk against the medical information gained, and decide case by case using evidence",
+       "correct": true
+      },
+      {
+       "text": "Choose whichever option sounds least scary"
+      }
+     ],
+     "feedback_general": "<p>Responsible decisions weigh real benefits against real risks with evidence — not fear, not wishful thinking. That evidence-over-preference stance is the quarter's Responsibility (and Honesty) in action.</p>"
+    }
+   ]
+  },
+  {
+   "id": "q_m9_exam",
+   "title": "Module 9 Exam — Nuclear Chemistry & Its Applications (Lessons 9.01–9.06)",
+   "quiz_type": "assignment",
+   "group": "ag_assess",
+   "points": 100,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": false,
+   "published": true,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p>The protons and neutrons in a nucleus are together called:</p>",
+     "answers": [
+      {
+       "text": "Isotopes"
+      },
+      {
+       "text": "Nucleons",
+       "correct": true
+      },
+      {
+       "text": "Electrons"
+      },
+      {
+       "text": "Nuclides"
+      }
+     ],
+     "feedback_general": "<p>Nucleons = protons + neutrons. The atomic number Z counts the protons (and defines the element); the mass number A = protons + neutrons.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p>For an atom written ²³⁵₉₂U, the number of <strong>neutrons</strong> is:</p>",
+     "answers": [
+      {
+       "text": "92"
+      },
+      {
+       "text": "235"
+      },
+      {
+       "text": "143",
+       "correct": true
+      },
+      {
+       "text": "327"
+      }
+     ],
+     "feedback_general": "<p>Neutrons = A − Z = 235 − 92 = 143. The superscript is the mass number (A); the subscript is the atomic number (Z = protons).</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p>The <strong>strong nuclear force</strong> is best described as:</p>",
+     "answers": [
+      {
+       "text": "A long-range force that pushes protons apart"
+      },
+      {
+       "text": "A very strong, very short-range force that binds nucleons and overcomes proton–proton repulsion",
+       "correct": true
+      },
+      {
+       "text": "The same as gravity"
+      },
+      {
+       "text": "The force that holds electrons in their orbitals"
+      }
+     ],
+     "feedback_general": "<p>The strong force acts only over sub-nuclear distances but is strong enough there to overcome the electrostatic repulsion between protons, holding the nucleus together.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p>The <strong>binding energy per nucleon</strong> is greatest for nuclei around iron (mass number ≈ 56). This explains why:</p>",
+     "answers": [
+      {
+       "text": "Only fission can release energy"
+      },
+      {
+       "text": "Both the fusion of light nuclei and the fission of heavy nuclei release energy — each moves products toward the iron peak of greatest stability",
+       "correct": true
+      },
+      {
+       "text": "Iron is radioactive"
+      },
+      {
+       "text": "Heavy nuclei are the most stable of all"
+      }
+     ],
+     "feedback_general": "<p>Nuclei become more stable as they approach the iron-56 peak. Light nuclei reach it by fusing; heavy nuclei reach it by splitting. Both processes release energy because the products are more tightly bound. The missing mass becomes energy via E = mc².</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 3.57,
+     "text": "<p>There are <strong>no stable nuclei beyond Z = 83 (bismuth)</strong> — every element heavier than that is radioactive.</p>",
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False"
+      }
+     ],
+     "feedback_general": "<p>True. As nuclei grow, the proton–proton repulsion eventually wins; beyond Z = 83 no combination of neutrons makes a stable nucleus, so all heavier elements undergo radioactive decay.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p>Complete and classify: ²³⁸₉₂U → ²³⁴₉₀Th + <strong>?</strong></p>",
+     "answers": [
+      {
+       "text": "⁰₋₁e (beta decay)"
+      },
+      {
+       "text": "⁴₂He (alpha decay)",
+       "correct": true
+      },
+      {
+       "text": "⁰₊₁e (positron emission)"
+      },
+      {
+       "text": "¹₀n (neutron emission)"
+      }
+     ],
+     "feedback_general": "<p>Balancing A: 238 = 234 + 4. Balancing Z: 92 = 90 + 2. The missing particle is ⁴₂He — an <strong>alpha particle</strong>. Alpha decay drops the mass number by 4 and the atomic number by 2; very heavy nuclei often decay this way.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p>In <strong>beta (β⁻) decay</strong>, inside the nucleus:</p>",
+     "answers": [
+      {
+       "text": "A proton becomes a neutron, emitting a positron"
+      },
+      {
+       "text": "A neutron becomes a proton, emitting an electron (⁰₋₁e) — A stays the same, Z increases by 1",
+       "correct": true
+      },
+      {
+       "text": "Two protons and two neutrons leave together"
+      },
+      {
+       "text": "A photon is emitted with no change in A or Z"
+      }
+     ],
+     "feedback_general": "<p>In β⁻ decay a neutron converts to a proton plus an emitted electron. The mass number is unchanged and the atomic number rises by 1. Example: ¹⁴₆C → ¹⁴₇N + ⁰₋₁e. (Positron emission is the opposite: a proton → neutron, Z − 1.)</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p>Which radiation has the <strong>greatest penetrating power</strong> and requires thick lead or concrete to stop it?</p>",
+     "answers": [
+      {
+       "text": "Alpha"
+      },
+      {
+       "text": "Beta"
+      },
+      {
+       "text": "Gamma",
+       "correct": true
+      },
+      {
+       "text": "All are stopped by paper"
+      }
+     ],
+     "feedback_general": "<p>Penetrating power, least to most: alpha (stopped by paper or skin) &lt; beta (a few mm of aluminum) &lt; <strong>gamma</strong> (highly penetrating; needs thick lead or concrete). Ionizing power runs the other way — alpha is the most ionizing.</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 3.57,
+     "text": "<p></p>",
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False"
+      }
+     ],
+     "feedback_general": "<p>True. Gamma is ⁰₀γ — no change in A or Z. It usually accompanies another decay (alpha or beta) as the new nucleus settles to a lower energy state.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p>Radioactivity was first discovered in <strong>1896</strong> by Henri Becquerel; the term <em>radioactivity</em> was coined by, and two new radioactive elements (polonium and radium, 1898) were isolated by:</p>",
+     "answers": [
+      {
+       "text": "Ernest Rutherford"
+      },
+      {
+       "text": "Marie and Pierre Curie",
+       "correct": true
+      },
+      {
+       "text": "John Dalton"
+      },
+      {
+       "text": "Dmitri Mendeleev"
+      }
+     ],
+     "feedback_general": "<p>Becquerel discovered radioactivity in 1896 (uranium salts fogged a photographic plate in the dark). Marie Curie, working with Pierre, coined <em>radioactivity</em> and isolated polonium and radium in 1898. Rutherford identified and named the alpha and beta radiations and showed alpha particles are helium nuclei.</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 3.57,
+     "text": "<p>Radioactive decay follows <strong>first-order kinetics</strong>, and the half-life of a given nuclide is <strong>constant</strong> — it does not depend on sample size, temperature, or chemical form.</p>",
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False"
+      }
+     ],
+     "feedback_general": "<p>True. Decay rate is proportional to the number of nuclei present (rate = kN), so the half-life is fixed for each nuclide (t½ = 0.693/k). This is why half-life is such a reliable clock.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p>After <strong>4 half-lives</strong>, the fraction of a radioactive sample remaining is:</p>",
+     "answers": [
+      {
+       "text": "1/4"
+      },
+      {
+       "text": "1/8"
+      },
+      {
+       "text": "1/16",
+       "correct": true
+      },
+      {
+       "text": "1/32"
+      }
+     ],
+     "feedback_general": "<p>Fraction remaining = (1/2)ⁿ. For n = 4: (1/2)⁴ = 1/16. (1 → 1/2; 2 → 1/4; 3 → 1/8; 4 → 1/16; 5 → 1/32.)</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p>A sample begins with <strong>64 g</strong> of a nuclide whose half-life is <strong>5 years</strong>. How much remains after <strong>15 years</strong>?</p>",
+     "answers": [
+      {
+       "text": "32 g"
+      },
+      {
+       "text": "16 g"
+      },
+      {
+       "text": "8 g",
+       "correct": true
+      },
+      {
+       "text": "4 g"
+      }
+     ],
+     "feedback_general": "<p>15 years ÷ 5 years = 3 half-lives, so (1/2)³ = 1/8 remains: 64 × 1/8 = <strong>8 g</strong>. (Mass remaining = initial × (1/2)^(time/t½).)</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p>A wooden artifact has <strong>1/4</strong> of the carbon-14 a living tree of the same size would have. Carbon-14's half-life is about <strong>5730 years</strong>. The artifact is approximately:</p>",
+     "answers": [
+      {
+       "text": "2865 years old"
+      },
+      {
+       "text": "5730 years old"
+      },
+      {
+       "text": "11,460 years old",
+       "correct": true
+      },
+      {
+       "text": "22,920 years old"
+      }
+     ],
+     "feedback_general": "<p>1/4 = (1/2)² means two half-lives have passed: 2 × 5730 = <strong>11,460 years</strong>. Carbon-14 dating works because a living thing keeps a steady ¹⁴C level; after death the ¹⁴C decays and the fraction left gives the age.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p>The <strong>becquerel (Bq)</strong> is a unit of radioactivity equal to:</p>",
+     "answers": [
+      {
+       "text": "One joule per kilogram"
+      },
+      {
+       "text": "One decay per second",
+       "correct": true
+      },
+      {
+       "text": "3.7 × 10¹⁰ decays per second"
+      },
+      {
+       "text": "One half-life"
+      }
+     ],
+     "feedback_general": "<p>1 Bq = 1 decay per second. The older unit, the <strong>curie (Ci)</strong> — named for the Curies — equals 3.7 × 10¹⁰ Bq, so the curie describes a much more intense source.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p>The first artificial <strong>transmutation</strong> (Rutherford, 1919) was ¹⁴₇N + ⁴₂He → ¹⁷₈O + <strong>?</strong></p>",
+     "answers": [
+      {
+       "text": "⁰₋₁e (an electron)"
+      },
+      {
+       "text": "¹₁H (a proton)",
+       "correct": true
+      },
+      {
+       "text": "⁴₂He (an alpha particle)"
+      },
+      {
+       "text": "¹₀n (a neutron)"
+      }
+     ],
+     "feedback_general": "<p>Balancing A: 14 + 4 = 17 + 1. Balancing Z: 7 + 2 = 8 + 1. The missing particle is ¹₁H — a proton. Rutherford fired alpha particles at nitrogen and turned it into oxygen-17, the first deliberate change of one element into another.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p>In <strong>nuclear fission</strong> of uranium-235, the emitted neutrons can trigger further fission events. The minimum amount of fissile material needed to sustain this <strong>chain reaction</strong> is the:</p>",
+     "answers": [
+      {
+       "text": "Half-life"
+      },
+      {
+       "text": "Critical mass",
+       "correct": true
+      },
+      {
+       "text": "Binding energy"
+      },
+      {
+       "text": "Mass defect"
+      }
+     ],
+     "feedback_general": "<p>A <strong>critical mass</strong> is the minimum amount needed to sustain a chain reaction. A <strong>controlled</strong> chain reaction (control rods absorb neutrons; a moderator slows them) powers a reactor; an <strong>uncontrolled</strong> one is a fission bomb.</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 3.57,
+     "text": "<p></p>",
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False"
+      }
+     ],
+     "feedback_general": "<p>True. Fusion (e.g., ²₁H + ³₁H → ⁴₂He + ¹₀n) powers the Sun. It needs extremely high temperature and pressure to overcome proton repulsion, which is why controlled fusion for power on Earth is so difficult.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p>Both fission and fusion release enormous energy because:</p>",
+     "answers": [
+      {
+       "text": "Electrons are rearranged into lower orbitals"
+      },
+      {
+       "text": "A tiny amount of mass is converted to energy via E = mc²",
+       "correct": true
+      },
+      {
+       "text": "Chemical bonds are broken"
+      },
+      {
+       "text": "The nucleus gains mass"
+      }
+     ],
+     "feedback_general": "<p>In both processes the products have slightly less mass than the reactants; that lost mass becomes energy through E = mc². Because c² is enormous, even a tiny mass change releases a huge amount of energy — far more than any chemical (electron-level) reaction.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p>Why is achieving <strong>controlled fusion for power</strong> so much harder than running a fission reactor?</p>",
+     "answers": [
+      {
+       "text": "Fusion releases no energy"
+      },
+      {
+       "text": "Light nuclei must be forced together against their mutual electrical repulsion, which requires extremely high temperature and pressure",
+       "correct": true
+      },
+      {
+       "text": "Fusion fuel is radioactive waste"
+      },
+      {
+       "text": "Fusion only works in particle accelerators"
+      }
+     ],
+     "feedback_general": "<p>To fuse, positively charged nuclei must come close enough for the strong force to act, which means overcoming their electrostatic repulsion — possible only at the temperatures and pressures found in stars. Scientists are currently pursuing magnetic-confinement (tokamak) and laser/inertial approaches to reach net-energy fusion.</p>"
+    },
+    {
+     "type": "matching",
+     "text": "<p>Match each radioisotope to its common use.</p>",
+     "points": 3.57,
+     "answers": [
+      {
+       "left": "Technetium-99m",
+       "right": "Medical imaging (gamma, short ~6-hour half-life)"
+      },
+      {
+       "left": "Iodine-131",
+       "right": "Treating thyroid conditions"
+      },
+      {
+       "left": "Carbon-14",
+       "right": "Dating once-living material"
+      },
+      {
+       "left": "Americium-241",
+       "right": "Smoke detectors (alpha source)"
+      }
+     ],
+     "distractors": [],
+     "feedback_general": "<p>The isotope is chosen by matching its half-life and radiation type to the task: Tc-99m's short half-life and penetrating gamma suit imaging; the thyroid naturally concentrates iodine, so I-131 targets it; C-14's long half-life dates organic material; Am-241's alpha emission ionizes air in a smoke detector.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p>Why is a <strong>short half-life</strong> desirable for a radioisotope used in <strong>medical imaging</strong>?</p>",
+     "answers": [
+      {
+       "text": "It makes the isotope cheaper to mine"
+      },
+      {
+       "text": "It gives a strong signal for the scan and then decays away quickly, limiting the patient's ongoing radiation exposure",
+       "correct": true
+      },
+      {
+       "text": "It means the isotope never decays"
+      },
+      {
+       "text": "It changes the patient's blood type"
+      }
+     ],
+     "feedback_general": "<p>An imaging isotope like Tc-99m must emit enough penetrating radiation to be detected, then clear quickly so the patient isn't exposed for long. A short half-life (≈ 6 hours) does both — strong signal now, little radiation later.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p>Which correctly distinguishes the <strong>gray (Gy)</strong> from the <strong>sievert (Sv)</strong>?</p>",
+     "answers": [
+      {
+       "text": "They are identical units"
+      },
+      {
+       "text": "The gray measures energy absorbed per kilogram of tissue; the sievert weights that absorbed dose by how damaging the radiation type is",
+       "correct": true
+      },
+      {
+       "text": "The gray measures time; the sievert measures distance"
+      },
+      {
+       "text": "The sievert measures only alpha radiation"
+      }
+     ],
+     "feedback_general": "<p>1 Gy = 1 joule absorbed per kilogram (older unit: rad; 1 Gy = 100 rad). The <strong>sievert</strong> is the equivalent/effective dose — Gy × a quality factor — so it reflects biological harm (older unit: rem; 1 Sv = 100 rem). The same gray of alpha is far more damaging than a gray of gamma, which the sievert captures.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p></p>",
+     "answers": [
+      {
+       "text": "The source is held at arm's length"
+      },
+      {
+       "text": "The source is ingested or inhaled, so it deposits its energy directly inside the body",
+       "correct": true
+      },
+      {
+       "text": "It is blocked by a sheet of paper"
+      },
+      {
+       "text": "It is emitted by a smoke detector across the room"
+      }
+     ],
+     "feedback_general": "<p>From outside the body, alpha is stopped by skin or clothing. But if an alpha emitter is taken inside (ingested or inhaled), its high ionizing power and large quality factor (~20) make it very damaging to nearby tissue. Gamma, by contrast, is mainly an external hazard because it penetrates deeply. So the danger depends on radiation type <strong>and</strong> whether the source is internal or external — one reason decisions about nuclear medicine and power require an honest weighing of benefits against risks.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p>A nuclide lies <strong>above the band of stability</strong> on a neutron-versus-proton plot — it has <strong>too many neutrons</strong> for its number of protons. The most likely way for it to move toward stability is:</p>",
+     "answers": [
+      {
+       "text": "Alpha decay"
+      },
+      {
+       "text": "Beta (β⁻) decay — a neutron becomes a proton, lowering the neutron-to-proton ratio",
+       "correct": true
+      },
+      {
+       "text": "Positron emission"
+      },
+      {
+       "text": "Gaining another neutron"
+      }
+     ],
+     "feedback_general": "<p>A neutron-rich nuclide sits above the band. Beta-minus decay converts a neutron into a proton (A unchanged, Z + 1), which lowers the N/Z ratio and moves the nuclide <strong>down</strong> toward the band of stability. (Proton-rich nuclides <em>below</em> the band tend to use positron emission or electron capture instead.)</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p>A decay curve shows a sample starting at <strong>100 g</strong> and falling to <strong>25 g after 10 days</strong>. From the graph, the <strong>half-life</strong> of the nuclide is:</p>",
+     "answers": [
+      {
+       "text": "2.5 days"
+      },
+      {
+       "text": "5 days",
+       "correct": true
+      },
+      {
+       "text": "10 days"
+      },
+      {
+       "text": "20 days"
+      }
+     ],
+     "feedback_general": "<p>25 g is 1/4 of 100 g, and 1/4 = (1/2)², so <strong>two</strong> half-lives have passed in 10 days: t½ = 10 ÷ 2 = <strong>5 days</strong>. Reading the fraction remaining off a decay curve and converting it to a number of half-lives is the key skill.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.57,
+     "text": "<p>On a graph of <strong>binding energy per nucleon versus mass number</strong>, the curve rises steeply for the lightest nuclei, <strong>peaks near iron-56</strong>, then declines slowly for the heaviest nuclei. This shape best explains why:</p>",
+     "answers": [
+      {
+       "text": "Only heavy nuclei can release energy"
+      },
+      {
+       "text": "Fusing very light nuclei releases even more energy per nucleon than fissioning heavy nuclei, because light nuclei sit farthest below the iron peak",
+       "correct": true
+      },
+      {
+       "text": "Iron-56 is radioactive"
+      },
+      {
+       "text": "Both fission and fusion absorb energy"
+      }
+     ],
+     "feedback_general": "<p>Energy is released when the products end up <strong>more tightly bound</strong> — higher on the binding-energy-per-nucleon curve. Light nuclei start far below the iron-56 peak, so fusing them upward gives a large gain per nucleon; heavy nuclei are only slightly past the peak, so fission gives a smaller (still enormous) gain. Both processes move products toward iron-56.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 3.61,
+     "text": "<p>A hospital must pick an isotope for a <strong>diagnostic scan</strong>. Isotope <strong>X</strong> emits gamma rays and has a <strong>6-hour</strong> half-life; Isotope <strong>Y</strong> emits alpha particles and has a <strong>30-year</strong> half-life. The better choice, and why, is:</p>",
+     "answers": [
+      {
+       "text": "Isotope Y, because alpha radiation is easy to detect outside the body"
+      },
+      {
+       "text": "Isotope X, because its gamma rays escape the body to be imaged and its short half-life clears quickly, limiting the patient's dose",
+       "correct": true
+      },
+      {
+       "text": "Isotope Y, because a long half-life gives more time to scan"
+      },
+      {
+       "text": "Either one works equally well"
+      }
+     ],
+     "feedback_general": "<p>A diagnostic isotope must be detectable from <strong>outside</strong> the body (gamma penetrates; alpha does not) and should decay quickly so ongoing exposure is small. Isotope X does both. Isotope Y would be a poor and hazardous choice — alpha can't be imaged from outside, and a 30-year alpha emitter left inside the body would deposit damaging dose for decades. This is a cost/benefit judgment weighing signal against risk.</p>"
+    }
+   ]
+  }
+ ],
  "discussions": [],
  "files": [],
  "modules": [
@@ -93,81 +1818,209 @@
    "published": true,
    "items": [
     {
+     "type": "header",
+     "title": "Week 1"
+    },
+    {
      "type": "page",
      "ref": "p_m9_l01_lesson",
      "indent": 0,
-     "completion": "must_mark_done"
+     "completion": "must_mark_done",
+     "week": 17
     },
     {
      "type": "page",
      "ref": "p_m9_l01_guide",
      "indent": 1,
-     "completion": "must_view"
+     "completion": "must_view",
+     "week": 17
+    },
+    {
+     "type": "quiz",
+     "ref": "q_m9_rc_1",
+     "week": 17
     },
     {
      "type": "page",
      "ref": "p_m9_l02_lesson",
      "indent": 0,
-     "completion": "must_mark_done"
+     "completion": "must_mark_done",
+     "week": 17
     },
     {
      "type": "page",
      "ref": "p_m9_l02_guide",
      "indent": 1,
-     "completion": "must_view"
+     "completion": "must_view",
+     "week": 17
+    },
+    {
+     "type": "quiz",
+     "ref": "q_m9_rc_2",
+     "week": 17
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m9_w1_handson",
+     "week": 17
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m9_w1_vr",
+     "week": 17
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m9_w1_vr_alt",
+     "week": 17
+    },
+    {
+     "type": "header",
+     "title": "Week 2"
     },
     {
      "type": "page",
      "ref": "p_m9_l03_lesson",
      "indent": 0,
-     "completion": "must_mark_done"
+     "completion": "must_mark_done",
+     "week": 18
     },
     {
      "type": "page",
      "ref": "p_m9_l03_guide",
      "indent": 1,
-     "completion": "must_view"
+     "completion": "must_view",
+     "week": 18
+    },
+    {
+     "type": "quiz",
+     "ref": "q_m9_rc_3",
+     "week": 18
     },
     {
      "type": "page",
      "ref": "p_m9_l04_lesson",
      "indent": 0,
-     "completion": "must_mark_done"
+     "completion": "must_mark_done",
+     "week": 18
     },
     {
      "type": "page",
      "ref": "p_m9_l04_guide",
      "indent": 1,
-     "completion": "must_view"
+     "completion": "must_view",
+     "week": 18
+    },
+    {
+     "type": "quiz",
+     "ref": "q_m9_rc_4",
+     "week": 18
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m9_w2_handson",
+     "week": 18
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m9_w2_vr",
+     "week": 18
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m9_w2_vr_alt",
+     "week": 18
+    },
+    {
+     "type": "quiz",
+     "ref": "q_m9_checkpoint_1",
+     "week": 18
+    },
+    {
+     "type": "header",
+     "title": "Week 3"
     },
     {
      "type": "page",
      "ref": "p_m9_l05_lesson",
      "indent": 0,
-     "completion": "must_mark_done"
+     "completion": "must_mark_done",
+     "week": 19
     },
     {
      "type": "page",
      "ref": "p_m9_l05_guide",
      "indent": 1,
-     "completion": "must_view"
+     "completion": "must_view",
+     "week": 19
+    },
+    {
+     "type": "quiz",
+     "ref": "q_m9_rc_5",
+     "week": 19
     },
     {
      "type": "page",
      "ref": "p_m9_l06_lesson",
      "indent": 0,
-     "completion": "must_mark_done"
+     "completion": "must_mark_done",
+     "week": 19
     },
     {
      "type": "page",
      "ref": "p_m9_l06_guide",
      "indent": 1,
-     "completion": "must_view"
+     "completion": "must_view",
+     "week": 19
+    },
+    {
+     "type": "quiz",
+     "ref": "q_m9_rc_6",
+     "week": 19
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m9_w3_handson",
+     "week": 19
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m9_w3_vr",
+     "week": 19
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m9_w3_vr_alt",
+     "week": 19
+    },
+    {
+     "type": "header",
+     "title": "Wrap-Up"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m9_writing",
+     "week": 19
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m9_vr_project",
+     "week": 19
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m9_vr_project_alt",
+     "week": 19
+    },
+    {
+     "type": "quiz",
+     "ref": "q_m9_exam",
+     "week": 19
     }
    ]
   }
  ],
  "source": {
-  "note": "lesson-sparkle rebuilds of 6 lesson pages, generated by 04_Package/make_sparkle_kit_specs.py from 06_Sparkle/module-09. Pages are iframes to https://optimaondemand.github.io/hs-chemistry-1-honors/sparkle/, so re-pushing the Pages repo updates every imported course without a kit rebuild. Pages only by design: this is an alternate presentation of lessons that ship in 2003350-s2, and the reading checks, hands-on work and exams stay there rather than being duplicated into a second gradebook. Source pages re-poured: 03_Develop/module-09/week-01/lesson-1.html, 03_Develop/module-09/week-01/lesson-2.html, 03_Develop/module-09/week-02/lesson-1.html, 03_Develop/module-09/week-02/lesson-2.html, 03_Develop/module-09/week-03/lesson-1.html, 03_Develop/module-09/week-03/lesson-2.html."
+  "note": "lesson-sparkle rebuilds of 6 lesson pages, generated by 04_Package/make_sparkle_kit_specs.py from 06_Sparkle/module-09. Pages are iframes to https://optimaondemand.github.io/hs-chemistry-1-honors/sparkle/, so re-pushing the Pages repo updates every imported course without a kit rebuild. Module 9 of the semester kit with its lesson pages swapped for the sparkle versions; graded items copied from the semester kit under the same ids, so a teacher who takes both versions gets each item once. Source pages re-poured: 03_Develop/module-09/week-01/lesson-1.html, 03_Develop/module-09/week-01/lesson-2.html, 03_Develop/module-09/week-02/lesson-1.html, 03_Develop/module-09/week-02/lesson-2.html, 03_Develop/module-09/week-03/lesson-1.html, 03_Develop/module-09/week-03/lesson-2.html."
  }
 }
