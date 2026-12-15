@@ -3,10 +3,31 @@
   "title": "Chemistry I Honors · Gas Laws & Thermochemistry (Sparkle)",
   "code": "2003350",
   "default_view": "wiki",
-  "weighted": false,
+  "weighted": true,
   "announcements_on_home": false
  },
- "assignment_groups": [],
+ "assignment_groups": [
+  {
+   "id": "ag_practice",
+   "title": "Reading Checks & Weekly Hands-On Work",
+   "weight": 35
+  },
+  {
+   "id": "ag_vr",
+   "title": "VR Activities & VR Projects",
+   "weight": 20
+  },
+  {
+   "id": "ag_assess",
+   "title": "Checkpoints & Exams",
+   "weight": 30
+  },
+  {
+   "id": "ag_writing",
+   "title": "Module Writing",
+   "weight": 15
+  }
+ ],
  "rubrics": [],
  "pages": [
   {
@@ -106,8 +127,1936 @@
    "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/sparkle/module-05/lesson-5-08/chem1h-5-08-guide.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/sparkle/module-05/lesson-5-08/chem1h-5-08-guide.html\" title=\"Quick Reference Guide: Enthalpy &amp; Bond Energies\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\" loading=\"lazy\"></iframe>"
   }
  ],
- "assignments": [],
- "quizzes": [],
+ "assignments": [
+  {
+   "id": "a_m5_w1_handson",
+   "title": "Module 5 · Week 1 — Hands-On: Gas-Law Calculations",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-01/hands-on-assignment.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-01/hands-on-assignment.html\" title=\"Module 5 · Week 1 — Hands-On: Gas-Law Calculations\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 20,
+   "group": "ag_practice",
+   "submission_types": "online_text_entry,online_upload",
+   "published": true
+  },
+  {
+   "id": "a_m5_w1_vr",
+   "title": "Module 5 · Week 1 — VR: Begin Your Gas Behavior & Energy Lab",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-01/vr-weekly.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-01/vr-weekly.html\" title=\"Module 5 · Week 1 — VR: Begin Your Gas Behavior &amp; Energy Lab\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 20,
+   "group": "ag_vr",
+   "submission_types": "media_recording,online_upload",
+   "published": true
+  },
+  {
+   "id": "a_m5_w1_vr_alt",
+   "title": "Module 5 · Week 1 — VR Non-VR Alternate: Build the Gas-Law Apparatus — No-Headset Pathway",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-01/vr-weekly-alternate.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-01/vr-weekly-alternate.html\" title=\"Module 5 · Week 1 — VR Non-VR Alternate: Build the Gas-Law Apparatus — No-Headset Pathway\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 20,
+   "group": "ag_vr",
+   "submission_types": "online_upload,online_text_entry",
+   "published": true
+  },
+  {
+   "id": "a_m5_w2_handson",
+   "title": "Module 5 · Week 2 — Hands-On: Gas Stoichiometry & Partial-Pressure Data (Excel)",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-02/hands-on-assignment.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-02/hands-on-assignment.html\" title=\"Module 5 · Week 2 — Hands-On: Gas Stoichiometry &amp; Partial-Pressure Data (Excel)\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 20,
+   "group": "ag_practice",
+   "submission_types": "online_text_entry,online_upload",
+   "published": true
+  },
+  {
+   "id": "a_m5_w2_vr",
+   "title": "Module 5 · Week 2 — VR: Gas-Stoichiometry & Partial-Pressure Station",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-02/vr-weekly.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-02/vr-weekly.html\" title=\"Module 5 · Week 2 — VR: Gas-Stoichiometry &amp; Partial-Pressure Station\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 20,
+   "group": "ag_vr",
+   "submission_types": "media_recording,online_upload",
+   "published": true
+  },
+  {
+   "id": "a_m5_w2_vr_alt",
+   "title": "Module 5 · Week 2 — VR Non-VR Alternate: Gas-Stoichiometry & Partial-Pressure Station Diagram — No-Headset Pathway",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-02/vr-weekly-alternate.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-02/vr-weekly-alternate.html\" title=\"Module 5 · Week 2 — VR Non-VR Alternate: Gas-Stoichiometry &amp; Partial-Pressure Station Diagram — No-Headset Pathway\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 20,
+   "group": "ag_vr",
+   "submission_types": "online_upload,online_text_entry",
+   "published": true
+  },
+  {
+   "id": "a_m5_w3_handson",
+   "title": "Module 5 · Week 3 — Hands-On: Kinetic Theory & Effusion",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-03/hands-on-assignment.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-03/hands-on-assignment.html\" title=\"Module 5 · Week 3 — Hands-On: Kinetic Theory &amp; Effusion\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 20,
+   "group": "ag_practice",
+   "submission_types": "online_text_entry,online_upload",
+   "published": true
+  },
+  {
+   "id": "a_m5_w3_vr",
+   "title": "Module 5 · Week 3 — VR: See the Particles Move",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-03/vr-weekly.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-03/vr-weekly.html\" title=\"Module 5 · Week 3 — VR: See the Particles Move\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 20,
+   "group": "ag_vr",
+   "submission_types": "media_recording,online_upload",
+   "published": true
+  },
+  {
+   "id": "a_m5_w3_vr_alt",
+   "title": "Module 5 · Week 3 — VR Non-VR Alternate: See the Particles Move — No-Headset Pathway",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-03/vr-weekly-alternate.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-03/vr-weekly-alternate.html\" title=\"Module 5 · Week 3 — VR Non-VR Alternate: See the Particles Move — No-Headset Pathway\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 20,
+   "group": "ag_vr",
+   "submission_types": "online_upload,online_text_entry",
+   "published": true
+  },
+  {
+   "id": "a_m5_w4_handson",
+   "title": "Module 5 · Week 4 — Hands-On: Calorimetry & Enthalpy Data Analysis (Excel)",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-04/hands-on-assignment.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-04/hands-on-assignment.html\" title=\"Module 5 · Week 4 — Hands-On: Calorimetry &amp; Enthalpy Data Analysis (Excel)\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 20,
+   "group": "ag_practice",
+   "submission_types": "online_text_entry,online_upload",
+   "published": true
+  },
+  {
+   "id": "a_m5_w4_vr",
+   "title": "Module 5 · Week 4 — VR: Build 4 of 4 — Gas & Energy Lab",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-04/vr-weekly.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-04/vr-weekly.html\" title=\"Module 5 · Week 4 — VR: Build 4 of 4 — Gas &amp; Energy Lab\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 20,
+   "group": "ag_vr",
+   "submission_types": "media_recording,online_upload",
+   "published": true
+  },
+  {
+   "id": "a_m5_w4_vr_alt",
+   "title": "Module 5 · Week 4 — VR Non-VR Alternate: Calorimetry Station & Record Prep — No-Headset Pathway",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-04/vr-weekly-alternate.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/week-04/vr-weekly-alternate.html\" title=\"Module 5 · Week 4 — VR Non-VR Alternate: Calorimetry Station &amp; Record Prep — No-Headset Pathway\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 20,
+   "group": "ag_vr",
+   "submission_types": "online_upload,online_text_entry",
+   "published": true
+  },
+  {
+   "id": "a_m5_writing",
+   "title": "Module 5 — Writing Assignment: Calorimetry: A Lab Report",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/writing-assignment.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/writing-assignment.html\" title=\"Module 5 — Writing Assignment: Calorimetry: A Lab Report\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 100,
+   "group": "ag_writing",
+   "submission_types": "online_upload,online_text_entry",
+   "published": true
+  },
+  {
+   "id": "a_m5_vr_project",
+   "title": "Module 5 — VR Project: Gas Behavior & Energy Lab: Recorded Walkthrough",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/vr-project.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/vr-project.html\" title=\"Module 5 — VR Project: Gas Behavior &amp; Energy Lab: Recorded Walkthrough\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 100,
+   "group": "ag_vr",
+   "submission_types": "media_recording,online_upload",
+   "published": true
+  },
+  {
+   "id": "a_m5_vr_project_alt",
+   "title": "Module 5 — VR Project Non-VR Alternate: Gas Behavior & Energy Lab — Narrated Walkthrough (No-Headset Pathway)",
+   "html": "<p><a href=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/vr-project-alternate.html\" target=\"_blank\" rel=\"noopener\">Open this page in a new tab</a> if it does not display below.</p><iframe src=\"https://optimaondemand.github.io/hs-chemistry-1-honors/module-05/vr-project-alternate.html\" title=\"Module 5 — VR Project Non-VR Alternate: Gas Behavior &amp; Energy Lab — Narrated Walkthrough (No-Headset Pathway)\" style=\"width:100%;height:2400px;border:0\" allowfullscreen=\"allowfullscreen\"></iframe>",
+   "points": 100,
+   "group": "ag_vr",
+   "submission_types": "online_upload,online_text_entry",
+   "published": true
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "q_m5_rc_1",
+   "title": "Reading Check 5.01 — Gas Pressure & Measurement",
+   "quiz_type": "assignment",
+   "group": "ag_practice",
+   "points": 10,
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "published": true,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p></p>",
+     "answers": [
+      {
+       "text": "Force multiplied by area"
+      },
+      {
+       "text": "Force divided by area",
+       "correct": true
+      },
+      {
+       "text": "Mass divided by volume"
+      },
+      {
+       "text": "Energy divided by time"
+      }
+     ],
+     "feedback_general": "<p>Pressure = force ÷ area. The same force concentrated onto a smaller area produces a larger pressure.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>At sea level, the mercury column in a barometer stands at about what height, defining one standard atmosphere?</p>",
+     "answers": [
+      {
+       "text": "76 mm"
+      },
+      {
+       "text": "273 mm"
+      },
+      {
+       "text": "760 mm",
+       "correct": true
+      },
+      {
+       "text": "1013 mm"
+      }
+     ],
+     "feedback_general": "<p>One standard atmosphere supports a mercury column about 760 mm tall — the basis of the units mmHg and torr.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>Convert <strong>2.0 atm</strong> to millimeters of mercury. (1 atm = 760 mmHg)</p>",
+     "answers": [
+      {
+       "text": "380 mmHg"
+      },
+      {
+       "text": "760 mmHg"
+      },
+      {
+       "text": "1520 mmHg",
+       "correct": true
+      },
+      {
+       "text": "101.3 mmHg"
+      }
+     ],
+     "feedback_general": "<p>2.0 atm × (760 mmHg / 1 atm) = 1520 mmHg. The atm unit cancels, leaving mmHg.</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 1.67,
+     "text": "<p>Carrying a barometer up a tall mountain makes the mercury column <strong>fall</strong>, because there is less air overhead pressing down.</p>",
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False"
+      }
+     ],
+     "feedback_general": "<p>At higher altitude less atmosphere sits above you, so the air pushes less on the dish and the column drops. Lower pressure means a shorter column.</p>"
+    },
+    {
+     "type": "multiple_answers",
+     "points": 1.67,
+     "text": "<p>Match each pressure value to the <strong>equivalent</strong> value in another unit (all equal to one standard atmosphere).</p><p>Each value below is equal to <strong>1 atm</strong>. Select <strong>all</strong> values that are equivalent to 1 atm.</p>",
+     "answers": [
+      {
+       "text": "760 mmHg",
+       "correct": true
+      },
+      {
+       "text": "101.3 kPa",
+       "correct": true
+      },
+      {
+       "text": "14.7 psi",
+       "correct": true
+      },
+      {
+       "text": "273 kPa"
+      }
+     ],
+     "feedback_general": "<p>One standard atmosphere = 760 mmHg = 760 torr = 101.3 kPa = 14.7 psi. They are five names for the same sea-level pressure.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.65,
+     "text": "<p>On the same calm day, two mercury barometers are read: one at a seaside station shows <strong>760 mmHg</strong>, and one at a mountain station shows <strong>620 mmHg</strong>. What is the best-supported inference?</p>",
+     "answers": [
+      {
+       "text": "The mountain station is at a higher altitude, where less air sits overhead pressing down.",
+       "correct": true
+      },
+      {
+       "text": "The seaside station is at a higher altitude than the mountain station."
+      },
+      {
+       "text": "The air at the mountain station is denser and heavier than the seaside air."
+      },
+      {
+       "text": "One barometer is broken, because at every location one atmosphere must read exactly 760 mmHg."
+      }
+     ],
+     "feedback_general": "<p>A lower barometer reading means less atmosphere is pressing down, which happens at higher altitude — so the 620 mmHg reading points to the mountain station being higher up. (760 mmHg is standard pressure at <em>sea level</em>, not everywhere.)</p>"
+    }
+   ]
+  },
+  {
+   "id": "q_m5_rc_2",
+   "title": "Reading Check 5.02 — The Gas Laws & the Ideal Gas Law",
+   "quiz_type": "assignment",
+   "group": "ag_practice",
+   "points": 10,
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "published": true,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>A gas at 1.0 atm fills 2.0 L. At constant temperature, it is compressed to 0.50 L. What is its new pressure? (Boyle's law: P₁V₁ = P₂V₂)</p>",
+     "answers": [
+      {
+       "text": "0.25 atm"
+      },
+      {
+       "text": "1.0 atm"
+      },
+      {
+       "text": "2.0 atm"
+      },
+      {
+       "text": "4.0 atm",
+       "correct": true
+      }
+     ],
+     "feedback_general": "<p>P₂ = (1.0 atm × 2.0 L) / 0.50 L = 4.0 atm. The volume fell to one-quarter, so the pressure rose four-fold.</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 1.67,
+     "text": "<p>When applying Charles's law or Gay-Lussac's law, the temperature <strong>must be in Kelvin</strong>, not degrees Celsius.</p>",
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False"
+      }
+     ],
+     "feedback_general": "<p>The gas laws require absolute (Kelvin) temperature. Using Celsius breaks the proportion. Convert with K = °C + 273.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>In the ideal gas law <strong>PV = nRT</strong>, what does <strong>n</strong> represent?</p>",
+     "answers": [
+      {
+       "text": "The number of moles of gas",
+       "correct": true
+      },
+      {
+       "text": "The number of molecules"
+      },
+      {
+       "text": "The pressure in newtons"
+      },
+      {
+       "text": "The ideal gas constant"
+      }
+     ],
+     "feedback_general": "<p>n is the amount of gas in moles. (R is the constant, 0.08206; the number of molecules would be n × Avogadro's number.)</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>What volume does <strong>1.00 mol</strong> of an ideal gas occupy at <strong>STP</strong> (273 K, 1 atm)?</p>",
+     "answers": [
+      {
+       "text": "1.00 L"
+      },
+      {
+       "text": "11.2 L"
+      },
+      {
+       "text": "22.4 L",
+       "correct": true
+      },
+      {
+       "text": "273 L"
+      }
+     ],
+     "feedback_general": "<p>V = nRT/P = (1.00 × 0.08206 × 273) / 1.00 = 22.4 L. This molar volume, 22.4 L/mol at STP, is worth memorizing.</p>"
+    },
+    {
+     "type": "matching",
+     "text": "<p>Match each gas law to the relationship it describes.</p>",
+     "points": 1.67,
+     "answers": [
+      {
+       "left": "Boyle's law",
+       "right": "P and V are inversely related (constant T)"
+      },
+      {
+       "left": "Charles's law",
+       "right": "V and Kelvin T are directly related (constant P)"
+      },
+      {
+       "left": "Avogadro's law",
+       "right": "V is directly related to the number of moles (constant T, P)"
+      }
+     ],
+     "distractors": [
+      "P and V are inversely related",
+      "V and Kelvin T are directly related",
+      "V is directly related to the number of moles",
+      "P and V are directly related"
+     ],
+     "feedback_general": "<p>Boyle links P and V (inverse); Charles links V and Kelvin T (direct); Avogadro links V and moles (direct). Together with Gay-Lussac they fold into PV = nRT.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.65,
+     "text": "<p>Boyle's law reliably predicts that halving a gas's volume doubles its pressure, yet the law itself never says <em>why</em> gases do this. Which statement best captures the relationship between a <strong>gas law</strong> and the <strong>kinetic-molecular theory</strong>?</p>",
+     "answers": [
+      {
+       "text": "The gas law describes the measured pattern; the kinetic-molecular theory explains why the pattern happens.",
+       "correct": true
+      },
+      {
+       "text": "The gas law explains the underlying cause, and the theory merely restates that cause using numbers."
+      },
+      {
+       "text": "A scientific law and a scientific theory are the same kind of statement with two different names."
+      },
+      {
+       "text": "Because Boyle's law was discovered first, the kinetic-molecular theory adds nothing and is unnecessary."
+      }
+     ],
+     "feedback_general": "<p>A law is an empirical regularity — it faithfully <em>describes</em> what gases do, measured again and again. A theory (here, the kinetic-molecular theory) <em>explains</em> the mechanism behind it: molecules in constant motion striking the container walls. Laws describe; theories explain; both are genuine scientific knowledge.</p>"
+    }
+   ]
+  },
+  {
+   "id": "q_m5_rc_3",
+   "title": "Reading Check 5.03 — Stoichiometry of Gaseous Substances",
+   "quiz_type": "assignment",
+   "group": "ag_practice",
+   "points": 10,
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "published": true,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p></p>",
+     "answers": [
+      {
+       "text": "grams"
+      },
+      {
+       "text": "molecules",
+       "correct": true
+      },
+      {
+       "text": "electrons"
+      },
+      {
+       "text": "atoms of oxygen"
+      }
+     ],
+     "feedback_general": "<p>Equal volumes (same T and P) hold an equal <em>number of molecules</em>, whatever the gas. The masses differ, but the counts are the same.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>At STP, what volume does <strong>one mole</strong> of any ideal gas occupy?</p>",
+     "answers": [
+      {
+       "text": "1.00 L"
+      },
+      {
+       "text": "18.02 L"
+      },
+      {
+       "text": "22.4 L",
+       "correct": true
+      },
+      {
+       "text": "6.022 × 10²³ L"
+      }
+     ],
+     "feedback_general": "<p>The molar volume of an ideal gas at STP (273 K, 1 atm) is 22.4 L/mol — the conversion factor between moles of a gas and its volume.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>For the reaction <strong>2 H₂ + O₂ → 2 H₂O</strong>, all as gases at the same temperature and pressure, how many liters of water vapor form from <strong>5.0 L of O₂</strong> (with H₂ in excess)?</p>",
+     "answers": [
+      {
+       "text": "2.5 L"
+      },
+      {
+       "text": "5.0 L"
+      },
+      {
+       "text": "10.0 L",
+       "correct": true
+      },
+      {
+       "text": "20.0 L"
+      }
+     ],
+     "feedback_general": "<p>The O₂ : H₂O ratio is 1 : 2, so 5.0 L O₂ × (2 ÷ 1) = 10.0 L H₂O. For gases, the volume ratio equals the mole ratio.</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 1.67,
+     "text": "<p>Because they have the same volume at the same temperature and pressure, <strong>1 L of helium and 1 L of carbon dioxide have the same mass</strong>.</p>",
+     "answers": [
+      {
+       "text": "True"
+      },
+      {
+       "text": "False",
+       "correct": true
+      }
+     ],
+     "feedback_general": "<p>Equal volumes mean equal <em>moles</em>, not equal mass. A mole of CO₂ (44.01 g) is far heavier than a mole of He (4.00 g). Same count, different mass.</p>"
+    },
+    {
+     "type": "matching",
+     "text": "<p>Match each conversion to the correct <strong>factor</strong> you would use.</p>",
+     "points": 1.67,
+     "answers": [
+      {
+       "left": "Grams of a substance → moles",
+       "right": "Divide by molar mass"
+      },
+      {
+       "left": "Moles of a gas → volume at STP",
+       "right": "Multiply by 22.4 L/mol"
+      },
+      {
+       "left": "Moles of reactant → moles of product",
+       "right": "Use the balanced-equation mole ratio"
+      }
+     ],
+     "distractors": [],
+     "feedback_general": "<p>Molar mass links mass and moles; molar volume (22.4 L/mol) links moles and gas volume at STP; the balanced equation links moles of one substance to moles of another. Moles are always the hub.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.65,
+     "text": "<p>At the same temperature and pressure, a <strong>3.0 L sample of methane (CH₄)</strong> and a <strong>3.0 L sample of carbon dioxide (CO₂)</strong> are found to contain the <strong>same number of molecules</strong> — even though the CO₂ sample weighs more. Which statement best explains <em>why</em> the counts are equal?</p>",
+     "answers": [
+      {
+       "text": "The two gases must have the same molar mass."
+      },
+      {
+       "text": "Equal volumes of gases at the same temperature and pressure contain equal numbers of molecules, because a gas is mostly empty space and a molecule's size barely affects how much room it takes up.",
+       "correct": true
+      },
+      {
+       "text": "The heavier CO₂ molecules pack more loosely, which happens to cancel out the mass difference."
+      },
+      {
+       "text": "The number of molecules depends only on mass, so equal *masses* would be required for equal counts."
+      }
+     ],
+     "feedback_general": "<p>This is Avogadro's law used as reasoning, not recall. Because gas particles are far apart in mostly empty space, molecular size and mass do not change how much volume each particle occupies — so equal volumes (same T, P) mean equal molecule counts, and a volume ratio can stand in for a mole ratio. Mass differs; count does not.</p>"
+    }
+   ]
+  },
+  {
+   "id": "q_m5_rc_4",
+   "title": "Reading Check 5.04 — Gas Mixtures & Dalton's Partial Pressures",
+   "quiz_type": "assignment",
+   "group": "ag_practice",
+   "points": 10,
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "published": true,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p></p>",
+     "answers": [
+      {
+       "text": "the largest single partial pressure"
+      },
+      {
+       "text": "the average of the partial pressures"
+      },
+      {
+       "text": "the sum of the partial pressures of all the gases",
+       "correct": true
+      },
+      {
+       "text": "the product of the partial pressures"
+      }
+     ],
+     "feedback_general": "<p>Each gas exerts its pressure independently, so P_total = P₁ + P₂ + P₃ + … — the pressures simply add.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>A sealed tank holds nitrogen at a partial pressure of 0.60 atm and oxygen at a partial pressure of 0.40 atm, with nothing else inside. What is the <strong>total pressure</strong>?</p>",
+     "answers": [
+      {
+       "text": "0.20 atm"
+      },
+      {
+       "text": "0.50 atm"
+      },
+      {
+       "text": "1.00 atm",
+       "correct": true
+      },
+      {
+       "text": "0.24 atm"
+      }
+     ],
+     "feedback_general": "<p>Add the partial pressures: 0.60 atm + 0.40 atm = 1.00 atm.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>In that same tank (total 1.00 atm), what is the <strong>mole fraction of nitrogen</strong>?</p>",
+     "answers": [
+      {
+       "text": "0.40"
+      },
+      {
+       "text": "0.60",
+       "correct": true
+      },
+      {
+       "text": "1.00"
+      },
+      {
+       "text": "1.50"
+      }
+     ],
+     "feedback_general": "<p>A gas's mole fraction is its share of the pressure: x(N₂) = 0.60 atm ÷ 1.00 atm = 0.60. (And x(O₂) = 0.40, so they sum to 1.)</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>A gas is collected over water at 25 °C, where the vapor pressure of water is 23.8 mmHg. If the total pressure is 760 mmHg, what is the pressure of the <strong>dry gas</strong> alone?</p>",
+     "answers": [
+      {
+       "text": "783.8 mmHg"
+      },
+      {
+       "text": "760.0 mmHg"
+      },
+      {
+       "text": "736.2 mmHg",
+       "correct": true
+      },
+      {
+       "text": "23.8 mmHg"
+      }
+     ],
+     "feedback_general": "<p>Subtract the water vapor: P_dry gas = 760 − 23.8 = 736.2 mmHg. The collected gas always carries some water vapor that must be removed from the total.</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 1.67,
+     "text": "<p>When a gas is collected by bubbling it through water, the gas you collect is <strong>pure</strong> — no correction to the measured pressure is needed.</p>",
+     "answers": [
+      {
+       "text": "True"
+      },
+      {
+       "text": "False",
+       "correct": true
+      }
+     ],
+     "feedback_general": "<p>The collected gas picks up water vapor, so the measured total includes the water's vapor pressure. You must subtract it to find the dry gas: P_dry gas = P_total − P_water vapor.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.65,
+     "text": "<p>A student collects hydrogen gas over water at 25 °C and <strong>forgets to subtract the water vapor pressure</strong> before reporting how much hydrogen was produced. Compared with the true value, the student's reported amount of hydrogen will be:</p>",
+     "answers": [
+      {
+       "text": "too high, because the water vapor's pressure was counted as if it belonged to the hydrogen",
+       "correct": true
+      },
+      {
+       "text": "too low, because the water vapor takes pressure away from the hydrogen"
+      },
+      {
+       "text": "exactly right, because water vapor does not contribute to the measured pressure"
+      },
+      {
+       "text": "too low, because some of the hydrogen dissolves into the water"
+      }
+     ],
+     "feedback_general": "<p>By Dalton's law the measured total is P(dry gas) + P(water vapor). Using the full total as if it were all hydrogen counts the water vapor's 23.8 mmHg as product, overstating the hydrogen. This is why the correction matters for an honest result — you report only the gas you actually made.</p>"
+    }
+   ]
+  },
+  {
+   "id": "q_m5_checkpoint_1",
+   "title": "Module 5 Checkpoint — Pressure, Gas Laws, Gas Stoichiometry & Partial Pressures (Lessons 5.01–5.04)",
+   "quiz_type": "assignment",
+   "group": "ag_assess",
+   "points": 30,
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "published": true,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "points": 2.73,
+     "text": "<p></p>",
+     "answers": [
+      {
+       "text": "The total amount of gas in a container"
+      },
+      {
+       "text": "Force exerted per unit area",
+       "correct": true
+      },
+      {
+       "text": "The temperature of a gas in kelvin"
+      },
+      {
+       "text": "The mass of a gas divided by its volume"
+      }
+     ],
+     "feedback_general": "<p>Pressure = force ÷ area. A gas exerts pressure because its particles collide with the walls of their container; more frequent or harder collisions over a given area mean higher pressure.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.73,
+     "text": "<p>A weather report gives the pressure as <strong>2.0 atm.</strong> Using 1 atm = 760 mmHg, what is this in <strong>mmHg</strong>?</p>",
+     "answers": [
+      {
+       "text": "380 mmHg"
+      },
+      {
+       "text": "760 mmHg"
+      },
+      {
+       "text": "1520 mmHg",
+       "correct": true
+      },
+      {
+       "text": "2280 mmHg"
+      }
+     ],
+     "feedback_general": "<p>2.0 atm × 760 mmHg/atm = 1520 mmHg. The mercury barometer is why pressure is so often quoted in millimeters of mercury.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.73,
+     "text": "<p>A gas is measured at <strong>380 mmHg.</strong> Expressed in <strong>atmospheres</strong>, this is:</p>",
+     "answers": [
+      {
+       "text": "0.50 atm",
+       "correct": true
+      },
+      {
+       "text": "1.0 atm"
+      },
+      {
+       "text": "2.0 atm"
+      },
+      {
+       "text": "380 atm"
+      }
+     ],
+     "feedback_general": "<p>380 mmHg ÷ 760 mmHg/atm = 0.50 atm. Half an atmosphere of pressure corresponds to half the standard 760 mm mercury column.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.73,
+     "text": "<p>A gas occupies <strong>2.0 L at 1.0 atm.</strong> It is compressed at constant temperature to <strong>0.50 L.</strong> Using Boyle's law (P₁V₁ = P₂V₂), what is the new <strong>pressure</strong>?</p>",
+     "answers": [
+      {
+       "text": "0.25 atm"
+      },
+      {
+       "text": "1.0 atm"
+      },
+      {
+       "text": "2.0 atm"
+      },
+      {
+       "text": "4.0 atm",
+       "correct": true
+      }
+     ],
+     "feedback_general": "<p>P₂ = P₁V₁ ÷ V₂ = (1.0 atm)(2.0 L) ÷ 0.50 L = 4.0 atm. Boyle's law: at constant temperature, squeezing the volume smaller raises the pressure — P and V are inversely proportional.</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 2.73,
+     "text": "<p>When using Charles's law or the ideal gas law, temperature must always be expressed in <strong>kelvin</strong>, not in degrees Celsius.</p>",
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False"
+      }
+     ],
+     "feedback_general": "<p>True. The gas laws are written in terms of absolute temperature. Using Celsius (which can be zero or negative) gives nonsense; convert first with K = °C + 273.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.73,
+     "text": "<p>A balloon holds <strong>2.0 L of gas at 300 K.</strong> Heated to <strong>600 K</strong> at constant pressure, what is its new <strong>volume</strong> (Charles's law, V₁/T₁ = V₂/T₂)?</p>",
+     "answers": [
+      {
+       "text": "1.0 L"
+      },
+      {
+       "text": "2.0 L"
+      },
+      {
+       "text": "4.0 L",
+       "correct": true
+      },
+      {
+       "text": "8.0 L"
+      }
+     ],
+     "feedback_general": "<p>V₂ = V₁ × T₂ ÷ T₁ = 2.0 L × 600 K ÷ 300 K = 4.0 L. Doubling the absolute temperature doubles the volume — V and T are directly proportional (in kelvin).</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.73,
+     "text": "<p>Using <strong>PV = nRT</strong> with R = 0.08206 L·atm·mol⁻¹·K⁻¹, what volume does <strong>1.00 mol</strong> of an ideal gas occupy at <strong>STP (273 K, 1.00 atm)</strong>?</p>",
+     "answers": [
+      {
+       "text": "11.2 L"
+      },
+      {
+       "text": "22.4 L",
+       "correct": true
+      },
+      {
+       "text": "24.5 L"
+      },
+      {
+       "text": "273 L"
+      }
+     ],
+     "feedback_general": "<p>V = nRT ÷ P = (1.00)(0.08206)(273) ÷ 1.00 = 22.4 L. This is the <strong>molar volume of an ideal gas at STP</strong> — one mole of any ideal gas fills 22.4 L at 273 K and 1 atm.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.73,
+     "text": "<p>For <strong>2 H₂ + O₂ → 2 H₂O</strong>, all gases at the same temperature and pressure, <strong>5.0 L of O₂</strong> reacts completely. By Avogadro's principle (equal volumes hold equal moles, so volume ratios equal mole ratios), what volume of <strong>H₂O vapor</strong> forms?</p>",
+     "answers": [
+      {
+       "text": "2.5 L"
+      },
+      {
+       "text": "5.0 L"
+      },
+      {
+       "text": "10.0 L",
+       "correct": true
+      },
+      {
+       "text": "22.4 L"
+      }
+     ],
+     "feedback_general": "<p>The mole ratio O₂ : H₂O is 1 : 2, so the volume ratio is also 1 : 2. 5.0 L O₂ × (2 vol H₂O / 1 vol O₂) = 10.0 L H₂O vapor. For gases at the same T and P, you can reason directly in volumes.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.73,
+     "text": "<p></p>",
+     "answers": [
+      {
+       "text": "0.224 L"
+      },
+      {
+       "text": "1.12 L"
+      },
+      {
+       "text": "2.24 L",
+       "correct": true
+      },
+      {
+       "text": "22.4 L"
+      }
+     ],
+     "feedback_general": "<p>moles CaCO₃ = 10.0 g ÷ 100.09 g/mol = 0.0999 mol → 0.0999 mol CO₂ × 22.4 L/mol = 2.24 L at STP. The path is grams → moles (mole bridge from Module 4) → liters of gas at STP.</p>"
+    },
+    {
+     "type": "matching",
+     "text": "<p>A container holds nitrogen at a partial pressure of <strong>0.60 atm</strong> and oxygen at a partial pressure of <strong>0.40 atm.</strong> Match each quantity to its correct value (Dalton's law of partial pressures: P_total = ΣP_i).</p>",
+     "points": 2.73,
+     "answers": [
+      {
+       "left": "Total pressure in the container",
+       "right": "1.00 atm"
+      },
+      {
+       "left": "Mole fraction of N₂",
+       "right": "0.60"
+      },
+      {
+       "left": "Partial pressure of a gas collected over water at 25 °C when the total is 760 mmHg",
+       "right": "736.2 mmHg (760 − 23.8)"
+      },
+      {
+       "left": "Partial pressure of O₂",
+       "right": "0.40 atm"
+      }
+     ],
+     "distractors": [],
+     "feedback_general": "<p>The total pressure is the sum of the partials, 0.60 + 0.40 = 1.00 atm. Each gas's mole fraction equals its partial pressure ÷ total pressure, so N₂ is 0.60 ÷ 1.00 = 0.60. When a gas is collected over water, water vapor (23.8 mmHg at 25 °C) is part of the total, so the dry gas's partial pressure is 760 − 23.8 = 736.2 mmHg.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 2.7,
+     "text": "<p>A student compresses a fixed amount of gas at constant temperature and records: Which claim is best supported by these data, and why?</p>",
+     "answers": [
+      {
+       "text": "Pressure and volume are directly proportional, because both quantities change"
+      },
+      {
+       "text": "Pressure and volume are inversely proportional — each time the volume is halved the pressure doubles, and the product P × V stays constant at 4.0 atm·L (Boyle's law)",
+       "correct": true
+      },
+      {
+       "text": "There is no relationship between pressure and volume"
+      },
+      {
+       "text": "The data must be in error, because pressure cannot change when volume changes"
+      }
+     ],
+     "feedback_general": "<p>In every row P × V = 4.0 atm·L (1.0×4.0, 2.0×2.0, 4.0×1.0). A <strong>constant product</strong> means pressure and volume are <strong>inversely</strong> proportional — Boyle's law — so halving the volume doubles the pressure. Reading the pattern from the data and stating the reasoning is how an empirical gas law is justified from evidence, not just memorized.</p>"
+    }
+   ]
+  },
+  {
+   "id": "q_m5_rc_5",
+   "title": "Reading Check 5.05 — Kinetic-Molecular Theory; Effusion & Diffusion",
+   "quiz_type": "assignment",
+   "group": "ag_practice",
+   "points": 10,
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "published": true,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>According to the kinetic-molecular theory, the <strong>average kinetic energy</strong> of the particles in a gas depends on which single quantity?</p>",
+     "answers": [
+      {
+       "text": "The pressure of the gas"
+      },
+      {
+       "text": "The volume of the container"
+      },
+      {
+       "text": "The absolute (Kelvin) temperature",
+       "correct": true
+      },
+      {
+       "text": "The molar mass of the gas"
+      }
+     ],
+     "feedback_general": "<p>Postulate 5 of the kinetic-molecular theory: average kinetic energy is set by the absolute temperature alone. That is why all gases at the same temperature share the same average kinetic energy.</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 1.67,
+     "text": "<p>At the same temperature, a helium atom (4.00 g/mol) moves <strong>faster on average</strong> than an oxygen molecule (32.00 g/mol).</p>",
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False"
+      }
+     ],
+     "feedback_general": "<p>Same temperature means same average kinetic energy. Since kinetic energy is ½mv², the lighter helium atom must move faster than the heavier oxygen molecule to carry the same energy.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>What is the difference between <strong>diffusion</strong> and <strong>effusion</strong>?</p>",
+     "answers": [
+      {
+       "text": "Diffusion is the spreading of one gas through another; effusion is gas escaping through a tiny pinhole",
+       "correct": true
+      },
+      {
+       "text": "Diffusion happens only in liquids; effusion happens only in gases"
+      },
+      {
+       "text": "Diffusion is for heavy gases; effusion is for light gases"
+      },
+      {
+       "text": "They are two words for exactly the same process"
+      }
+     ],
+     "feedback_general": "<p>Diffusion is one gas mixing through another (perfume crossing a room); effusion is gas particles escaping one at a time through a small hole (a balloon slowly deflating). Both go faster for lighter gases.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>Using Graham's law, rate₁/rate₂ = √(M₂/M₁), how many times <strong>faster</strong> does helium (He, 4.00 g/mol) effuse than oxygen (O₂, 32.00 g/mol)?</p>",
+     "answers": [
+      {
+       "text": "8.00"
+      },
+      {
+       "text": "2.83",
+       "correct": true
+      },
+      {
+       "text": "0.354"
+      },
+      {
+       "text": "1.41"
+      }
+     ],
+     "feedback_general": "<p>rate(He)/rate(O₂) = √(M_O₂ / M_He) = √(32.00/4.00) = √8.00 = 2.83. The lighter gas is faster, so the ratio is greater than 1.</p>"
+    },
+    {
+     "type": "matching",
+     "text": "<p>Match each gas law to <strong>why</strong> the kinetic-molecular theory says it happens.</p>",
+     "points": 1.67,
+     "answers": [
+      {
+       "left": "Boyle's law (smaller volume → higher pressure)",
+       "right": "Particles reach the walls sooner, so more collisions per second"
+      },
+      {
+       "left": "Charles's / Gay-Lussac's law (higher temperature → higher pressure or volume)",
+       "right": "Faster particles strike the walls harder and more often"
+      },
+      {
+       "left": "Dalton's law (total pressure = sum of partial pressures)",
+       "right": "Particles ignore one another, so each gas pushes as if alone"
+      }
+     ],
+     "distractors": [],
+     "feedback_general": "<p>The kinetic theory explains each measured law with a picture of moving particles — that is what makes it a <em>theory</em> (a mechanism) rather than just a <em>law</em> (a pattern).</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.65,
+     "text": "<p>Boyle measured his pressure–volume law more than a century before anyone could picture moving molecules. Which statement best describes the relationship between <strong>Boyle's law</strong> and the <strong>kinetic-molecular theory</strong>?</p>",
+     "answers": [
+      {
+       "text": "Boyle's law is just an unproven guess that the kinetic-molecular theory later replaced"
+      },
+      {
+       "text": "Boyle's law *describes* a measured pattern; the kinetic-molecular theory *explains why* that pattern happens",
+       "correct": true
+      },
+      {
+       "text": "The kinetic-molecular theory is less certain than Boyle's law because it is \"only a theory\""
+      },
+      {
+       "text": "Boyle's law and the kinetic-molecular theory are two names for the same thing"
+      }
+     ],
+     "feedback_general": "<p>A <strong>law</strong> reliably describes <em>what</em> happens (pressure doubles when volume halves); a <strong>theory</strong> supplies the <em>mechanism</em> that explains <em>why</em> — here, particles reaching the walls sooner when crowded. The theory is not a weaker law waiting to be promoted; it does more work, explaining many laws at once.</p>"
+    }
+   ]
+  },
+  {
+   "id": "q_m5_rc_6",
+   "title": "Reading Check 5.06 — Non-Ideal (Real) Gas Behavior",
+   "quiz_type": "assignment",
+   "group": "ag_practice",
+   "points": 10,
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "published": true,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>Under which conditions do <strong>real gases deviate most</strong> from the ideal gas law, PV = nRT?</p>",
+     "answers": [
+      {
+       "text": "Low pressure and high temperature"
+      },
+      {
+       "text": "High pressure and low temperature",
+       "correct": true
+      },
+      {
+       "text": "Low pressure and low temperature only"
+      },
+      {
+       "text": "Real gases never deviate from PV = nRT"
+      }
+     ],
+     "feedback_general": "<p>High pressure crowds the particles together (their own volume matters) and low temperature lets slow particles feel one another's attractions. These are the conditions near where a gas would condense to a liquid.</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 1.67,
+     "text": "<p>A gas behaves <strong>most like an ideal gas</strong> when it is spread out at low pressure and warmed to a high temperature.</p>",
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False"
+      }
+     ],
+     "feedback_general": "<p>Far apart and fast-moving, the particles' finite size and mutual attractions are negligible, so PV = nRT is at its most accurate. The model strains in the opposite corner — high pressure and low temperature.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>Which <strong>two assumptions</strong> of the ideal-gas model fail in real gases?</p>",
+     "answers": [
+      {
+       "text": "That particles move and that they collide"
+      },
+      {
+       "text": "That gases fill their container and that they have mass"
+      },
+      {
+       "text": "That particles have no volume and that they have no attraction for one another",
+       "correct": true
+      },
+      {
+       "text": "That temperature is measured in kelvins and that pressure is measured in atm"
+      }
+     ],
+     "feedback_general": "<p>The ideal model treats particles as volumeless points that ignore each other. Real particles do take up space (matters at high pressure) and do attract one another (matters at low temperature).</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>The <strong>van der Waals</strong> corrections to the ideal gas law do which of the following?</p>",
+     "answers": [
+      {
+       "text": "Replace PV = nRT with a completely unrelated equation"
+      },
+      {
+       "text": "Add a volume correction (for particle size) and a pressure correction (for attractions)",
+       "correct": true
+      },
+      {
+       "text": "Apply only to ideal gases, never to real gases"
+      },
+      {
+       "text": "Remove the need to convert temperature to kelvins"
+      }
+     ],
+     "feedback_general": "<p>Van der Waals kept PV = nRT as the backbone and added a volume correction (the space particles occupy) and a pressure correction (for the attractions). Both fade to nearly zero at low pressure and high temperature, so the equation reduces to the ideal gas law there.</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 1.67,
+     "text": "<p>The fact that the ideal gas law is \"not perfectly true\" means it is a <strong>bad model</strong> that scientists should discard.</p>",
+     "answers": [
+      {
+       "text": "True"
+      },
+      {
+       "text": "False",
+       "correct": true
+      }
+     ],
+     "feedback_general": "<p>False. Every model is a simplification. The ideal gas law is excellent over a huge useful range and even tells you in advance where it will fail (high pressure, low temperature). Knowing a model's limits is part of understanding it — not a reason to throw it away.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.65,
+     "text": "<p>Two gases are held under identical <strong>high-pressure, low-temperature</strong> conditions. Gas X is made of large molecules with strong attractions for one another; Gas Y is helium (tiny atoms with very weak attractions). Which gas will <strong>deviate more</strong> from the ideal gas law, and why?</p>",
+     "answers": [
+      {
+       "text": "Gas Y, because lighter atoms always move faster and break the ideal assumptions"
+      },
+      {
+       "text": "Gas X, because its larger particle volume and stronger attractions make the two failing assumptions matter more",
+       "correct": true
+      },
+      {
+       "text": "They deviate equally, because deviation depends only on pressure and temperature, not on the gas"
+      },
+      {
+       "text": "Neither — helium and large molecules both behave perfectly ideally under all conditions"
+      }
+     ],
+     "feedback_general": "<p>Deviation comes from the two real properties the ideal model ignores: particle volume and intermolecular attraction. Gas X has <em>more</em> of both, so its behavior departs further from PV = nRT. Helium's tiny, weakly-attracting atoms need almost no correction — which is exactly why it stays nearly ideal even when crowded and cooled.</p>"
+    }
+   ]
+  },
+  {
+   "id": "q_m5_rc_7",
+   "title": "Reading Check 5.07 — Energy Basics & Calorimetry",
+   "quiz_type": "assignment",
+   "group": "ag_practice",
+   "points": 10,
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "published": true,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>Which statement correctly distinguishes <strong>heat</strong> from <strong>temperature</strong>?</p>",
+     "answers": [
+      {
+       "text": "Heat and temperature are two words for the same quantity."
+      },
+      {
+       "text": "Temperature is energy in transit; heat is the average particle motion."
+      },
+      {
+       "text": "Temperature is the average kinetic energy of particles; heat is energy that flows from a warmer object to a cooler one.",
+       "correct": true
+      },
+      {
+       "text": "Heat always flows from a cooler object to a warmer one."
+      }
+     ],
+     "feedback_general": "<p>Temperature is a property a sample <em>has</em> (average particle motion); heat is energy <em>in transit</em>, always flowing hot → cold until thermal equilibrium.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>How much heat is needed to warm <strong>50.0 g of water from 20.0 °C to 80.0 °C</strong>? (c = 4.184 J·g⁻¹·°C⁻¹)</p>",
+     "answers": [
+      {
+       "text": "4,184 J"
+      },
+      {
+       "text": "12,552 J",
+       "correct": true
+      },
+      {
+       "text": "251 J"
+      },
+      {
+       "text": "20,920 J"
+      }
+     ],
+     "feedback_general": "<p>q = m·c·ΔT = (50.0)(4.184)(80.0 − 20.0) = (50.0)(4.184)(60.0) = 12,552 J ≈ 12.6 kJ.</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 1.67,
+     "text": "<p>A process that <strong>absorbs</strong> energy from its surroundings, cooling them down, is <strong>endothermic</strong>.</p>",
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False"
+      }
+     ],
+     "feedback_general": "<p>Endothermic = energy <em>into</em> the system (surroundings cool). Exothermic = energy <em>out</em> of the system (surroundings warm).</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>In a coffee-cup calorimeter, a hot metal is dropped into cool water. By the first law (conservation of energy), the heat <strong>lost by the metal</strong> is best described as…</p>",
+     "answers": [
+      {
+       "text": "destroyed as the metal cools."
+      },
+      {
+       "text": "equal in size to the heat gained by the water (q_metal = −q_water).",
+       "correct": true
+      },
+      {
+       "text": "always larger than the heat gained by the water."
+      },
+      {
+       "text": "unrelated to the water's temperature change."
+      }
+     ],
+     "feedback_general": "<p>Energy is conserved: whatever heat leaves the metal (negative q) enters the water (positive q), equal in magnitude — heat lost by the metal = heat gained by the water.</p>"
+    },
+    {
+     "type": "matching",
+     "text": "<p>Match each symbol in <strong>q = m·c·ΔT</strong> to what it represents.</p>",
+     "points": 1.67,
+     "answers": [
+      {
+       "left": "q",
+       "right": "Heat, in joules"
+      },
+      {
+       "left": "m",
+       "right": "Mass of the sample, in grams"
+      },
+      {
+       "left": "c",
+       "right": "Specific heat (J·g⁻¹·°C⁻¹)"
+      },
+      {
+       "left": "ΔT",
+       "right": "Temperature change (T_final − T_initial), in °C"
+      }
+     ],
+     "distractors": [
+      "Specific heat (J",
+      "g⁻¹",
+      "°C⁻¹)"
+     ],
+     "feedback_general": "<p>q = m·c·ΔT. Always compute ΔT as final minus initial, and check that grams and degrees cancel, leaving joules.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.65,
+     "text": "<p>Equal 50.0 g pieces of two different metals, <strong>both heated to 100.0 °C</strong>, are dropped into identical cups each holding 100.0 g of water at 20.0 °C. <strong>Metal X</strong> warms its water to a final 28.0 °C; <strong>Metal Y</strong> warms its water to a final 24.0 °C. Which statement is best supported by this data?</p>",
+     "answers": [
+      {
+       "text": "Metal Y released more heat to its water than Metal X did."
+      },
+      {
+       "text": "Metal X has the larger specific heat: for the same mass, it delivered more heat to the water, so by q = m·c·ΔT its c must be greater.",
+       "correct": true
+      },
+      {
+       "text": "The two metals must have identical specific heats, since the setups were identical."
+      },
+      {
+       "text": "Conservation of energy was violated in the trial with Metal X."
+      }
+     ],
+     "feedback_general": "<p>Both metals cooled from 100 °C by a similar amount, and both masses are equal, so the difference is specific heat. Metal X drove the larger water temperature rise (bigger q_water), so it handed over more energy per gram per degree — the larger specific heat. Energy is conserved in both trials; q_metal = −q_water each time.</p>"
+    }
+   ]
+  },
+  {
+   "id": "q_m5_rc_8",
+   "title": "Reading Check 5.08 — Enthalpy & Bond Energies",
+   "quiz_type": "assignment",
+   "group": "ag_practice",
+   "points": 10,
+   "allowed_attempts": 2,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "published": true,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>The <strong>enthalpy change (ΔH)</strong> of a reaction is best described as…</p>",
+     "answers": [
+      {
+       "text": "the average kinetic energy of the reactant particles."
+      },
+      {
+       "text": "the heat released or absorbed by the reaction at constant pressure.",
+       "correct": true
+      },
+      {
+       "text": "the total mass of the products."
+      },
+      {
+       "text": "the temperature of the surroundings."
+      }
+     ],
+     "feedback_general": "<p>ΔH is the heat of a reaction at constant pressure — the everyday conditions of an open container, which is why a calorimeter can measure it.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>A reaction has <strong>ΔH = −183 kJ</strong>. This reaction is…</p>",
+     "answers": [
+      {
+       "text": "endothermic; it absorbs heat and cools its surroundings."
+      },
+      {
+       "text": "exothermic; it releases heat and warms its surroundings.",
+       "correct": true
+      },
+      {
+       "text": "neither; the energy is unchanged."
+      },
+      {
+       "text": "impossible, because ΔH cannot be negative."
+      }
+     ],
+     "feedback_general": "<p>A negative ΔH means the reaction releases energy — exothermic. The products sit lower in energy than the reactants, and the surroundings warm up.</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 1.67,
+     "text": "<p></p>",
+     "answers": [
+      {
+       "text": "True"
+      },
+      {
+       "text": "False",
+       "correct": true
+      }
+     ],
+     "feedback_general": "<p>It's the reverse. Breaking bonds <em>requires</em> energy (endothermic); forming bonds <em>releases</em> energy (exothermic). A reaction is exothermic when forming the product bonds returns more than breaking the reactant bonds cost.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.67,
+     "text": "<p>Estimate ΔH for <strong>H₂ + Cl₂ → 2 HCl</strong> using bond energies: H–H = 436, Cl–Cl = 243, H–Cl = 431 kJ/mol.</p>",
+     "answers": [
+      {
+       "text": "+183 kJ"
+      },
+      {
+       "text": "−183 kJ",
+       "correct": true
+      },
+      {
+       "text": "−862 kJ"
+      },
+      {
+       "text": "+679 kJ"
+      }
+     ],
+     "feedback_general": "<p>Broken: 436 + 243 = 679 kJ. Formed: 2 × 431 = 862 kJ. ΔH ≈ 679 − 862 = −183 kJ (exothermic).</p>"
+    },
+    {
+     "type": "matching",
+     "text": "<p>Match each term to its description.</p>",
+     "points": 1.67,
+     "answers": [
+      {
+       "left": "Exothermic reaction",
+       "right": "ΔH < 0; releases heat; products lower in energy"
+      },
+      {
+       "left": "Endothermic reaction",
+       "right": "ΔH > 0; absorbs heat; products higher in energy"
+      },
+      {
+       "left": "Bond energy",
+       "right": "Energy needed to break one mole of a particular bond"
+      },
+      {
+       "left": "ΔH ≈ Σ(broken) − Σ(formed)",
+       "right": "Estimating a reaction's enthalpy from bond energies"
+      }
+     ],
+     "distractors": [],
+     "feedback_general": "<p>Exothermic = negative ΔH (heat out); endothermic = positive ΔH (heat in); bond energy measures how much energy a bond stores; and you estimate ΔH as bonds broken minus bonds formed.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 1.65,
+     "text": "<p>In a certain reaction, breaking all the reactant bonds requires a total of <strong>800 kJ</strong>, and forming all the product bonds releases a total of <strong>950 kJ</strong>. Without reaching for the specific bonds, what can you conclude?</p>",
+     "answers": [
+      {
+       "text": "Endothermic, because breaking bonds always outweighs forming them."
+      },
+      {
+       "text": "Exothermic: forming the product bonds released more (950 kJ) than breaking the reactant bonds cost (800 kJ), so ΔH ≈ 800 − 950 = −150 kJ.",
+       "correct": true
+      },
+      {
+       "text": "Exothermic, with ΔH ≈ +150 kJ."
+      },
+      {
+       "text": "It cannot be classified without knowing which specific bonds are involved."
+      }
+     ],
+     "feedback_general": "<p>ΔH ≈ Σ(bonds broken) − Σ(bonds formed) = 800 − 950 = −150 kJ. A negative ΔH means the reaction releases energy overall — exothermic — because forming the products returned more energy than breaking the reactants cost. (C flips the sign; A and D ignore the numbers you were given.)</p>"
+    }
+   ]
+  },
+  {
+   "id": "q_m5_exam",
+   "title": "Module 5 Exam — Gas Laws & Thermochemistry (Lessons 5.01–5.08)",
+   "quiz_type": "assignment",
+   "group": "ag_assess",
+   "points": 100,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": false,
+   "published": true,
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "points": 4.35,
+     "text": "<p></p>",
+     "answers": [
+      {
+       "text": "Gas molecules attract one another strongly"
+      },
+      {
+       "text": "Gas molecules collide with the walls of the container, exerting force over an area",
+       "correct": true
+      },
+      {
+       "text": "Gas molecules have large volumes of their own"
+      },
+      {
+       "text": "Gases are heavier than liquids"
+      }
+     ],
+     "feedback_general": "<p>Pressure is force per unit area, and a gas's pressure comes from countless molecular collisions with the container walls. More frequent or more energetic collisions raise the pressure.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 4.35,
+     "text": "<p>Using <strong>1 atm = 760 mmHg = 101.3 kPa</strong>, the pressure <strong>2.0 atm</strong> is equal to:</p>",
+     "answers": [
+      {
+       "text": "380 mmHg"
+      },
+      {
+       "text": "1520 mmHg (and 202.6 kPa)",
+       "correct": true
+      },
+      {
+       "text": "760 mmHg"
+      },
+      {
+       "text": "50.7 kPa"
+      }
+     ],
+     "feedback_general": "<p>2.0 atm × 760 mmHg/atm = 1520 mmHg, and 2.0 × 101.3 kPa = 202.6 kPa. All three units describe the same physical pressure.</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 4.35,
+     "text": "<p>Torricelli's mercury barometer measures atmospheric pressure by the height of a mercury column the air can support — at sea level, about 760 mm.</p>",
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False"
+      }
+     ],
+     "feedback_general": "<p>True. Evangelista Torricelli's 1643 barometer is why a standard atmosphere is defined as a 760 mm column of mercury. The atmosphere pushes the mercury up the tube.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 4.35,
+     "text": "<p>A gas at <strong>1.0 atm</strong> occupies <strong>2.0 L.</strong> Compressed at constant temperature to <strong>0.50 L</strong>, its pressure becomes (Boyle's law, P₁V₁ = P₂V₂):</p>",
+     "answers": [
+      {
+       "text": "0.25 atm"
+      },
+      {
+       "text": "2.0 atm"
+      },
+      {
+       "text": "4.0 atm",
+       "correct": true
+      },
+      {
+       "text": "8.0 atm"
+      }
+     ],
+     "feedback_general": "<p>P₂ = (1.0)(2.0) ÷ 0.50 = 4.0 atm. Boyle's law: at constant T, pressure and volume are inversely proportional — quarter the volume, quadruple the pressure.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 4.35,
+     "text": "<p>A gas at <strong>1.0 atm and 300 K</strong> is heated at constant volume to <strong>450 K.</strong> Its new pressure (Gay-Lussac's law, P₁/T₁ = P₂/T₂) is:</p>",
+     "answers": [
+      {
+       "text": "0.67 atm"
+      },
+      {
+       "text": "1.5 atm",
+       "correct": true
+      },
+      {
+       "text": "2.0 atm"
+      },
+      {
+       "text": "450 atm"
+      }
+     ],
+     "feedback_general": "<p>P₂ = P₁ × T₂ ÷ T₁ = 1.0 × 450 ÷ 300 = 1.5 atm. At constant volume, pressure is directly proportional to absolute (kelvin) temperature.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 4.35,
+     "text": "<p>A rigid sealed canister of gas is left in a hot car, and its temperature climbs. Predict what happens to the pressure inside, and why:</p>",
+     "answers": [
+      {
+       "text": "Pressure drops, because the molecules slow down"
+      },
+      {
+       "text": "Pressure rises, because the molecules move faster and strike the walls harder and more often",
+       "correct": true
+      },
+      {
+       "text": "Pressure stays the same, because the volume cannot change"
+      },
+      {
+       "text": "Pressure rises, because the gas gains mass"
+      }
+     ],
+     "feedback_general": "<p>In a rigid container (constant V), raising the temperature speeds the molecules up, so they hit the walls harder and more frequently — pressure rises with absolute temperature (Gay-Lussac). No mass is added; the molecules just move faster.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 4.35,
+     "text": "<p>Using <strong>PV = nRT</strong> (R = 0.08206), how many <strong>moles</strong> of gas are in <strong>2.0 L at 1.0 atm and 273 K</strong>?</p>",
+     "answers": [
+      {
+       "text": "0.0446 mol"
+      },
+      {
+       "text": "0.0893 mol",
+       "correct": true
+      },
+      {
+       "text": "0.179 mol"
+      },
+      {
+       "text": "1.00 mol"
+      }
+     ],
+     "feedback_general": "<p>n = PV ÷ RT = (1.0)(2.0) ÷ [(0.08206)(273)] = 2.0 ÷ 22.4 = 0.0893 mol. (Note 2.0 L is one-eleventh of the 22.4 L a full mole would fill at STP.)</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 4.35,
+     "text": "<p>By Avogadro's principle, equal volumes of gases at the same temperature and pressure contain equal numbers of molecules — so for reacting gases, volume ratios equal mole ratios.</p>",
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False"
+      }
+     ],
+     "feedback_general": "<p>True. This is what lets you do gas stoichiometry directly in volumes when all gases share the same T and P, without converting to moles first.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 4.35,
+     "text": "<p>For <strong>2 H₂ + O₂ → 2 H₂O</strong> (all gases, same T and P), <strong>5.0 L of O₂</strong> produces what volume of <strong>H₂O vapor</strong>?</p>",
+     "answers": [
+      {
+       "text": "2.5 L"
+      },
+      {
+       "text": "5.0 L"
+      },
+      {
+       "text": "10.0 L",
+       "correct": true
+      },
+      {
+       "text": "20.0 L"
+      }
+     ],
+     "feedback_general": "<p>O₂ : H₂O is 1 : 2 by moles, hence 1 : 2 by volume. 5.0 L O₂ × 2 = 10.0 L H₂O vapor.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 4.35,
+     "text": "<p></p>",
+     "answers": [
+      {
+       "text": "0.224 L"
+      },
+      {
+       "text": "2.24 L",
+       "correct": true
+      },
+      {
+       "text": "4.48 L"
+      },
+      {
+       "text": "22.4 L"
+      }
+     ],
+     "feedback_general": "<p>10.0 g ÷ 100.09 g/mol = 0.0999 mol CaCO₃ → 0.0999 mol CO₂ × 22.4 L/mol = 2.24 L at STP. Grams → moles → liters of gas.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 4.35,
+     "text": "<p>A container holds <strong>N₂ at 0.60 atm</strong> and <strong>O₂ at 0.40 atm.</strong> By Dalton's law, the <strong>total pressure</strong> is:</p>",
+     "answers": [
+      {
+       "text": "0.24 atm"
+      },
+      {
+       "text": "0.50 atm"
+      },
+      {
+       "text": "1.00 atm",
+       "correct": true
+      },
+      {
+       "text": "0.20 atm"
+      }
+     ],
+     "feedback_general": "<p>P_total = P_N₂ + P_O₂ = 0.60 + 0.40 = 1.00 atm. Each gas contributes its partial pressure independently.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 4.35,
+     "text": "<p>A gas is collected <strong>over water at 25 °C</strong>; the total pressure is <strong>760 mmHg.</strong> The water vapor pressure at 25 °C is <strong>23.8 mmHg.</strong> The partial pressure of the <strong>dry collected gas</strong> is:</p>",
+     "answers": [
+      {
+       "text": "760 mmHg"
+      },
+      {
+       "text": "736.2 mmHg",
+       "correct": true
+      },
+      {
+       "text": "783.8 mmHg"
+      },
+      {
+       "text": "23.8 mmHg"
+      }
+     ],
+     "feedback_general": "<p>The collected gas is mixed with water vapor, so P_dry gas = P_total − P_water = 760 − 23.8 = 736.2 mmHg. You must subtract the water vapor's contribution.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 4.35,
+     "text": "<p>According to the <strong>kinetic-molecular theory</strong>, at a given temperature all gases have the same:</p>",
+     "answers": [
+      {
+       "text": "Molar mass"
+      },
+      {
+       "text": "Average molecular speed"
+      },
+      {
+       "text": "Average kinetic energy",
+       "correct": true
+      },
+      {
+       "text": "Volume per molecule"
+      }
+     ],
+     "feedback_general": "<p>Average kinetic energy depends only on absolute temperature, so all gases at the same T share the same average KE. Because KE = ½mv², lighter molecules must move faster to have the same KE.</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 4.35,
+     "text": "<p>A gas LAW (such as Boyle's law) is an empirical regularity discovered by measurement, while the kinetic-molecular THEORY is the model that explains <em>why</em> the laws hold.</p>",
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False"
+      }
+     ],
+     "feedback_general": "<p>True. The laws describe <em>what</em> gases do; the theory explains <em>why</em> in terms of moving particles. Distinguishing a measured law from the theory that explains it is part of the nature of science.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 4.35,
+     "text": "<p>Using Graham's law (rate₁/rate₂ = √(M₂/M₁)), compare the effusion of <strong>helium (4.00 g/mol)</strong> and <strong>oxygen (32.00 g/mol)</strong>:</p>",
+     "answers": [
+      {
+       "text": "O₂ effuses 2.83× faster than He"
+      },
+      {
+       "text": "He effuses 2.83× faster than O₂",
+       "correct": true
+      },
+      {
+       "text": "They effuse at the same rate"
+      },
+      {
+       "text": "He effuses 8× faster than O₂"
+      }
+     ],
+     "feedback_general": "<p>rate_He / rate_O₂ = √(32.00 ÷ 4.00) = √8 = 2.83. The lighter gas effuses faster; helium escapes through a small opening about 2.83 times faster than oxygen.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 4.35,
+     "text": "<p>Real gases deviate <strong>most</strong> from ideal-gas behavior (PV = nRT) under conditions of:</p>",
+     "answers": [
+      {
+       "text": "Low pressure and high temperature"
+      },
+      {
+       "text": "High pressure and low temperature",
+       "correct": true
+      },
+      {
+       "text": "Standard temperature and pressure"
+      },
+      {
+       "text": "Any condition equally"
+      }
+     ],
+     "feedback_general": "<p>At high pressure and low temperature, molecules are crowded and slow, so their own volume and their intermolecular attractions — both ignored by the ideal model — matter most. Under those conditions the ideal-gas law breaks down.</p>"
+    },
+    {
+     "type": "true_false",
+     "points": 4.35,
+     "text": "<p>The ideal-gas model assumes gas particles have <strong>no volume of their own</strong> and <strong>no attractions</strong> between them — assumptions that are good approximations only under some conditions.</p>",
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False"
+      }
+     ],
+     "feedback_general": "<p>True. These two simplifying assumptions make PV = nRT work beautifully at ordinary conditions and fail when molecules are crowded together (high P, low T). A model is useful precisely where its assumptions hold.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 4.35,
+     "text": "<p>Using <strong>q = mcΔT</strong> (c_water = 4.184 J·g⁻¹·°C⁻¹), how much heat is needed to warm <strong>50.0 g of water from 20.0 °C to 80.0 °C</strong>?</p>",
+     "answers": [
+      {
+       "text": "1,255 J"
+      },
+      {
+       "text": "12,552 J (≈ 12.6 kJ)",
+       "correct": true
+      },
+      {
+       "text": "209 J"
+      },
+      {
+       "text": "251,040 J"
+      }
+     ],
+     "feedback_general": "<p>q = (50.0 g)(4.184 J·g⁻¹·°C⁻¹)(80.0 − 20.0 °C) = 50.0 × 4.184 × 60.0 = 12,552 J ≈ 12.6 kJ. Heat scales with mass, specific heat, and the temperature change.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 4.35,
+     "text": "<p>A hot metal is dropped into cooler water in an insulated cup and they reach the same final temperature. By conservation of energy (the first law), the heat <strong>lost by the metal</strong> is:</p>",
+     "answers": [
+      {
+       "text": "Greater than the heat gained by the water"
+      },
+      {
+       "text": "Equal in magnitude and opposite in sign to the heat gained by the water (q_metal = −q_water)",
+       "correct": true
+      },
+      {
+       "text": "Zero, because the cup absorbs it all"
+      },
+      {
+       "text": "Equal to the temperature of the water"
+      }
+     ],
+     "feedback_general": "<p>In an ideal calorimeter, energy is conserved: all the heat the metal loses is the heat the water gains, so q_metal = −q_water. The books must balance — that is the first law of thermodynamics applied to calorimetry.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 4.35,
+     "text": "<p>For <strong>H₂ + Cl₂ → 2 HCl</strong>, estimate ΔH from bond energies (H–H 436, Cl–Cl 243, H–Cl 431 kJ/mol) using ΔH ≈ Σ(bonds broken) − Σ(bonds formed):</p>",
+     "answers": [
+      {
+       "text": "+183 kJ (endothermic)"
+      },
+      {
+       "text": "−183 kJ (exothermic)",
+       "correct": true
+      },
+      {
+       "text": "−862 kJ"
+      },
+      {
+       "text": "+679 kJ"
+      }
+     ],
+     "feedback_general": "<p>Bonds broken: 436 + 243 = 679 kJ. Bonds formed: 2 × 431 = 862 kJ. ΔH ≈ 679 − 862 = −183 kJ. A negative ΔH means the reaction releases energy — it is exothermic.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 4.35,
+     "text": "<p>A fixed amount of gas is held at constant temperature while its pressure and volume are varied. Plotted as <strong>pressure (y) against volume (x)</strong>, the data form a smooth curve that falls steeply and then levels off, and in every measured pair the <strong>product P × V stays constant.</strong> Which statement is the best evidence-based interpretation of this graph?</p>",
+     "answers": [
+      {
+       "text": "Pressure and volume are directly proportional, so the graph is a straight line through the origin"
+      },
+      {
+       "text": "Pressure and volume are inversely proportional (P × V = constant) — this is Boyle's law",
+       "correct": true
+      },
+      {
+       "text": "Pressure does not depend on volume at all"
+      },
+      {
+       "text": "The gas must be behaving non-ideally"
+      }
+     ],
+     "feedback_general": "<p>A curve on which the product P × V is constant is the signature of an <strong>inverse</strong> relationship — Boyle's law. A <em>direct</em> proportion would plot as a straight line through the origin, not a falling curve. Reading the constant-product pattern from the graph is how the law is justified from evidence.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 4.35,
+     "text": "<p>A student's coffee-cup calorimetry data give a metal specific heat of <strong>0.383 J·g⁻¹·°C⁻¹</strong>, just below copper's accepted value of <strong>0.385.</strong> A classmate claims the slightly low result \"proves some energy was destroyed in the cup.\" Which is the best <strong>evidence-based</strong> response?</p>",
+     "answers": [
+      {
+       "text": "The classmate is right — energy was destroyed, so the first law does not apply to real experiments"
+      },
+      {
+       "text": "Energy was conserved; some heat also warmed the cup and escaped to the air, so the water captured slightly less than the metal released — making the calculated specific heat come out a little low",
+       "correct": true
+      },
+      {
+       "text": "The result is low because the metal cannot be copper"
+      },
+      {
+       "text": "The thermometer added energy to the water, raising the specific heat"
+      }
+     ],
+     "feedback_general": "<p>Energy is never destroyed (first law). In a real coffee-cup calorimeter some heat leaks to the cup and the surrounding air, so the water gains slightly <strong>less</strong> than the metal loses. A smaller measured q_water yields a slightly <strong>low</strong> specific heat — exactly the small gap between 0.383 and the accepted 0.385 for copper. The evidence supports conservation of energy <em>plus</em> real-world heat loss, not the destruction of energy.</p>"
+    },
+    {
+     "type": "multiple_choice",
+     "points": 4.3,
+     "text": "<p>A fixed amount of gas is held at <strong>constant pressure</strong> while its temperature (in kelvin) and volume are recorded: Which relationship do these data support, and what is the key reasoning?</p>",
+     "answers": [
+      {
+       "text": "Volume is inversely proportional to temperature, because both are changing"
+      },
+      {
+       "text": "Volume is directly proportional to absolute (kelvin) temperature — the ratio V/T is constant (0.005 L/K), so doubling the kelvin temperature doubles the volume (Charles's law)",
+       "correct": true
+      },
+      {
+       "text": "Volume does not depend on temperature"
+      },
+      {
+       "text": "The relationship only holds if temperature is measured in degrees Celsius"
+      }
+     ],
+     "feedback_general": "<p>In every row V ÷ T = 0.005 L/K (1.0/200, 2.0/400, 3.0/600). A constant ratio means volume and <strong>kelvin</strong> temperature are directly proportional — Charles's law. Doubling the absolute temperature (200 → 400 K) doubles the volume (1.0 → 2.0 L). The reasoning only works in kelvin; Celsius would give a false ratio.</p>"
+    }
+   ]
+  }
+ ],
  "discussions": [],
  "files": [],
  "modules": [
@@ -117,105 +2066,266 @@
    "published": true,
    "items": [
     {
+     "type": "header",
+     "title": "Week 1"
+    },
+    {
      "type": "page",
      "ref": "p_m5_l01_lesson",
      "indent": 0,
-     "completion": "must_mark_done"
+     "completion": "must_mark_done",
+     "week": 1
     },
     {
      "type": "page",
      "ref": "p_m5_l01_guide",
      "indent": 1,
-     "completion": "must_view"
+     "completion": "must_view",
+     "week": 1
+    },
+    {
+     "type": "quiz",
+     "ref": "q_m5_rc_1",
+     "week": 1
     },
     {
      "type": "page",
      "ref": "p_m5_l02_lesson",
      "indent": 0,
-     "completion": "must_mark_done"
+     "completion": "must_mark_done",
+     "week": 1
     },
     {
      "type": "page",
      "ref": "p_m5_l02_guide",
      "indent": 1,
-     "completion": "must_view"
+     "completion": "must_view",
+     "week": 1
+    },
+    {
+     "type": "quiz",
+     "ref": "q_m5_rc_2",
+     "week": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m5_w1_handson",
+     "week": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m5_w1_vr",
+     "week": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m5_w1_vr_alt",
+     "week": 1
+    },
+    {
+     "type": "header",
+     "title": "Week 2"
     },
     {
      "type": "page",
      "ref": "p_m5_l03_lesson",
      "indent": 0,
-     "completion": "must_mark_done"
+     "completion": "must_mark_done",
+     "week": 2
     },
     {
      "type": "page",
      "ref": "p_m5_l03_guide",
      "indent": 1,
-     "completion": "must_view"
+     "completion": "must_view",
+     "week": 2
+    },
+    {
+     "type": "quiz",
+     "ref": "q_m5_rc_3",
+     "week": 2
     },
     {
      "type": "page",
      "ref": "p_m5_l04_lesson",
      "indent": 0,
-     "completion": "must_mark_done"
+     "completion": "must_mark_done",
+     "week": 2
     },
     {
      "type": "page",
      "ref": "p_m5_l04_guide",
      "indent": 1,
-     "completion": "must_view"
+     "completion": "must_view",
+     "week": 2
+    },
+    {
+     "type": "quiz",
+     "ref": "q_m5_rc_4",
+     "week": 2
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m5_w2_handson",
+     "week": 2
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m5_w2_vr",
+     "week": 2
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m5_w2_vr_alt",
+     "week": 2
+    },
+    {
+     "type": "quiz",
+     "ref": "q_m5_checkpoint_1",
+     "week": 2
+    },
+    {
+     "type": "header",
+     "title": "Week 3"
     },
     {
      "type": "page",
      "ref": "p_m5_l05_lesson",
      "indent": 0,
-     "completion": "must_mark_done"
+     "completion": "must_mark_done",
+     "week": 3
     },
     {
      "type": "page",
      "ref": "p_m5_l05_guide",
      "indent": 1,
-     "completion": "must_view"
+     "completion": "must_view",
+     "week": 3
+    },
+    {
+     "type": "quiz",
+     "ref": "q_m5_rc_5",
+     "week": 3
     },
     {
      "type": "page",
      "ref": "p_m5_l06_lesson",
      "indent": 0,
-     "completion": "must_mark_done"
+     "completion": "must_mark_done",
+     "week": 3
     },
     {
      "type": "page",
      "ref": "p_m5_l06_guide",
      "indent": 1,
-     "completion": "must_view"
+     "completion": "must_view",
+     "week": 3
+    },
+    {
+     "type": "quiz",
+     "ref": "q_m5_rc_6",
+     "week": 3
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m5_w3_handson",
+     "week": 3
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m5_w3_vr",
+     "week": 3
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m5_w3_vr_alt",
+     "week": 3
+    },
+    {
+     "type": "header",
+     "title": "Week 4"
     },
     {
      "type": "page",
      "ref": "p_m5_l07_lesson",
      "indent": 0,
-     "completion": "must_mark_done"
+     "completion": "must_mark_done",
+     "week": 4
     },
     {
      "type": "page",
      "ref": "p_m5_l07_guide",
      "indent": 1,
-     "completion": "must_view"
+     "completion": "must_view",
+     "week": 4
+    },
+    {
+     "type": "quiz",
+     "ref": "q_m5_rc_7",
+     "week": 4
     },
     {
      "type": "page",
      "ref": "p_m5_l08_lesson",
      "indent": 0,
-     "completion": "must_mark_done"
+     "completion": "must_mark_done",
+     "week": 4
     },
     {
      "type": "page",
      "ref": "p_m5_l08_guide",
      "indent": 1,
-     "completion": "must_view"
+     "completion": "must_view",
+     "week": 4
+    },
+    {
+     "type": "quiz",
+     "ref": "q_m5_rc_8",
+     "week": 4
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m5_w4_handson",
+     "week": 4
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m5_w4_vr",
+     "week": 4
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m5_w4_vr_alt",
+     "week": 4
+    },
+    {
+     "type": "header",
+     "title": "Wrap-Up"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m5_writing",
+     "week": 4
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m5_vr_project",
+     "week": 4
+    },
+    {
+     "type": "assignment",
+     "ref": "a_m5_vr_project_alt",
+     "week": 4
+    },
+    {
+     "type": "quiz",
+     "ref": "q_m5_exam",
+     "week": 4
     }
    ]
   }
  ],
  "source": {
-  "note": "lesson-sparkle rebuilds of 8 lesson pages, generated by 04_Package/make_sparkle_kit_specs.py from 06_Sparkle/module-05. Pages are iframes to https://optimaondemand.github.io/hs-chemistry-1-honors/sparkle/, so re-pushing the Pages repo updates every imported course without a kit rebuild. Pages only by design: this is an alternate presentation of lessons that ship in 2003350-s2, and the reading checks, hands-on work and exams stay there rather than being duplicated into a second gradebook. Source pages re-poured: 03_Develop/module-05/week-01/lesson-1.html, 03_Develop/module-05/week-01/lesson-2.html, 03_Develop/module-05/week-02/lesson-1.html, 03_Develop/module-05/week-02/lesson-2.html, 03_Develop/module-05/week-03/lesson-1.html, 03_Develop/module-05/week-03/lesson-2.html, 03_Develop/module-05/week-04/lesson-1.html, 03_Develop/module-05/week-04/lesson-2.html."
+  "note": "lesson-sparkle rebuilds of 8 lesson pages, generated by 04_Package/make_sparkle_kit_specs.py from 06_Sparkle/module-05. Pages are iframes to https://optimaondemand.github.io/hs-chemistry-1-honors/sparkle/, so re-pushing the Pages repo updates every imported course without a kit rebuild. Module 5 of the semester kit with its lesson pages swapped for the sparkle versions; graded items copied from the semester kit under the same ids, so a teacher who takes both versions gets each item once. Source pages re-poured: 03_Develop/module-05/week-01/lesson-1.html, 03_Develop/module-05/week-01/lesson-2.html, 03_Develop/module-05/week-02/lesson-1.html, 03_Develop/module-05/week-02/lesson-2.html, 03_Develop/module-05/week-03/lesson-1.html, 03_Develop/module-05/week-03/lesson-2.html, 03_Develop/module-05/week-04/lesson-1.html, 03_Develop/module-05/week-04/lesson-2.html."
  }
 }
