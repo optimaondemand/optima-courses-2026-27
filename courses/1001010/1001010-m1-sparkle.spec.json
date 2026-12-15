@@ -1,0 +1,2962 @@
+{
+ "course": {
+  "title": "M/J Language Arts 1 · St. George and the Dragon · Sparkle",
+  "code": "1001010",
+  "default_view": "wiki",
+  "weighted": true
+ },
+ "assignment_groups": [
+  {
+   "id": "sg_ag_homework",
+   "title": "Homework and Completion",
+   "weight": 60
+  },
+  {
+   "id": "sg_ag_projects",
+   "title": "Projects and Assessments",
+   "weight": 40
+  }
+ ],
+ "rubrics": [
+  {
+   "id": "sg_r_rr1",
+   "title": "Recorded Reading & Reflection 1 Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Set-up and context",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Names where the passage comes from, and two sentences say accurately what happens in it.",
+       "points": 5.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Location named, but the two sentences are vague or describe the wrong thing.",
+       "points": 2.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No set-up.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Accuracy of reading",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Reads the passage as written. Unfamiliar words and names are attempted and pronounced clearly.",
+       "points": 5.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Frequent misreadings, or lines skipped.",
+       "points": 2.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Passage not read, or far under length.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Pace, volume, and expression",
+     "long_description": "",
+     "points": 8,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Steady pace a listener can follow. Audible throughout. Phrasing and emphasis match what the sentence means.",
+       "points": 8.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Rushed, flat, or hard to hear in places.",
+       "points": 4.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Inaudible or unintelligible.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "The response",
+     "long_description": "",
+     "points": 7,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Completes the chosen response and points at something specific in the passage just read, not at the story in general.",
+       "points": 7.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Starts the response but stays general, or answers only part of it.",
+       "points": 3.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No response after the reading.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sg_r_forum",
+   "title": "All-Class Forum: One Life Against the Estate Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Initial post: position and evidence",
+     "long_description": "",
+     "points": 10,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Takes a position up front, names a specific moment, and answers the strongest objection.",
+       "points": 10.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Answers partly, or the evidence is general rather than a named moment.",
+       "points": 5.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No initial post.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Weighing the two principles",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "States both principles in the student's own words and gives each its strongest form, including the one being argued against.",
+       "points": 5.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Names both but caricatures the one being argued against, or states only one.",
+       "points": 2.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Does not engage the competing principles.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Reasoning about a reason",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Names what is actually wrong with one of Regina's two reasons: it goes after the person rather than the point, or it treats powerful connections as proof.",
+       "points": 3.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Identifies the reason as bad without saying what is wrong with it.",
+       "points": 1.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Step skipped.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Two replies",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Both replies engage a classmate's actual reasoning by adding, challenging, or asking.",
+       "points": 5.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "One substantive reply, or two thin ones.",
+       "points": 2.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No replies.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Conduct and writing",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Complete sentences, on topic, courteous.",
+       "points": 2.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Off topic or discourteous.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sg_r_rr2",
+   "title": "Recorded Reading & Reflection 2 Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Set-up and context",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Names where the passage comes from, and two sentences say accurately what happens in it.",
+       "points": 5.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Location named, but the two sentences are vague or describe the wrong thing.",
+       "points": 2.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No set-up.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Accuracy of reading",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Reads the passage as written. Unfamiliar words and names are attempted and pronounced clearly.",
+       "points": 5.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Frequent misreadings, or lines skipped.",
+       "points": 2.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Passage not read, or far under length.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Pace, volume, and expression",
+     "long_description": "",
+     "points": 8,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Steady pace a listener can follow. Audible throughout. Phrasing and emphasis match what the sentence means.",
+       "points": 8.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Rushed, flat, or hard to hear in places.",
+       "points": 4.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Inaudible or unintelligible.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "The response",
+     "long_description": "",
+     "points": 7,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Completes the chosen response and points at something specific in the passage just read, not at the story in general.",
+       "points": 7.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Starts the response but stays general, or answers only part of it.",
+       "points": 3.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No response after the reading.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sg_r_project",
+   "title": "The St. George Time Capsule Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Understanding of the material",
+     "long_description": "the capsule shows real command of the novel: the six-panel arc, the remembered character's beliefs and motivations, and specific events.",
+     "points": 30,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "All three parts show deep, accurate knowledge of the novel; the character is genuinely inhabited; events are precise.",
+       "points": 30.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Solid, accurate knowledge across the parts; the character's perspective is clear; events mostly specific.",
+       "points": 20.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Partial or general knowledge; the character is described more than inhabited; few specific events.",
+       "points": 10.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Little command of the novel; vague, inaccurate, or missing parts.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Quality of reasoning",
+     "long_description": "the letter takes a position on the character, fairly weighs the opposing reading, and supports it with at least three specific novel moments.",
+     "points": 30,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Position is clear and earned; opposing reading stated fairly, then answered; 3+ specific moments drive the argument; closes with a genuine question.",
+       "points": 30.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Clear position; some weighing of alternatives; 3 moments cited; a question posed.",
+       "points": 20.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Position present but thin; little weighing of alternatives; fewer than 3 moments; generic question.",
+       "points": 10.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Summary rather than argument; no real position; no question.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Clarity & precision of expression",
+     "long_description": "language is controlled and vivid: 6+ vocabulary words from 2+ weeks, a complex sentence per paragraph, one original simile, correct mechanics; the capsule is complete and in order.",
+     "points": 25,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "All language requirements met naturally; prose is clear and lively; all six panels, the memorial and the letter are in place and in order.",
+       "points": 25.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Requirements largely met; prose clear; minor mechanical issues or a panel thin.",
+       "points": 17.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Some requirements missing; prose uneven; mechanical errors or missing pieces interfere.",
+       "points": 8.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Requirements unmet; prose unclear; capsule incomplete or disorganized.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Intellectual honesty",
+     "long_description": "the capsule is the student's own reading, true to the text; evidence is real and represented fairly; the chosen perspective is taken seriously rather than mocked or invented.",
+     "points": 15,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Reading is clearly the student's own and grounded in the text; evidence is accurate and fairly used; the character's view is engaged seriously.",
+       "points": 15.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Honest, text-grounded reading; evidence accurate; perspective treated fairly.",
+       "points": 10.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Reading leans on cliché or unsupported claims; some evidence loose or misattributed.",
+       "points": 5.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Claims untethered from the text; evidence absent, invented, or misrepresented.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [],
+ "assignments": [
+  {
+   "id": "sg_a_w1_l1",
+   "title": "Week 1 · Lesson 1: A Soldier of Rome",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w1-lesson1-soldier-of-rome.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w1_l2",
+   "title": "Week 1 · Lesson 2: His Father's House",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w1-lesson2-fathers-house.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w1_l3",
+   "title": "Week 1 · Lesson 3: The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w1-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w1_l4",
+   "title": "Week 1 · Lesson 4: Duty and Rank",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w1-lesson4-duty-and-rank.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w2_l1",
+   "title": "Week 2 · Lesson 1: Pulled Two Ways",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w2-lesson1-pulled-two-ways.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w2_l2",
+   "title": "Week 2 · Lesson 2: Signs Ahead",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w2-lesson2-signs-ahead.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w2_l3",
+   "title": "Week 2 · Lesson 3: The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w2-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w2_l4",
+   "title": "Week 2 · Lesson 4: Side by Side",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w2-lesson4-side-by-side.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w3_l1",
+   "title": "Week 3 · Lesson 1: Pictures Made of Words",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w3-lesson1-pictures-of-words.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w3_l2",
+   "title": "Week 3 · Lesson 2: The Feeling of a Place",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w3-lesson2-feeling-of-place.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w3_l3",
+   "title": "Week 3 · Lesson 3: The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w3-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w3_l4",
+   "title": "Week 3 · Lesson 4: Quiet Courage",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w3-lesson4-quiet-courage.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w4_l1",
+   "title": "Week 4 · Lesson 1: More Than Itself",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w4-lesson1-more-than-itself.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w4_l2",
+   "title": "Week 4 · Lesson 2: Where a Story Turns",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w4-lesson2-where-it-turns.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w4_l3",
+   "title": "Week 4 · Lesson 3: The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w4-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w4_l4",
+   "title": "Week 4 · Lesson 4: What Changes, What Stays",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w4-lesson4-what-changes.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w5_l1",
+   "title": "Week 5 · Lesson 1: Stretching Time",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w5-lesson1-stretching-time.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w5_l2",
+   "title": "Week 5 · Lesson 2: The Highest Point",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w5-lesson2-highest-point.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w5_l3",
+   "title": "Week 5 · Lesson 3: The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w5-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w5_l4",
+   "title": "Week 5 · Lesson 4: What It Stands For",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w5-lesson4-what-it-stands.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w6_l1",
+   "title": "Week 6 · Lesson 1: What Courage Asks Next",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w6-lesson1-courage-asks-next.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w6_l2",
+   "title": "Week 6 · Lesson 2: How a Story Ends",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w6-lesson2-how-story-ends.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w6_l3",
+   "title": "Week 6 · Lesson 3: The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w6-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_w6_l4",
+   "title": "Week 6 · Lesson 4: The Capsule Sealed",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/w6-lesson4-capsule-sealed.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "sg_a_rr1",
+   "title": "Recorded Reading & Reflection 1",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#4A1832;border-bottom:5px solid #C8902E;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Recorded Reading &amp; Reflection 1</span><div style=\"color:#F6EEF1;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; St. George and the Dragon &middot; Week 3</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">25 points</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">Record or upload</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">2 attempts</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">Audio is enough</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">The Playhouse · Episode 1</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">An audio drama. You perform one scene from <em>St. George and the Dragon</em>, then step out as the director and explain one choice you made.</div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\"><strong>FORMAT</strong> Audio drama, single performer · <strong>VOICE</strong> One performer. Yours. Voices may differ by character. · <strong>SUBJECT</strong> St. George and the Dragon</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Choose your scene</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">Choose <strong>300 to 500 words</strong> from <strong>Chapters 1 to 9</strong>, read as written, from your own copy. Count it before you record. Read it out loud twice before you press record: the first time finds the words you stumble on, the second decides where the sentences breathe.</div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">Chapters 1 to 9 cover the leave, the ride home, the feast at Lucius's estate, the first meeting with the dragon, and the night Agathon tells him not to sacrifice. The dragon's own speech in Chapter 6 reads well aloud, and so does the singing in the shed in Chapter 7.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Run sheet</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">01</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Introduction &middot; <span style=\"font-size:13px;color:#5E4A52;\">:20 to :30</span></div><div style=\"font-size:14.5px;color:#22161B;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">Name the book and the chapters, and say what happens immediately before the scene.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">02</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">The performance &middot; <span style=\"font-size:13px;color:#5E4A52;\">1:30 to 2:30</span></div><div style=\"font-size:14.5px;color:#22161B;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">Read the passage aloud, as written.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">03</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Director's note &middot; <span style=\"font-size:13px;color:#5E4A52;\">1:00 to 2:00</span></div><div style=\"font-size:14.5px;color:#22161B;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">One angle from the three below.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">04</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Sign-off &middot; <span style=\"font-size:13px;color:#5E4A52;\">:10</span></div><div style=\"font-size:14.5px;color:#22161B;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">Close the episode. One sentence.</div></div></td></tr></tbody></table><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">Opening line you may use: <em>The Playhouse. This is ______, Chapter ______. Just before this, ______.</em> Other wording is fine if it gives the same facts.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">03 · Choose one angle</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 10px 0;\"><span style=\"font-size:17px;color:#8A5A12;\"><strong>A</strong></span>&nbsp; <strong>The director's read.</strong> Answer at least two: What does this passage show about the character that you did not know before it? · Why did you choose this passage instead of another one? · Name one word the author chose here that a different word could not have done. What does it do? · What question does this passage leave you with? · How does this passage change your answer to the module question? · What did you notice reading it out loud that you had not noticed reading it silently?</div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 10px 0;\"><span style=\"font-size:17px;color:#8A5A12;\"><strong>B</strong></span>&nbsp; <strong>The case for a choice.</strong> Argue something debatable about the passage you just read, and take the side most listeners will not. Name the arguable thing. Say your position in one sentence. Point at the words. Answer the strongest objection.</div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 10px 0;\"><span style=\"font-size:17px;color:#8A5A12;\"><strong>C</strong></span>&nbsp; <strong>One line restaged.</strong> Rewind to one moment inside the passage and change it. Name the exact sentence. Say what happens instead. Say what the author's version does that yours does not, and whether you still prefer yours.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Submitting</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">Click <strong>Record / Upload Media</strong> and record straight into Canvas. If that will not work on your device, record with any voice recorder or phone and upload the file. Audio is enough. Video is allowed, never required.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Done when</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:30px;min-width:30px;color:#4A1832;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#22161B;line-height:1.55;padding:2px 0 13px 4px;\">My scene is from Chapters 1 to 9 and is 300 to 500 words.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#4A1832;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#22161B;line-height:1.55;padding:2px 0 13px 4px;\">Segment 01 names the chapter and what happens just before.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#4A1832;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#22161B;line-height:1.55;padding:2px 0 13px 4px;\">I read the whole scene aloud.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#4A1832;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#22161B;line-height:1.55;padding:2px 0 13px 4px;\">I gave one director's note (A, B or C) about the scene I just read.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#4A1832;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#22161B;line-height:1.55;padding:2px 0 13px 4px;\">I listened back to make sure I can be heard.</td></tr></tbody></table>",
+   "points": 25.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "media_recording,online_upload",
+   "allowed_extensions": "mp3,m4a,wav,mp4,mov,webm,ogg",
+   "rubric": "sg_r_rr1",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "week": 3,
+   "kind": "recorded-reading"
+  },
+  {
+   "id": "sg_a_rr2",
+   "title": "Recorded Reading & Reflection 2",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#4A1832;border-bottom:5px solid #C8902E;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Recorded Reading &amp; Reflection 2</span><div style=\"color:#F6EEF1;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; St. George and the Dragon &middot; Week 5</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">25 points</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">Record or upload</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">2 attempts</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">Audio is enough</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">The Playhouse</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">An audio drama. You perform a scene from <em>St. George and the Dragon</em>, then explain one choice you made in performing it.</div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">FORMAT: audio drama, single performer · VOICE: one performer, yours; voices may differ by character · SUBJECT: <em>St. George and the Dragon</em></div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Choose your scene</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">Choose <strong>300 to 500 words</strong> from <strong>Chapters 10 to 21</strong>, read from your own copy of the book. It must come from a different part of the book than your first recording. Count it before you record. Read it out loud twice before you press record: the first time finds the words you stumble on, the second decides where the sentences breathe.</div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">Good choices: the moment George sends the sheep back (Chapter 13), the dream in Chapter 16, the baptism and the new name (Chapter 19), or George's last talk with Pasikrates beside the horses (Chapter 20). Choose a passage that is about what people say and choose, not about the fighting.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Run sheet</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">01</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Introduction &middot; <span style=\"font-size:13px;color:#5E4A52;\">:20 to :30</span></div><div style=\"font-size:14.5px;color:#22161B;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">Name the book and the chapter, and say what happens just before the scene.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">02</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">The performance &middot; <span style=\"font-size:13px;color:#5E4A52;\">1:30 to 2:30</span></div><div style=\"font-size:14.5px;color:#22161B;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">Read the passage aloud, as written.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">03</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Director's note &middot; <span style=\"font-size:13px;color:#5E4A52;\">1:00 to 2:00</span></div><div style=\"font-size:14.5px;color:#22161B;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">One angle from the three below.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">04</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Sign-off &middot; <span style=\"font-size:13px;color:#5E4A52;\">:10</span></div><div style=\"font-size:14.5px;color:#22161B;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">Close the episode. One sentence.</div></div></td></tr></tbody></table><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">You can open like this (other wording is fine if it gives the same facts): <em>The Playhouse. This is St. George and the Dragon, Chapter ___. Just before this, ___.</em></div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">03 · Director's note: choose ONE</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 10px 0;\"><span style=\"font-size:17px;color:#8A5A12;\"><strong>A</strong></span>&nbsp; <strong>The director's read.</strong> Answer at least two: What does this passage show about the character that you did not know before it? Why did you choose this passage instead of another one? Name one word the author chose here that a different word could not have done. What question does this passage leave you with? How does this passage change your answer to the module question? What did you notice reading it out loud that you had not noticed reading it silently?</div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 10px 0;\"><span style=\"font-size:17px;color:#8A5A12;\"><strong>B</strong></span>&nbsp; <strong>The case for a choice.</strong> Argue something debatable about the passage, and take the side most listeners will not: name the arguable thing; say your position in one sentence; point at the words (you just read them aloud, so quote them back); answer the strongest objection.</div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 10px 0;\"><span style=\"font-size:17px;color:#8A5A12;\"><strong>C</strong></span>&nbsp; <strong>One line restaged.</strong> Name the exact sentence or moment you are changing; say what happens instead, so a listener can picture it; say what the author's version does that yours does not, and whether you still prefer yours.</div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">In this second recording, connect your note to somewhere <strong>earlier or later in Chapters 1 to 21</strong>, not only to the passage itself.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Recording and turning it in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">Click <strong>Record / Upload Media</strong> and record straight into this assignment. If that will not work on your device, record with any voice recorder or phone and upload the file. Audio is enough; video is allowed, never required. Listen back once to make sure you can be heard.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Done when</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\">My passage is from Chapters 10 to 21, 300 to 500 words, and not from the same part as my first recording.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\">I named the chapter and said what happens just before it.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\">I read the whole passage aloud.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\">I gave one director's note that points at something specific and connects to another part of the book.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\">I listened back.</td></tr></tbody></table>",
+   "points": 25.0,
+   "group": "sg_ag_homework",
+   "grading_type": "points",
+   "submission_types": "media_recording,online_upload",
+   "allowed_extensions": "mp3,m4a,wav,mp4,mov,webm,ogg",
+   "rubric": "sg_r_rr2",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "week": 5,
+   "kind": "recorded-reading"
+  },
+  {
+   "id": "sg_a_project",
+   "title": "The St. George Time Capsule",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#4A1832;border-bottom:5px solid #C8902E;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">The St. George Time Capsule</span><div style=\"color:#F6EEF1;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; St. George and the Dragon</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">100 points</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">One PDF</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">Optional recording</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">What you turn in</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">Your finished Time Capsule, as <strong>one PDF</strong>:</div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\"><strong>Part A · six panels:</strong> The World He Knows · The Dragon Appears · The Trials · The New Name · The Battle · What Remains. Each has a title, a moment, its chapter, a caption and one line on what changed.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\"><strong>Part B · the memorial:</strong> six to ten sentences in your chosen character's voice, in memory of the other.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\"><strong>Part C · the letter:</strong> \"Dear Future Student,\" four or five paragraphs in your chosen voice.</td></tr></tbody></table><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">The PDF you download at the end of the lesson where you finish your capsule holds all three parts. Upload that PDF here.</div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\"><strong>Optional:</strong> record yourself reading your memorial aloud and upload the audio file too.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">What the letter needs</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\">A position on the character your capsule remembers, with three moments from the book (one early, one middle, one late, by chapter).</td></tr><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\">The strongest other reading, stated fairly, then answered.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\">Six vocabulary words from at least two weeks of reading.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\">One complex sentence in each paragraph.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\">One simile of your own.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\">A real question at the end.</td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Done when</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:30px;min-width:30px;color:#4A1832;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#22161B;line-height:1.55;padding:2px 0 13px 4px;\">My PDF shows all six panels, my memorial and my letter.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#4A1832;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#22161B;line-height:1.55;padding:2px 0 13px 4px;\">My letter meets every requirement above.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#4A1832;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#22161B;line-height:1.55;padding:2px 0 13px 4px;\">I uploaded my PDF (and, if I chose, my recording).</td></tr></tbody></table>",
+   "points": 100.0,
+   "group": "sg_ag_projects",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf,mp3,m4a,wav",
+   "rubric": "sg_r_project",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "week": 6,
+   "kind": "module-project"
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "sg_q_w1_check",
+   "title": "Week 1 Language Check: Nouns and adjectives",
+   "quiz_type": "assignment",
+   "points": 20.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "group": "sg_ag_projects",
+   "published": true,
+   "week": 1,
+   "kind": "language-check",
+   "description": "<div data-ob=\"optima-brand-v2\" style=\"background:#4A1832;border-bottom:5px solid #C8902E;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Week 1 Language Check</span><div style=\"color:#F6EEF1;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; St. George and the Dragon &middot; Week 1</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">20 points</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">10 questions</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">Open-note</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">One attempt</span></div><span data-ob-end=\"optima-brand-v2\"></span><table style=\"border-collapse:collapse;width:100%;margin:18px 0 10px 0;\"><tbody><tr><td style=\"width:50%;background:#F6EEF1;border-top:4px solid #4A1832;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#8A5A12;line-height:1.4;margin:0 0 8px 0;\">Grammar &middot; 1 to 5</div><div style=\"font-size:20px;color:#4A1832;line-height:1.3;\">Nouns and adjectives</div></td><td style=\"width:12px;font-size:1px;\">&nbsp;</td><td style=\"width:50%;background:#F6EEF1;border-top:4px solid #4A1832;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#8A5A12;line-height:1.4;margin:0 0 8px 0;\">Words &middot; 6 to 10</div><div style=\"font-size:20px;color:#4A1832;line-height:1.3;\">This week&#8217;s words</div></td></tr></tbody></table><div style=\"font-size:14px;color:#5E4A52;line-height:1.65;margin:0 0 18px 0;\">Read each question carefully and choose the best answer.</div>",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word in this sentence is a <strong>proper noun</strong>? <em>The tribune rode his horse toward Galatia.</em></p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "tribune",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "horse",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Galatia",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "toward",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Galatia names one particular region, so it is a proper noun with a capital letter.",
+     "feedback_incorrect": "Tribune and horse are common nouns: any tribune, any horse. Toward is not a noun. Which word names one particular place?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>In the sentence <em>Demetrios kept a sparse tent,</em> which question does the adjective <strong>sparse</strong> answer about the tent?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "What kind?",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Which one?",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "How many?",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Whose?",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Sparse tells what the tent is like: what kind.",
+     "feedback_incorrect": "Sparse does not point to one tent among many or count tents. What is the tent like?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which adjective gives the most <strong>precise</strong> picture? <em>Regina sends Marcellus a ______ dragon armband.</em></p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "nice",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "special",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "silver",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "beautiful",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Silver tells exactly what it is made of. Nice, special and beautiful could describe almost anything.",
+     "feedback_incorrect": "Could that word describe a meal, a day or a song too? Choose the word that fits this armband.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word correctly completes the sentence? <em>Titus's estate was ______ than Lucius's estate.</em></p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "larger",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "largest",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "more larger",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "most large",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Two estates are compared, so use -er: larger.",
+     "feedback_incorrect": "Comparing two things takes -er or more, never both. -est and most are for three or more.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence uses capital letters correctly?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "around 300 a.d., Diocletian ruled the Roman Empire.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Around 300 A.D., diocletian ruled the roman Empire.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Around 300 A.D., Diocletian ruled the Roman Empire.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Around 300 a.d., Diocletian Ruled the Roman empire.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "The first word, the abbreviation A.D., the emperor's name and the Roman Empire all take capitals.",
+     "feedback_incorrect": "Check the first word, the abbreviation, the name and the name of the empire.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The Author's Note says some stories report that George died in <strong>obscurity</strong>. Obscurity means:</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "great fame across the empire",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "not being known or noticed",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a long and painful illness",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a far-off place in the desert",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Obscurity is the opposite of fame: nobody knew or noticed.",
+     "feedback_incorrect": "The Note sets this against confronting the emperor directly. Which meaning is the opposite of standing out?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>In Chapter 1, new officers punish married soldiers with loss of pay and even <strong>expulsion</strong> from the army. Expulsion means:</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "a long march as a punishment",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a public warning in front of others",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "being forced out",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a lower rank for one year",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Ex- means out: expulsion is being driven out of the army.",
+     "feedback_incorrect": "Think of the root: ex- (out) + pellere (to drive). What happens to the soldier?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Titus says Galerius is trying to <strong>eradicate</strong> Christians from the empire. Eradicate means:</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "to count and write down",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "to remove completely",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "to move to new lands",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "to train as soldiers",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Eradicate comes from the Latin for root: to get rid of something root and all.",
+     "feedback_incorrect": "Titus is angry about it and calls Galerius a fool. What would the plan do to the Christians in the army?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence uses <strong>prudent</strong> correctly?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "A prudent officer checks the road before he leads his men down it.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The prudent feast grew louder and wilder with every new jug the slaves carried in.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Kopto ran so prudent that the soldiers at the tent cheered for him.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The prudent of the estate was a large fountain in the courtyard.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Prudent means careful and wise, looking ahead: checking the road first is prudent.",
+     "feedback_incorrect": "Prudent describes a careful, wise person or choice. Is a loud feast careful? Can prudent name a thing?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>At Lucius's feast, the guests eat and drink <strong>voraciously</strong>. Which word means nearly the same as voraciously?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "carefully",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "hungrily",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "politely",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "sparingly",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Voraciously means very hungrily: the slaves run in and out with platters and jugs.",
+     "feedback_incorrect": "Sparingly is how Regina eats, the opposite. What are the guests doing as the jugs pile up?",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "sg_q_w2_check",
+   "title": "Week 2 Language Check: Verb tenses and weighing a reason",
+   "quiz_type": "assignment",
+   "points": 20.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "group": "sg_ag_projects",
+   "published": true,
+   "week": 2,
+   "kind": "language-check",
+   "description": "<div data-ob=\"optima-brand-v2\" style=\"background:#4A1832;border-bottom:5px solid #C8902E;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Week 2 Language Check</span><div style=\"color:#F6EEF1;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; St. George and the Dragon &middot; Week 2</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">20 points</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">10 questions</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">One attempt</span></div><span data-ob-end=\"optima-brand-v2\"></span><table style=\"border-collapse:collapse;width:100%;margin:18px 0 10px 0;\"><tbody><tr><td style=\"width:50%;background:#F6EEF1;border-top:4px solid #4A1832;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#8A5A12;line-height:1.4;margin:0 0 8px 0;\">Grammar &middot; 1 to 5</div><div style=\"font-size:20px;color:#4A1832;line-height:1.3;\">Verb tenses and weighing a reason</div></td><td style=\"width:12px;font-size:1px;\">&nbsp;</td><td style=\"width:50%;background:#F6EEF1;border-top:4px solid #4A1832;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#8A5A12;line-height:1.4;margin:0 0 8px 0;\">Words &middot; 6 to 10</div><div style=\"font-size:20px;color:#4A1832;line-height:1.3;\">This week&#8217;s words</div></td></tr></tbody></table><div style=\"font-size:14px;color:#5E4A52;line-height:1.65;margin:0 0 18px 0;\">Read each question carefully and choose the best answer.</div>",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence stays in one steady past tense?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Marcellus rode toward the cave, and Kopto refuses to walk any closer to it.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Marcellus rode toward the cave, and Kopto refused to go closer.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Marcellus rides toward the cave, and Kopto refused to go any closer.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Marcellus has ridden toward the cave, and Kopto refuses to go on.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Both verbs (<em>rode</em>, <em>refused</em>) are simple past; each other choice slips between past and present.",
+     "feedback_incorrect": "Both verbs (<em>rode</em>, <em>refused</em>) are simple past; each other choice slips between past and present.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p><em>Agathon has led the Christians on the estate in prayer.</em> What tense is <em>has led</em>?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Simple past",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Simple present",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Present perfect",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Present progressive",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>has</em> + the past participle <em>led</em> is present perfect: it began in the past and still matters now.",
+     "feedback_incorrect": "<em>has</em> + the past participle <em>led</em> is present perfect: it began in the past and still matters now.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p><em>Pasikrates managed the estate, and he gives orders to three slaves at once.</em> Which verb should change to keep the tense steady?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "gives",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "managed",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "orders",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Neither verb needs to change",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "The sentence begins in the past (<em>managed</em>), so <em>gives</em> should be <em>gave</em>. <em>Orders</em> is a noun here.",
+     "feedback_incorrect": "The sentence begins in the past (<em>managed</em>), so <em>gives</em> should be <em>gave</em>. <em>Orders</em> is a noun here.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The dragon tells Marcellus it once met Julius Caesar and talked with emperors, so he should trust what it says the Empire needs. What is wrong with that as a reason?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Julius Caesar lived long before Marcellus was born.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Meeting famous people does not show its claim is true.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "A creature like the dragon can never say anything true at all.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Marcellus had asked about Mark Antony, not about Julius Caesar.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Famous names stand in for a reason (\"Look who I know\"); nothing shows the claim is right. <em>Julius Caesar lived long before Marcellus was born</em> is a true fact that does not test the claim; <em>A creature like the dragon can never say anything true at all</em> over-corrects: a source we distrust can still say a true thing, so we judge the reason, not only the speaker.",
+     "feedback_incorrect": "Famous names stand in for a reason (\"Look who I know\"); nothing shows the claim is right. <em>Julius Caesar lived long before Marcellus was born</em> is a true fact that does not test the claim; <em>A creature like the dragon can never say anything true at all</em> over-corrects: a source we distrust can still say a true thing, so we judge the reason, not only the speaker.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The dragon says Kopto's name before Marcellus has told it. Why is that <strong>not</strong> a reason to do what the dragon asks?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "The dragon probably heard the name from Regina before he came.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Kopto is only a horse, so it does not matter whether it knows his name.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It shows the dragon knows things, not that its request is right.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The dragon should have asked for the sacrifice before it said the name.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Knowing a name is unsettling, but it is not an argument. <em>The dragon probably heard the name from Regina before he came</em> answers a different question (how it knows), not whether that is a reason to obey.",
+     "feedback_incorrect": "Knowing a name is unsettling, but it is not an argument. <em>The dragon probably heard the name from Regina before he came</em> answers a different question (how it knows), not whether that is a reason to obey.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>\"...he stared at her <strong>impassively</strong>...\" (Lotti, Ch. 5). <em>Impassively</em> means —</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "angrily and loudly",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "without showing feeling",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "with tears in his eyes",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "as if he were half asleep",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Latin <em>in-</em> \"not\" + <em>pati</em> \"to feel\"; Marcellus listens to Regina without letting her see what he feels.",
+     "feedback_incorrect": "Latin <em>in-</em> \"not\" + <em>pati</em> \"to feel\"; Marcellus listens to Regina without letting her see what he feels.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Marcellus looks for a spot where the dragon is <strong>vulnerable</strong>. He is looking for a place where it —</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "is strongest and best protected",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "keeps the treasure of its cave",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "can be hurt",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "can hear him most clearly",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>vulnerable</em>, from Latin <em>vulnus</em> \"wound\", means open to being hurt.",
+     "feedback_incorrect": "<em>vulnerable</em>, from Latin <em>vulnus</em> \"wound\", means open to being hurt.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The candles in the old shed stand around its <strong>perimeter</strong>. Where are they?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "on the small table at the far end",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "along the outer edge of the room",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "in a line down the middle of the floor",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "hanging from the roof beams above the people",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Greek <em>peri</em> \"around\" + <em>metron</em> \"measure\": the perimeter is the edge all the way around.",
+     "feedback_incorrect": "Greek <em>peri</em> \"around\" + <em>metron</em> \"measure\": the perimeter is the edge all the way around.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Agathon says many people at Aristarchus' house were fleeing <strong>persecution</strong>. What were they fleeing?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "a sickness spreading through the cities",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "cruel treatment because of their beliefs",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a war between Rome and the Sassanids",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "bandits who robbed travelers on the roads",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>persecution</em> (Latin <em>per-</em> + <em>sequi</em> \"to follow\") is cruel or unfair treatment, often for what people believe; Agathon names the Roman authorities.",
+     "feedback_incorrect": "<em>persecution</em> (Latin <em>per-</em> + <em>sequi</em> \"to follow\") is cruel or unfair treatment, often for what people believe; Agathon names the Roman authorities.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The root of <strong>fissure</strong> is Latin <em>findere</em>, \"to split\". In Marcellus' dream, a fissure is —</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "a wave rolling up to his feet",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a boat sailing far from the shore",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a loud laugh coming from the sky",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a crack",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "A fissure is a long, narrow crack; in the dream the cracks spread across the island.",
+     "feedback_incorrect": "A fissure is a long, narrow crack; in the dream the cracks spread across the island.",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "sg_q_w3_check",
+   "title": "Week 3 Language Check: Prepositional phrases",
+   "quiz_type": "assignment",
+   "points": 20.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "group": "sg_ag_projects",
+   "published": true,
+   "week": 3,
+   "kind": "language-check",
+   "description": "<div data-ob=\"optima-brand-v2\" style=\"background:#4A1832;border-bottom:5px solid #C8902E;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Week 3 Language Check</span><div style=\"color:#F6EEF1;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; St. George and the Dragon &middot; Week 3</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">20 points</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">10 questions</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">One attempt</span></div><span data-ob-end=\"optima-brand-v2\"></span><table style=\"border-collapse:collapse;width:100%;margin:18px 0 10px 0;\"><tbody><tr><td style=\"width:50%;background:#F6EEF1;border-top:4px solid #4A1832;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#8A5A12;line-height:1.4;margin:0 0 8px 0;\">Grammar &middot; 1 to 5</div><div style=\"font-size:20px;color:#4A1832;line-height:1.3;\">Prepositional phrases</div></td><td style=\"width:12px;font-size:1px;\">&nbsp;</td><td style=\"width:50%;background:#F6EEF1;border-top:4px solid #4A1832;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#8A5A12;line-height:1.4;margin:0 0 8px 0;\">Words &middot; 6 to 10</div><div style=\"font-size:20px;color:#4A1832;line-height:1.3;\">This week&#8217;s words</div></td></tr></tbody></table><div style=\"font-size:14px;color:#5E4A52;line-height:1.65;margin:0 0 18px 0;\">Read each question carefully and choose the best answer.</div>",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which group of words is a <strong>prepositional phrase</strong>? <em>The extent of the damage became visible at dawn.</em></p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "at dawn",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "the estate",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "became visible",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the extent",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "\"At\" is the preposition and \"dawn\" is its object.",
+     "feedback_incorrect": "\"At\" is the preposition and \"dawn\" is its object.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>In that sentence, what does <strong>at dawn</strong> tell the reader?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "where it happened",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "when it happened",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "how it happened",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "why it happened",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Dawn is a time of day.",
+     "feedback_incorrect": "Dawn is a time of day.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word is a <strong>preposition</strong>? <em>Marcellus sat beside the books and watched the sky.</em></p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Marcellus",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "beside",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "heavily",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "bury",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "\"Beside\" connects to the noun \"the books\" and tells where.",
+     "feedback_incorrect": "\"Beside\" connects to the noun \"the books\" and tells where.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence has a prepositional phrase that tells <strong>where</strong>?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Marcellus rode hard and fast that morning.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Marcellus rode Kopto hard.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Marcellus rode past the hills.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Marcellus rode, and Kopto ran steadily.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "\"Past the hills\" is preposition + object and names a place (Ch. 11).",
+     "feedback_incorrect": "\"Past the hills\" is preposition + object and names a place (Ch. 11).",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p><em>Marcellus explained the plan of the night watch.</em> Which is the prepositional phrase?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "the night watch",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "of the night watch",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "explained the plan",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Marcellus explained",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "The phrase starts with the preposition \"of\" and ends with its object, \"watch.\"",
+     "feedback_incorrect": "The phrase starts with the preposition \"of\" and ends with its object, \"watch.\"",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Marcellus remembers the <strong>audacity</strong> of foreigners who crossed Roman borders. <strong>Audacity</strong> means —</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "calm and slow to act",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "rude boldness",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "tired and sleepy",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "careful and polite",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Audacity is daring that ignores what is allowed (Latin <em>audax</em>, bold).",
+     "feedback_incorrect": "Audacity is daring that ignores what is allowed (Latin <em>audax</em>, bold).",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Regina says she will <strong>intercede</strong> for Marcellus. To intercede is —</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "to plead for someone",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "to stand in someone's way",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "to bring someone food",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "to argue with a friend",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Inter</em> (between) + <em>cedere</em> (go): to go between and plead for another person (Ch. 12).",
+     "feedback_incorrect": "<em>Inter</em> (between) + <em>cedere</em> (go): to go between and plead for another person (Ch. 12).",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The morning after Regina's visit, Marcellus still felt <strong>lethargic</strong>. He felt —</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "joyful and loud",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "sharp and alert",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "slow and drained",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "angry and restless",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Lethargic means slow, drowsy and without energy (Ch. 12).",
+     "feedback_incorrect": "Lethargic means slow, drowsy and without energy (Ch. 12).",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>\"Bury and forget\" was the army's <strong>maxim</strong>. A maxim is —</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "a short, well-known rule",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a soldier's long written report",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a map drawn of the army's camp",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a gift laid beside the dead",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "A maxim is a short saying used as a rule (Ch. 13).",
+     "feedback_incorrect": "A maxim is a short saying used as a rule (Ch. 13).",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Marcellus planned the night watch to break up any attack before it could do harm. Which word means <em>to break up or interrupt</em>?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "methodical",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "imperious",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "jubilance",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "disrupt",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Dis-</em> (apart) + <em>rumpere</em> (break): his goal was to disrupt any attack (Ch. 14).",
+     "feedback_incorrect": "<em>Dis-</em> (apart) + <em>rumpere</em> (break): his goal was to disrupt any attack (Ch. 14).",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "sg_q_w4_check",
+   "title": "Week 4 Language Check: Subordinate clauses",
+   "quiz_type": "assignment",
+   "points": 20.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "group": "sg_ag_projects",
+   "published": true,
+   "week": 4,
+   "kind": "language-check",
+   "description": "<div data-ob=\"optima-brand-v2\" style=\"background:#4A1832;border-bottom:5px solid #C8902E;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Week 4 Language Check</span><div style=\"color:#F6EEF1;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; St. George and the Dragon &middot; Week 4</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">20 points</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">10 questions</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">One attempt</span></div><span data-ob-end=\"optima-brand-v2\"></span><table style=\"border-collapse:collapse;width:100%;margin:18px 0 10px 0;\"><tbody><tr><td style=\"width:50%;background:#F6EEF1;border-top:4px solid #4A1832;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#8A5A12;line-height:1.4;margin:0 0 8px 0;\">Grammar &middot; 1 to 5</div><div style=\"font-size:20px;color:#4A1832;line-height:1.3;\">Subordinate clauses</div></td><td style=\"width:12px;font-size:1px;\">&nbsp;</td><td style=\"width:50%;background:#F6EEF1;border-top:4px solid #4A1832;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#8A5A12;line-height:1.4;margin:0 0 8px 0;\">Words &middot; 6 to 10</div><div style=\"font-size:20px;color:#4A1832;line-height:1.3;\">This week&#8217;s words</div></td></tr></tbody></table><div style=\"font-size:14px;color:#5E4A52;line-height:1.65;margin:0 0 18px 0;\">Read each question carefully and choose the best answer.</div>",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which group of words is a <strong>subordinate clause</strong>?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Agathon gave him water and food.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "when the dragon came",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Marcellus slept before nightfall.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Pasikrates kept watch at the gate.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "It has a subject and a verb but begins with <em>when</em> and cannot stand alone.",
+     "feedback_incorrect": "Say each one aloud by itself. Which one leaves you waiting for more?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>In the sentence <em>Although Agathon warned him, Marcellus asked to be baptized the next day</em>, the clause <em>Although Agathon warned him</em> shows —</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "a cause: why it happened",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a time: when it happened",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "concession: a fact that pushes back",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a condition: what must be true first",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>although</em> admits a fact (the warning) that pushes against what he does anyway (Ch. 18).",
+     "feedback_incorrect": "Does the warning explain why he asks, or does he ask in spite of it?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence is punctuated correctly?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Because the spears were broken the men threw half-spears.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Because the spears were broken, the men threw half-spears.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Because, the spears were broken, the men threw half-spears.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Because the spears were broken. The men threw half-spears.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "A subordinate clause that comes first takes one comma after it (Ch. 17).",
+     "feedback_incorrect": "One comma, where the opening clause ends. No comma inside it, and no period that cuts it off.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which connecting word starts a clause that shows <strong>purpose</strong>?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "so that",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "although",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "unless",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "because",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>so that</em> names the goal, as in <em>Marcellus slept so that he would be ready for an attack</em> (Ch. 16).",
+     "feedback_incorrect": "Purpose answers \"for what goal?\" Which word sets up a goal?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence uses a subordinate clause to show <strong>why</strong>?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Marcellus left the room, and Regina wept.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Marcellus slept because he was exhausted.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Marcellus rode home on Kopto that evening.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "After the bath, Marcellus fell asleep at once.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>because he was exhausted</em> has a subject and a verb and gives the reason (Ch. 16). <em>After the bath, Marcellus fell asleep at once</em> opens with a phrase (no verb), and it shows time, not a reason.",
+     "feedback_incorrect": "Look for the clause that begins with <em>because</em>.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Work was the best <strong>remedy</strong> for Marcellus's tiredness. A <strong>remedy</strong> is —</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "something that eases a problem",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a reason to stay awake all night",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a reward given for hard work",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a warning that danger is coming",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Lotti says work was the best remedy for the fatigue (Ch. 16); a remedy cures or eases.",
+     "feedback_incorrect": "Latin <em>mederi</em> means to heal. Which meaning heals?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>In the dream, people on the island do <strong>mundane</strong> tasks like tilling the soil and minding children. <strong>Mundane</strong> means —</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "frightening and dangerous",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "ordinary and everyday",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "secret and hidden from others",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "grand and very important",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Tilling and minding children are everyday work (Ch. 16).",
+     "feedback_incorrect": "Are tilling soil and minding children rare and grand, or the work of every day?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence uses <strong>judicious</strong> correctly?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Cicero trusted wise, judicious leaders.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The dragon gave a judicious roar from the roof.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Pasikrates felt judicious after the long night.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The judicious sheep were taken from the field.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>judicious</em> means showing good judgment; Cicero trusts the judicious use of power (Ch. 18).",
+     "feedback_incorrect": "<em>Judicious</em> comes from Latin <em>iudex</em>, judge. Who in these sentences could show good judgment?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Agathon calls Marcellus an <strong>esteemed</strong> soldier. <strong>Esteemed</strong> means —</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "respected and admired",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "tired and worn out",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "feared by every enemy he met",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "newly promoted in rank",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Agathon pairs it with \"honored\" (Ch. 19).",
+     "feedback_incorrect": "Latin <em>aestimare</em> means to value. Which meaning is about being valued?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Paul's letters are an <strong>antidote</strong> to Marcellus's anger and despair. An <strong>antidote</strong> is —</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "something that works against a harm",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a long letter sent from a faraway city",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a poison hidden in food",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a reason for anger",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Greek <em>anti</em>, against: the letters work against his anger and despair (Ch. 18).",
+     "feedback_incorrect": "The letters are not the harm. What do they do to his anger?",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "sg_q_w5_check",
+   "title": "Week 5 Language Check: Verbals",
+   "quiz_type": "assignment",
+   "points": 20.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "group": "sg_ag_projects",
+   "published": true,
+   "week": 5,
+   "kind": "language-check",
+   "description": "<div data-ob=\"optima-brand-v2\" style=\"background:#4A1832;border-bottom:5px solid #C8902E;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Week 5 Language Check</span><div style=\"color:#F6EEF1;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; St. George and the Dragon &middot; Week 5</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">20 points</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">10 questions</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">One attempt</span></div><span data-ob-end=\"optima-brand-v2\"></span><table style=\"border-collapse:collapse;width:100%;margin:18px 0 10px 0;\"><tbody><tr><td style=\"width:50%;background:#F6EEF1;border-top:4px solid #4A1832;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#8A5A12;line-height:1.4;margin:0 0 8px 0;\">Grammar &middot; 1 to 5</div><div style=\"font-size:20px;color:#4A1832;line-height:1.3;\">Verbals</div></td><td style=\"width:12px;font-size:1px;\">&nbsp;</td><td style=\"width:50%;background:#F6EEF1;border-top:4px solid #4A1832;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#8A5A12;line-height:1.4;margin:0 0 8px 0;\">Words &middot; 6 to 10</div><div style=\"font-size:20px;color:#4A1832;line-height:1.3;\">This week&#8217;s words</div></td></tr></tbody></table><div style=\"font-size:14px;color:#5E4A52;line-height:1.65;margin:0 0 18px 0;\">Read each question carefully and choose the best answer.</div>",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>In the sentence <em>Bowing his head, Pasikrates nodded.</em>, which words make the participial phrase?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Pasikrates nodded",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Bowing his head",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "his head, Pasikrates",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Bowing his head, Pasikrates nodded",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "The phrase is the participle <em>bowing</em> plus the words that go with it; it describes Pasikrates.",
+     "feedback_incorrect": "The phrase is the participle <em>bowing</em> plus the words that go with it; it describes Pasikrates.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p><em>Crawling to the edge of the cliff, George looked down at the plain.</em> Which noun does the phrase describe?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "the cliff",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the plain",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "George",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "the edge",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "George is the one crawling; he is the noun right after the comma.",
+     "feedback_incorrect": "George is the one crawling; he is the noun right after the comma.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence has a <strong>dangling</strong> participle?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Counting the spears, George checked each saddle.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "George, counting the spears, checked each saddle.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Riding slowly through the brush, the men stayed hidden.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Resting on the cliff, the bread was eaten.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "The bread did not rest on the cliff; the men did. The phrase hangs on the wrong noun.",
+     "feedback_incorrect": "The bread did not rest on the cliff; the men did. The phrase hangs on the wrong noun.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>In <em>Riding slowly through the brush kept the men hidden.</em>, the word <em>Riding</em> is</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "a gerund, the subject",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a participle describing the men",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "an infinitive, to plus a verb",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the main verb of the sentence",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Riding</em> names the thing that kept the men hidden, so it is a gerund working as the subject.",
+     "feedback_incorrect": "<em>Riding</em> names the thing that kept the men hidden, so it is a gerund working as the subject.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence contains an <strong>infinitive</strong>?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Riding through the brush was slow work.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Crawling to the edge, George looked over.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "George chose to take a hidden route.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The men ate bread and drank water.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>to take</em> is <em>to</em> plus a verb.",
+     "feedback_incorrect": "<em>to take</em> is <em>to</em> plus a verb.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>George looked at the scarce <strong>provisions</strong> and did not pack more. Provisions are</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "food and gear for a trip",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "written orders from a commander",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the rules written into a will",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "extra horses kept in a stable",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Provisions are supplies, here the food the men carry.",
+     "feedback_incorrect": "Provisions are supplies, here the food the men carry.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The men grew tense before an <strong>impending</strong> meeting with the dragon. Impending means</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "already over and done",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "about to happen",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "easy to avoid",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "remembered from long ago",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "From Latin <em>pendere</em>, to hang: the meeting hangs over them, soon to come.",
+     "feedback_incorrect": "From Latin <em>pendere</em>, to hang: the meeting hangs over them, soon to come.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Lotti writes that the dragon, like a panicking man, was <strong>unpredictable</strong>. Unpredictable means</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "slow to move from one spot",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "sure to give up soon",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "hard to know in advance",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "angry at everyone near",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>un-</em> (not) + <em>pre-</em> (before) + <em>dict</em> (say): no one can say ahead of time what it will do.",
+     "feedback_incorrect": "<em>un-</em> (not) + <em>pre-</em> (before) + <em>dict</em> (say): no one can say ahead of time what it will do.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence uses <strong>exertion</strong> correctly?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "George felt a sudden exertion of joy.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Agathon gave George an exertion.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Pasikrates hid the will in an exertion.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Shouting took real exertion.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Exertion is hard effort; in Chapter 21 the effort of yelling makes George's head spin.",
+     "feedback_incorrect": "Exertion is hard effort; in Chapter 21 the effort of yelling makes George's head spin.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p><strong>Abruptly</strong> comes from the Latin <em>rumpere</em>, \"to break.\" Which word shares that root?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "interrupt",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "ripen",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "repetition",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "rumble",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>inter-rupt</em> means to break in between; <em>rupt</em> is the same root.",
+     "feedback_incorrect": "<em>inter-rupt</em> means to break in between; <em>rupt</em> is the same root.",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "sg_q_w6_check",
+   "title": "Week 6 Language Check: Complex sentences",
+   "quiz_type": "assignment",
+   "points": 20.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "group": "sg_ag_projects",
+   "published": true,
+   "week": 6,
+   "kind": "language-check",
+   "description": "<div data-ob=\"optima-brand-v2\" style=\"background:#4A1832;border-bottom:5px solid #C8902E;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Week 6 Language Check</span><div style=\"color:#F6EEF1;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; St. George and the Dragon &middot; Week 6</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">20 points</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">10 questions</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">One attempt</span></div><span data-ob-end=\"optima-brand-v2\"></span><table style=\"border-collapse:collapse;width:100%;margin:18px 0 10px 0;\"><tbody><tr><td style=\"width:50%;background:#F6EEF1;border-top:4px solid #4A1832;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#8A5A12;line-height:1.4;margin:0 0 8px 0;\">Grammar &middot; 1 to 5</div><div style=\"font-size:20px;color:#4A1832;line-height:1.3;\">Complex sentences</div></td><td style=\"width:12px;font-size:1px;\">&nbsp;</td><td style=\"width:50%;background:#F6EEF1;border-top:4px solid #4A1832;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#8A5A12;line-height:1.4;margin:0 0 8px 0;\">Words &middot; 6 to 10</div><div style=\"font-size:20px;color:#4A1832;line-height:1.3;\">This week&#8217;s words</div></td></tr></tbody></table><div style=\"font-size:14px;color:#5E4A52;line-height:1.65;margin:0 0 18px 0;\">Read each question carefully and choose the best answer.</div>",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which of these is a <strong>complex sentence</strong>?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Elias set Regina down, and George waited.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "George and Elias rode back toward the cave.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "After Elias set Regina down, they rode away.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "After Elias set Regina down near Lucius and his men.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>After Elias set Regina down, they rode away</em> joins a subordinate clause (After Elias set Regina down) to an independent clause. <em>Elias set Regina down, and George waited</em> is compound, <em>George and Elias rode back toward the cave</em> is simple, <em>After Elias set Regina down near Lucius and his men</em> is a fragment.",
+     "feedback_incorrect": "<em>After Elias set Regina down, they rode away</em> joins a subordinate clause (After Elias set Regina down) to an independent clause. <em>Elias set Regina down, and George waited</em> is compound, <em>George and Elias rode back toward the cave</em> is simple, <em>After Elias set Regina down near Lucius and his men</em> is a fragment.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>\"George prayed for his enemies even though he felt anger.\" Which words begin the <strong>subordinate clause</strong>?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "George prayed",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "for his enemies",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "felt anger",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "even though",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Even though</em> is the subordinating conjunction that opens the clause that cannot stand alone.",
+     "feedback_incorrect": "<em>Even though</em> is the subordinating conjunction that opens the clause that cannot stand alone.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>\"When Lucius called him Marcellus ___ George gave his new name.\" What belongs in the blank?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "a comma",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "no punctuation",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a period",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a semicolon",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "The subordinate clause comes first, so a comma follows it.",
+     "feedback_incorrect": "The subordinate clause comes first, so a comma follows it.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence is punctuated correctly?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "George's group moved often, because Galerius had spies.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Because Galerius had spies George's group moved often.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "George's group moved often because, Galerius had spies.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "George's group moved often because Galerius had spies.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "The independent clause comes first, so no comma is needed before <em>because</em>.",
+     "feedback_incorrect": "The independent clause comes first, so no comma is needed before <em>because</em>.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which is the best way to join \"Ionas was ill.\" and \"George feared for the party.\" into one complex sentence?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Ionas was ill, George feared for the party.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Because Ionas was ill, George feared for the party.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Ionas was ill and George feared for the party.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Because Ionas was ill. George feared for the whole party.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Because Ionas was ill, George feared for the party</em> is complex and correctly punctuated. <em>Ionas was ill, George feared for the party</em> is a comma splice, <em>Ionas was ill and George feared for the party</em> is compound, <em>Because Ionas was ill. George feared for the whole party</em> leaves a fragment.",
+     "feedback_incorrect": "<em>Because Ionas was ill, George feared for the party</em> is complex and correctly punctuated. <em>Ionas was ill, George feared for the party</em> is a comma splice, <em>Ionas was ill and George feared for the party</em> is compound, <em>Because Ionas was ill. George feared for the whole party</em> leaves a fragment.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>\"Lucius does not want a confrontation.\" A <strong>confrontation</strong> is</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "a long ride home at night",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a face-to-face meeting of enemies",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a promise made between friends",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a gift given to show respect for a host",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Con-</em> (together) + <em>front</em> (forehead): face to face, as opponents.",
+     "feedback_incorrect": "<em>Con-</em> (together) + <em>front</em> (forehead): face to face, as opponents.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>George tells Pasikrates, \"You must remain vigilant.\" <strong>Vigilant</strong> means</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "calm and full of hope",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "watchful and ready for danger",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "loyal to a friend through every hardship",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "hidden from other people",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Latin <em>vigil</em>, awake. <em>loyal to a friend through every hardship</em> is <em>steadfast</em>, a real mix-up.",
+     "feedback_incorrect": "Latin <em>vigil</em>, awake. <em>loyal to a friend through every hardship</em> is <em>steadfast</em>, a real mix-up.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence uses <strong>recede</strong> correctly?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "George waited for Lucius' anger to recede before he spoke.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Elias will recede Regina gently to the ground.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "George recedes his horse toward the cave at sunset.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Lucius recedes George as Marcellus again and again on the road.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "To recede is to move back or grow less; anger can recede. It takes no object.",
+     "feedback_incorrect": "To recede is to move back or grow less; anger can recede. It takes no object.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Caius Gallus \"is sympathetic to Christians.\" This means</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "he is angry at them and wants them gone",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "he has never heard of them before",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "he is kind toward them and may join them",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "he fears Galerius more than he fears them",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Greek <em>syn-</em> (together) + <em>pathos</em> (feeling); Ch. 23 adds that he may become one.",
+     "feedback_incorrect": "Greek <em>syn-</em> (together) + <em>pathos</em> (feeling); Ch. 23 adds that he may become one.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The Latin root <em>grav-</em> means \"heavy.\" Which word comes from it?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "prone",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "thrive",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "vigilant",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "gravely",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Gravely</em> means in a serious, heavy way. <em>Prone</em> is from <em>pronus</em>, <em>vigilant</em> from <em>vigil</em>; <em>thrive</em> is Old Norse.",
+     "feedback_incorrect": "<em>Gravely</em> means in a serious, heavy way. <em>Prone</em> is from <em>pronus</em>, <em>vigilant</em> from <em>vigil</em>; <em>thrive</em> is Old Norse.",
+     "feedback_general": ""
+    }
+   ]
+  }
+ ],
+ "discussions": [
+  {
+   "id": "sg_d_forum",
+   "title": "All-Class Forum: One Life Against the Estate",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#4A1832;border-bottom:5px solid #C8902E;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">All-Class Forum: One Life Against the Estate</span><div style=\"color:#F6EEF1;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; St. George and the Dragon &middot; Week 4</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">25 points</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">1 post + 2 replies</span><span style=\"display:inline-block;border:1px solid #E4D4DB;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5E4A52;background:#ffffff;\">Post first, then read</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Where we are</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">By Chapter 15 the dragon has burned the estate once, three people are dead, and Titus lies stricken and unresponsive. Marcellus rides to Lucius's villa, where he is kept waiting, standing, and Lucius will not come to greet him. Then Regina makes her request: hand over one slave, a sick and old one, and the dragon will accept it and call him its friend. One life, and the dragon is satisfied. He refuses, sets the dragon armband on the floor, and walks out.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">The question</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"background:#4A1832;border-left:9px solid #C8902E;padding:30px 32px;margin:4px 0 16px 0;\"><div style=\"font-size:25px;color:#ffffff;line-height:1.45;\">Regina asks for one sick, old slave. One life, and the estate is safe. Marcellus says no. Was he right?</div></div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">Every position here is defensible from the book, which is what makes it worth arguing. Before you answer, notice that Marcellus is not choosing between right and wrong. He is choosing between two things he genuinely owes.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Your first post</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Take a position and say it in your first sentence.</div><div style=\"font-size:14.5px;color:#22161B;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">He was right, or he was wrong. Do not build up to it.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Name the two principles he is choosing between, in your own words.</div><div style=\"font-size:14.5px;color:#22161B;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">Say what each one would have him do. One of them says a person is not a price, whatever the arithmetic. The other says a man responsible for a whole estate has to weigh one life against many. Give each one its strongest form, even the one you are arguing against.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Name who paid for his choice, and what it cost them.</div><div style=\"font-size:14.5px;color:#22161B;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">This is the part that stops the question being abstract. Titus, Regina, Pasikrates, the slaves who stayed, and the Christians on the estate. Pick one person and say specifically what his decision cost them.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#C8902E;line-height:0.95;padding:0 0 26px 0;\">4</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#4A1832;line-height:1.35;\">Answer the strongest objection to your own position.</div><div style=\"font-size:14.5px;color:#22161B;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">If you say he was right, the strongest objection is that people who trusted him died for a principle they were never asked about. If you say he was wrong, the strongest objection is that handing over a person to save property is the exact thing the dragon has wanted from him since Chapter 6.</div></div></td></tr></tbody></table><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\"><strong>Then add one more sentence.</strong> In this same scene Regina gives Marcellus reasons. She calls him \"a dishonest, disloyal man,\" and she reminds him that her father has connections to Galerius. <strong>Pick one of those two and say what is wrong with it as a reason.</strong> Attacking someone's character is not the same as answering their point, and knowing powerful people is not the same as being right.</div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\">You will not be able to see anyone else's post until you have written yours. That is on purpose. Work out what you actually think first.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Your replies</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14.5px;color:#22161B;line-height:1.6;margin:0 0 9px 0;\"><strong>Reply to at least two classmates.</strong> In each reply, do one of these three things:</div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\"><strong>Add.</strong> Give a second piece of evidence for their claim that they did not use.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\"><strong>Challenge.</strong> Name the part of their reasoning you think is wrong, and say why.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\"><strong>Ask.</strong> Ask them something their post left open, in a way they could actually answer.</td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">How we talk to each other in this forum</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\"><strong>Write in complete sentences.</strong> No text-speak, no all-lowercase posts.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\"><strong>Your first post answers every part of the prompt</strong> and names a specific moment in the text: a scene, a line, a description. Not \"the book shows\" but \"in Chapter 7, when ___.\"</td></tr><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\"><strong>Reply to at least two classmates.</strong> A reply adds something, challenges something, or asks something. \"I agree\" and \"good point\" are not replies.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\"><strong>Stay on the question.</strong> If you want to raise something else about the book, that is what the questions thread is for.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\"><strong>Make it your own.</strong> Read what is already posted. If someone has made your point, either build on it and say something new, or take a different position. Do not restate.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\"><strong>Disagree with the idea, not the person.</strong> Name what they said, say why you see it differently, and keep it courteous. You are allowed to change your mind in public. That is a good sign, not a bad one.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#C8902E;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#22161B;line-height:1.6;padding:0 0 11px 8px;\"><strong>Questions count.</strong> Post a genuine question about the text any time and it counts as an extra contribution. You do not have to know the answer to ask a good question.</td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#4A1832;line-height:1.25;\">Done when</div><div style=\"width:52px;border-bottom:4px solid #C8902E;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:30px;min-width:30px;color:#4A1832;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#22161B;line-height:1.55;padding:2px 0 13px 4px;\">My first post takes a position in its first sentence.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#4A1832;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#22161B;line-height:1.55;padding:2px 0 13px 4px;\">I named both principles he was choosing between, and gave each its strongest form.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#4A1832;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#22161B;line-height:1.55;padding:2px 0 13px 4px;\">I named a specific person and what his choice cost them.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#4A1832;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#22161B;line-height:1.55;padding:2px 0 13px 4px;\">I answered the strongest objection to my own position.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#4A1832;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#22161B;line-height:1.55;padding:2px 0 13px 4px;\">I added the sentence about what is wrong with one of Regina's reasons.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#4A1832;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#22161B;line-height:1.55;padding:2px 0 13px 4px;\">I replied to two classmates, and each reply adds, challenges, or asks.</td></tr></tbody></table>",
+   "graded": true,
+   "points": 25.0,
+   "group": "sg_ag_homework",
+   "rubric": "sg_r_forum",
+   "rubric_use_for_grading": true,
+   "require_initial_post": true,
+   "discussion_type": "threaded",
+   "published": true,
+   "week": 4,
+   "kind": "all-class-forum"
+  }
+ ],
+ "files": [],
+ "modules": [
+  {
+   "id": "sg_m_w1",
+   "title": "St. George and the Dragon · Week 1: The Roman World",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "sg_a_w1_l1",
+     "week": 1,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sg_a_w1_l2",
+     "week": 1,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sg_a_w1_l3",
+     "week": 1,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sg_a_w1_l4",
+     "week": 1,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "sg_q_w1_check",
+     "week": 1
+    }
+   ]
+  },
+  {
+   "id": "sg_m_w2",
+   "title": "St. George and the Dragon · Week 2: The Dragon and the Choice",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "sg_a_w2_l1",
+     "week": 2,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sg_a_w2_l2",
+     "week": 2,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sg_a_w2_l3",
+     "week": 2,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sg_a_w2_l4",
+     "week": 2,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "sg_q_w2_check",
+     "week": 2
+    }
+   ]
+  },
+  {
+   "id": "sg_m_w3",
+   "title": "St. George and the Dragon · Week 3: Fire and Faith",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "sg_a_w3_l1",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sg_a_w3_l2",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sg_a_w3_l3",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sg_a_w3_l4",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "sg_q_w3_check",
+     "week": 3
+    },
+    {
+     "type": "assignment",
+     "ref": "sg_a_rr1",
+     "week": 3
+    }
+   ]
+  },
+  {
+   "id": "sg_m_w4",
+   "title": "St. George and the Dragon · Week 4: A New Name",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "sg_a_w4_l1",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sg_a_w4_l2",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sg_a_w4_l3",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sg_a_w4_l4",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "sg_q_w4_check",
+     "week": 4
+    },
+    {
+     "type": "discussion",
+     "ref": "sg_d_forum",
+     "week": 4
+    }
+   ]
+  },
+  {
+   "id": "sg_m_w5",
+   "title": "St. George and the Dragon · Week 5: Building a Climax",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "sg_a_w5_l1",
+     "week": 5,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sg_a_w5_l2",
+     "week": 5,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sg_a_w5_l3",
+     "week": 5,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sg_a_w5_l4",
+     "week": 5,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "sg_q_w5_check",
+     "week": 5
+    },
+    {
+     "type": "assignment",
+     "ref": "sg_a_rr2",
+     "week": 5
+    }
+   ]
+  },
+  {
+   "id": "sg_m_w6",
+   "title": "St. George and the Dragon · Week 6: What Remains",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "sg_a_w6_l1",
+     "week": 6,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sg_a_w6_l2",
+     "week": 6,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sg_a_w6_l3",
+     "week": 6,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sg_a_w6_l4",
+     "week": 6,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "sg_q_w6_check",
+     "week": 6
+    },
+    {
+     "type": "assignment",
+     "ref": "sg_a_project",
+     "week": 6
+    }
+   ]
+  }
+ ],
+ "source": {
+  "note": "Built 2026-12-14 by _src/canvas/make_kit_spec.py from the 6th Grade ELA 03_Course (Canvas-Ready) 'Module 1 - St. George and the Dragon_Weeks1-6_Integrated' (canvas-native/*.html + *.json, _src/wN/week.json, _src/PLAN-00-shared.md). Lessons are to be hosted at https://optimaondemand.github.io/mj-english-language-arts-1/module-1-st-george-and-the-dragon-sparkle/ (ASSUMED folder, TO CONFIRM; nothing is hosted there yet). Every lesson (24) is its own 10-pt PDF-upload assignment wrapping the GitHub iframe. Week N Language Check (20 pts, 10 x 2) merges the original grammar + vocabulary quizzes. Recorded Readings 1-2 (25 each), the one All-Class Forum (25) and the St. George Time Capsule (100) carry the verified drafts' tasks and rubrics, restyled. 535 points; gradebook groups (weighted): Homework and Completion 60, Projects and Assessments 40. Sparkle = the integrated-week redesign of Module 1; the original Module 1 ships in 1001010-s1."
+ }
+}
