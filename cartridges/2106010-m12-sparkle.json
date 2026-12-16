@@ -1,0 +1,163 @@
+{
+ "id": "2106010-m12-sparkle",
+ "label": "Supplemental Standards-Coverage · Sparkle",
+ "code": "2106010",
+ "title": "08 MJ Civics 2106010",
+ "file": "cartridges/2106010-m12-sparkle.imscc",
+ "bytes": 47827,
+ "version": "2026.12.16",
+ "built": "2026-12-16T06:34:53",
+ "front_page": "wiki_content/course-home.html",
+ "items": 7,
+ "modules": [
+  {
+   "id": "m_12",
+   "title": "Supplemental Standards-Coverage Assignments",
+   "gid": "g515cc2af9da20a8db501b0f59bce007f",
+   "published": false,
+   "items": 7,
+   "xml": "course_settings/module_meta.xml"
+  }
+ ],
+ "counts": {
+  "pages": 5,
+  "assignments": 2,
+  "quizzes": 1,
+  "discussions": 0,
+  "files": 0,
+  "modules": 1,
+  "items": 7
+ },
+ "weights": [
+  {
+   "title": "Async Homework",
+   "weight": 60.0
+  },
+  {
+   "title": "Projects & Milestones",
+   "weight": 30.0
+  },
+  {
+   "title": "Synchronous Homework & Activities",
+   "weight": 10.0
+  }
+ ],
+ "groups": [
+  {
+   "id": "gdb5721b18a7f26f95a538e09e76c6f5c",
+   "title": "Async Homework",
+   "weight": 60.0,
+   "position": 1
+  },
+  {
+   "id": "gba06a01e48c62b626818f54c68d7de74",
+   "title": "Projects & Milestones",
+   "weight": 30.0,
+   "position": 2
+  },
+  {
+   "id": "gb72a716029d220bf2bb3e9e3e2ee4bc2",
+   "title": "Synchronous Homework & Activities",
+   "weight": 10.0,
+   "position": 3
+  }
+ ],
+ "graded_items": [
+  {
+   "id": "a681",
+   "type": "assignment",
+   "title": "Supplemental Assignment 10: Where Law Comes From",
+   "gid": "gfbb39f65bfb622612f824dca40ef7c80",
+   "xml": "gfbb39f65bfb622612f824dca40ef7c80/assignment_settings.xml",
+   "module": "m_12",
+   "week": null,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gdb5721b18a7f26f95a538e09e76c6f5c",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a682",
+   "type": "assignment",
+   "title": "Supplemental Assignment 14: September 11, 2001",
+   "gid": "g0415360eac71e77c115c47583ba0cc28",
+   "xml": "g0415360eac71e77c115c47583ba0cc28/assignment_settings.xml",
+   "module": "m_12",
+   "week": null,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gdb5721b18a7f26f95a538e09e76c6f5c",
+   "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "q2416",
+   "type": "quiz",
+   "title": "EOC Practice Exam (Optional, Ungraded)",
+   "gid": "g74b3625f89e3daf5e335ebec347dd4f5",
+   "xml": "g74b3625f89e3daf5e335ebec347dd4f5/assessment_meta.xml",
+   "module": "m_12",
+   "week": null,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": false,
+   "quiz_type": "practice_quiz",
+   "graded": false,
+   "group": null,
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  }
+ ],
+ "settings": {
+  "course_settings": "course_settings/course_settings.xml",
+  "assignment_groups": "course_settings/assignment_groups.xml",
+  "module_meta": "course_settings/module_meta.xml",
+  "date_format": "YYYY-MM-DDTHH:MM:SS in UTC, no zone suffix (as Canvas exports write it)"
+ },
+ "weighted": true,
+ "source": "spec 2106010-m12-sparkle.spec.json",
+ "verify": {
+  "ok": true,
+  "warnings": [],
+  "stats": {
+   "resources": 10,
+   "resource_types": {
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 4,
+    "webcontent": 5,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 1
+   },
+   "organization_items": 7,
+   "modules": 1,
+   "module_items": 7,
+   "module_item_types": {
+    "WikiPage": 4,
+    "Assignment": 2,
+    "Quizzes::Quiz": 1
+   },
+   "default_view": "wiki",
+   "pages": 5,
+   "front_page": "wiki_content/course-home.html",
+   "assignment_groups": 3,
+   "group_refs": 2,
+   "quizzes": 1,
+   "assignments": 2,
+   "discussions": 0,
+   "files": 0,
+   "points_listed": 81.0
+  }
+ },
+ "status": "ready",
+ "spec_sha": "3ca2ad9f03e29998841b6dba961808ba95db5823717f7c3250242a64fb4b1b7a",
+ "art_pack": null
+}
