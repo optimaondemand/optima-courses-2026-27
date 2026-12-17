@@ -1,0 +1,1565 @@
+{
+ "course": {
+  "title": "M/J Language Arts 3 · Emma (Sparkle)",
+  "code": "1001070",
+  "default_view": "wiki",
+  "weighted": true
+ },
+ "assignment_groups": [
+  {
+   "id": "em_ag_homework",
+   "title": "Homework and Completion",
+   "weight": 60
+  },
+  {
+   "id": "em_ag_projects",
+   "title": "Projects and Assessments",
+   "weight": 40
+  }
+ ],
+ "rubrics": [
+  {
+   "id": "em_r_forum",
+   "title": "A Guess With No Evidence Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Position and evidence",
+     "long_description": "Takes a side in the first sentence, quotes and cites Emma’s words, and answers the strongest objection to that side.",
+     "points": 10.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Takes a side in the first sentence, quotes and cites Emma’s words, and answers the strongest objection to that side.",
+       "points": 10.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Takes a side with some evidence, but the quotation is missing or uncited, or the objection is not answered.",
+       "points": 6.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No position, or no evidence from the chapters.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "The cost to Harriet",
+     "long_description": "Names something specific Harriet lost or suffered.",
+     "points": 5.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Names something specific Harriet lost or suffered.",
+       "points": 5.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Says it hurt her, in general terms.",
+       "points": 3.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "The cost is not stated.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Reasoning about a reason",
+     "long_description": "Says why paying well for a child does not prove who her father is, and what would.",
+     "points": 3.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Says why paying well for a child does not prove who her father is, and what would.",
+       "points": 3.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Says the reason is weak but not why.",
+       "points": 2.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Skips step 5.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Two replies",
+     "long_description": "Both replies add to, challenge, or question a classmate’s actual reasoning.",
+     "points": 5.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Both replies add to, challenge, or question a classmate’s actual reasoning.",
+       "points": 5.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "One reply does; the other is missing or only agrees.",
+       "points": 3.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No reply.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Conduct and writing",
+     "long_description": "Complete sentences, on topic, courteous.",
+     "points": 2.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Complete sentences, on topic, courteous.",
+       "points": 2.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Some fragments, or off topic in places.",
+       "points": 1.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Discourteous, or hard to read.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "em_r_pos_project",
+   "title": "Parts of Speech Project Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "The passage",
+     "long_description": "18 to 40 words from the chapters, copied exactly, with a citation.",
+     "points": 3.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "18 to 40 words from the chapters, copied exactly, with a citation.",
+       "points": 3.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Copying slips, or no citation.",
+       "points": 2.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No passage, or not from the book.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "The labels",
+     "long_description": "Every word has a job, with action and linking verbs told apart. At most three are marked “not sure”.",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Every word has a job, with action and linking verbs told apart. At most three are marked “not sure”.",
+       "points": 6.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Most words are labelled, or verbs are not told apart.",
+       "points": 4.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Few words are labelled.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "The comment",
+     "long_description": "Says how the choices make this person, and points to two or more labels.",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Says how the choices make this person, and points to two or more labels.",
+       "points": 6.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Describes the person but points to one label or none.",
+       "points": 4.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Missing, or only retells the passage.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "em_r_review",
+   "title": "Emma: The Review Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Set-up and context",
+     "long_description": "Names where the passage comes from, and says accurately what happens just before it.",
+     "points": 5.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Names where the passage comes from, and says accurately what happens just before it.",
+       "points": 5.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "One of the two is missing or partly wrong.",
+       "points": 3.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No set-up, or it fits another scene.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Accuracy of reading",
+     "long_description": "Reads the passage as written. Unfamiliar words and names are attempted and clear.",
+     "points": 5.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Reads the passage as written. Unfamiliar words and names are attempted and clear.",
+       "points": 5.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Several words are skipped or changed.",
+       "points": 3.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Much of the passage is missing.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Pace, volume and expression",
+     "long_description": "A steady pace a listener can follow, audible throughout, with emphasis that matches the meaning.",
+     "points": 8.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "A steady pace a listener can follow, audible throughout, with emphasis that matches the meaning.",
+       "points": 8.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Audible, but rushed or flat in places.",
+       "points": 5.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Hard to hear or too fast to follow.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "The review",
+     "long_description": "Completes the chosen response and points at something specific in the passage just read.",
+     "points": 7.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Completes the chosen response and points at something specific in the passage just read.",
+       "points": 7.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Responds to the story in general, not to this passage.",
+       "points": 4.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No response.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "em_r_synthesis",
+   "title": "Research Synthesis Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Explanation",
+     "long_description": "The report answers one clear question. Each paragraph makes a point, and at least two sources are brought together to explain it.",
+     "points": 8.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The report answers one clear question. Each paragraph makes a point, and at least two sources are brought together to explain it.",
+       "points": 8.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "The report stays on the question, but it takes the sources one at a time, or a paragraph wanders.",
+       "points": 5.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "The report lists facts, or the question is not clear.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Sources",
+     "long_description": "Enough sources, with at least one primary and two secondary, all trustworthy. One quotation and two paraphrases are introduced, cited and explained. Works Cited matches.",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Enough sources, with at least one primary and two secondary, all trustworthy. One quotation and two paraphrases are introduced, cited and explained. Works Cited matches.",
+       "points": 6.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "One source is missing, weak or of the wrong kind, or one citation is missing.",
+       "points": 4.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Fewer than half the sources, or sources used without credit.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Working together, or source notes",
+     "long_description": "Partners: both names, and each left at least two useful comments. Alone: the paragraph explains which source was trusted most, which was left out, and why.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Partners: both names, and each left at least two useful comments. Alone: the paragraph explains which source was trusted most, which was left out, and why.",
+       "points": 4.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Partners: only one left comments. Alone: the paragraph names sources but gives no reasons.",
+       "points": 2.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Nothing is shown.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Clear writing",
+     "long_description": "Sentences are complete and clear, and commas are used correctly.",
+     "points": 2.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Sentences are complete and clear, and commas are used correctly.",
+       "points": 2.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Some sentences need a second reading.",
+       "points": 1.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Errors make it hard to follow.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "em_r_final_essay",
+   "title": "Final Essay: Does Emma Come to Know Herself? Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Thesis and Position",
+     "long_description": "Is there an answer, and does the whole essay follow it?",
+     "points": 25.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "A clear, arguable thesis answers the question and guides the whole essay.",
+       "points": 25.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "A clear thesis answers the question, and the essay mostly follows it.",
+       "points": 21.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "A position is present, but it is vague or drifts as the essay goes on.",
+       "points": 17.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "There is no clear position, or the essay only tells the story.",
+       "points": 10.0
+      }
+     ]
+    },
+    {
+     "description": "Evidence",
+     "long_description": "Are the moments well chosen, exact and explained?",
+     "points": 25.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Three or more well-chosen moments, quoted exactly, cited, and each clearly explained. The room and at least one outside source are used as evidence, and the source is in the Works Cited.",
+       "points": 25.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "At least three quotations, most explained well. The room and an outside source appear, though one may be added rather than used.",
+       "points": 21.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Some evidence, but it is thin or left unexplained, or the room or the outside source is missing.",
+       "points": 17.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Little or no evidence from the novel.",
+       "points": 10.0
+      }
+     ]
+    },
+    {
+     "description": "Objections and Replies",
+     "long_description": "Does the essay meet the best case against it?",
+     "points": 25.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Two strong objections are stated fairly and answered convincingly with evidence.",
+       "points": 25.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Two objections are stated and answered, though one may be weaker.",
+       "points": 21.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Only one objection appears, or objections are named but not really answered.",
+       "points": 17.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "No real objection is considered. Only the writer’s own side appears.",
+       "points": 10.0
+      }
+     ]
+    },
+    {
+     "description": "Clear and Correct Writing",
+     "long_description": "Can a reader follow it without stopping?",
+     "points": 25.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Clear, well-organized prose with clean grammar, capitalization, punctuation and spelling.",
+       "points": 25.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Generally clear and organized. A few errors do not distract.",
+       "points": 21.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Understandable but uneven. Errors begin to distract the reader.",
+       "points": 17.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Hard to follow. Frequent errors hide the meaning.",
+       "points": 10.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "em_r_recitation",
+   "title": "Recitation Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Accurate",
+     "long_description": "The passage is said from memory, word for word, with no more than one small slip.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The passage is said from memory, word for word, with no more than one small slip.",
+       "points": 4.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Several words are lost or changed, or part of it is read.",
+       "points": 2.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "The passage is read throughout, or most of it is missing.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Audible",
+     "long_description": "Every word can be heard and understood.",
+     "points": 3.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Every word can be heard and understood.",
+       "points": 3.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Some words are mumbled or too quiet.",
+       "points": 2.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Most of it cannot be heard.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Paced",
+     "long_description": "The pauses follow the sense, and the voice shows what the passage means.",
+     "points": 3.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The pauses follow the sense, and the voice shows what the passage means.",
+       "points": 3.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "The pace is rushed, or the voice is flat, in places.",
+       "points": 2.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "It is too fast to follow.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [],
+ "assignments": [
+  {
+   "id": "em_a_w1_l1",
+   "title": "The Greatest Amusement in the World",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w1-lesson1-the-greatest-amusement-in-the-world.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w1_l2",
+   "title": "An Evening at Hartfield",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w1-lesson2-an-evening-at-hartfield.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w1_l3",
+   "title": "The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w1-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w1_l4",
+   "title": "What Emma Knows",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w1-lesson4-what-emma-knows.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w2_l1",
+   "title": "Three Miles for Walnuts",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w2-lesson1-three-miles-for-walnuts.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w2_l2",
+   "title": "Exactly So",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w2-lesson2-exactly-so.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w2_l3",
+   "title": "The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w2-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w2_l4",
+   "title": "A Friend to Harriet",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w2-lesson4-a-friend-to-harriet.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w3_l1",
+   "title": "The Broken Boot-Lace",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w3-lesson1-the-broken-boot-lace.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w3_l2",
+   "title": "The Carriages in the Snow",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w3-lesson2-the-carriages-in-the-snow.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w3_l3",
+   "title": "The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w3-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w3_l4",
+   "title": "Who Misread Whom?",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w3-lesson4-who-misread-whom.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w4_l1",
+   "title": "The Letter from Jane",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w4-lesson1-the-letter-from-jane.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w4_l2",
+   "title": "A Piece of News",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w4-lesson2-a-piece-of-news.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w4_l3",
+   "title": "The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w4-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w4_l4",
+   "title": "The Case Against Jane Fairfax",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w4-lesson4-the-case-against-jane-fairfax.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_pos_project",
+   "title": "Parts of Speech Project",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#23483C;background:linear-gradient(135deg,#12281F 0%,#23483C 55%,#356A58 100%);border-bottom:1px solid #D8BF8A;border-radius:6px 6px 0 0;padding:26px 28px 22px 28px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:14px;\" /><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;color:#FAF6EC;font-size:28px;line-height:1.2;vertical-align:middle;\">Parts of Speech Project</span><div style=\"margin:12px 0 0 0;color:#F5BCC8;font-size:13px;line-height:1.5;\"><span style=\"display:inline-block;width:9px;height:9px;border-radius:50%;background:#9E2F4B;border:2px solid #F5BCC8;margin:0 9px 0 0;vertical-align:middle;\">&nbsp;</span>8th Grade ELA &middot; Emma &middot; Parts of Speech Project</div></div><div style=\"margin:16px 0 6px 0;line-height:2.3;\"><span style=\"display:inline-block;border:1px solid #E2D8C6;border-radius:20px;padding:4px 15px;margin:0 7px 0 0;font-size:13px;color:#5A5148;background:#FFFDF9;\">15 points</span><span style=\"display:inline-block;border:1px solid #E2D8C6;border-radius:20px;padding:4px 15px;margin:0 7px 0 0;font-size:13px;color:#5A5148;background:#FFFDF9;\">File upload</span><span style=\"display:inline-block;border:1px solid #E2D8C6;border-radius:20px;padding:4px 15px;margin:0 7px 0 0;font-size:13px;color:#5A5148;background:#FFFDF9;\">Graded with a rubric</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9E2F4B;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;font-size:23px;color:#23483C;line-height:1.25;vertical-align:middle;\">Every Word Doing a Job</span><div style=\"border-bottom:1px solid #D8BF8A;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><p style=\"font-size:15px;color:#27231F;line-height:1.7;margin:0 0 14px 0;\">Take one short passage from <em>Emma</em>, name the job of every word in it, and say what those small choices do for a character.</p><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">The passage.</div><div style=\"font-size:14px;color:#27231F;line-height:1.65;margin-top:6px;\">Choose about 18 to 40 words from Volume II, Chapters I to VI that describe or quote one person. Copy it exactly and cite it, like this: (Austen, Vol. II, Ch. 3).</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">The labels.</div><div style=\"font-size:14px;color:#27231F;line-height:1.65;margin-top:6px;\">Make a table with two columns, <em>word</em> and <em>job</em>. Give every word one of these: noun, pronoun, action verb, linking verb, adjective, article, adverb, preposition, conjunction, interjection. Mark a word &#8220;not sure&#8221; if you have tried and cannot decide. Use it three times at most.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">The comment.</div><div style=\"font-size:14px;color:#27231F;line-height:1.65;margin-top:6px;\">Write two to four sentences. How do these words make this person? Point to at least two of your own labels.</div></td></tr></tbody></table><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9E2F4B;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;font-size:23px;color:#23483C;line-height:1.25;vertical-align:middle;\">A model</span><div style=\"border-bottom:1px solid #D8BF8A;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"border-left:2px solid #9E2F4B;padding:3px 0 3px 18px;margin:6px 0 24px 0;\"><div style=\"font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:17px;color:#27231F;line-height:1.7;\">&#8220;He was a nervous man, easily depressed&#8221;</div><div style=\"font-size:13px;color:#5A5148;line-height:1.5;margin:7px 0 0 0;\">(Austen, Vol. I, Ch. 1)</div></div><table style=\"border-collapse:collapse;width:100%%;max-width:480px;margin:0 0 16px 0;\"><tbody><tr><td style=\"padding:0 10px 6px 0;font-size:12.5px;color:#5A5148;\">word</td><td style=\"padding:0 0 6px 0;font-size:12.5px;color:#5A5148;\">job</td></tr><tr><td style=\"width:46%;border-top:1px solid #E2D8C6;padding:7px 10px 7px 0;font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:16px;color:#27231F;vertical-align:top;\">He</td><td style=\"border-top:1px solid #E2D8C6;padding:7px 0;font-size:14px;color:#9E2F4B;vertical-align:top;\">pronoun</td></tr><tr><td style=\"width:46%;border-top:1px solid #E2D8C6;padding:7px 10px 7px 0;font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:16px;color:#27231F;vertical-align:top;\">was</td><td style=\"border-top:1px solid #E2D8C6;padding:7px 0;font-size:14px;color:#9E2F4B;vertical-align:top;\">linking verb</td></tr><tr><td style=\"width:46%;border-top:1px solid #E2D8C6;padding:7px 10px 7px 0;font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:16px;color:#27231F;vertical-align:top;\">a</td><td style=\"border-top:1px solid #E2D8C6;padding:7px 0;font-size:14px;color:#9E2F4B;vertical-align:top;\">article</td></tr><tr><td style=\"width:46%;border-top:1px solid #E2D8C6;padding:7px 10px 7px 0;font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:16px;color:#27231F;vertical-align:top;\">nervous</td><td style=\"border-top:1px solid #E2D8C6;padding:7px 0;font-size:14px;color:#9E2F4B;vertical-align:top;\">adjective</td></tr><tr><td style=\"width:46%;border-top:1px solid #E2D8C6;padding:7px 10px 7px 0;font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:16px;color:#27231F;vertical-align:top;\">man</td><td style=\"border-top:1px solid #E2D8C6;padding:7px 0;font-size:14px;color:#9E2F4B;vertical-align:top;\">noun</td></tr><tr><td style=\"width:46%;border-top:1px solid #E2D8C6;padding:7px 10px 7px 0;font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:16px;color:#27231F;vertical-align:top;\">easily</td><td style=\"border-top:1px solid #E2D8C6;padding:7px 0;font-size:14px;color:#9E2F4B;vertical-align:top;\">adverb</td></tr><tr><td style=\"width:46%;border-top:1px solid #E2D8C6;padding:7px 10px 7px 0;font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:16px;color:#27231F;vertical-align:top;\">depressed</td><td style=\"border-top:1px solid #E2D8C6;padding:7px 0;font-size:14px;color:#9E2F4B;vertical-align:top;\">adjective</td></tr></tbody></table><p style=\"font-size:15px;color:#27231F;line-height:1.7;margin:0 0 14px 0;\"><strong>Comment.</strong> The only verb is <em>was</em>, so nothing happens in this sentence. Mr. Woodhouse does not act; he is simply in a state. <em>Easily</em> does the rest. It takes very little to upset him.</p><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9E2F4B;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;font-size:23px;color:#23483C;line-height:1.25;vertical-align:middle;\">What to turn in</span><div style=\"border-bottom:1px solid #D8BF8A;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><p style=\"font-size:15px;color:#27231F;line-height:1.7;margin:0 0 14px 0;\">If you did this work on the lesson page, upload the PDF that shows your passage, your labels, and your finished comment. If you would rather type it, upload a Word document with the same three parts.</p>",
+   "points": 15.0,
+   "group": "em_ag_projects",
+   "rubric": "em_r_pos_project",
+   "rubric_use_for_grading": true,
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "published": true,
+   "week": 4,
+   "kind": "module-project",
+   "allowed_extensions": "docx,pdf"
+  },
+  {
+   "id": "em_a_w5_l1",
+   "title": "Merely to Have His Hair Cut",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w5-lesson1-merely-to-have-his-hair-cut.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w5_l2",
+   "title": "A Random Guess",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w5-lesson2-a-random-guess.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w5_l3",
+   "title": "The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w5-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w5_l4",
+   "title": "Why Are You Always So Right?",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w5-lesson4-why-are-you-always-so-right.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w6_l1",
+   "title": "Everything She Says",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w6-lesson1-everything-she-says.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w6_l2",
+   "title": "Eight for Dinner",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w6-lesson2-eight-for-dinner.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w6_l3",
+   "title": "The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w6-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w6_l4",
+   "title": "The Same Word",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w6-lesson4-the-same-word.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w7_l1",
+   "title": "The Ball at the Crown",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w7-lesson1-the-ball-at-the-crown.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 7,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w7_l2",
+   "title": "The Box of Letters",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w7-lesson2-the-box-of-letters.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 7,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w7_l3",
+   "title": "The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w7-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 7,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w7_l4",
+   "title": "Behind the Curtain",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w7-lesson4-behind-the-curtain.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 7,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_review",
+   "title": "Emma: The Review",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#23483C;background:linear-gradient(135deg,#12281F 0%,#23483C 55%,#356A58 100%);border-bottom:1px solid #D8BF8A;border-radius:6px 6px 0 0;padding:26px 28px 22px 28px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:14px;\" /><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;color:#FAF6EC;font-size:28px;line-height:1.2;vertical-align:middle;\">Emma: The Review</span><div style=\"margin:12px 0 0 0;color:#F5BCC8;font-size:13px;line-height:1.5;\"><span style=\"display:inline-block;width:9px;height:9px;border-radius:50%;background:#9E2F4B;border:2px solid #F5BCC8;margin:0 9px 0 0;vertical-align:middle;\">&nbsp;</span>8th Grade ELA &middot; Emma &middot; The Review</div></div><div style=\"margin:16px 0 6px 0;line-height:2.3;\"><span style=\"display:inline-block;border:1px solid #E2D8C6;border-radius:20px;padding:4px 15px;margin:0 7px 0 0;font-size:13px;color:#5A5148;background:#FFFDF9;\">25 points</span><span style=\"display:inline-block;border:1px solid #E2D8C6;border-radius:20px;padding:4px 15px;margin:0 7px 0 0;font-size:13px;color:#5A5148;background:#FFFDF9;\">Media Recording</span><span style=\"display:inline-block;border:1px solid #E2D8C6;border-radius:20px;padding:4px 15px;margin:0 7px 0 0;font-size:13px;color:#5A5148;background:#FFFDF9;\">2 attempts</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9E2F4B;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;font-size:23px;color:#23483C;line-height:1.25;vertical-align:middle;\">What you are making</span><div style=\"border-bottom:1px solid #D8BF8A;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><p style=\"font-size:15px;color:#27231F;line-height:1.7;margin:0 0 14px 0;\">A broadcast book review, five to seven minutes long. You are the critic. You read a passage on the air, as Austen wrote it, and then you say what you think of it.</p><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9E2F4B;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;font-size:23px;color:#23483C;line-height:1.25;vertical-align:middle;\">Four parts</span><div style=\"border-bottom:1px solid #D8BF8A;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Opening (20 to 30 seconds).</div><div style=\"font-size:14px;color:#27231F;line-height:1.65;margin-top:6px;\">Name the book, the volume and chapter, and the first words of your passage. Say what happens just before it.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">The passage (about three to four minutes).</div><div style=\"font-size:14px;color:#27231F;line-height:1.65;margin-top:6px;\">Read it aloud, exactly as printed. Do not skip or shorten.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">The review (one to two minutes).</div><div style=\"font-size:14px;color:#27231F;line-height:1.65;margin-top:6px;\"><span>Choose one.<div style=\"height:2px;\">&nbsp;</div><div style=\"margin:8px 0 0 0;\"><span style=\"color:#9E2F4B;\">&#8250;</span> <strong>On the page.</strong> Answer two of these. What is each speaker trying to do? Which word would you have to say differently if the speaker meant it sincerely? What does someone in this passage not notice?</div><div style=\"margin:8px 0 0 0;\"><span style=\"color:#9E2F4B;\">&#8250;</span> <strong>The verdict.</strong> Argue something debatable about the passage. Take the side most people will not.</div><div style=\"margin:8px 0 0 0;\"><span style=\"color:#9E2F4B;\">&#8250;</span> <strong>One line rewritten.</strong> Change one line or one moment. Say what would happen differently because of it.</div></span></div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">4</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Sign-off (10 seconds).</div><div style=\"font-size:14px;color:#27231F;line-height:1.65;margin-top:6px;\">One sentence.</div></td></tr></tbody></table><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9E2F4B;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;font-size:23px;color:#23483C;line-height:1.25;vertical-align:middle;\">Choose your passage</span><div style=\"border-bottom:1px solid #D8BF8A;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><p style=\"font-size:15px;color:#5A5148;line-height:1.7;margin:0 0 14px 0;\">Each is 400 to 600 words, from the chapters you have read.</p><div style=\"border-top:1px solid #E2D8C6;padding:14px 0 12px 0;\"><div style=\"font-size:16px;color:#23483C;line-height:1.4;\">Volume I, Chapter 5 <span style=\"font-size:13px;color:#5A5148;\">&middot; 480 words</span></div><div style=\"font-size:14.5px;color:#27231F;line-height:1.6;margin-top:6px;\">Begins: <span style=\"font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:16px;\">&#8220;Mr. Weston would undoubtedly support me&#8221;</span></div><div style=\"font-size:14.5px;color:#27231F;line-height:1.6;\">Ends: <span style=\"font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:16px;\">&#8220;must have been under subjection to her.&#8221;</span></div><div style=\"font-size:13.5px;color:#5A5148;line-height:1.55;margin-top:5px;\">two old friends disagree about Emma, politely</div></div><div style=\"border-top:1px solid #E2D8C6;padding:14px 0 12px 0;\"><div style=\"font-size:16px;color:#23483C;line-height:1.4;\">Volume I, Chapter 15 <span style=\"font-size:13px;color:#5A5148;\">&middot; 569 words</span></div><div style=\"font-size:14.5px;color:#27231F;line-height:1.6;margin-top:6px;\">Begins: <span style=\"font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:16px;\">&#8220;Good Heaven!&#8221; cried Mr. Elton</span></div><div style=\"font-size:14.5px;color:#27231F;line-height:1.6;\">Ends: <span style=\"font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:16px;\">&#8220;no thoughts of matrimony at present.&#8221;</span></div><div style=\"font-size:13.5px;color:#5A5148;line-height:1.55;margin-top:5px;\">the carriage: two people find they have been in different stories</div></div><div style=\"border-top:1px solid #E2D8C6;padding:14px 0 12px 0;\"><div style=\"font-size:16px;color:#23483C;line-height:1.4;\">Volume II, Chapter 9 <span style=\"font-size:13px;color:#5A5148;\">&middot; 493 words</span></div><div style=\"font-size:14.5px;color:#27231F;line-height:1.6;margin-top:6px;\">Begins: <span style=\"font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:16px;\">&#8220;Very well, I am much obliged to you.&#8221;</span></div><div style=\"font-size:14.5px;color:#27231F;line-height:1.6;\">Ends: <span style=\"font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:16px;\">&#8220;and these ladies will oblige us.&#8221;</span></div><div style=\"font-size:13.5px;color:#5A5148;line-height:1.55;margin-top:5px;\">Miss Bates, one breath, a whole village in it</div></div><div style=\"border-top:1px solid #E2D8C6;padding:14px 0 12px 0;\"><div style=\"font-size:16px;color:#23483C;line-height:1.4;\">Volume II, Chapter 14 <span style=\"font-size:13px;color:#5A5148;\">&middot; 477 words</span></div><div style=\"font-size:14.5px;color:#27231F;line-height:1.6;margin-top:6px;\">Begins: <span style=\"font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:16px;\">&#8220;The very first subject after being seated&#8221;</span></div><div style=\"font-size:14.5px;color:#27231F;line-height:1.6;\">Ends: <span style=\"font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:16px;\">&#8220;as well as Surry.&#8221;</span></div><div style=\"font-size:13.5px;color:#5A5148;line-height:1.55;margin-top:5px;\">Mrs. Elton admires Hartfield by praising somewhere else</div></div><div style=\"border-top:1px solid #E2D8C6;padding:14px 0 12px 0;\"><div style=\"font-size:16px;color:#23483C;line-height:1.4;\">Volume III, Chapter 2 <span style=\"font-size:13px;color:#5A5148;\">&middot; 483 words</span></div><div style=\"font-size:14.5px;color:#27231F;line-height:1.6;margin-top:6px;\">Begins: <span style=\"font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:16px;\">&#8220;Escape, however, was not his plan.&#8221;</span></div><div style=\"font-size:14.5px;color:#27231F;line-height:1.6;\">Ends: <span style=\"font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:16px;\">&#8220;catch his eye again.&#8221;</span></div><div style=\"font-size:13.5px;color:#5A5148;line-height:1.55;margin-top:5px;\">a cruel small scene, and its rescue</div></div><div style=\"border-top:1px solid #E2D8C6;padding:14px 0 12px 0;\"><div style=\"font-size:16px;color:#23483C;line-height:1.4;\">Volume III, Chapter 6 <span style=\"font-size:13px;color:#5A5148;\">&middot; 538 words</span></div><div style=\"font-size:14.5px;color:#27231F;line-height:1.6;margin-top:6px;\">Begins: <span style=\"font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:16px;\">&#8220;Mr. Knightley had done all in his power&#8221;</span></div><div style=\"font-size:14.5px;color:#27231F;line-height:1.6;\">Ends: <span style=\"font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:16px;\">&#8220;who loved her best.&#8221;</span></div><div style=\"font-size:13.5px;color:#5A5148;line-height:1.55;margin-top:5px;\">Jane at the door, holding herself together</div></div><p style=\"font-size:15px;color:#5A5148;line-height:1.7;margin:0 0 14px 0;\">You may ask your teacher to approve a different passage of 400 to 600 words from any chapter you have read.</p><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9E2F4B;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;font-size:23px;color:#23483C;line-height:1.25;vertical-align:middle;\">Before you record</span><div style=\"border-bottom:1px solid #D8BF8A;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><p style=\"font-size:15px;color:#27231F;line-height:1.7;margin:0 0 14px 0;\">Read the passage aloud twice. The first time, find the words that trip you. The second time, decide where each sentence breathes. Try every name; do not skip one.</p><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9E2F4B;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;font-size:23px;color:#23483C;line-height:1.25;vertical-align:middle;\">Recording</span><div style=\"border-bottom:1px solid #D8BF8A;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><p style=\"font-size:15px;color:#27231F;line-height:1.7;margin:0 0 14px 0;\">Press the <strong>Media Recording</strong> button. One take, all four parts in order. Sound alone is complete. Video is welcome and never needed. Listen once before you turn it in: can you be heard the whole way through?</p>",
+   "points": 25.0,
+   "group": "em_ag_homework",
+   "rubric": "em_r_review",
+   "rubric_use_for_grading": true,
+   "grading_type": "points",
+   "submission_types": "media_recording,online_upload",
+   "published": true,
+   "week": 7,
+   "kind": "recit"
+  },
+  {
+   "id": "em_a_w8_l1",
+   "title": "Only Three at Once",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w8-lesson1-only-three-at-once.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 8,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w8_l2",
+   "title": "The Most Unaccountable Business",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w8-lesson2-the-most-unaccountable-business.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 8,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w8_l3",
+   "title": "The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w8-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 8,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w8_l4",
+   "title": "With the Speed of an Arrow",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w8-lesson4-with-the-speed-of-an-arrow.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 8,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w9_l1",
+   "title": "If I Loved You Less",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w9-lesson1-if-i-loved-you-less.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 9,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w9_l2",
+   "title": "The Child of Good Fortune",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w9-lesson2-the-child-of-good-fortune.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 9,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w9_l3",
+   "title": "The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w9-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 9,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w9_l4",
+   "title": "One Answer",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w9-lesson4-one-answer.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 9,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w9_l5",
+   "title": "The World Behind the Book",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w9-lesson5-the-world-behind-the-book.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 9,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_synthesis",
+   "title": "Research Synthesis",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#23483C;background:linear-gradient(135deg,#12281F 0%,#23483C 55%,#356A58 100%);border-bottom:1px solid #D8BF8A;border-radius:6px 6px 0 0;padding:26px 28px 22px 28px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:14px;\" /><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;color:#FAF6EC;font-size:28px;line-height:1.2;vertical-align:middle;\">Research Synthesis</span><div style=\"margin:12px 0 0 0;color:#F5BCC8;font-size:13px;line-height:1.5;\"><span style=\"display:inline-block;width:9px;height:9px;border-radius:50%;background:#9E2F4B;border:2px solid #F5BCC8;margin:0 9px 0 0;vertical-align:middle;\">&nbsp;</span>8th Grade ELA &middot; Emma &middot; Research Synthesis</div></div><div style=\"margin:16px 0 6px 0;line-height:2.3;\"><span style=\"display:inline-block;border:1px solid #E2D8C6;border-radius:20px;padding:4px 15px;margin:0 7px 0 0;font-size:13px;color:#5A5148;background:#FFFDF9;\">20 points</span><span style=\"display:inline-block;border:1px solid #E2D8C6;border-radius:20px;padding:4px 15px;margin:0 7px 0 0;font-size:13px;color:#5A5148;background:#FFFDF9;\">File upload</span><span style=\"display:inline-block;border:1px solid #E2D8C6;border-radius:20px;padding:4px 15px;margin:0 7px 0 0;font-size:13px;color:#5A5148;background:#FFFDF9;\">Partner or alone</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9E2F4B;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;font-size:23px;color:#23483C;line-height:1.25;vertical-align:middle;\">What you are making</span><div style=\"border-bottom:1px solid #D8BF8A;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><p style=\"font-size:15px;color:#27231F;line-height:1.7;margin:0 0 14px 0;\">A short report, 500 to 700 words, that explains one piece of Jane Austen&#8217;s world to a reader who has never been there. You are explaining, not arguing.</p><p style=\"font-size:15px;color:#27231F;line-height:1.7;margin:0 0 14px 0;\"><strong>Work with a partner or alone.</strong> Partners write one shared Word document. If you work alone, write 400 to 600 words.</p><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9E2F4B;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;font-size:23px;color:#23483C;line-height:1.25;vertical-align:middle;\">Choose one question</span><div style=\"border-bottom:1px solid #D8BF8A;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><p style=\"font-size:15px;color:#5A5148;line-height:1.7;margin:0 0 14px 0;\">Or ask your teacher to approve your own.</p><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\"><strong>Money and marriage.</strong></div><div style=\"font-size:14px;color:#27231F;line-height:1.65;margin-top:6px;\">How did money shape a woman&#8217;s choice about marriage?</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\"><strong>School for girls.</strong></div><div style=\"font-size:14px;color:#27231F;line-height:1.65;margin-top:6px;\">What were girls like Harriet Smith taught, and what did people think they should be taught?</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\"><strong>Rank and talk.</strong></div><div style=\"font-size:14px;color:#27231F;line-height:1.65;margin-top:6px;\">How did the way people spoke show their place in a village like Highbury?</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">4</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\"><strong>Selling a novel.</strong></div><div style=\"font-size:14px;color:#27231F;line-height:1.65;margin-top:6px;\">How did a new novel reach its readers in 1815, and who could afford one?</div></td></tr></tbody></table><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9E2F4B;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;font-size:23px;color:#23483C;line-height:1.25;vertical-align:middle;\">Start with these</span><div style=\"border-bottom:1px solid #D8BF8A;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><p style=\"font-size:15px;color:#5A5148;line-height:1.7;margin:0 0 14px 0;\">Each question has a primary source and a secondary source to open first.</p><div style=\"border-top:1px solid #E2D8C6;padding:13px 0 8px 0;\"><div style=\"font-size:16px;color:#23483C;line-height:1.4;margin:0 0 7px 0;\">Money and marriage</div><div style=\"font-size:14px;color:#27231F;line-height:1.6;margin:0 0 6px 0;\"><span style=\"color:#9E2F4B;\">Primary.</span> Jane Austen&#8217;s letter to her niece Fanny Knight, March 13, 1817, in <em>The Letters of Jane Austen</em> (letter LXXIII): <a href=\"https://www.gutenberg.org/ebooks/42078\" style=\"color:#9E2F4B;\">gutenberg.org/ebooks/42078</a></div><div style=\"font-size:14px;color:#27231F;line-height:1.6;\"><span style=\"color:#9E2F4B;\">Secondary.</span> Jackie Mijares, &#8220;Mrs. Jennings and &#8216;The Comfortable Estate of Widowhood,&#8217; or The Benefits of Being a Widow with a Handsome Jointure,&#8221; <em>Persuasions On-Line</em>, 2017: <a href=\"https://jasna.org/publications-2/persuasions-online/vol38no1/mijares/\" style=\"color:#9E2F4B;\">jasna.org/publications-2/persuasions-online/vol38no1/mijares/</a></div></div><div style=\"border-top:1px solid #E2D8C6;padding:13px 0 8px 0;\"><div style=\"font-size:16px;color:#23483C;line-height:1.4;margin:0 0 7px 0;\">School for girls</div><div style=\"font-size:14px;color:#27231F;line-height:1.6;margin:0 0 6px 0;\"><span style=\"color:#9E2F4B;\">Primary.</span> Hannah More, <em>Essays on Various Subjects</em> (1777), the essay on the education of daughters (start at &#8220;One would be led to imagine&#8221;): <a href=\"https://www.gutenberg.org/ebooks/19595\" style=\"color:#9E2F4B;\">gutenberg.org/ebooks/19595</a></div><div style=\"font-size:14px;color:#27231F;line-height:1.6;\"><span style=\"color:#9E2F4B;\">Secondary.</span> Emily Zarevich, &#8220;The Reading Abbey Girls&#8217; School,&#8221; <em>JSTOR Daily</em>, 2022: <a href=\"https://daily.jstor.org/the-reading-abbey-girls-school/\" style=\"color:#9E2F4B;\">daily.jstor.org/the-reading-abbey-girls-school/</a></div></div><div style=\"border-top:1px solid #E2D8C6;padding:13px 0 8px 0;\"><div style=\"font-size:16px;color:#23483C;line-height:1.4;margin:0 0 7px 0;\">Rank and talk</div><div style=\"font-size:14px;color:#27231F;line-height:1.6;margin:0 0 6px 0;\"><span style=\"color:#9E2F4B;\">Primary.</span> <em>Emma</em> itself: choose a conversation between two people of different rank</div><div style=\"font-size:14px;color:#27231F;line-height:1.6;\"><span style=\"color:#9E2F4B;\">Secondary.</span> Veronica Litt, &#8220;Jane Austen&#8217;s Inelegant Avatar: Proper Expression, Social Compliance, and Harriet Smith,&#8221; <em>Persuasions On-Line</em>, 2024 (read the opening section): <a href=\"https://jasna.org/publications-2/persuasions-online/volume-45-no-1/litt\" style=\"color:#9E2F4B;\">jasna.org/publications-2/persuasions-online/volume-45-no-1/litt</a></div></div><div style=\"border-top:1px solid #E2D8C6;padding:13px 0 8px 0;\"><div style=\"font-size:16px;color:#23483C;line-height:1.4;margin:0 0 7px 0;\">Selling a novel</div><div style=\"font-size:14px;color:#27231F;line-height:1.6;margin:0 0 6px 0;\"><span style=\"color:#9E2F4B;\">Primary.</span> Jane Austen&#8217;s letter to her publisher, April 1, 1816, in <em>A Memoir of Jane Austen</em>: <a href=\"https://www.gutenberg.org/ebooks/17797\" style=\"color:#9E2F4B;\">gutenberg.org/ebooks/17797</a></div><div style=\"font-size:14px;color:#27231F;line-height:1.6;\"><span style=\"color:#9E2F4B;\">Secondary.</span> Erin Blakemore, &#8220;How Lizzie Bennet Got Her Books,&#8221; <em>JSTOR Daily</em>, 2018: <a href=\"https://daily.jstor.org/how-lizzie-bennet-got-her-books\" style=\"color:#9E2F4B;\">daily.jstor.org/how-lizzie-bennet-got-her-books</a></div></div><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9E2F4B;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;font-size:23px;color:#23483C;line-height:1.25;vertical-align:middle;\">Steps</span><div style=\"border-bottom:1px solid #D8BF8A;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Choose your question and open both starter sources.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Find more sources of your own, from a library, museum, university or scholarly society. Partners need <strong>four or more</strong> in all; a student working alone needs <strong>three or more</strong>. At least <strong>one must be primary</strong> and at least <strong>two must be secondary</strong>.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">For each source, write down who made it, when, and why you trust it. Keep these notes at the end of your document.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">4</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Write the report. Begin with your question. Give each paragraph one point, and put two sources side by side where you can: where do they agree, and where do they differ?</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">5</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Use at least <strong>one quotation</strong> and <strong>two paraphrases</strong>. Introduce each one, cite it, and explain it.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">6</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">End with one question you still have.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">7</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Add a Works Cited list in MLA style, in alphabetical order.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">8</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">If you worked with a partner, each of you leaves at least two comments in the document on the other&#8217;s part, and one of you turns it in with both names on it. If you worked alone, add a short paragraph called <em>How I chose my sources</em>: which source you trusted most, which you decided not to use, and why.</div></td></tr></tbody></table><p style=\"font-size:15px;color:#27231F;line-height:1.7;margin:0 0 14px 0;\"><strong>Turn in:</strong> one Word document or PDF.</p><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9E2F4B;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;font-size:23px;color:#23483C;line-height:1.25;vertical-align:middle;\">Before you turn it in</span><div style=\"border-bottom:1px solid #D8BF8A;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:30px;min-width:30px;color:#9E2F4B;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#27231F;line-height:1.55;padding:2px 0 13px 4px;\">One clear question.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#9E2F4B;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#27231F;line-height:1.55;padding:2px 0 13px 4px;\">Enough sources: at least one primary and two secondary.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#9E2F4B;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#27231F;line-height:1.55;padding:2px 0 13px 4px;\">One quotation and two paraphrases.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#9E2F4B;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#27231F;line-height:1.55;padding:2px 0 13px 4px;\">Every source in the text is in the Works Cited, and every entry in the Works Cited is in the text.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#9E2F4B;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#27231F;line-height:1.55;padding:2px 0 13px 4px;\">Names and notes.</td></tr></tbody></table>",
+   "points": 20.0,
+   "group": "em_ag_projects",
+   "rubric": "em_r_synthesis",
+   "rubric_use_for_grading": true,
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "published": true,
+   "week": 9,
+   "kind": "module-project",
+   "allowed_extensions": "docx,pdf"
+  },
+  {
+   "id": "em_a_w10_l1",
+   "title": "The Empty Frame",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w10-lesson1-the-empty-frame.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 10,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w10_l2",
+   "title": "In Your Own Hand",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w10-lesson2-in-your-own-hand.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 10,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_w10_l3",
+   "title": "What You Have by Heart",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/w10-lesson3-what-you-have-by-heart.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 10,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "em_a_final_essay",
+   "title": "Final Essay: Does Emma Come to Know Herself?",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#23483C;background:linear-gradient(135deg,#12281F 0%,#23483C 55%,#356A58 100%);border-bottom:1px solid #D8BF8A;border-radius:6px 6px 0 0;padding:26px 28px 22px 28px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:14px;\" /><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;color:#FAF6EC;font-size:28px;line-height:1.2;vertical-align:middle;\">Final Essay: Does Emma Come to Know Herself?</span><div style=\"margin:12px 0 0 0;color:#F5BCC8;font-size:13px;line-height:1.5;\"><span style=\"display:inline-block;width:9px;height:9px;border-radius:50%;background:#9E2F4B;border:2px solid #F5BCC8;margin:0 9px 0 0;vertical-align:middle;\">&nbsp;</span>8th Grade ELA &middot; Emma &middot; Final Essay</div></div><div style=\"margin:16px 0 6px 0;line-height:2.3;\"><span style=\"display:inline-block;border:1px solid #E2D8C6;border-radius:20px;padding:4px 15px;margin:0 7px 0 0;font-size:13px;color:#5A5148;background:#FFFDF9;\">100 points</span><span style=\"display:inline-block;border:1px solid #E2D8C6;border-radius:20px;padding:4px 15px;margin:0 7px 0 0;font-size:13px;color:#5A5148;background:#FFFDF9;\">File upload</span><span style=\"display:inline-block;border:1px solid #E2D8C6;border-radius:20px;padding:4px 15px;margin:0 7px 0 0;font-size:13px;color:#5A5148;background:#FFFDF9;\">Graded with a rubric</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9E2F4B;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;font-size:23px;color:#23483C;line-height:1.25;vertical-align:middle;\">The question</span><div style=\"border-bottom:1px solid #D8BF8A;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><p style=\"font-size:15px;color:#27231F;line-height:1.7;margin:0 0 14px 0;\">How does a person of strong feeling and good intent come to know herself well enough to act rightly toward others? Answer it by deciding whether Emma comes to know herself.</p><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9E2F4B;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;font-size:23px;color:#23483C;line-height:1.25;vertical-align:middle;\">Take a position</span><div style=\"border-bottom:1px solid #D8BF8A;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><p style=\"font-size:15px;color:#5A5148;line-height:1.7;margin:0 0 14px 0;\">Any of these can be defended, and you may word your own.</p><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#9E2F4B;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#27231F;line-height:1.6;padding:0 0 11px 8px;\">Emma has come to know herself, and she acts on it.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#9E2F4B;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#27231F;line-height:1.6;padding:0 0 11px 8px;\">Emma has begun to know herself, but part of her still escapes her.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#9E2F4B;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#27231F;line-height:1.6;padding:0 0 11px 8px;\">Emma has changed less than her happy ending suggests.</td></tr></tbody></table><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9E2F4B;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;font-size:23px;color:#23483C;line-height:1.25;vertical-align:middle;\">Your essay must have</span><div style=\"border-bottom:1px solid #D8BF8A;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:30px;min-width:30px;color:#9E2F4B;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#27231F;line-height:1.55;padding:2px 0 13px 4px;\">A thesis that someone could disagree with.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#9E2F4B;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#27231F;line-height:1.55;padding:2px 0 13px 4px;\">At least three moments from the novel, each with Austen&#8217;s exact words, a citation such as (Austen, Vol. III, Ch. 8), and your explanation of what it shows.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#9E2F4B;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#27231F;line-height:1.55;padding:2px 0 13px 4px;\">At least two strong objections, stated fairly and answered with evidence.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#9E2F4B;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#27231F;line-height:1.55;padding:2px 0 13px 4px;\">The room you furnished for a character, or three objects you would put in one, described and used as evidence.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#9E2F4B;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#27231F;line-height:1.55;padding:2px 0 13px 4px;\">At least one source from outside the novel, primary or secondary, worked into a body paragraph and listed in an MLA Works Cited.</td></tr></tbody></table><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9E2F4B;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;font-size:23px;color:#23483C;line-height:1.25;vertical-align:middle;\">Steps</span><div style=\"border-bottom:1px solid #D8BF8A;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Open a new Word document in your OneDrive folder for this course. Name it LastName_FirstName_EmmaEssay_ELA8.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Paste in your draft, or begin with your thesis.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Grow it to three to five typed, double-spaced pages. The Works Cited does not count toward the length.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">4</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Give it a title of your own. Put your name at the top.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">5</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Read it aloud. Mend what you hear.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">6</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Check every quotation against the book, letter by letter.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">7</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Turn in the Word document here. A PDF is also fine.</div></td></tr></tbody></table><p style=\"font-size:15px;color:#27231F;line-height:1.7;margin:0 0 14px 0;\">The thinking and the sentences must be yours.</p>",
+   "points": 100.0,
+   "group": "em_ag_projects",
+   "rubric": "em_r_final_essay",
+   "rubric_use_for_grading": true,
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "published": true,
+   "week": 10,
+   "kind": "module-project",
+   "allowed_extensions": "docx,pdf"
+  },
+  {
+   "id": "em_a_recitation",
+   "title": "Recitation",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#23483C;background:linear-gradient(135deg,#12281F 0%,#23483C 55%,#356A58 100%);border-bottom:1px solid #D8BF8A;border-radius:6px 6px 0 0;padding:26px 28px 22px 28px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:14px;\" /><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;color:#FAF6EC;font-size:28px;line-height:1.2;vertical-align:middle;\">Recitation</span><div style=\"margin:12px 0 0 0;color:#F5BCC8;font-size:13px;line-height:1.5;\"><span style=\"display:inline-block;width:9px;height:9px;border-radius:50%;background:#9E2F4B;border:2px solid #F5BCC8;margin:0 9px 0 0;vertical-align:middle;\">&nbsp;</span>8th Grade ELA &middot; Emma &middot; Recitation</div></div><div style=\"margin:16px 0 6px 0;line-height:2.3;\"><span style=\"display:inline-block;border:1px solid #E2D8C6;border-radius:20px;padding:4px 15px;margin:0 7px 0 0;font-size:13px;color:#5A5148;background:#FFFDF9;\">10 points</span><span style=\"display:inline-block;border:1px solid #E2D8C6;border-radius:20px;padding:4px 15px;margin:0 7px 0 0;font-size:13px;color:#5A5148;background:#FFFDF9;\">Media Recording</span><span style=\"display:inline-block;border:1px solid #E2D8C6;border-radius:20px;padding:4px 15px;margin:0 7px 0 0;font-size:13px;color:#5A5148;background:#FFFDF9;\">30 to 60 seconds</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9E2F4B;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;font-size:23px;color:#23483C;line-height:1.25;vertical-align:middle;\">What you are doing</span><div style=\"border-bottom:1px solid #D8BF8A;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><p style=\"font-size:15px;color:#27231F;line-height:1.7;margin:0 0 14px 0;\">Saying one passage of <em>Emma</em> from memory, aloud, in a recording of about 30 to 60 seconds.</p><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9E2F4B;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;font-size:23px;color:#23483C;line-height:1.25;vertical-align:middle;\">Choose one</span><div style=\"border-bottom:1px solid #D8BF8A;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"border-left:2px solid #9E2F4B;padding:3px 0 3px 18px;margin:6px 0 24px 0;\"><div style=\"font-size:13px;color:#9E2F4B;line-height:1.4;margin:0 0 5px 0;\">1. How it begins</div><div style=\"font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:17px;color:#27231F;line-height:1.7;\">Emma Woodhouse, handsome, clever, and rich, with a comfortable home and happy disposition, seemed to unite some of the best blessings of existence; and had lived nearly twenty-one years in the world with very little to distress or vex her.</div><div style=\"font-size:13px;color:#5A5148;line-height:1.5;margin:7px 0 0 0;\">(Austen, Vol. I, Ch. 1)</div></div><div style=\"border-left:2px solid #9E2F4B;padding:3px 0 3px 18px;margin:6px 0 24px 0;\"><div style=\"font-size:13px;color:#9E2F4B;line-height:1.4;margin:0 0 5px 0;\">2. Mr. Knightley speaks</div><div style=\"font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:17px;color:#27231F;line-height:1.7;\">She is poor; she has sunk from the comforts she was born to; and, if she live to old age, must probably sink more. Her situation should secure your compassion. It was badly done, indeed!</div><div style=\"font-size:13px;color:#5A5148;line-height:1.5;margin:7px 0 0 0;\">(Austen, Vol. III, Ch. 7)</div></div><div style=\"border-left:2px solid #9E2F4B;padding:3px 0 3px 18px;margin:6px 0 24px 0;\"><div style=\"font-size:13px;color:#9E2F4B;line-height:1.4;margin:0 0 5px 0;\">3. Emma sees herself</div><div style=\"font-family:Newsreader,Georgia,'Times New Roman',serif;font-size:17px;color:#27231F;line-height:1.7;\">With insufferable vanity had she believed herself in the secret of every body&#8217;s feelings; with unpardonable arrogance proposed to arrange every body&#8217;s destiny. She was proved to have been universally mistaken; and she had not quite done nothing&#8212;for she had done mischief.</div><div style=\"font-size:13px;color:#5A5148;line-height:1.5;margin:7px 0 0 0;\">(Austen, Vol. III, Ch. 11)</div></div><p style=\"font-size:15px;color:#27231F;line-height:1.7;margin:0 0 14px 0;\">If you learned the passage that begins &#8220;Seldom, very seldom&#8221; (Austen, Vol. III, Ch. 13), you may say that one instead.</p><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9E2F4B;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Bodoni Moda','Playfair Display',Georgia,serif;font-size:23px;color:#23483C;line-height:1.25;vertical-align:middle;\">Steps</span><div style=\"border-bottom:1px solid #D8BF8A;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Practice until you can say it without looking. Put the page away.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Press the <strong>Media Recording</strong> button below. Sound alone is fine; you do not have to be on camera.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Say your name, the title of the book, and who is speaking or being described. Then say the passage.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">4</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Listen to it once. Record again if you want to.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9E2F4B;line-height:0.95;padding:0 0 26px 0;\">5</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#23483C;line-height:1.35;\">Turn it in. If the recorder does not work, record on another device and upload the file.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "em_ag_projects",
+   "rubric": "em_r_recitation",
+   "rubric_use_for_grading": true,
+   "grading_type": "points",
+   "submission_types": "media_recording,online_upload",
+   "published": true,
+   "week": 10,
+   "kind": "recit"
+  }
+ ],
+ "quizzes": [],
+ "discussions": [
+  {
+   "id": "em_d_forum",
+   "title": "A Guess With No Evidence",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#23483C;border-bottom:5px solid #9E2F4B;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">A Guess With No Evidence</span><div style=\"color:#F5BCC8;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">8th Grade ELA &middot; Emma &middot; All-Class Forum</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D8C6;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A5148;background:#ffffff;\">25 points</span><span style=\"display:inline-block;border:1px solid #E2D8C6;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5A5148;background:#ffffff;\">Post, then reply</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"font-size:16px;color:#23483C;line-height:1.4;margin:0 0 10px 0;\">The question</div><p style=\"font-size:15px;color:#27231F;line-height:1.65;margin:0 0 14px 0;\">Emma builds Harriet’s whole future on a guess about her father. Is Emma’s mistake about rank, or about reasoning?</p><div style=\"font-size:16px;color:#23483C;line-height:1.4;margin:0 0 10px 0;\">The scene</div><p style=\"font-size:15px;color:#27231F;line-height:1.65;margin:0 0 14px 0;\">No one in Highbury knows who Harriet’s parents are. Emma tells her, “There can be no doubt of your being a gentleman’s daughter” (Austen, Vol. I, Ch. 4). On the strength of that, Harriet refuses Robert Martin. When Mr. Knightley objects, Emma gives her one piece of evidence: someone pays well for Harriet’s keep. “Her allowance is very liberal” (Austen, Vol. I, Ch. 8).</p><div style=\"font-size:16px;color:#23483C;line-height:1.4;margin:0 0 10px 0;\">Your first post</div><p style=\"font-size:15px;color:#27231F;line-height:1.65;margin:0 0 14px 0;\">Do these five things, in order.</p><p style=\"font-size:15px;color:#27231F;line-height:1.65;margin:0 0 14px 0;\">1. Take a side in your first sentence: rank, or reasoning.</p><p style=\"font-size:15px;color:#27231F;line-height:1.65;margin:0 0 14px 0;\">2. Quote Emma’s own words about Harriet’s father, Harriet’s friends, or Robert Martin, and cite them, like this: (Austen, Vol. I, Ch. 8).</p><p style=\"font-size:15px;color:#27231F;line-height:1.65;margin:0 0 14px 0;\">3. Say what the mistake cost Harriet. Be specific.</p><p style=\"font-size:15px;color:#27231F;line-height:1.65;margin:0 0 14px 0;\">4. Give the strongest objection to your side, and answer it.</p><p style=\"font-size:15px;color:#27231F;line-height:1.65;margin:0 0 14px 0;\">5. Look at Emma’s evidence: someone pays well for Harriet, so her father must be a gentleman. In one or two sentences, say what is wrong with that reason, and what Emma could have found out first.</p><div style=\"font-size:16px;color:#23483C;line-height:1.4;margin:0 0 10px 0;\">Two replies</div><p style=\"font-size:15px;color:#27231F;line-height:1.65;margin:0 0 14px 0;\">Reply to two classmates. In each reply, add to your classmate’s reasoning, challenge it, or ask a question about it.</p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#23483C;line-height:1.25;\">Posting rules</div><div style=\"width:52px;border-bottom:4px solid #9E2F4B;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#9E2F4B;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#27231F;line-height:1.6;padding:0 0 11px 8px;\">Post your own answer before you read anyone else’s. Canvas shows the replies after you post.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#9E2F4B;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#27231F;line-height:1.6;padding:0 0 11px 8px;\">Argue about the reasoning, not the person. Be courteous.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#9E2F4B;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#27231F;line-height:1.6;padding:0 0 11px 8px;\">Write in complete sentences and use only what you have read so far.</td></tr></tbody></table>",
+   "graded": true,
+   "points": 25.0,
+   "group": "em_ag_homework",
+   "rubric": "em_r_forum",
+   "rubric_use_for_grading": true,
+   "require_initial_post": true,
+   "discussion_type": "threaded",
+   "published": true,
+   "week": 4,
+   "kind": "forum"
+  }
+ ],
+ "files": [],
+ "modules": [
+  {
+   "id": "em_m_w1",
+   "title": "Emma: Week 1",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "em_a_w1_l1",
+     "week": 1,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w1_l2",
+     "week": 1,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w1_l3",
+     "week": 1,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w1_l4",
+     "week": 1,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "em_m_w2",
+   "title": "Emma: Week 2",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "em_a_w2_l1",
+     "week": 2,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w2_l2",
+     "week": 2,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w2_l3",
+     "week": 2,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w2_l4",
+     "week": 2,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "em_m_w3",
+   "title": "Emma: Week 3",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "em_a_w3_l1",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w3_l2",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w3_l3",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w3_l4",
+     "week": 3,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "em_m_w4",
+   "title": "Emma: Week 4",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "discussion",
+     "ref": "em_d_forum",
+     "week": 4
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w4_l1",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w4_l2",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w4_l3",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w4_l4",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_pos_project",
+     "week": 4,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "em_m_w5",
+   "title": "Emma: Week 5",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "em_a_w5_l1",
+     "week": 5,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w5_l2",
+     "week": 5,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w5_l3",
+     "week": 5,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w5_l4",
+     "week": 5,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "em_m_w6",
+   "title": "Emma: Week 6",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "em_a_w6_l1",
+     "week": 6,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w6_l2",
+     "week": 6,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w6_l3",
+     "week": 6,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w6_l4",
+     "week": 6,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "em_m_w7",
+   "title": "Emma: Week 7",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "em_a_w7_l1",
+     "week": 7,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w7_l2",
+     "week": 7,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w7_l3",
+     "week": 7,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w7_l4",
+     "week": 7,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_review",
+     "week": 7,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "em_m_w8",
+   "title": "Emma: Week 8",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "em_a_w8_l1",
+     "week": 8,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w8_l2",
+     "week": 8,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w8_l3",
+     "week": 8,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w8_l4",
+     "week": 8,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "em_m_w9",
+   "title": "Emma: Week 9",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "em_a_w9_l1",
+     "week": 9,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w9_l2",
+     "week": 9,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w9_l3",
+     "week": 9,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w9_l4",
+     "week": 9,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w9_l5",
+     "week": 9,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_synthesis",
+     "week": 9,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "em_m_w10",
+   "title": "Emma: Week 10",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "em_a_w10_l1",
+     "week": 10,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w10_l2",
+     "week": 10,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_w10_l3",
+     "week": 10,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_final_essay",
+     "week": 10,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "em_a_recitation",
+     "week": 10,
+     "completion": "must_submit"
+    }
+   ]
+  }
+ ],
+ "source": {
+  "note": "Built by _src/canvas/make_kit_spec.py from OneDrive 8th Grade ELA 'Module 1 - Emma_Weeks1-10_Integrated' (canvas-native/, _src/w1..w10/week.json). Lessons are served from https://optimaondemand.github.io/mj-english-language-arts-3/module-1-emma-sparkle/. WHOLE MODULE: ten Canvas modules, Weeks 1 to 10. Every lesson is its own 10-pt PDF-upload assignment wrapping the GitHub lesson page; no quizzes. Week 4: the all-class forum A Guess With No Evidence (25) first, and the Parts of Speech Project (15); Week 7: The Review (25); Week 9: the Research Synthesis (20); Week 10: the Final Essay (100) and the Recitation (10). Gradebook, weighted: Homework and Completion 60 (lessons, forum, The Review), Projects and Assessments 40 (the rest). Replaces Module 1 of 1001070-s1 (semester weeks 1, 2, 3, 4, 5, 6, 7, 8, 9, 10)."
+ }
+}
