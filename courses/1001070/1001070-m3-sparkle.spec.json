@@ -1,0 +1,499 @@
+{
+ "course": {
+  "title": "M/J Language Arts 3 · When I Heard the Learn’d Astronomer (Sparkle)",
+  "code": "1001070",
+  "default_view": "wiki",
+  "weighted": true
+ },
+ "assignment_groups": [
+  {
+   "id": "wa_ag_homework",
+   "title": "Homework and Completion",
+   "weight": 60
+  },
+  {
+   "id": "wa_ag_projects",
+   "title": "Projects and Assessments",
+   "weight": 40
+  }
+ ],
+ "rubrics": [
+  {
+   "id": "wa_r_juxtaposition",
+   "title": "Juxtaposition Poem Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Juxtaposition (two moments set against each other)",
+     "long_description": "Two moments stand in sharp, deliberate contrast, and a reader feels the difference at once.",
+     "points": 5.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Two moments stand in sharp, deliberate contrast, and a reader feels the difference at once.",
+       "points": 5.0
+      },
+      {
+       "description": "Strong",
+       "long_description": "Two contrasting moments are clear, though the contrast could be sharper.",
+       "points": 4.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "A contrast is there but faint, or one of the two moments is thin.",
+       "points": 2.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No real contrast; the poem stays in one mood or scene.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Whitman’s pattern (repeated opening, then the turn)",
+     "long_description": "A repeated opening builds the first moment, and a clear turn word brings in the second.",
+     "points": 5.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "A repeated opening builds the first moment, and a clear turn word brings in the second.",
+       "points": 5.0
+      },
+      {
+       "description": "Strong",
+       "long_description": "A repeated opening and a turn are both there, though one is less clear.",
+       "points": 4.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Some repetition or a turn appears, but the pattern is incomplete.",
+       "points": 2.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Neither a repeated opening nor a clear turn is used.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Imagery and word choice",
+     "long_description": "Vivid, specific images and well-chosen words; line length and punctuation fit each moment.",
+     "points": 5.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Vivid, specific images and well-chosen words; line length and punctuation fit each moment.",
+       "points": 5.0
+      },
+      {
+       "description": "Strong",
+       "long_description": "Clear images and mostly strong words; some attention to line length.",
+       "points": 4.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "General or vague images; little control of line length or pace.",
+       "points": 2.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Flat or unclear language; the moments are hard to picture.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Performance (clear, paced reading in the place you chose)",
+     "long_description": "Clear, audible and well paced; the voice marks the turn.",
+     "points": 5.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Clear, audible and well paced; the voice marks the turn.",
+       "points": 5.0
+      },
+      {
+       "description": "Strong",
+       "long_description": "Clear and audible at a steady pace.",
+       "points": 4.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Rushed, halting or hard to hear in places.",
+       "points": 2.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No recording, or the poem cannot be followed when heard.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "wa_r_recitation",
+   "title": "Quarter 2 Recitation Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Accurate",
+     "long_description": "The text is said from memory, word for word, with no more than one small slip.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The text is said from memory, word for word, with no more than one small slip.",
+       "points": 4.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Several words are lost or changed, or part of it is read.",
+       "points": 2.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "It is read throughout, or most of it is missing.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Audible",
+     "long_description": "Every word can be heard and understood.",
+     "points": 3.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Every word can be heard and understood.",
+       "points": 3.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Some words are mumbled or too quiet.",
+       "points": 2.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Most of it cannot be heard.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Paced",
+     "long_description": "The pauses follow the sense, and the voice shows what the text means.",
+     "points": 3.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The pauses follow the sense, and the voice shows what the text means.",
+       "points": 3.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "The pace is rushed, or the voice is flat, in places.",
+       "points": 2.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "It is too fast to follow.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [],
+ "assignments": [
+  {
+   "id": "wa_a_w1_l1",
+   "title": "In Perfect Silence",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-3-astronomer-sparkle/w1-lesson1-in-perfect-silence.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3B3470;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8A5D14;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#8A5D14;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#8A5D14;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#8A5D14;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "wa_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 17,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "wa_a_w1_l2",
+   "title": "The Drumbeat and the Turn",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-3-astronomer-sparkle/w1-lesson2-the-drumbeat-and-the-turn.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3B3470;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8A5D14;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#8A5D14;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#8A5D14;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#8A5D14;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "wa_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 17,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "wa_a_w1_l3",
+   "title": "The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-3-astronomer-sparkle/w1-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3B3470;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8A5D14;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#8A5D14;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#8A5D14;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#8A5D14;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "wa_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 17,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "wa_a_w1_l4",
+   "title": "Say the Contrast, Then Look Up",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-3/module-3-astronomer-sparkle/w1-lesson4-say-the-contrast-then-look-up.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3B3470;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #8A5D14;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#8A5D14;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Finish the lesson.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#8A5D14;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Download this lesson’s PDF. Save it in your OneDrive course folder.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#8A5D14;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "wa_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 17,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "wa_a_juxtaposition",
+   "title": "Juxtaposition Poem",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#3B3470;background:linear-gradient(135deg,#1E1A44 0%,#3B3470 55%,#5A4FA0 100%);border-bottom:1px solid #D9BE85;border-radius:6px 6px 0 0;padding:26px 28px 22px 28px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:14px;\" /><span style=\"font-family:'Old Standard TT','Cormorant Garamond',Georgia,serif;color:#F7F2E6;font-size:28px;line-height:1.2;vertical-align:middle;\">Juxtaposition Poem</span><div style=\"margin:12px 0 0 0;color:#E6CF9A;font-size:13px;line-height:1.5;\"><span style=\"display:inline-block;width:9px;height:9px;border-radius:50%;background:#9A6B1F;border:2px solid #E6CF9A;margin:0 9px 0 0;vertical-align:middle;\">&nbsp;</span>8th Grade ELA &middot; When I Heard the Learn&#8217;d Astronomer &middot; Juxtaposition Poem</div></div><div style=\"margin:16px 0 6px 0;line-height:2.3;\"><span style=\"display:inline-block;border:1px solid #D9CFB4;border-radius:20px;padding:4px 15px;margin:0 7px 0 0;font-size:13px;color:#4E4A5C;background:#FBF8EF;\">20 points</span><span style=\"display:inline-block;border:1px solid #D9CFB4;border-radius:20px;padding:4px 15px;margin:0 7px 0 0;font-size:13px;color:#4E4A5C;background:#FBF8EF;\">Poem + recording</span><span style=\"display:inline-block;border:1px solid #D9CFB4;border-radius:20px;padding:4px 15px;margin:0 7px 0 0;font-size:13px;color:#4E4A5C;background:#FBF8EF;\">6 to 12 lines</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9A6B1F;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Old Standard TT','Cormorant Garamond',Georgia,serif;font-size:23px;color:#3B3470;line-height:1.25;vertical-align:middle;\">What you are making</span><div style=\"border-bottom:1px solid #D9BE85;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><p style=\"font-size:15px;color:#26233A;line-height:1.7;margin:0 0 14px 0;\">An original poem of 6 to 12 lines that sets two moments side by side, the way Whitman sets a crowded lecture-room against the quiet night. Then you say it aloud under a night sky and record it.</p><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9A6B1F;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Old Standard TT','Cormorant Garamond',Georgia,serif;font-size:23px;color:#3B3470;line-height:1.25;vertical-align:middle;\">The question your poem answers</span><div style=\"border-bottom:1px solid #D9BE85;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"border-left:2px solid #9A6B1F;padding:3px 0 3px 18px;margin:6px 0 24px 0;\"><div style=\"font-family:Literata,Newsreader,Georgia,'Times New Roman',serif;font-size:19px;font-style:italic;color:#26233A;line-height:1.6;\">What does it mean to truly know something, and can science substitute for wonder?</div></div><p style=\"font-size:15px;color:#26233A;line-height:1.7;margin:0 0 14px 0;\">You do not have to answer it the way Whitman does. Your two moments can come from anywhere in your life: a screen and a sunset, a test and a walk, a crowded hallway and an empty field. Make a reader feel the difference.</p><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9A6B1F;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Old Standard TT','Cormorant Garamond',Georgia,serif;font-size:23px;color:#3B3470;line-height:1.25;vertical-align:middle;\">What your poem must do</span><div style=\"border-bottom:1px solid #D9BE85;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A6B1F;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Set two moments against each other, clearly enough that a reader can name both.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A6B1F;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Use Whitman&#8217;s pattern. Build the first moment with a repeated opening word, then turn to the second with a new opening word.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A6B1F;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Choose images you can see, hear or touch. Let line length and punctuation set the pace: longer lines for the busy moment, shorter lines for the quiet one.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A6B1F;line-height:0.95;padding:0 0 26px 0;\">4</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Say it aloud under a night sky, slowly and clearly, and look up when you reach your turn word.</div></td></tr></tbody></table><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9A6B1F;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Old Standard TT','Cormorant Garamond',Georgia,serif;font-size:23px;color:#3B3470;line-height:1.25;vertical-align:middle;\">Where you perform it</span><div style=\"border-bottom:1px solid #D9BE85;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><p style=\"font-size:15px;color:#26233A;line-height:1.7;margin:0 0 14px 0;\">Choose one place. All three count the same.</p><div style=\"border-left:2px solid #9A6B1F;padding:3px 0 3px 18px;margin:6px 0 24px 0;\"><div style=\"font-size:13px;color:#9A6B1F;line-height:1.4;margin:0 0 5px 0;\">1. In VR</div><div style=\"font-size:17px;color:#26233A;line-height:1.7;\">Choose any night-sky Location you like. Bring your poem on paper, or know it by heart; nothing opens in the headset. Take a photo of your spot. Stand, say the busy half, and look up at your turn word.</div></div><div style=\"border-left:2px solid #9A6B1F;padding:3px 0 3px 18px;margin:6px 0 24px 0;\"><div style=\"font-size:13px;color:#9A6B1F;line-height:1.4;margin:0 0 5px 0;\">2. Outdoors</div><div style=\"font-size:17px;color:#26233A;line-height:1.7;\">Stand under the real sky, if an adult says it is safe.</div></div><div style=\"border-left:2px solid #9A6B1F;padding:3px 0 3px 18px;margin:6px 0 24px 0;\"><div style=\"font-size:13px;color:#9A6B1F;line-height:1.4;margin:0 0 5px 0;\">3. At home</div><div style=\"font-size:17px;color:#26233A;line-height:1.7;\">Any quiet room. Look up at your turn word.</div></div><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9A6B1F;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Old Standard TT','Cormorant Garamond',Georgia,serif;font-size:23px;color:#3B3470;line-height:1.25;vertical-align:middle;\">Turn in</span><div style=\"border-bottom:1px solid #D9BE85;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A6B1F;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Make your final copy. Type it, or write it by hand and take a clear photo. If you type it, name the file <strong>LastName_FirstName_JuxtapositionPoem_ELA8</strong> and save it in your OneDrive course folder. Set the line spacing so your lines look the way you want.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A6B1F;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Record your performance. Sound alone is fine; video is welcome. Use a quiet space and face your device so your voice is clear.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A6B1F;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Upload both here: your poem and your recording. If your recording will not upload, add it as a media comment on this page instead.</div></td></tr></tbody></table>",
+   "points": 20.0,
+   "group": "wa_ag_projects",
+   "rubric": "wa_r_juxtaposition",
+   "rubric_use_for_grading": true,
+   "grading_type": "points",
+   "submission_types": "online_upload,media_recording,online_text_entry",
+   "published": true,
+   "week": 17,
+   "kind": "module-project",
+   "allowed_extensions": "pdf,docx,jpg,png,heic,mp3,m4a,wav,mp4,mov"
+  },
+  {
+   "id": "wa_a_recitation",
+   "title": "Quarter 2 Recitation",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#3B3470;background:linear-gradient(135deg,#1E1A44 0%,#3B3470 55%,#5A4FA0 100%);border-bottom:1px solid #D9BE85;border-radius:6px 6px 0 0;padding:26px 28px 22px 28px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:14px;\" /><span style=\"font-family:'Old Standard TT','Cormorant Garamond',Georgia,serif;color:#F7F2E6;font-size:28px;line-height:1.2;vertical-align:middle;\">Recitation</span><div style=\"margin:12px 0 0 0;color:#E6CF9A;font-size:13px;line-height:1.5;\"><span style=\"display:inline-block;width:9px;height:9px;border-radius:50%;background:#9A6B1F;border:2px solid #E6CF9A;margin:0 9px 0 0;vertical-align:middle;\">&nbsp;</span>8th Grade ELA &middot; When I Heard the Learn&#8217;d Astronomer &middot; Recitation</div></div><div style=\"margin:16px 0 6px 0;line-height:2.3;\"><span style=\"display:inline-block;border:1px solid #D9CFB4;border-radius:20px;padding:4px 15px;margin:0 7px 0 0;font-size:13px;color:#4E4A5C;background:#FBF8EF;\">10 points</span><span style=\"display:inline-block;border:1px solid #D9CFB4;border-radius:20px;padding:4px 15px;margin:0 7px 0 0;font-size:13px;color:#4E4A5C;background:#FBF8EF;\">Media Recording</span><span style=\"display:inline-block;border:1px solid #D9CFB4;border-radius:20px;padding:4px 15px;margin:0 7px 0 0;font-size:13px;color:#4E4A5C;background:#FBF8EF;\">30 to 60 seconds</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9A6B1F;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Old Standard TT','Cormorant Garamond',Georgia,serif;font-size:23px;color:#3B3470;line-height:1.25;vertical-align:middle;\">What you are doing</span><div style=\"border-bottom:1px solid #D9BE85;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><p style=\"font-size:15px;color:#26233A;line-height:1.7;margin:0 0 14px 0;\">Saying one text from memory, aloud, in a recording of about 30 to 60 seconds.</p><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9A6B1F;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Old Standard TT','Cormorant Garamond',Georgia,serif;font-size:23px;color:#3B3470;line-height:1.25;vertical-align:middle;\">Choose one</span><div style=\"border-bottom:1px solid #D9BE85;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"border-left:2px solid #9A6B1F;padding:3px 0 3px 18px;margin:6px 0 24px 0;\"><div style=\"font-size:13px;color:#9A6B1F;line-height:1.4;margin:0 0 5px 0;\">1. The whole poem</div><div style=\"font-family:Literata,Newsreader,Georgia,'Times New Roman',serif;font-size:17px;color:#26233A;line-height:1.7;\">When I heard the learn&#8217;d astronomer,<br>When the proofs, the figures, were ranged in columns before me,<br>When I was shown the charts and diagrams, to add, divide, and measure them,<br>When I sitting heard the astronomer where he lectured with much applause in the lecture-room,<br>How soon unaccountable I became tired and sick,<br>Till rising and gliding out I wander&#8217;d off by myself,<br>In the mystical moist night-air, and from time to time,<br>Look&#8217;d up in perfect silence at the stars.</div><div style=\"font-size:13px;color:#4E4A5C;line-height:1.5;margin:7px 0 0 0;\">Walt Whitman, &#8220;When I Heard the Learn&#8217;d Astronomer&#8221; (all eight lines)</div></div><div style=\"border-left:2px solid #9A6B1F;padding:3px 0 3px 18px;margin:6px 0 24px 0;\"><div style=\"font-size:13px;color:#9A6B1F;line-height:1.4;margin:0 0 5px 0;\">2. A passage you memorized earlier this year</div><div style=\"font-size:17px;color:#26233A;line-height:1.7;\">Say which passage you chose, and who wrote it, before you begin.</div></div><div style=\"margin:36px 0 16px 0;\"><span style=\"display:inline-block;width:11px;height:11px;border-radius:50%;background:#9A6B1F;margin:0 12px 0 0;vertical-align:middle;\">&nbsp;</span><span style=\"font-family:'Old Standard TT','Cormorant Garamond',Georgia,serif;font-size:23px;color:#3B3470;line-height:1.25;vertical-align:middle;\">Steps</span><div style=\"border-bottom:1px solid #D9BE85;margin:11px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A6B1F;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Practice until you can say it without looking. Put the page away.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A6B1F;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Press the <strong>Media Recording</strong> button below. Sound alone is fine; you do not have to be on camera.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A6B1F;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Say your name, the title of what you are saying, and who wrote it. Then say it.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A6B1F;line-height:0.95;padding:0 0 26px 0;\">4</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Listen to it once. Record again if you want to.</div></td></tr><tr><td style=\"width:54px;min-width:54px;vertical-align:top;font-size:40px;color:#9A6B1F;line-height:0.95;padding:0 0 26px 0;\">5</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3B3470;line-height:1.35;\">Turn it in. If the recorder does not work, record on another device and upload the file.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "wa_ag_projects",
+   "rubric": "wa_r_recitation",
+   "rubric_use_for_grading": true,
+   "grading_type": "points",
+   "submission_types": "media_recording,online_upload",
+   "published": true,
+   "week": 17,
+   "kind": "recit"
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "wa_q_outro",
+   "title": "Astronomer: Outro",
+   "description": "<p>Six short questions to close out the module. There are no wrong answers. Answer honestly; it tells your teacher what to revisit.</p>",
+   "quiz_type": "graded_survey",
+   "points": 5.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": false,
+   "show_correct_answers": false,
+   "group": "wa_ag_homework",
+   "published": true,
+   "week": 17,
+   "questions": [
+    {
+     "type": "essay",
+     "text": "You met this question at the start of the module. Answer it again now, after reading the poem, writing your own juxtaposition poem, and performing it under the night sky:<br>What does it mean to truly know something, and can science substitute for wonder?<br>Write your refined answer in your own words. If your thinking changed during the week, say how.",
+     "points": 1.0,
+     "answers": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "Confidence check “I can imitate a poet’s pattern to write a poem of my own that makes a clear contrast.”",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "1 (not at all)",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "2",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "3",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "4",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "5 (very confident)",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "essay",
+     "text": "Name one thing about reading poetry, writing your own poem, punctuation as a pacing tool, or reciting from memory that still feels unclear or unfinished for you. Be honest. There is no penalty, and it tells your teacher what to revisit.",
+     "points": 1.0,
+     "answers": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "This module asked something of you, not just a reading. Which virtue did <em>you</em> most have to practice to finish it?",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "Courage: performing a poem aloud, and reciting from memory, where others could hear me.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Perseverance: drafting and reshaping my own poem until the contrast worked.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Self-government: pacing a short but demanding week of work on my own.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Honesty: naming clearly what I do and do not yet understand about knowing and wonder.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Another virtue (name it in the next answer).",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "essay",
+     "text": "In one or two sentences, describe a specific moment in the module when you had to practice the virtue you chose.",
+     "points": 1.0,
+     "answers": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "essay",
+     "text": "This module ends Quarter 2. Look back across everything you read this quarter. In one or two sentences, name one idea or skill that connects it for you, or one way your reading has grown since the start of the quarter.",
+     "points": 1.0,
+     "answers": [],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_answers",
+     "text": "Check each to confirm you have closed out the module:",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "I submitted my Juxtaposition Poem and my night-sky performance.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "I submitted my Quarter 2 Recitation (recorded from memory).",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "My four lessons are turned in.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  }
+ ],
+ "discussions": [],
+ "files": [],
+ "modules": [
+  {
+   "id": "wa_m_w1",
+   "title": "Astronomer: Week 1",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "wa_a_w1_l1",
+     "week": 17,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "wa_a_w1_l2",
+     "week": 17,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "wa_a_w1_l3",
+     "week": 17,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "wa_a_w1_l4",
+     "week": 17,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "wa_a_juxtaposition",
+     "week": 17,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "wa_a_recitation",
+     "week": 17,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "wa_q_outro",
+     "week": 17,
+     "completion": "must_submit"
+    }
+   ]
+  }
+ ],
+ "source": {
+  "note": "Built by _src/canvas/make_kit_spec.py from OneDrive 8th Grade ELA 'Module 3 - When I Heard the Learn'd Astronomer_Week1_Integrated'. Lessons served from https://optimaondemand.github.io/mj-english-language-arts-3/module-3-astronomer-sparkle/. One Canvas module: four 10-pt PDF-upload lesson assignments, the Juxtaposition Poem (20), the Quarter 2 Recitation (10) and the Outro graded survey (5): 75 points. Gradebook weighted 60 Homework and Completion / 40 Projects and Assessments. Replaces Module 3 of 1001070-s1 (semester week 17)."
+ }
+}
