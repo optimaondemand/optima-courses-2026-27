@@ -1,0 +1,2131 @@
+{
+ "replaces": "Module 2",
+ "course": {
+  "title": "M/J Language Arts 1 · Poetry and Short Stories · Sparkle",
+  "code": "1001010",
+  "default_view": "wiki",
+  "weighted": true
+ },
+ "assignment_groups": [
+  {
+   "id": "pss_ag_homework",
+   "title": "Homework and Completion",
+   "weight": 60
+  },
+  {
+   "id": "pss_ag_projects",
+   "title": "Projects and Assessments",
+   "weight": 40
+  }
+ ],
+ "rubrics": [
+  {
+   "id": "pss_r_forum",
+   "title": "All-Class Forum: Is That Good Advice? Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Initial post: claim and evidence",
+     "long_description": "",
+     "points": 10,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Answers all three parts. Position stated up front, a specific line or image named, the strongest objection answered.",
+       "points": 10.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Answers partly, or the evidence is general rather than a named line.",
+       "points": 5.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No initial post.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Form as evidence",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Names something about how the poem is built (refrain, structure, the turn, the four kinds of men) and connects it to the argument the poem makes.",
+       "points": 3.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Names a feature of the form but leaves it sitting there, unconnected to the argument.",
+       "points": 1.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No attention to form.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Two replies",
+     "long_description": "",
+     "points": 10,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Both replies engage a classmate's actual reasoning by adding, challenging, or asking.",
+       "points": 10.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "One substantive reply, or two thin ones.",
+       "points": 5.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No replies.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Conduct and writing",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Complete sentences, on topic, courteous.",
+       "points": 2.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Off topic or discourteous.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pss_r_rr1",
+   "title": "Recorded Reading 1 Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Set-up and context",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Title and author named, plus location in the text where that applies. Two sentences say accurately what the passage or poem is doing.",
+       "points": 5.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Named, but the two sentences are vague or describe the wrong thing.",
+       "points": 2.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No set-up.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Accuracy of reading",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Reads the text as written, start to finish for a poem. Unfamiliar words are attempted and pronounced clearly.",
+       "points": 5.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Frequent misreadings, lines skipped, or a poem cut short.",
+       "points": 2.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Text not read, or far under the required length.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Pace, volume, and expression",
+     "long_description": "",
+     "points": 8,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Steady pace a listener can follow. Audible throughout. Phrasing and emphasis match what the line means, and line endings are read as the poem sets them.",
+       "points": 8.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Rushed, flat, hard to hear in places, or read straight through the line breaks as if it were prose.",
+       "points": 4.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Inaudible or unintelligible.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "The response",
+     "long_description": "",
+     "points": 7,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Answers at least two questions and points at something specific in what was read, not at the text in general.",
+       "points": 7.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Answers one question, or answers generally without pointing at the text.",
+       "points": 3.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No reflection.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pss_r_rr2",
+   "title": "Recorded Reading 2 Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Set-up and context",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Story and author named, with two sentences that say accurately what happens in the passage and what comes before it.",
+       "points": 5.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Named, but the two sentences are vague or describe the wrong thing.",
+       "points": 2.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No set-up.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Accuracy of reading",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Reads the passage as written. Unfamiliar words are attempted and pronounced clearly.",
+       "points": 5.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Frequent misreadings, or lines skipped.",
+       "points": 2.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Passage not read, or far under 300 words.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Pace, volume, and expression",
+     "long_description": "",
+     "points": 8,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Steady pace a listener can follow. Audible throughout. Phrasing and emphasis match what the sentence means.",
+       "points": 8.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Rushed, flat, or hard to hear in places.",
+       "points": 4.0
+      },
+      {
+       "description": "Not yet",
+       "long_description": "Inaudible or unintelligible.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "The response",
+     "long_description": "",
+     "points": 7,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Completes the chosen response (Talk it through, Make the case, or Change one thing) and points at something specific in the passage just read.",
+       "points": 7.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Answers generally without pointing at the passage.",
+       "points": 3.5
+      },
+      {
+       "description": "Not yet",
+       "long_description": "No response.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "pss_r_project",
+   "title": "Dear Author, I Disagree Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Understanding of the material",
+     "long_description": "the letter shows real command of the chosen text: the author's claim, the intended audience, the events, and the language.",
+     "points": 30,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Deep, accurate command of the text; the author's claim is captured precisely; the intended audience is named and supported from the text; events and language are specific.",
+       "points": 30.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Solid, accurate understanding; claim clear; audience named with some support; events mostly specific.",
+       "points": 20.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Partial or general understanding; claim approximate; audience asserted without evidence; few specifics.",
+       "points": 10.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Little command of the text; vague or inaccurate; audience not addressed.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Quality of reasoning",
+     "long_description": "the letter refutes the claim with at least three specific moments, answers the strongest objection, and reaches a real conclusion about what the text teaches.",
+     "points": 30,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Refutation is earned and well-organized; 3+ specific moments drive it; the strongest objection is answered; closes with a genuine claim about the text's meaning.",
+       "points": 30.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Clear refutation; 3 moments cited; an objection addressed; a conclusion reached.",
+       "points": 20.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Refutation present but thin; fewer than 3 moments; objection skipped; generic conclusion.",
+       "points": 10.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Summary rather than argument; no real refutation.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Clarity & precision of expression",
+     "long_description": "language is controlled and the conventions are met: a correctly introduced quotation, an accurate paraphrase, two transition words, a complex sentence, correct mechanics, respectful tone.",
+     "points": 25,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "All language requirements met naturally; prose is clear and well organized; mechanics clean.",
+       "points": 25.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Requirements largely met; prose clear; minor mechanical issues.",
+       "points": 17.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Some requirements missing; prose uneven; errors interfere.",
+       "points": 8.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Requirements unmet; prose unclear; many errors.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Intellectual honesty",
+     "long_description": "the author's claim is stated fairly before it is answered; the student's own argument is free of the reasoning flaws named in the directions; evidence is real, accurate, and credited; the disagreement is the student's own.",
+     "points": 15,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "The opposing view is stated at its strongest and answered fairly; the letter answers the claim rather than the person and never leans on popularity or fame in place of a reason; evidence is accurate and credited; the reading is clearly the student's own.",
+       "points": 15.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Opposing view stated fairly; the student's own reasoning is sound; evidence accurate; honest reading.",
+       "points": 10.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Opposing view distorted or weakened; or the letter attacks the author, or substitutes what most people think for a reason; some evidence loose or uncredited.",
+       "points": 5.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Claims untethered from the text; evidence absent, invented, or misrepresented; the author is mocked rather than answered.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [],
+ "assignments": [
+  {
+   "id": "pss_a_w1_l1",
+   "title": "Week 1 · Lesson 1: A Dragon Named Custard",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-2-poetry-and-short-stories-sparkle/w1-lesson1-dragon-named-custard.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "pss_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "pss_a_w1_l2",
+   "title": "Week 1 · Lesson 2: The Sound of a Story",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-2-poetry-and-short-stories-sparkle/w1-lesson2-sound-of-story.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "pss_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "pss_a_w1_l3",
+   "title": "Week 1 · Lesson 3: The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-2-poetry-and-short-stories-sparkle/w1-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "pss_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "pss_a_w1_l4",
+   "title": "Week 1 · Lesson 4: Who Is Brave?",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-2-poetry-and-short-stories-sparkle/w1-lesson4-who-is-brave.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "pss_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "pss_a_w2_l1",
+   "title": "Week 2 · Lesson 1: Lines That Return",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-2-poetry-and-short-stories-sparkle/w2-lesson1-lines-return.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "pss_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "pss_a_w2_l2",
+   "title": "Week 2 · Lesson 2: Fourteen Lines and a Turn",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-2-poetry-and-short-stories-sparkle/w2-lesson2-fourteen-lines.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "pss_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "pss_a_w2_l3",
+   "title": "Week 2 · Lesson 3: The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-2-poetry-and-short-stories-sparkle/w2-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "pss_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "pss_a_w2_l4",
+   "title": "Week 2 · Lesson 4: Light and Night",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-2-poetry-and-short-stories-sparkle/w2-lesson4-light-night.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "pss_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "pss_a_w3_l1",
+   "title": "Week 3 · Lesson 1: A Wish in the Sunbeam",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-2-poetry-and-short-stories-sparkle/w3-lesson1-wish-sunbeam.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "pss_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "pss_a_w3_l2",
+   "title": "Week 3 · Lesson 2: Worth Its Weight",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-2-poetry-and-short-stories-sparkle/w3-lesson2-worth-weight.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "pss_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "pss_a_w3_l3",
+   "title": "Week 3 · Lesson 3: The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-2-poetry-and-short-stories-sparkle/w3-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "pss_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "pss_a_w3_l4",
+   "title": "Week 3 · Lesson 4: Water and Gold",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-2-poetry-and-short-stories-sparkle/w3-lesson4-water-gold.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "pss_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "pss_a_w4_l1",
+   "title": "Week 4 · Lesson 1: Making a Claim",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-2-poetry-and-short-stories-sparkle/w4-lesson1-making-claim.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "pss_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "pss_a_w4_l2",
+   "title": "Week 4 · Lesson 2: The Fair Fight",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-2-poetry-and-short-stories-sparkle/w4-lesson2-fair-fight.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "pss_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "pss_a_w4_l3",
+   "title": "Week 4 · Lesson 3: The Writer's Bench",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-2-poetry-and-short-stories-sparkle/w4-lesson3-writers-bench.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "pss_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "pss_a_w4_l4",
+   "title": "Week 4 · Lesson 4: Signed and Sealed",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/mj-english-language-arts-1/module-2-poetry-and-short-stories-sparkle/w4-lesson4-signed-sealed.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Open the lesson above and work through it.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">At the end of the lesson, press Turn In. It builds your PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Upload the PDF here.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "pss_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "pss_a_rr1",
+   "title": "Recorded Reading 1",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#3F2A5C;border-bottom:5px solid #B8475A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Recorded Reading 1</span><div style=\"color:#F4F0F8;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; Poetry and Short Stories &middot; Week 2</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">25 points</span><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">Record or upload</span><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">2 attempts</span><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">Audio is enough</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">The Poetry Hour</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">You are the host of a short poetry broadcast. Read <strong>one whole poem</strong> out loud, start to finish, then talk about it. One recording, three to five minutes.</div><div style=\"background:#3F2A5C;border-left:9px solid #B8475A;padding:30px 32px;margin:4px 0 16px 0;\"><div style=\"font-size:25px;color:#ffffff;line-height:1.45;\">Choose one poem:</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>\"The Tale of Custard the Dragon\"</strong> by Ogden Nash, from your own copy.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>\"Do Not Go Gentle into That Good Night\"</strong> by Dylan Thomas, from your own copy or poets.org. Nineteen lines.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>Sonnet 18</strong> by William Shakespeare, printed in full in your lesson. Fourteen lines.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>\"The House on the Hill\"</strong> by Edwin Arlington Robinson, printed in full in your lesson. Nineteen lines.</td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Your run sheet</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">01</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Set it up</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">Say the title and the poet, then two sentences about what the poem is doing. For example: \"This is ___ by ___. It is a ___ poem, and it ___.\" Other wording is fine if it carries the same facts.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">02</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Read it aloud</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">Read the whole poem, as written, start to finish. This segment is never optional.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">03</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Respond</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">Choose one: <strong>Talk it through</strong> (answer two questions below) · <strong>Make the case</strong> (say whether the poem's advice or claim is right, with one line as evidence) · <strong>Change one thing</strong> (say one word or line you would change, and what it would do to the poem). Point at something specific in the poem you just read.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">04</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Sign off</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">Thank your listeners and name the poem again.</div></div></td></tr></tbody></table><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\"><strong>Questions for \"Talk it through\":</strong> What is the poem's shape, and what does it do to the meaning? · Which line was hardest to read aloud, and why? · Where does the poem change, turn, or come back? · What does one image or comparison make you see? · What does the poet want you to believe? · Which word would you most want a listener to hear?</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Reading a poem out loud</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>The line endings are instructions, not full stops.</strong> When a sentence runs past the end of a line, keep going.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>Repetition is a decision.</strong> In the villanelle, line 3 comes back four times. They do not have to sound the same. Decide what you want the last one to do.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>Nash's poem has a beat you can lean into.</strong> It is funny on purpose. Let it be funny.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>Read it twice out loud before you record.</strong> The second read will be better than the first.</td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Submitting</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">Click <strong>Record / Upload Media</strong> and record straight into Canvas. If that will not work on your device, record with any voice recorder or phone and upload the file. Audio is enough. Video is allowed, never required.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Done when</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:30px;min-width:30px;color:#3F2A5C;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#24202A;line-height:1.55;padding:2px 0 13px 4px;\">I named the title and poet and said two sentences about what the poem is doing.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#3F2A5C;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#24202A;line-height:1.55;padding:2px 0 13px 4px;\">I read one whole poem, start to finish.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#3F2A5C;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#24202A;line-height:1.55;padding:2px 0 13px 4px;\">I completed one response and pointed at something specific in the poem.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#3F2A5C;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#24202A;line-height:1.55;padding:2px 0 13px 4px;\">I signed off.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#3F2A5C;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#24202A;line-height:1.55;padding:2px 0 13px 4px;\">I listened back to make sure I can be heard.</td></tr></tbody></table>",
+   "points": 25.0,
+   "group": "pss_ag_homework",
+   "grading_type": "points",
+   "submission_types": "media_recording,online_upload",
+   "allowed_extensions": "mp3,m4a,wav,mp4,mov,webm,ogg",
+   "rubric": "pss_r_rr1",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "week": 2,
+   "kind": "recorded-reading"
+  },
+  {
+   "id": "pss_a_rr2",
+   "title": "Recorded Reading 2",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#3F2A5C;border-bottom:5px solid #B8475A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Recorded Reading 2</span><div style=\"color:#F4F0F8;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; Poetry and Short Stories &middot; Week 3</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">25 points</span><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">Record or upload</span><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">2 attempts</span><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">Audio is enough</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">The Poetry Hour · Recording 2</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">Choose a passage of <strong>300 to 500 words</strong> from <strong>\"The Golden Touch\"</strong> by Nathaniel Hawthorne. Read it out loud, then talk about it. One recording, three to five minutes.</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">The whole story is in the book reader on your lesson page. You can read straight from the screen.</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\"><strong>01 · Set it up.</strong> Name the story and the author. Then say, in two sentences, what happens in your passage and what comes just before it.</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\"><em>Template:</em> \"This is a passage from 'The Golden Touch' by Nathaniel Hawthorne. Just before it, ___. In this passage, ___.\" Other wording is fine if it carries the same facts.</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\"><strong>02 · Read the passage aloud,</strong> as written. This part is never optional.</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\"><strong>03 · Respond.</strong> Choose one:</div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>Talk it through.</strong> What is happening, and what one word or sentence stands out to you?</td></tr><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>Make the case.</strong> Is Hawthorne right about what Midas learns? Point to a line in your passage.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>Change one thing.</strong> If one choice in your passage were different, what would change in the story?</td></tr></tbody></table><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">Point at something specific in the passage you just read.</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\"><strong>04 · Sign off.</strong> Say your name and \"That was the Poetry Hour.\"</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Choosing well</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">Pick a stretch where something happens. Good places to start:</div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>The first morning</strong>, from \"Whether Midas slept as usual that night\" (about 310 words to the first sunbeam).</td></tr><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>The breakfast table</strong>, from \"He took one of the nice little trouts\" (about 355 words).</td></tr><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>The river</strong>, from \"You will easily believe\" (about 395 words).</td></tr><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>The ending</strong>, from \"King Midas hastened back to the palace\" (about 440 words to the last line).</td></tr><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>The heart of the story</strong>, from \"Nevertheless, so great was his hunger\" (about 365 words). Read it slowly.</td></tr></tbody></table><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">Hawthorne's sentences are long. Read your passage out loud twice before you record, and mark where you will breathe.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Submitting</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">Click <strong>Record / Upload Media</strong> and record in Canvas. If that will not work, record on any device and upload the file. Audio is enough; video is allowed, never required.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Done when</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\">My passage is from \"The Golden Touch\" and is 300 to 500 words.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\">I named the story and author and said what happens, in two sentences.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\">I read the whole passage aloud.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\">I chose a response and pointed at my passage.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\">I listened back to make sure I can be heard.</td></tr></tbody></table>",
+   "points": 25.0,
+   "group": "pss_ag_homework",
+   "grading_type": "points",
+   "submission_types": "media_recording,online_upload",
+   "allowed_extensions": "mp3,m4a,wav,mp4,mov,webm,ogg",
+   "rubric": "pss_r_rr2",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "week": 3,
+   "kind": "recorded-reading"
+  },
+  {
+   "id": "pss_a_project",
+   "title": "Dear Author, I Disagree",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#3F2A5C;border-bottom:5px solid #B8475A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Dear Author, I Disagree</span><div style=\"color:#F4F0F8;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; Poetry and Short Stories &middot; Week 4</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">100 points</span><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">One PDF</span><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">1 attempt</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">What you are turning in</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">A letter to one author: Ogden Nash, Dylan Thomas, or Nathaniel Hawthorne. You state the author's claim fairly, then answer it with your own reasons and evidence from the text.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">How to turn it in</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Open the lesson <strong>Signed and Sealed</strong>.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Finish your letter there.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Download the lesson's PDF.</div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">4</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Upload that PDF here.</div></td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">What your PDF shows</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Your letter</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">5 to 7 paragraphs, 350 to 550 words, \"Dear Mr. ___,\" to your closing</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Your mailbag</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">your three Author's Claim cards</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Before and after</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">one passage you revised, and the most important change you made</div></div></td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">The claims you may answer</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>Nash</strong>: \"True heroes are known by their actions, not by their bragging.\"</td></tr><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>Thomas</strong>: \"A good life is one where you fight to the end, refusing to accept weakness, decline, or death.\"</td></tr><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>Hawthorne</strong>: \"Happiness comes from having less, not more: true joy lies in simplicity and love, not riches.\"</td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Your letter must do all of the following</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Open by naming the author's claim fairly.</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">State their position at its strongest: the version the author would actually recognize. Do not exaggerate or distort it to make it easier to knock down.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Name who the author was writing for.</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">In one sentence, say who you think the intended audience was, and point to something in the text that shows it.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">State your counter-claim</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">:  what you believe instead, and why.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">4</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Refute the claim with at least three specific moments from the text</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">:  one early, one middle, one late. Quote or paraphrase accurately, and credit the author.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">5</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Answer the strongest objection.</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">Name the best reply the author could make to you, and answer it.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">6</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Close by naming what you think the text is really teaching.</div></td></tr></tbody></table><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\"><strong>Argue cleanly.</strong> Do not answer the author's claim by attacking the author; do not treat a claim as proven because a lot of people believe it, or because someone famous said it; and do not restate the author's position in a weakened form so it is easier to knock down.</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\"><strong>Language requirements:</strong> at least <strong>one quotation introduced correctly</strong> (signal phrase + comma + quotation marks) and <strong>one accurate paraphrase</strong>; at least <strong>two transition words</strong> that signal the relationship between your claim and your evidence (e.g., <em>however, therefore, although, as a result</em>); at least <strong>one complex sentence</strong>; respectful tone throughout. Also: at least <strong>four of this module's vocabulary words</strong>, from at least two weeks. For Nash and Thomas, quote <strong>no more than eight words</strong> at a time and give the line number.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Done when</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:30px;min-width:30px;color:#3F2A5C;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#24202A;line-height:1.55;padding:2px 0 13px 4px;\">My letter is to one author, 5 to 7 paragraphs, 350 to 550 words.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#3F2A5C;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#24202A;line-height:1.55;padding:2px 0 13px 4px;\">It does all six things above and meets the language requirements.</td></tr><tr><td style=\"width:30px;min-width:30px;color:#3F2A5C;font-size:21px;vertical-align:top;padding:0 0 13px 0;line-height:1.2;\">&#9744;</td><td style=\"font-size:15px;color:#24202A;line-height:1.55;padding:2px 0 13px 4px;\">I uploaded the PDF from Signed and Sealed.</td></tr></tbody></table>",
+   "points": 100.0,
+   "group": "pss_ag_projects",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "rubric": "pss_r_project",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "week": 4,
+   "kind": "module-project"
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "pss_q_w1_check",
+   "title": "Week 1 Language Check: Nouns and titles",
+   "quiz_type": "assignment",
+   "points": 20.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "group": "pss_ag_projects",
+   "published": true,
+   "week": 1,
+   "kind": "language-check",
+   "description": "<div data-ob=\"optima-brand-v2\" style=\"background:#3F2A5C;border-bottom:5px solid #B8475A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Week 1 Language Check</span><div style=\"color:#F4F0F8;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; Poetry and Short Stories &middot; Week 1</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">20 points</span><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">10 questions</span><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">Open-note</span><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">One attempt</span></div><span data-ob-end=\"optima-brand-v2\"></span><table style=\"border-collapse:collapse;width:100%;margin:18px 0 10px 0;\"><tbody><tr><td style=\"width:50%;background:#F4F0F8;border-top:4px solid #3F2A5C;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#7E2637;line-height:1.4;margin:0 0 8px 0;\">Grammar &middot; 1 to 5</div><div style=\"font-size:20px;color:#3F2A5C;line-height:1.3;\">Nouns and titles</div></td><td style=\"width:12px;font-size:1px;\">&nbsp;</td><td style=\"width:50%;background:#F4F0F8;border-top:4px solid #3F2A5C;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#7E2637;line-height:1.4;margin:0 0 8px 0;\">Words &middot; 6 to 10</div><div style=\"font-size:20px;color:#3F2A5C;line-height:1.3;\">This week&#8217;s words</div></td></tr></tbody></table><div style=\"font-size:14px;color:#5C5468;line-height:1.65;margin:0 0 18px 0;\">Read each question carefully and choose the best answer.</div>",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word in this sentence is a <strong>common noun</strong>? <em>Belinda had a red wagon.</em></p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Belinda",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "wagon",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "red",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "had",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Wagon</em> names any wagon at all: a common noun.",
+     "feedback_incorrect": "<em>Belinda</em> names one particular girl, <em>red</em> describes, and <em>had</em> is an action. Which word names a thing of any kind?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence capitalizes every <strong>proper noun</strong> correctly?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "The kitten was named ink, and the mouse was named blink.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The Kitten was named Ink, and the Mouse was named Blink.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The kitten was named Ink, and the mouse was named Blink.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The kitten was named Ink, and the mouse was named blink.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Ink and Blink are names; kitten and mouse are common nouns.",
+     "feedback_incorrect": "Capitals go on the names only.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>In which sentence is <strong>mustard</strong> a proper noun?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Belinda put mustard on her sandwich.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The little dog named Mustard ran away.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Mustard is a yellow sauce made from crushed seeds.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "We ran out of mustard at lunch.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Here it names the dog.",
+     "feedback_incorrect": "A capital at the start of a sentence does not make a noun proper. Which sentence uses it as a name?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence writes the poem's title correctly?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Ogden Nash wrote The Tale of Custard the Dragon.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Ogden Nash wrote \"The Tale Of Custard The Dragon.\"",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Ogden Nash wrote \"The Tale of Custard the Dragon.\"",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Ogden Nash wrote \"the tale of custard the dragon.\"",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "A poem is a short work: quotation marks, with the first word and every important word capitalized, and small words like <em>of</em> and <em>the</em> lowercase inside.",
+     "feedback_incorrect": "Check the quotation marks and the small words.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>\"Jabberwocky\" is a poem inside Lewis Carroll's book <em>Through the Looking-Glass</em>. Which sentence marks both titles correctly?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "\"Jabberwocky\" appears in Through the Looking-Glass.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Jabberwocky appears in \"Through the Looking-Glass.\"",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "\"Jabberwocky\" appears in \"Through the Looking-Glass.\"",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Jabberwocky appears in Through the Looking-Glass.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "The poem is short (quotation marks); the book is long (italics).",
+     "feedback_incorrect": "Which title is the short work, and which is the long one?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>In stanza 5, the poem calls Custard <strong>cowardly</strong>. What does it mean?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "He is rude to them",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "He is easily frightened",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "He is very clumsy",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "He is too proud to play with them",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Cowardly</em> means lacking courage, easily frightened away from danger.",
+     "feedback_incorrect": "Think of what Custard asks for in stanza 4, and why.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>In stanza 9, a yelp is called <strong>terrified</strong>. Which word means almost the same?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "delighted",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "furious",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "panicked",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "sleepy",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Terrified</em> means filled with great fear; <em>panicked</em> is close.",
+     "feedback_incorrect": "A terrified sound is a sound of fear. Which word is about fear?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>When the danger is over, Belinda <strong>embraced</strong> Custard (stanza 12). What did she do?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "She hugged him",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "She scolded him",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "She thanked him aloud",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "She put him in his cage",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "To embrace is to hold someone close in your arms. The Latin root <em>bracchium</em> means arm.",
+     "feedback_incorrect": "Look for the word inside the word: brace, as in bracelet, an arm word.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>In stanza 5, the others speak to Custard <strong>rudely</strong>. Which sentence uses <em>rudely</em> the same way?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "The rug was rudely woven from rough wool.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The boys rudely laughed at the new student's shoes.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "She rudely thanked the driver and waved.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "He rudely finished all of his math homework before dinner.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Rudely</em> means in an impolite, unkind way, like teasing.",
+     "feedback_incorrect": "Thanking and finishing homework are not unkind. Which one is teasing?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>After the danger, Mustard says he would have been braver if he had not been <strong>flustered</strong> (stanza 13). What is he saying?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "He was too hungry to fight",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "He was too sleepy to wake up",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "He was too rattled to think",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "He was too far away to help",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Flustered</em> means nervous and confused, so you cannot think clearly. It is his excuse.",
+     "feedback_incorrect": "The word is about a feeling of confusion, not hunger, sleep or distance.",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "pss_q_w2_check",
+   "title": "Week 2 Language Check: Verbs and apostrophes",
+   "quiz_type": "assignment",
+   "points": 20.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "group": "pss_ag_projects",
+   "published": true,
+   "week": 2,
+   "kind": "language-check",
+   "description": "<div data-ob=\"optima-brand-v2\" style=\"background:#3F2A5C;border-bottom:5px solid #B8475A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Week 2 Language Check</span><div style=\"color:#F4F0F8;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; Poetry and Short Stories &middot; Week 2</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">20 points</span><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">10 questions</span><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">Open-note</span><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">One attempt</span></div><span data-ob-end=\"optima-brand-v2\"></span><table style=\"border-collapse:collapse;width:100%;margin:18px 0 10px 0;\"><tbody><tr><td style=\"width:50%;background:#F4F0F8;border-top:4px solid #3F2A5C;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#7E2637;line-height:1.4;margin:0 0 8px 0;\">Grammar &middot; 1 to 5</div><div style=\"font-size:20px;color:#3F2A5C;line-height:1.3;\">Verbs and apostrophes</div></td><td style=\"width:12px;font-size:1px;\">&nbsp;</td><td style=\"width:50%;background:#F4F0F8;border-top:4px solid #3F2A5C;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#7E2637;line-height:1.4;margin:0 0 8px 0;\">Words &middot; 6 to 10</div><div style=\"font-size:20px;color:#3F2A5C;line-height:1.3;\">This week&#8217;s words</div></td></tr></tbody></table><div style=\"font-size:14px;color:#5C5468;line-height:1.65;margin:0 0 18px 0;\">Read each question carefully and choose the best answer.</div>",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word is an <strong>action verb</strong> in this sentence? <em>In Sonnet 18, rough winds shake the buds of May.</em></p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "rough",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "shake",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "buds",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "May",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Shake</em> shows something the winds do.",
+     "feedback_incorrect": "<em>Shake</em> shows something the winds do.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word is a <strong>linking verb</strong> in this sentence? <em>In Thomas's poem, the good men's deeds were frail.</em></p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "men's",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "deeds",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "were",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "frail",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Were</em> joins the subject <em>deeds</em> to the describing word <em>frail</em>.",
+     "feedback_incorrect": "<em>Were</em> joins the subject <em>deeds</em> to the describing word <em>frail</em>.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>In Sonnet 18, Shakespeare writes <em>dimm’d</em> for <em>dimmed</em>. What does the apostrophe do?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "It shows the sun owns the word",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It makes the word into a plural",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It shows the word is a verb",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It stands for a missing letter",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "The apostrophe takes the place of the missing <em>e</em>.",
+     "feedback_incorrect": "The apostrophe takes the place of the missing <em>e</em>.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence uses an apostrophe to show <strong>ownership</strong> correctly?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Summer’s lease is all too short.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Summers’ lease is all too short.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Summers lease is all too short.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Summer’s lease’s are all too short.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "One owner, summer, takes <em>’s</em>.",
+     "feedback_incorrect": "One owner, summer, takes <em>’s</em>.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence about \"The House on the Hill\" is correct?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "It’s windows are broken, and its empty now.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Its walls are broken, and it’s empty now.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Its walls are broken, and its empty now.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It’s walls are broken, and it’s empty now.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Its</em> = belonging to it; <em>it’s</em> = it is.",
+     "feedback_incorrect": "<em>Its</em> = belonging to it; <em>it’s</em> = it is.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Thomas describes the good men's deeds as <strong>frail</strong> (line 8). <em>Frail</em> means</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "bright and shining like gold",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "weak and easily broken",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "wild and loud",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "lasting forever",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "The good men fear their deeds were small things that could break.",
+     "feedback_incorrect": "The good men fear their deeds were small things that could break.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>In line 14, Thomas compares eyes to <strong>meteors</strong>. A meteor is</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "a cloud that hides the sun",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a star that never moves across the sky",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a streak of light from a burning space rock",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a candle burning low in the window of a house",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "A meteor flashes bright across the sky as it burns.",
+     "feedback_incorrect": "A meteor flashes bright across the sky as it burns.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Shakespeare says the person is more <strong>temperate</strong> than a summer's day. Which choice fits?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "mild, not too hot or too cold",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "bright, like the noon sun",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "short, like the summer",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "wild and rough, like the wind in May",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Summer is sometimes too hot; the person is mild.",
+     "feedback_incorrect": "Summer is sometimes too hot; the person is mild.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>\"And summer’s <strong>lease</strong> hath all too short a date\" (Shakespeare, line 4). A lease is</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "a kind of flower that blooms only in summer",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a strong wind in May",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the colour of the sun",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "an agreement to use something for a time",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Summer only has its days for a set time, and the time runs out.",
+     "feedback_incorrect": "Summer only has its days for a set time, and the time runs out.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>At the turn (line 9), the speaker promises an <strong>eternal</strong> summer. <em>Eternal</em> means</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "hot and bright",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "lasting forever",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "cold and gray",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "changing every day",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "The poem's promise is that this summer will never end.",
+     "feedback_incorrect": "The poem's promise is that this summer will never end.",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "pss_q_w3_check",
+   "title": "Week 3 Language Check: Adjectives and complex sentences",
+   "quiz_type": "assignment",
+   "points": 20.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "group": "pss_ag_projects",
+   "published": true,
+   "week": 3,
+   "kind": "language-check",
+   "description": "<div data-ob=\"optima-brand-v2\" style=\"background:#3F2A5C;border-bottom:5px solid #B8475A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Week 3 Language Check</span><div style=\"color:#F4F0F8;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; Poetry and Short Stories &middot; Week 3</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">20 points</span><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">10 questions</span><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">One attempt</span></div><span data-ob-end=\"optima-brand-v2\"></span><table style=\"border-collapse:collapse;width:100%;margin:18px 0 10px 0;\"><tbody><tr><td style=\"width:50%;background:#F4F0F8;border-top:4px solid #3F2A5C;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#7E2637;line-height:1.4;margin:0 0 8px 0;\">Grammar &middot; 1 to 5</div><div style=\"font-size:20px;color:#3F2A5C;line-height:1.3;\">Adjectives and complex sentences</div></td><td style=\"width:12px;font-size:1px;\">&nbsp;</td><td style=\"width:50%;background:#F4F0F8;border-top:4px solid #3F2A5C;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#7E2637;line-height:1.4;margin:0 0 8px 0;\">Words &middot; 6 to 10</div><div style=\"font-size:20px;color:#3F2A5C;line-height:1.3;\">This week&#8217;s words</div></td></tr></tbody></table><div style=\"font-size:14px;color:#5C5468;line-height:1.65;margin:0 0 18px 0;\">Read each question carefully and choose the best answer.</div>",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which words are the adjectives in this sentence? <em>Midas kept a heavy golden bar in the dark room.</em></p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "kept, bar, room",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "heavy, golden, dark",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Midas, heavy, golden bar",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "in, the, bar",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>heavy</em> and <em>golden</em> describe <em>bar</em>; <em>dark</em> describes <em>room</em>.",
+     "feedback_incorrect": "<em>heavy</em> and <em>golden</em> describe <em>bar</em>; <em>dark</em> describes <em>room</em>.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p><em>The roses in the garden were fragrant.</em> Which noun does <em>fragrant</em> describe?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "garden",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "were",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "roses",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "the",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>fragrant</em> comes after the linking verb <em>were</em> and describes <em>roses</em>.",
+     "feedback_incorrect": "<em>fragrant</em> comes after the linking verb <em>were</em> and describes <em>roses</em>.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which is a complex sentence?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Midas loved gold and counted it daily.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Midas loved gold. He counted it daily.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Because Midas loved gold, he counted it daily.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Midas loved gold, and he counted it every single day.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Because Midas loved gold</em> is a dependent clause joined to an independent clause.",
+     "feedback_incorrect": "<em>Because Midas loved gold</em> is a dependent clause joined to an independent clause.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence is punctuated correctly?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "When the sun rose, Midas touched the bed.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "When the sun rose Midas, touched the bed.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "When, the sun rose Midas touched the bed.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "When the sun rose Midas touched, the bed.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "The dependent clause comes first, so a comma follows it.",
+     "feedback_incorrect": "The dependent clause comes first, so a comma follows it.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>In <em>Midas plunged into the river because the stranger told him to</em>, which part cannot stand alone?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Midas plunged",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "into the river",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Midas plunged into the river because",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "because the stranger told him to",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "It begins with <em>because</em>, so it is a dependent clause.",
+     "feedback_incorrect": "It begins with <em>because</em>, so it is a dependent clause.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Hawthorne says the stranger looked \"so good-humored and kindly, if not beneficent.\" <em>Beneficent</em> means:</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "doing good; kind",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "shining brightly",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "very small",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "puzzled and unsure",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Latin <em>bene</em>, well, + <em>facere</em>, to do.",
+     "feedback_incorrect": "Latin <em>bene</em>, well, + <em>facere</em>, to do.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Midas complains of \"beholding the heap so diminutive.\" He thinks his gold is:</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "shining",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "very small",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "badly hidden",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "too heavy",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>diminutive</em> means very small, though the heap is huge: that is the point.",
+     "feedback_incorrect": "<em>diminutive</em> means very small, though the heap is huge: that is the point.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Midas \"exercised his magic touch most indefatigably\" in the rose garden. He worked:</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "carelessly",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "very slowly and carefully",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "without tiring",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "in secret",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Latin <em>in-</em>, not, + <em>defatigare</em>, to tire out.",
+     "feedback_incorrect": "Latin <em>in-</em>, not, + <em>defatigare</em>, to tire out.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>At breakfast Midas thinks, \"Well, this is a quandary!\" A <em>quandary</em> is:</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "a costly meal",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a puzzle with no easy way out",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a happy surprise at the end of a meal",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a polished cup",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "He has food worth a fortune and nothing he can eat.",
+     "feedback_incorrect": "He has food worth a fortune and nothing he can eat.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The stranger speaks of \"the mischief which your avarice has occasioned.\" <em>Avarice</em> is:</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "sadness",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "bad luck",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "greed for riches",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a gift from a stranger",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Latin <em>avarus</em>, greedy.",
+     "feedback_incorrect": "Latin <em>avarus</em>, greedy.",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "pss_q_w4_check",
+   "title": "Week 4 Language Check: Transitions, quoting and paraphrasing",
+   "quiz_type": "assignment",
+   "points": 20.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "group": "pss_ag_projects",
+   "published": true,
+   "week": 4,
+   "kind": "language-check",
+   "description": "<div data-ob=\"optima-brand-v2\" style=\"background:#3F2A5C;border-bottom:5px solid #B8475A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Week 4 Language Check</span><div style=\"color:#F4F0F8;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; Poetry and Short Stories &middot; Week 4</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">20 points</span><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">10 questions</span><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">One attempt</span></div><span data-ob-end=\"optima-brand-v2\"></span><table style=\"border-collapse:collapse;width:100%;margin:18px 0 10px 0;\"><tbody><tr><td style=\"width:50%;background:#F4F0F8;border-top:4px solid #3F2A5C;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#7E2637;line-height:1.4;margin:0 0 8px 0;\">Grammar &middot; 1 to 5</div><div style=\"font-size:20px;color:#3F2A5C;line-height:1.3;\">Transitions, quoting and paraphrasing</div></td><td style=\"width:12px;font-size:1px;\">&nbsp;</td><td style=\"width:50%;background:#F4F0F8;border-top:4px solid #3F2A5C;padding:18px 20px;vertical-align:top;\"><div style=\"font-size:12px;color:#7E2637;line-height:1.4;margin:0 0 8px 0;\">Words &middot; 6 to 10</div><div style=\"font-size:20px;color:#3F2A5C;line-height:1.3;\">This week&#8217;s words</div></td></tr></tbody></table><div style=\"font-size:14px;color:#5C5468;line-height:1.65;margin:0 0 18px 0;\">Read each question carefully and choose the best answer.</div>",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>\"Midas loved his gold. ___, he loved Marygold even more.\" Which transition fits?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "As a result",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "In addition",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Even so",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "For example",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Right: <em>even so</em> signals a contrast: the second sentence pushes against the first.",
+     "feedback_incorrect": "The second sentence turns against the first. Which word warns of a contrast?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence is punctuated correctly?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Custard said he was afraid; however, he was the one who fought.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Custard said he was afraid, however he was the one who fought.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Custard said he was afraid however, he was the one who fought.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Custard said he was afraid; however he was the one, who fought.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Right: when <em>however</em> joins two whole sentences, a semicolon goes before it and a comma after it.",
+     "feedback_incorrect": "Both halves could stand alone. What mark goes before <em>however</em>, and what goes after it?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>\"Every gold thing Midas touched became useless to him. ___, he began to wish the gift away.\" Which job does the blank need?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "add",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "contrast",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "conclude",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "give an example",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Right: the second sentence is a result of the first, so it needs a conclusion word like <em>as a result</em>.",
+     "feedback_incorrect": "Is the second sentence a result of the first, or does it push against it?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence quotes \"The Golden Touch\" correctly?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "Midas tells the stranger, \"I have lost everything my heart cared for.\"",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Midas tells the stranger, \"And I have lost all that my heart really cared for.\"",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Midas tells the stranger, that he has truly lost all that his heart really cared for.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "\"Midas tells the stranger that he never cared for anything.\"",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Right: the speaker is named, a comma follows, and the words inside the marks are exactly Midas's.",
+     "feedback_incorrect": "Words inside quotation marks must match exactly. Which one copies Midas's words word for word?",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Midas says, \"And I have lost all that my heart really cared for.\" Which is a fair paraphrase?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "I have lost everything that my heart really cared about.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Midas says he never cared about anything at all.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Midas admits his wish cost him the people he loved most.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Midas says that gold is the only thing he cares for.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "Right: new words, a new sentence shape, the same meaning.",
+     "feedback_incorrect": "A paraphrase keeps the meaning in your own words and shape. A keeps the old shape; B and D change the meaning.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>\"He began to doubt whether riches were the best thing in the world.\" Here <strong>doubt</strong> means:</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "to be completely sure that something is true",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "to be unsure whether something is true",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "to forget something you once knew well",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "to explain something clearly to others",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Doubt</em> comes from Latin <em>dubitare</em>, \"to waver\": pulled two ways.",
+     "feedback_incorrect": "<em>Doubt</em> comes from Latin <em>dubitare</em>, \"to waver\": pulled two ways.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>In a letter to an author, \"I confess you make a fair point\" means:</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "I am hiding your point",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "I am repeating your point",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "I am proving your point wrong",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "I admit your point is true",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "To <em>confess</em> is to admit something is true, often something you would rather not.",
+     "feedback_incorrect": "To <em>confess</em> is to admit something is true, often something you would rather not.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word comes from Latin <em>sub-</em> + <em>stare</em>, \"what stands under\", and means what a thing is really made of?</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "substance",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "suspect",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "sincerity",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "conception",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Substance</em>: what stands under a thing; its real, solid part.",
+     "feedback_incorrect": "<em>Substance</em>: what stands under a thing; its real, solid part.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The gold fish on Midas's plate had every scale in place. It was an ___ imitation of a real trout.</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "considerable",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "elaborate",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "sincere",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "reasonable",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Elaborate</em> means made with many careful details.",
+     "feedback_incorrect": "<em>Elaborate</em> means made with many careful details.",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>\"Raleigh's nymph uses <strong>reason</strong> to answer the shepherd.\" Here <em>reason</em> means:</p>",
+     "points": 2,
+     "answers": [
+      {
+       "text": "a cause given for being late to class",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a loud argument",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "good sense; clear thinking",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a prize given to whoever wins a game",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "<em>Reason</em> comes from Latin <em>ratio</em>, \"thinking\". Raleigh's line pairs it with folly, its opposite.",
+     "feedback_incorrect": "<em>Reason</em> comes from Latin <em>ratio</em>, \"thinking\". Raleigh's line pairs it with folly, its opposite.",
+     "feedback_general": ""
+    }
+   ]
+  }
+ ],
+ "discussions": [
+  {
+   "id": "pss_d_forum",
+   "title": "All-Class Forum: Is That Good Advice?",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#3F2A5C;border-bottom:5px solid #B8475A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">All-Class Forum: Is That Good Advice?</span><div style=\"color:#F4F0F8;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">6th Grade ELA &middot; Poetry and Short Stories &middot; Week 2</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">25 points</span><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">1 post + 2 replies</span><span style=\"display:inline-block;border:1px solid #E3DCEA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5468;background:#ffffff;\">Post first, then read</span></div><span data-ob-end=\"optima-brand-v2\"></span><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Where we are</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">In \"Do Not Go Gentle into That Good Night,\" Dylan Thomas writes as a son speaking to his father near the end of his father's life. It is not a poem about death in general. It is a son telling his father what to do, again and again, in a form so strict that the same two lines have to keep coming back: each one four times.</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">You also read Shakespeare's Sonnet 18, fourteen lines that turn at line 9 on one small word: \"But\".</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">You can read the Thomas poem in your own copy or at poets.org.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">The question</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"background:#3F2A5C;border-left:9px solid #B8475A;padding:30px 32px;margin:4px 0 16px 0;\"><div style=\"font-size:25px;color:#ffffff;line-height:1.45;\">Thomas tells his father to rage. Is that good advice?</div></div><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">You are not being asked whether the poem is good. It is. You are being asked whether the thing it argues for is right, which is a different question and a harder one.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Your first post</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">Answer all three:</div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">1</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Take a position</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">and say it in your first sentence. Do not build up to it.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">2</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Name the moment, and name the form.</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">Point at a specific line by its number, an image, or a repeated word. Then say one thing about <strong>how the poem is built</strong> that makes its argument land the way it does: the two refrains that each return four times, the four kinds of men (wise, good, wild, grave), the last stanza where the son finally speaks to his father, or in Sonnet 18 the turn at line 9. Not \"the poem is powerful,\" but \"when Thomas puts ___ right after ___, ___.\" Quote no more than a few words; give the line number.</div></div></td></tr><tr><td style=\"width:58px;min-width:58px;vertical-align:top;font-size:40px;color:#B8475A;line-height:0.95;padding:0 0 26px 0;\">3</td><td style=\"vertical-align:top;padding:2px 0 26px 8px;\"><div style=\"font-size:17.5px;color:#3F2A5C;line-height:1.35;\">Answer the strongest objection to your own position.</div><div style=\"font-size:14.5px;color:#24202A;line-height:1.65;margin-top:6px;\"><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">Not the weakest one. If you say raging is good advice, the strongest objection is that Thomas is asking a man at the end of his life to spend his last strength fighting something nobody has ever beaten. If you say it is bad advice, the strongest objection is that a son watching his father give up is not obliged to be reasonable about it. Say what you would tell someone who said that to you.</div></div></td></tr></tbody></table><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">You will not be able to see anyone else's post until you have written yours. That is on purpose. Work out what you actually think first.</div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Your replies</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\"><strong>Reply to at least two classmates.</strong> Look for posts that took a different position from yours, or the same position for a different reason. In each reply, do one of these three things:</div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>Add.</strong> Give a second piece of evidence for their claim that they did not use.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>Challenge.</strong> Name the part of their reasoning you think is wrong, and say why.</td></tr><tr><td style=\"width:20px;min-width:20px;color:#B8475A;font-size:16px;vertical-align:top;padding:0 0 11px 0;line-height:1.5;\">&#8250;</td><td style=\"font-size:15px;color:#24202A;line-height:1.6;padding:0 0 11px 8px;\"><strong>Ask.</strong> Ask them something their post left open, in a way they could actually answer.</td></tr></tbody></table><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#3F2A5C;line-height:1.25;\">Optional: the questions thread</div><div style=\"width:52px;border-bottom:4px solid #B8475A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:14.5px;color:#24202A;line-height:1.6;margin:0 0 9px 0;\">There is a thread at the top called <strong>Questions about the poems</strong>. Post anything you genuinely wondered about while reading. Questions there are ungraded extra contributions, and you never lose points for asking one. You do not need to know the answer to ask a good question.</div>",
+   "graded": true,
+   "points": 25.0,
+   "group": "pss_ag_homework",
+   "rubric": "pss_r_forum",
+   "rubric_use_for_grading": true,
+   "require_initial_post": true,
+   "discussion_type": "threaded",
+   "published": true,
+   "week": 2,
+   "kind": "all-class-forum"
+  }
+ ],
+ "files": [],
+ "modules": [
+  {
+   "id": "pss_m_w1",
+   "title": "Poetry and Short Stories · Week 1: A Dragon Who Was Afraid",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "pss_a_w1_l1",
+     "week": 1,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "pss_a_w1_l2",
+     "week": 1,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "pss_a_w1_l3",
+     "week": 1,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "pss_a_w1_l4",
+     "week": 1,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "pss_q_w1_check",
+     "week": 1
+    }
+   ]
+  },
+  {
+   "id": "pss_m_w2",
+   "title": "Poetry and Short Stories · Week 2: Two Strict Shapes",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "pss_a_w2_l1",
+     "week": 2,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "pss_a_w2_l2",
+     "week": 2,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "pss_a_w2_l3",
+     "week": 2,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "pss_a_w2_l4",
+     "week": 2,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "pss_q_w2_check",
+     "week": 2
+    },
+    {
+     "type": "discussion",
+     "ref": "pss_d_forum",
+     "week": 2
+    },
+    {
+     "type": "assignment",
+     "ref": "pss_a_rr1",
+     "week": 2
+    }
+   ]
+  },
+  {
+   "id": "pss_m_w3",
+   "title": "Poetry and Short Stories · Week 3: The King Who Loved Gold",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "pss_a_w3_l1",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "pss_a_w3_l2",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "pss_a_w3_l3",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "pss_a_w3_l4",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "pss_q_w3_check",
+     "week": 3
+    },
+    {
+     "type": "assignment",
+     "ref": "pss_a_rr2",
+     "week": 3
+    }
+   ]
+  },
+  {
+   "id": "pss_m_w4",
+   "title": "Poetry and Short Stories · Week 4: Dear Author",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "pss_a_w4_l1",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "pss_a_w4_l2",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "pss_a_w4_l3",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "pss_a_w4_l4",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "pss_q_w4_check",
+     "week": 4
+    },
+    {
+     "type": "assignment",
+     "ref": "pss_a_project",
+     "week": 4
+    }
+   ]
+  }
+ ],
+ "source": {
+  "note": "Built 2026-12-18 by _src/canvas/make_kit_spec.py from the 6th Grade ELA 03_Course (Canvas-Ready) 'Module 2 - Poetry and Short Stories_Weeks1-4_Integrated' (canvas-native/*.html + *.json, _src/wN/week.json, _src/PLAN-00-shared.md). Lessons are to be hosted at https://optimaondemand.github.io/mj-english-language-arts-1/module-2-poetry-and-short-stories-sparkle/ (hosted 2026-12-18). Every lesson (16) is its own 10-pt PDF-upload assignment wrapping the GitHub iframe. Week N Language Check (20 pts, 10 x 2) merges the original grammar + vocabulary quizzes. Recorded Readings 1-2 (25 each), the one All-Class Forum (25) and Dear Author, I Disagree (100) carry the verified drafts' tasks and rubrics, restyled. 415 points; gradebook groups (weighted): Homework and Completion 60, Projects and Assessments 40. Sparkle = the integrated-week redesign of Module 2 (replaces Module 2); the original Module 2 ships in 1001010-s1."
+ }
+}
