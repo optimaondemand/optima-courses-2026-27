@@ -26,6 +26,11 @@
    "id": "ag_final_exam",
    "title": "Final Exam",
    "weight": 0
+  },
+  {
+   "id": "ag_identity_and_certificate",
+   "title": "Identity and Certificate",
+   "weight": 0
   }
  ],
  "rubrics": [],
@@ -669,6 +674,84 @@
    "submission_types": "online_text_entry,media_recording,online_upload",
    "published": false,
    "group": "ag_activities"
+  },
+  {
+   "id": "a_course-registration-and-identity-verification",
+   "title": "Course Registration and Identity Verification",
+   "html": "<p><strong><span style=\"font-size: 18pt;\">Register for the course: complete the form, then upload your registration card and your identification document here.</span></strong></p>\n<p>Upload two files to this assignment: the registration card the form gives you, and a clear photo or scan of your identification document. The rest of the course opens after your course administrator has checked your registration, normally within one business day.</p>\n<p><iframe style=\"width: 100%; border: none;\" title=\"Course registration form\" src=\"https://facevedooe.github.io/OAO-drivers-ed/registration/registration.html\" width=\"100%\" height=\"1400\" allow=\"camera\"></iframe></p>\n<p>Camera not starting? <a href=\"https://facevedooe.github.io/OAO-drivers-ed/registration/registration.html\" target=\"_blank\" rel=\"noopener\">Open the registration form in a new tab</a>, complete it there, and upload the card here.</p>",
+   "points": 1,
+   "grading_type": "pass_fail",
+   "submission_types": "online_upload",
+   "published": true,
+   "group": "ag_identity_and_certificate",
+   "omit_from_final_grade": true,
+   "allowed_extensions": "png,jpg,jpeg,pdf,heic,webp"
+  },
+  {
+   "id": "a_identity-checkpoint-1",
+   "title": "Identity Checkpoint 1: Before Unit 1",
+   "html": "<p><strong><span style=\"font-size: 18pt;\">Take your checkpoint photo, then paste the card into this assignment and submit it.</span></strong></p>\n<p>Unit 1 opens after you submit. Your course administrator compares this photo with your registration photo before your certificate is issued.</p>\n<p><iframe style=\"width: 100%; border: none;\" title=\"Identity Checkpoint 1\" src=\"https://facevedooe.github.io/OAO-drivers-ed/checkpoints/checkpoint-1.html\" width=\"100%\" height=\"900\" allow=\"camera; clipboard-write\"></iframe></p>\n<p>Camera not starting? <a href=\"https://facevedooe.github.io/OAO-drivers-ed/checkpoints/checkpoint-1.html\" target=\"_blank\" rel=\"noopener\">Open the checkpoint in a new tab</a>, take the photo there, and bring the card back here.</p>",
+   "points": 0,
+   "grading_type": "pass_fail",
+   "submission_types": "online_text_entry,online_upload",
+   "published": true,
+   "group": "ag_identity_and_certificate",
+   "omit_from_final_grade": true
+  },
+  {
+   "id": "a_identity-checkpoint-2",
+   "title": "Identity Checkpoint 2: Before Unit 3",
+   "html": "<p><strong><span style=\"font-size: 18pt;\">Take your checkpoint photo, then paste the card into this assignment and submit it.</span></strong></p>\n<p>Unit 3 opens after you submit. Your course administrator compares this photo with your registration photo before your certificate is issued.</p>\n<p><iframe style=\"width: 100%; border: none;\" title=\"Identity Checkpoint 2\" src=\"https://facevedooe.github.io/OAO-drivers-ed/checkpoints/checkpoint-2.html\" width=\"100%\" height=\"900\" allow=\"camera; clipboard-write\"></iframe></p>\n<p>Camera not starting? <a href=\"https://facevedooe.github.io/OAO-drivers-ed/checkpoints/checkpoint-2.html\" target=\"_blank\" rel=\"noopener\">Open the checkpoint in a new tab</a>, take the photo there, and bring the card back here.</p>",
+   "points": 0,
+   "grading_type": "pass_fail",
+   "submission_types": "online_text_entry,online_upload",
+   "published": true,
+   "group": "ag_identity_and_certificate",
+   "omit_from_final_grade": true
+  },
+  {
+   "id": "a_identity-checkpoint-3",
+   "title": "Identity Checkpoint 3: Before Unit 5",
+   "html": "<p><strong><span style=\"font-size: 18pt;\">Take your checkpoint photo, then paste the card into this assignment and submit it.</span></strong></p>\n<p>Unit 5 opens after you submit. Your course administrator compares this photo with your registration photo before your certificate is issued.</p>\n<p><iframe style=\"width: 100%; border: none;\" title=\"Identity Checkpoint 3\" src=\"https://facevedooe.github.io/OAO-drivers-ed/checkpoints/checkpoint-3.html\" width=\"100%\" height=\"900\" allow=\"camera; clipboard-write\"></iframe></p>\n<p>Camera not starting? <a href=\"https://facevedooe.github.io/OAO-drivers-ed/checkpoints/checkpoint-3.html\" target=\"_blank\" rel=\"noopener\">Open the checkpoint in a new tab</a>, take the photo there, and bring the card back here.</p>",
+   "points": 0,
+   "grading_type": "pass_fail",
+   "submission_types": "online_text_entry,online_upload",
+   "published": true,
+   "group": "ag_identity_and_certificate",
+   "omit_from_final_grade": true
+  },
+  {
+   "id": "a_identity-checkpoint-4",
+   "title": "Identity Checkpoint 4: Before the Final Exam",
+   "html": "<p><strong><span style=\"font-size: 18pt;\">Take your checkpoint photo, then paste the card into this assignment and submit it.</span></strong></p>\n<p>The Final Exam opens after you submit. Your course administrator compares this photo with your registration photo before your certificate is issued.</p>\n<p><iframe style=\"width: 100%; border: none;\" title=\"Identity Checkpoint 4\" src=\"https://facevedooe.github.io/OAO-drivers-ed/checkpoints/checkpoint-4.html\" width=\"100%\" height=\"900\" allow=\"camera; clipboard-write\"></iframe></p>\n<p>Camera not starting? <a href=\"https://facevedooe.github.io/OAO-drivers-ed/checkpoints/checkpoint-4.html\" target=\"_blank\" rel=\"noopener\">Open the checkpoint in a new tab</a>, take the photo there, and bring the card back here.</p>",
+   "points": 0,
+   "grading_type": "pass_fail",
+   "submission_types": "online_text_entry,online_upload",
+   "published": true,
+   "group": "ag_identity_and_certificate",
+   "omit_from_final_grade": true
+  },
+  {
+   "id": "a_course-completion-certificate-request",
+   "title": "Course Completion Certificate Request",
+   "html": "<p><strong><span style=\"font-size: 18pt;\">You have passed the Final Exam. Submit this assignment to ask for your course completion certificate.</span></strong></p>\n<p>In the text box, type your full legal name exactly as you entered it at registration, then submit.</p>\n<p>Your course administrator then reviews your whole course record: your registration, your four identity checkpoints, your validation questions and your Final Exam. If everything checks out, your certificate is attached to a comment on this assignment as a PDF, normally within 1 to 2 business days. You will find it here, under the submission comments.</p>\n<p>If something in your record needs to be resolved first, your course administrator will contact you.</p>",
+   "points": 1,
+   "grading_type": "pass_fail",
+   "submission_types": "online_text_entry",
+   "published": true,
+   "group": "ag_identity_and_certificate",
+   "omit_from_final_grade": true
+  },
+  {
+   "id": "a_validation-tracker",
+   "title": "Validation Tracker",
+   "html": "<p>Your course administrator uses this item to record how many of the course's timed validation questions were answered incorrectly or not answered in time. There is nothing to submit here. It does not count toward your grade.</p>\n<p>As you acknowledged at registration, failing validation questions can result in failure of the course.</p>",
+   "points": 0,
+   "grading_type": "points",
+   "submission_types": "none",
+   "published": true,
+   "group": "ag_identity_and_certificate",
+   "omit_from_final_grade": true
   }
  ],
  "quizzes": [
@@ -10492,6 +10575,14 @@
    "published": true,
    "items": [
     {
+     "type": "assignment",
+     "ref": "a_course-registration-and-identity-verification",
+     "completion": {
+      "type": "min_score",
+      "min_score": 1
+     }
+    },
+    {
      "type": "page",
      "ref": "p_course-introduction-welcome",
      "completion": "must_mark_done"
@@ -10524,6 +10615,11 @@
    "title": "Unit 1",
    "published": false,
    "items": [
+    {
+     "type": "assignment",
+     "ref": "a_identity-checkpoint-1",
+     "completion": "must_submit"
+    },
     {
      "type": "page",
      "ref": "p_lesson-1-dot-1-what-does-it-really-mean-to-drive",
@@ -10646,10 +10742,16 @@
      "type": "quiz",
      "ref": "q_unit-1-summative-assessment",
      "published": false,
-     "completion": "must_submit"
+     "completion": {
+      "type": "min_score",
+      "min_score": 20
+     }
     }
    ],
-   "sequential": true
+   "sequential": true,
+   "prerequisites": [
+    "m_course-introduction"
+   ]
   },
   {
    "id": "m_unit-2",
@@ -10820,16 +10922,27 @@
      "type": "quiz",
      "ref": "q_unit-2-summative-assessment-the-language-of-the-road",
      "published": false,
-     "completion": "must_submit"
+     "completion": {
+      "type": "min_score",
+      "min_score": 20
+     }
     }
    ],
-   "sequential": true
+   "sequential": true,
+   "prerequisites": [
+    "m_unit-1"
+   ]
   },
   {
    "id": "m_unit-3",
    "title": "Unit 3",
    "published": false,
    "items": [
+    {
+     "type": "assignment",
+     "ref": "a_identity-checkpoint-2",
+     "completion": "must_submit"
+    },
     {
      "type": "page",
      "ref": "p_lesson-3-dot-1-vehicle-systems-and-pre-drive-checks",
@@ -11074,10 +11187,16 @@
      "type": "quiz",
      "ref": "q_unit-3-summative-assessment-vehicle-control-and-handling",
      "published": false,
-     "completion": "must_submit"
+     "completion": {
+      "type": "min_score",
+      "min_score": 20
+     }
     }
    ],
-   "sequential": true
+   "sequential": true,
+   "prerequisites": [
+    "m_unit-2"
+   ]
   },
   {
    "id": "m_unit-4",
@@ -11208,16 +11327,27 @@
      "type": "quiz",
      "ref": "q_unit-4-summative-assessment-alcohol-drugs-and-impaired-drivi",
      "published": false,
-     "completion": "must_submit"
+     "completion": {
+      "type": "min_score",
+      "min_score": 20
+     }
     }
    ],
-   "sequential": true
+   "sequential": true,
+   "prerequisites": [
+    "m_unit-3"
+   ]
   },
   {
    "id": "m_unit-5",
    "title": "Unit 5",
    "published": false,
    "items": [
+    {
+     "type": "assignment",
+     "ref": "a_identity-checkpoint-3",
+     "completion": "must_submit"
+    },
     {
      "type": "page",
      "ref": "p_lesson-5-dot-1-sharing-the-road",
@@ -11342,10 +11472,16 @@
      "type": "quiz",
      "ref": "q_unit-5-summative-assessment-sharing-the-road-distractions-an",
      "published": false,
-     "completion": "must_submit"
+     "completion": {
+      "type": "min_score",
+      "min_score": 20
+     }
     }
    ],
-   "sequential": true
+   "sequential": true,
+   "prerequisites": [
+    "m_unit-4"
+   ]
   },
   {
    "id": "m_final-exam",
@@ -11353,16 +11489,35 @@
    "published": true,
    "items": [
     {
+     "type": "assignment",
+     "ref": "a_identity-checkpoint-4",
+     "completion": "must_submit"
+    },
+    {
      "type": "quiz",
      "ref": "q_final-exam-course-content-assessment",
      "published": false,
-     "completion": "must_submit"
+     "completion": {
+      "type": "min_score",
+      "min_score": 32
+     }
+    },
+    {
+     "type": "assignment",
+     "ref": "a_course-completion-certificate-request",
+     "completion": {
+      "type": "min_score",
+      "min_score": 1
+     }
     }
    ],
-   "sequential": true
+   "sequential": true,
+   "prerequisites": [
+    "m_unit-5"
+   ]
   }
  ],
  "source": {
-  "note": "Course build OAO-drivers-ed at commit 29413a5, cartridge .work/output/drivers-ed-updated-v5.imscc (the corrected build of 2026-12-14); lessons and activities iframe facevedooe.github.io/OAO-drivers-ed. Units 1-5 ship unpublished in that package (pending FLHSMV approval); self-paced, so no week numbers. The question banks behind the Final Exam are outside the Common Cartridge spec; the Final Exam's 40 fixed questions are included. Imported by optima-course-kit/_build/imscc_to_spec.py (cartridge title 'Drivers Ed'), modules all of 7 in cartridge order; titles, publish state, points and question content exactly as the cartridge ships them. Item ids are those of the 2026-10-13 kit: 25 quizzes were retitled to the Table of Contents names and keep their original ids. The cartridge has one gradebook group, Assignments; the four groups here (Activities, Knowledge Checks, Unit Summatives, Final Exam, no weights) were set by the builder on 2026-12-14."
+  "note": "Course build OAO-drivers-ed at commit 29413a5, cartridge .work/output/drivers-ed-updated-v5.imscc (the corrected build of 2026-12-14); lessons and activities iframe facevedooe.github.io/OAO-drivers-ed. Units 1-5 ship unpublished in that package (pending FLHSMV approval); self-paced, so no week numbers. The question banks behind the Final Exam are outside the Common Cartridge spec; the Final Exam's 40 fixed questions are included. Imported by optima-course-kit/_build/imscc_to_spec.py (cartridge title 'Drivers Ed'), modules all of 7 in cartridge order; titles, publish state, points and question content exactly as the cartridge ships them. Item ids are those of the 2026-10-13 kit: 25 quizzes were retitled to the Table of Contents names and keep their original ids. The cartridge has one gradebook group, Assignments; the four groups here (Activities, Knowledge Checks, Unit Summatives, Final Exam, no weights) were set by the builder on 2026-12-14. Updated 2026-12-17 from the same build at commit b52de4c: added Course Registration and Identity Verification, Identity Checkpoints 1-4, the Course Completion Certificate Request and the Validation Tracker (new gradebook group Identity and Certificate, no weight, all left out of the final grade); each module now requires the one before it; unit summatives and the Final Exam complete at 80% (20 of 25, 32 of 40); registration and the certificate request complete only when marked Complete. Pages keep must_mark_done where the cartridge has must_view. No existing id changed."
  }
 }

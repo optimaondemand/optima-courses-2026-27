@@ -138,7 +138,7 @@ only to a file whose state is available, so a file marked hidden shows as a brok
 `root` is the folder the figure `src` paths are read from, relative to the builder's
 OneDrive. Neither the sources nor the pack live in this repo.
 
-**modules** `[{id, title, published, sequential, unlock_at, items: [ITEM]}]` in the order
+**modules** `[{id, title, published, sequential, prerequisites, unlock_at, items: [ITEM]}]` in the order
 students see them. ITEM `{type, ref, title, url, new_tab, indent, published, week,
 completion}`:
 
@@ -154,6 +154,15 @@ what draws the **Mark as done** button students use. It is a string — `must_vi
 `must_mark_done`, `must_submit`, `must_contribute` — or `{"type": "min_score",
 "min_score": 16}` for a score gate. A header cannot carry one. Optima lesson pages take
 `must_mark_done`; leaving it off ships a course whose pages have no Mark as done button.
+
+`sequential: true` makes students take a module's items in order. It orders the items
+that carry `completion`; with none, it locks nothing.
+
+`prerequisites` is a list of module ids that must be **complete** before this module
+opens, e.g. `"prerequisites": ["m_unit-1"]`. Each must be an earlier module; the build
+fails otherwise. A module is complete when every `completion` requirement in it is met,
+so a prerequisite on a module whose items carry no `completion` gates nothing. Use it
+for self-paced courses where a later unit must stay shut until the one before is done.
 
 `week` on an item (or `Week N` in its title) is what the widget's date panel uses to
 place due dates. `kind` is a free label (`quick-write`, `module-discussion`) the widget

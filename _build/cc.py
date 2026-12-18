@@ -29,7 +29,10 @@ Spec (a dict, usually loaded from JSON):
       hidden_folder hides the file's FOLDER from the Files tab and leaves the file available, which is
       what a path link ($CANVAS_COURSE_REFERENCE$/file_contents/...) needs: Canvas resolves such a link
       only to a file whose state is available or public. hidden (file-level) breaks every path link to it.
-  "modules": [{"id", "title", "published", "items": [ITEM]}],
+  "modules": [{"id", "title", "published", "sequential", "prerequisites": [module id], "items": [ITEM]}],
+      prerequisites names EARLIER modules a student must complete before this one opens
+      (Canvas's "Prerequisites" on a module). A module is complete when every item in its
+      completion requirements is satisfied, so the named modules need "completion" on items.
   "syllabus_html": str,
   "art_pack": {"folder": "art", "root": "folder (under OneDrive) the figure images are read from"}
 }
@@ -756,6 +759,29 @@ class Cartridge:
         return path
 
     # ---------------------------------------------------------------- modules
+    def prerequisites_xml(self, m, mpos):
+        """The <prerequisites> block Canvas writes between <locked> and <items>, or ''.
+
+        Canvas only honours a prerequisite on a module that comes earlier in the course,
+        so a later or unknown one is an error here and not a silent no-op after import."""
+        want = m.get('prerequisites') or []
+        if not want:
+            return ''
+        order = [mod['id'] for mod in self.spec.get('modules', [])]
+        out = ['    <prerequisites>']
+        for pid in want:
+            if pid not in self.modules:
+                self.errors.append('module %s has unknown prerequisite module %r' % (m['id'], pid))
+                continue
+            if order.index(pid) >= mpos - 1:
+                self.errors.append('module %s prerequisite %r must be an earlier module' % (m['id'], pid))
+                continue
+            out.append('      <prerequisite type="context_module">\n        <title>%s</title>\n'
+                       '        <identifierref>%s</identifierref>\n      </prerequisite>'
+                       % (x(self.modules[pid]['title']), self.G('module', pid)))
+        out.append('    </prerequisites>')
+        return '\n'.join(out) + '\n'
+
     def build_modules(self):
         mm = [XML_HEAD + '<modules %s>' % CANVAS_NS]
         for mpos, m in enumerate(self.spec.get('modules', []), 1):
@@ -763,10 +789,10 @@ class Cartridge:
             org_items = []
             reqs = []
             mm.append('  <module identifier="%s">\n    <title>%s</title>\n    <workflow_state>%s</workflow_state>\n    <position>%d</position>\n'
-                      '%s    <require_sequential_progress>%s</require_sequential_progress>\n    <locked>false</locked>\n    <items>'
+                      '%s    <require_sequential_progress>%s</require_sequential_progress>\n    <locked>false</locked>\n%s    <items>'
                       % (mg, x(m['title']), 'active' if m.get('published', True) else 'unpublished', mpos,
                          ('    <unlock_at>%s</unlock_at>\n' % x(str(m['unlock_at']))) if m.get('unlock_at') else '',
-                         b(m.get('sequential', False))))
+                         b(m.get('sequential', False)), self.prerequisites_xml(m, mpos)))
             for ipos, it in enumerate(m.get('items', []), 1):
                 ig = self.G('item', '%s:%d:%s' % (m['id'], ipos, it.get('ref') or it.get('title') or it.get('url')))
                 t = it.get('type')

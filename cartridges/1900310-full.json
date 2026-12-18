@@ -4,18 +4,18 @@
  "code": "1900310",
  "title": "Driver Education/Traffic Safety Classroom",
  "file": "cartridges/1900310-full.imscc",
- "bytes": 641719,
- "version": "2026.12.14",
- "built": "2026-12-14T16:49:37",
+ "bytes": 654631,
+ "version": "2026.12.17",
+ "built": "2026-12-17T22:04:44",
  "front_page": "wiki_content/course-home.html",
- "items": 125,
+ "items": 131,
  "modules": [
   {
    "id": "m_course-introduction",
    "title": "Course Introduction",
    "gid": "g645a9778b982e7491eeed629906debf4",
    "published": true,
-   "items": 5,
+   "items": 6,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -23,7 +23,7 @@
    "title": "Unit 1",
    "gid": "g24582cd6c99c7a1762599cb1d647874c",
    "published": false,
-   "items": 19,
+   "items": 20,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -39,7 +39,7 @@
    "title": "Unit 3",
    "gid": "g1cd053dfd8b5f529464c1771447e7c8e",
    "published": false,
-   "items": 37,
+   "items": 38,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -55,7 +55,7 @@
    "title": "Unit 5",
    "gid": "g87ae7c30f1fd258fc18aecf9cef0488c",
    "published": false,
-   "items": 19,
+   "items": 20,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -63,18 +63,18 @@
    "title": "Final Exam",
    "gid": "g19cb0f081a96a1d300a6bdc4c27f7c44",
    "published": true,
-   "items": 1,
+   "items": 3,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 44,
-  "assignments": 38,
+  "assignments": 45,
   "quizzes": 44,
   "discussions": 0,
   "files": 0,
   "modules": 7,
-  "items": 125
+  "items": 131
  },
  "weights": [
   {
@@ -91,6 +91,10 @@
   },
   {
    "title": "Final Exam",
+   "weight": 0
+  },
+  {
+   "title": "Identity and Certificate",
    "weight": 0
   }
  ],
@@ -118,6 +122,12 @@
    "title": "Final Exam",
    "weight": 0.0,
    "position": 4
+  },
+  {
+   "id": "gd56de5b2ef6188be92f0f94397dcdf92",
+   "title": "Identity and Certificate",
+   "weight": 0.0,
+   "position": 5
   }
  ],
  "graded_items": [
@@ -801,6 +811,132 @@
    "graded": true,
    "group": "gc466918f2296c18bc814793778983f02",
    "published": false,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_course-registration-and-identity-verification",
+   "type": "assignment",
+   "title": "Course Registration and Identity Verification",
+   "gid": "gd801c74d8d0b9301ab14a671043bb58c",
+   "xml": "gd801c74d8d0b9301ab14a671043bb58c/assignment_settings.xml",
+   "module": "m_course-introduction",
+   "week": null,
+   "kind": null,
+   "points": 1.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gd56de5b2ef6188be92f0f94397dcdf92",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_identity-checkpoint-1",
+   "type": "assignment",
+   "title": "Identity Checkpoint 1: Before Unit 1",
+   "gid": "gdf06cba7347e18e77486303c0cf57997",
+   "xml": "gdf06cba7347e18e77486303c0cf57997/assignment_settings.xml",
+   "module": "m_unit-1",
+   "week": null,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gd56de5b2ef6188be92f0f94397dcdf92",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_identity-checkpoint-2",
+   "type": "assignment",
+   "title": "Identity Checkpoint 2: Before Unit 3",
+   "gid": "g9254631795d77c35cd7a5c792ecea303",
+   "xml": "g9254631795d77c35cd7a5c792ecea303/assignment_settings.xml",
+   "module": "m_unit-3",
+   "week": null,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gd56de5b2ef6188be92f0f94397dcdf92",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_identity-checkpoint-3",
+   "type": "assignment",
+   "title": "Identity Checkpoint 3: Before Unit 5",
+   "gid": "g7e1d02b6235cc3c7604071fd82a6dfc3",
+   "xml": "g7e1d02b6235cc3c7604071fd82a6dfc3/assignment_settings.xml",
+   "module": "m_unit-5",
+   "week": null,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gd56de5b2ef6188be92f0f94397dcdf92",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_identity-checkpoint-4",
+   "type": "assignment",
+   "title": "Identity Checkpoint 4: Before the Final Exam",
+   "gid": "g5611192f01908931b7fa6cf1a24871bd",
+   "xml": "g5611192f01908931b7fa6cf1a24871bd/assignment_settings.xml",
+   "module": "m_final-exam",
+   "week": null,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gd56de5b2ef6188be92f0f94397dcdf92",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_course-completion-certificate-request",
+   "type": "assignment",
+   "title": "Course Completion Certificate Request",
+   "gid": "g756edd5a008dc8e50bc60ee5f8e1e10b",
+   "xml": "g756edd5a008dc8e50bc60ee5f8e1e10b/assignment_settings.xml",
+   "module": "m_final-exam",
+   "week": null,
+   "kind": null,
+   "points": 1.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gd56de5b2ef6188be92f0f94397dcdf92",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_validation-tracker",
+   "type": "assignment",
+   "title": "Validation Tracker",
+   "gid": "g24f575bf8b19dd78bfd92d1a21e2751b",
+   "xml": "g24f575bf8b19dd78bfd92d1a21e2751b/assignment_settings.xml",
+   "module": null,
+   "week": null,
+   "kind": null,
+   "points": 0.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gd56de5b2ef6188be92f0f94397dcdf92",
+   "published": true,
    "due_at": null,
    "unlock_at": null,
    "lock_at": null
@@ -1654,33 +1790,33 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 171,
+   "resources": 178,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 83,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 90,
     "webcontent": 44,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 44
    },
-   "organization_items": 125,
+   "organization_items": 131,
    "modules": 7,
-   "module_items": 125,
+   "module_items": 131,
    "module_item_types": {
+    "Assignment": 44,
     "WikiPage": 43,
-    "Assignment": 38,
     "Quizzes::Quiz": 44
    },
    "default_view": "wiki",
    "pages": 44,
    "front_page": "wiki_content/course-home.html",
-   "assignment_groups": 4,
-   "group_refs": 126,
+   "assignment_groups": 5,
+   "group_refs": 133,
    "quizzes": 44,
-   "assignments": 38,
+   "assignments": 45,
    "discussions": 0,
    "files": 0,
-   "points_listed": 979.0
+   "points_listed": 981.0
   }
  },
  "status": "ready",
- "spec_sha": "49f973075c115608716ac0c466ade376b670cd02b955145e1a33e9d8a9dc3535",
+ "spec_sha": "a60bab0798da26f06fbc8aaf7ef011cf20fccead8bfccf13ce306fc859781362",
  "art_pack": null
 }

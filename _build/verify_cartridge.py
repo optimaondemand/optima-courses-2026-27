@@ -85,7 +85,15 @@ def main():
         stats['modules'] = len(mods)
         module_ids = {m.get('identifier') for m in mods}
         n_items, types = 0, {}
+        seen_mods = set()
         for m in mods:
+            # a prerequisite must be a module of this cartridge that comes earlier
+            for pre in m.findall('c:prerequisites/c:prerequisite', NS):
+                pref = pre.findtext('c:identifierref', '', NS)
+                if pre.get('type') != 'context_module' or pref not in seen_mods:
+                    fails.append('module %s has a prerequisite that is not an earlier module: %s'
+                                 % (m.findtext('c:title', '', NS), pref))
+            seen_mods.add(m.get('identifier'))
             positions = []
             for it in m.findall('c:items/c:item', NS):
                 n_items += 1
