@@ -4,29 +4,29 @@
  "code": "2109310",
  "title": "09 HS World Hist SP 2109310",
  "file": "cartridges/2109310-m27-sparkle.imscc",
- "bytes": 128513,
- "version": "2026.12.04",
- "built": "2026-12-04T21:02:24",
+ "bytes": 146665,
+ "version": "2026.12.18",
+ "built": "2026-12-18T10:51:55",
  "front_page": "wiki_content/course-home.html",
- "items": 11,
+ "items": 14,
  "modules": [
   {
    "id": "m_27",
    "title": "Napoleon and the Napoleonic Wars",
    "gid": "g04a1d6a9e5a975ddcaec1f9f4cb4abb4",
    "published": true,
-   "items": 11,
+   "items": 14,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
-  "assignments": 1,
-  "quizzes": 4,
+  "assignments": 3,
+  "quizzes": 5,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 11
+  "items": 14
  },
  "weights": [
   {
@@ -112,6 +112,42 @@
    "lock_at": null
   },
   {
+   "id": "a_27_35",
+   "type": "assignment",
+   "title": "Primary Source Reflection: Napoleon, Proclamation to the Army of Italy (1796)",
+   "gid": "gdc7a63a5d06686adb3977d5f80188c69",
+   "xml": "gdc7a63a5d06686adb3977d5f80188c69/assignment_settings.xml",
+   "module": "m_27",
+   "week": 27,
+   "kind": "primary-source-reflection",
+   "points": 1.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gca74d26de16fb10d12732f9dcc833965",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_27_42",
+   "type": "assignment",
+   "title": "Primary Source Reflection: Simón Bolívar, Letter from Jamaica (1815)",
+   "gid": "g8fafd6b0a20cc547e32be2f46300b285",
+   "xml": "g8fafd6b0a20cc547e32be2f46300b285/assignment_settings.xml",
+   "module": "m_27",
+   "week": 27,
+   "kind": "primary-source-reflection",
+   "points": 1.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gca74d26de16fb10d12732f9dcc833965",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "q_27_0",
    "type": "quiz",
    "title": "Module Intro: Napoleon and the Napoleonic Wars",
@@ -188,6 +224,25 @@
    "lock_at": null
   },
   {
+   "id": "q_27_45",
+   "type": "quiz",
+   "title": "Reading Quiz: Napoleon and the Napoleonic Wars",
+   "gid": "g81a825e9634d1c26919ded314419a0f6",
+   "xml": "g81a825e9634d1c26919ded314419a0f6/assessment_meta.xml",
+   "module": "m_27",
+   "week": 27,
+   "kind": "reading-quiz",
+   "points": 9.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g0412b8c00bb9828ec80ea00ed6d9cc59",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "d_27_6",
    "type": "discussion",
    "title": "Discussion: Napoleon: Heir of the Revolution or Its Gravedigger?",
@@ -218,35 +273,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 18,
+   "resources": 22,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 7,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 10,
     "webcontent": 6,
-    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 4,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 5,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 11,
+   "organization_items": 14,
    "modules": 1,
-   "module_items": 11,
+   "module_items": 14,
    "module_item_types": {
-    "Quizzes::Quiz": 4,
+    "Quizzes::Quiz": 5,
     "WikiPage": 5,
-    "Assignment": 1,
+    "Assignment": 3,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 6,
-   "group_refs": 6,
-   "quizzes": 4,
-   "assignments": 1,
+   "group_refs": 10,
+   "quizzes": 5,
+   "assignments": 3,
    "discussions": 1,
    "files": 0,
-   "points_listed": 194.0
+   "points_listed": 214.0
   }
  },
  "status": "ready",
- "spec_sha": "e8944ead81a9b942d2d4742ca621c56bd8f6ae6a4fb3744cb0d2086b4de92b38",
+ "spec_sha": "ac175a7286c63ec5cffeec5df3561913a520b74c4b8eccd8fb6e7723f57c8442",
  "art_pack": null
 }

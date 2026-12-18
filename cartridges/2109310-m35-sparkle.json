@@ -4,29 +4,29 @@
  "code": "2109310",
  "title": "09 HS World Hist SP 2109310",
  "file": "cartridges/2109310-m35-sparkle.imscc",
- "bytes": 32386,
- "version": "2026.12.04",
- "built": "2026-12-04T21:03:29",
+ "bytes": 45483,
+ "version": "2026.12.18",
+ "built": "2026-12-18T10:52:06",
  "front_page": "wiki_content/course-home.html",
- "items": 10,
+ "items": 11,
  "modules": [
   {
    "id": "m_35",
    "title": "Decolonization and Israel",
    "gid": "gff678d5c52bf62d4c8ce8b9c5760379d",
    "published": true,
-   "items": 10,
+   "items": 11,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
   "assignments": 2,
-  "quizzes": 2,
+  "quizzes": 3,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 10
+  "items": 11
  },
  "weights": [
   {
@@ -168,6 +168,25 @@
    "lock_at": null
   },
   {
+   "id": "q_35_45",
+   "type": "quiz",
+   "title": "Reading Quiz: Decolonization and Israel",
+   "gid": "gfa9ac59db1c9bfb3f32a6b6192066072",
+   "xml": "gfa9ac59db1c9bfb3f32a6b6192066072/assessment_meta.xml",
+   "module": "m_35",
+   "week": 35,
+   "kind": "reading-quiz",
+   "points": 9.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g0412b8c00bb9828ec80ea00ed6d9cc59",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "d_35_6",
    "type": "discussion",
    "title": "Discussion: Partition: Could India Have Stayed United?",
@@ -198,18 +217,18 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 15,
+   "resources": 17,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 7,
     "webcontent": 6,
-    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 10,
+   "organization_items": 11,
    "modules": 1,
-   "module_items": 10,
+   "module_items": 11,
    "module_item_types": {
-    "Quizzes::Quiz": 2,
+    "Quizzes::Quiz": 3,
     "WikiPage": 5,
     "Assignment": 2,
     "DiscussionTopic": 1
@@ -218,15 +237,15 @@
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 6,
-   "group_refs": 3,
-   "quizzes": 2,
+   "group_refs": 5,
+   "quizzes": 3,
    "assignments": 2,
    "discussions": 1,
    "files": 0,
-   "points_listed": 36.0
+   "points_listed": 54.0
   }
  },
  "status": "ready",
- "spec_sha": "9943fc1d2e4c4367734326f6eb68cfbba749641f89d766370180f3abd9dbf74b",
+ "spec_sha": "c011f8cc71d1b91b6164760e0d21c0f2d24b38929af53f603243df4a338d4cb8",
  "art_pack": null
 }

@@ -4,29 +4,29 @@
  "code": "2109310",
  "title": "09 HS World Hist SP 2109310",
  "file": "cartridges/2109310-m24-sparkle.imscc",
- "bytes": 32272,
- "version": "2026.12.04",
- "built": "2026-12-04T21:02:06",
+ "bytes": 45762,
+ "version": "2026.12.18",
+ "built": "2026-12-18T10:51:51",
  "front_page": "wiki_content/course-home.html",
- "items": 10,
+ "items": 11,
  "modules": [
   {
    "id": "m_24",
    "title": "The Enlightenment",
    "gid": "g9acc584cfebe114a789e6e744e8253f7",
    "published": true,
-   "items": 10,
+   "items": 11,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
   "assignments": 2,
-  "quizzes": 2,
+  "quizzes": 3,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 10
+  "items": 11
  },
  "weights": [
   {
@@ -168,6 +168,25 @@
    "lock_at": null
   },
   {
+   "id": "q_24_45",
+   "type": "quiz",
+   "title": "Reading Quiz: The Enlightenment",
+   "gid": "g9a6187ce8a2382e0990dfbb3d5de30e3",
+   "xml": "g9a6187ce8a2382e0990dfbb3d5de30e3/assessment_meta.xml",
+   "module": "m_24",
+   "week": 24,
+   "kind": "reading-quiz",
+   "points": 9.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g0412b8c00bb9828ec80ea00ed6d9cc59",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "d_24_6",
    "type": "discussion",
    "title": "Discussion: What Protects Liberty: Consent or Checks?",
@@ -198,18 +217,18 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 15,
+   "resources": 17,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 7,
     "webcontent": 6,
-    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 10,
+   "organization_items": 11,
    "modules": 1,
-   "module_items": 10,
+   "module_items": 11,
    "module_item_types": {
-    "Quizzes::Quiz": 2,
+    "Quizzes::Quiz": 3,
     "WikiPage": 5,
     "Assignment": 2,
     "DiscussionTopic": 1
@@ -218,15 +237,15 @@
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 6,
-   "group_refs": 3,
-   "quizzes": 2,
+   "group_refs": 5,
+   "quizzes": 3,
    "assignments": 2,
    "discussions": 1,
    "files": 0,
-   "points_listed": 36.0
+   "points_listed": 54.0
   }
  },
  "status": "ready",
- "spec_sha": "c5fd1c19586e2844b52016d71f6e8f5c96295e8e29ca063032641a27ff279f16",
+ "spec_sha": "a86a85e86e0b59f1a6b7d225ce9ede0186c47b295074ecb7951563b6223f9204",
  "art_pack": null
 }

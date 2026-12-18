@@ -4,29 +4,29 @@
  "code": "2109310",
  "title": "09 HS World Hist SP 2109310",
  "file": "cartridges/2109310-m36-sparkle.imscc",
- "bytes": 171829,
- "version": "2026.12.04",
- "built": "2026-12-04T21:03:35",
+ "bytes": 190012,
+ "version": "2026.12.18",
+ "built": "2026-12-18T10:52:07",
  "front_page": "wiki_content/course-home.html",
- "items": 12,
+ "items": 15,
  "modules": [
   {
    "id": "m_36",
    "title": "The Modern World",
    "gid": "g72710493e041bff98fd3fde1de469b68",
    "published": true,
-   "items": 12,
+   "items": 15,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
-  "assignments": 1,
-  "quizzes": 5,
+  "assignments": 3,
+  "quizzes": 6,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 12
+  "items": 15
  },
  "weights": [
   {
@@ -106,6 +106,42 @@
    "points_editable": true,
    "graded": true,
    "group": "g1daad3edb10362f5d0a996d2b452084d",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_36_35",
+   "type": "assignment",
+   "title": "Primary Source Reflection: George W. Bush, Address to Congress (Sept. 20, 2001)",
+   "gid": "gf5716e803b27bf68c2d25969aa799a10",
+   "xml": "gf5716e803b27bf68c2d25969aa799a10/assignment_settings.xml",
+   "module": "m_36",
+   "week": 36,
+   "kind": "primary-source-reflection",
+   "points": 1.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gca74d26de16fb10d12732f9dcc833965",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_36_42",
+   "type": "assignment",
+   "title": "Primary Source Reflection: Robert Schuman, Declaration (1950)",
+   "gid": "g5afaed2549bda9f4ef6a1eb19d78a601",
+   "xml": "g5afaed2549bda9f4ef6a1eb19d78a601/assignment_settings.xml",
+   "module": "m_36",
+   "week": 36,
+   "kind": "primary-source-reflection",
+   "points": 1.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gca74d26de16fb10d12732f9dcc833965",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -207,6 +243,25 @@
    "lock_at": null
   },
   {
+   "id": "q_36_45",
+   "type": "quiz",
+   "title": "Reading Quiz: The Modern World",
+   "gid": "g27bed0a7951607dbeb88d383dade18c9",
+   "xml": "g27bed0a7951607dbeb88d383dade18c9/assessment_meta.xml",
+   "module": "m_36",
+   "week": 36,
+   "kind": "reading-quiz",
+   "points": 9.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g0412b8c00bb9828ec80ea00ed6d9cc59",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "d_36_6",
    "type": "discussion",
    "title": "Discussion: Is Globalization Uniting or Dividing the World?",
@@ -237,35 +292,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 20,
+   "resources": 24,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 8,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 11,
     "webcontent": 6,
-    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 5,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 6,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 12,
+   "organization_items": 15,
    "modules": 1,
-   "module_items": 12,
+   "module_items": 15,
    "module_item_types": {
-    "Quizzes::Quiz": 5,
+    "Quizzes::Quiz": 6,
     "WikiPage": 5,
-    "Assignment": 1,
+    "Assignment": 3,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 6,
-   "group_refs": 8,
-   "quizzes": 5,
-   "assignments": 1,
+   "group_refs": 12,
+   "quizzes": 6,
+   "assignments": 3,
    "discussions": 1,
    "files": 0,
-   "points_listed": 304.0
+   "points_listed": 324.0
   }
  },
  "status": "ready",
- "spec_sha": "6995b2240b652ed7e3bf66f09edbab7f94b17ce899e8353a32c800cc72e9c4f9",
+ "spec_sha": "cd767f7a5b3f9b3c4625d9450e61a97c0db8382d253c2299fcd1509a1e5e4bdb",
  "art_pack": null
 }

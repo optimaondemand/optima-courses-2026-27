@@ -4,29 +4,29 @@
  "code": "2109310",
  "title": "09 HS World Hist SP 2109310",
  "file": "cartridges/2109310-m28-sparkle.imscc",
- "bytes": 32369,
- "version": "2026.12.04",
- "built": "2026-12-04T21:02:30",
+ "bytes": 45424,
+ "version": "2026.12.18",
+ "built": "2026-12-18T10:51:56",
  "front_page": "wiki_content/course-home.html",
- "items": 10,
+ "items": 11,
  "modules": [
   {
    "id": "m_28",
    "title": "The Industrial Revolution",
    "gid": "gecadcbf3ac1733d1354bbb23380e7d7d",
    "published": true,
-   "items": 10,
+   "items": 11,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
   "assignments": 2,
-  "quizzes": 2,
+  "quizzes": 3,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 10
+  "items": 11
  },
  "weights": [
   {
@@ -168,6 +168,25 @@
    "lock_at": null
   },
   {
+   "id": "q_28_45",
+   "type": "quiz",
+   "title": "Reading Quiz: The Industrial Revolution",
+   "gid": "g676a7753808f85942c002cfa237de127",
+   "xml": "g676a7753808f85942c002cfa237de127/assessment_meta.xml",
+   "module": "m_28",
+   "week": 28,
+   "kind": "reading-quiz",
+   "points": 9.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g0412b8c00bb9828ec80ea00ed6d9cc59",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "d_28_6",
    "type": "discussion",
    "title": "Discussion: Industrialization: Who Paid the Price?",
@@ -198,18 +217,18 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 15,
+   "resources": 17,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 7,
     "webcontent": 6,
-    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 10,
+   "organization_items": 11,
    "modules": 1,
-   "module_items": 10,
+   "module_items": 11,
    "module_item_types": {
-    "Quizzes::Quiz": 2,
+    "Quizzes::Quiz": 3,
     "WikiPage": 5,
     "Assignment": 2,
     "DiscussionTopic": 1
@@ -218,15 +237,15 @@
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 6,
-   "group_refs": 3,
-   "quizzes": 2,
+   "group_refs": 5,
+   "quizzes": 3,
    "assignments": 2,
    "discussions": 1,
    "files": 0,
-   "points_listed": 36.0
+   "points_listed": 54.0
   }
  },
  "status": "ready",
- "spec_sha": "4af01a5d9bd52827afeffffc075aa3a5010e37291f9ff35ccb8347ffab948b6e",
+ "spec_sha": "0d2de9c2e52ba5a74c82338f39bb098780da8219d4bd22f43bfc66dc3f894935",
  "art_pack": null
 }

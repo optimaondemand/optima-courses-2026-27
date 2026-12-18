@@ -4,29 +4,29 @@
  "code": "2109310",
  "title": "09 HS World Hist SP 2109310",
  "file": "cartridges/2109310-m26-sparkle.imscc",
- "bytes": 32430,
- "version": "2026.12.04",
- "built": "2026-12-04T21:02:18",
+ "bytes": 45668,
+ "version": "2026.12.18",
+ "built": "2026-12-18T10:51:53",
  "front_page": "wiki_content/course-home.html",
- "items": 10,
+ "items": 11,
  "modules": [
   {
    "id": "m_26",
    "title": "The French Revolution",
    "gid": "g3a7c63b66f8b0fc0d34f7fcb87546f64",
    "published": true,
-   "items": 10,
+   "items": 11,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
   "assignments": 2,
-  "quizzes": 2,
+  "quizzes": 3,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 10
+  "items": 11
  },
  "weights": [
   {
@@ -168,6 +168,25 @@
    "lock_at": null
   },
   {
+   "id": "q_26_45",
+   "type": "quiz",
+   "title": "Reading Quiz: The French Revolution",
+   "gid": "gd8e83c602a471feeccf6137027fa8db5",
+   "xml": "gd8e83c602a471feeccf6137027fa8db5/assessment_meta.xml",
+   "module": "m_26",
+   "week": 26,
+   "kind": "reading-quiz",
+   "points": 9.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g0412b8c00bb9828ec80ea00ed6d9cc59",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "d_26_6",
    "type": "discussion",
    "title": "Discussion: Could the Revolution Have Stopped in 1791?",
@@ -198,18 +217,18 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 15,
+   "resources": 17,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 7,
     "webcontent": 6,
-    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 10,
+   "organization_items": 11,
    "modules": 1,
-   "module_items": 10,
+   "module_items": 11,
    "module_item_types": {
-    "Quizzes::Quiz": 2,
+    "Quizzes::Quiz": 3,
     "WikiPage": 5,
     "Assignment": 2,
     "DiscussionTopic": 1
@@ -218,15 +237,15 @@
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 6,
-   "group_refs": 3,
-   "quizzes": 2,
+   "group_refs": 5,
+   "quizzes": 3,
    "assignments": 2,
    "discussions": 1,
    "files": 0,
-   "points_listed": 36.0
+   "points_listed": 54.0
   }
  },
  "status": "ready",
- "spec_sha": "b470666a7a4ad3c201351f9c50abac439bc12433e704ccec8fa6232f150f7e4f",
+ "spec_sha": "f3a3824401fc4b4145dca2e0b899312d7f5a86be943d0006dc244503c2cdffab",
  "art_pack": null
 }

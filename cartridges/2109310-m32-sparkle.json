@@ -4,29 +4,29 @@
  "code": "2109310",
  "title": "09 HS World Hist SP 2109310",
  "file": "cartridges/2109310-m32-sparkle.imscc",
- "bytes": 41836,
- "version": "2026.12.04",
- "built": "2026-12-04T21:03:10",
+ "bytes": 46961,
+ "version": "2026.12.18",
+ "built": "2026-12-18T10:52:02",
  "front_page": "wiki_content/course-home.html",
- "items": 10,
+ "items": 12,
  "modules": [
   {
    "id": "m_32",
    "title": "The Settlement and the Dictators",
    "gid": "g1f9090ea9caae691a6b8a6a602225b54",
    "published": true,
-   "items": 10,
+   "items": 12,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
-  "assignments": 1,
+  "assignments": 3,
   "quizzes": 3,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 10
+  "items": 12
  },
  "weights": [
   {
@@ -106,6 +106,42 @@
    "points_editable": true,
    "graded": true,
    "group": "g1daad3edb10362f5d0a996d2b452084d",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_32_35",
+   "type": "assignment",
+   "title": "Primary Source Reflection: Woodrow Wilson, Fourteen Points (1918)",
+   "gid": "g38b8eeecf0feea0ff347bf8cd7f9b3d6",
+   "xml": "g38b8eeecf0feea0ff347bf8cd7f9b3d6/assignment_settings.xml",
+   "module": "m_32",
+   "week": 32,
+   "kind": "primary-source-reflection",
+   "points": 1.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gca74d26de16fb10d12732f9dcc833965",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_32_42",
+   "type": "assignment",
+   "title": "Primary Source Reflection: Nuremberg Laws (1935)",
+   "gid": "gb477d25b02c24f55959843223aab6cb0",
+   "xml": "gb477d25b02c24f55959843223aab6cb0/assignment_settings.xml",
+   "module": "m_32",
+   "week": 32,
+   "kind": "primary-source-reflection",
+   "points": 1.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gca74d26de16fb10d12732f9dcc833965",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -199,35 +235,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 16,
+   "resources": 18,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 8,
     "webcontent": 6,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 10,
+   "organization_items": 12,
    "modules": 1,
-   "module_items": 10,
+   "module_items": 12,
    "module_item_types": {
     "Quizzes::Quiz": 3,
     "WikiPage": 5,
-    "DiscussionTopic": 1,
-    "Assignment": 1
+    "Assignment": 3,
+    "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 6,
-   "group_refs": 4,
+   "group_refs": 6,
    "quizzes": 3,
-   "assignments": 1,
+   "assignments": 3,
    "discussions": 1,
    "files": 0,
-   "points_listed": 40.0
+   "points_listed": 42.0
   }
  },
  "status": "ready",
- "spec_sha": "2eeae8ac031955a90036e6c77f2d3895d7474ec36fad11dc3de3dc4b64515ec6",
+ "spec_sha": "27c3ee885505ff19e585653c33b27d89d7c26928561fb267554c876743490917",
  "art_pack": null
 }

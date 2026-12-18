@@ -4,29 +4,29 @@
  "code": "2109310",
  "title": "09 HS World Hist SP 2109310",
  "file": "cartridges/2109310-m30-sparkle.imscc",
- "bytes": 27617,
- "version": "2026.12.04",
- "built": "2026-12-04T21:02:43",
+ "bytes": 45977,
+ "version": "2026.12.18",
+ "built": "2026-12-18T10:51:59",
  "front_page": "wiki_content/course-home.html",
- "items": 9,
+ "items": 12,
  "modules": [
   {
    "id": "m_30",
    "title": "Imperialism",
    "gid": "g9adb754b04e9edba77d6473a75f055a9",
    "published": true,
-   "items": 9,
+   "items": 12,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
-  "assignments": 1,
-  "quizzes": 2,
+  "assignments": 3,
+  "quizzes": 3,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 9
+  "items": 12
  },
  "weights": [
   {
@@ -112,6 +112,42 @@
    "lock_at": null
   },
   {
+   "id": "a_30_35",
+   "type": "assignment",
+   "title": "Primary Source Reflection: Rudyard Kipling, \"The White Man's Burden\" (1899)",
+   "gid": "g23c928955479121eef4f6bec3c29a052",
+   "xml": "g23c928955479121eef4f6bec3c29a052/assignment_settings.xml",
+   "module": "m_30",
+   "week": 30,
+   "kind": "primary-source-reflection",
+   "points": 1.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gca74d26de16fb10d12732f9dcc833965",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_30_42",
+   "type": "assignment",
+   "title": "Primary Source Reflection: Lin Zexu, Letter to Queen Victoria (1839)",
+   "gid": "gc7407b0ba91b8f87aee6bfe11ebd7d33",
+   "xml": "gc7407b0ba91b8f87aee6bfe11ebd7d33/assignment_settings.xml",
+   "module": "m_30",
+   "week": 30,
+   "kind": "primary-source-reflection",
+   "points": 1.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gca74d26de16fb10d12732f9dcc833965",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "q_30_0",
    "type": "quiz",
    "title": "Module Intro: Imperialism",
@@ -150,6 +186,25 @@
    "lock_at": null
   },
   {
+   "id": "q_30_45",
+   "type": "quiz",
+   "title": "Reading Quiz: Imperialism",
+   "gid": "gc235faf1e233971573ca41166fc9b953",
+   "xml": "gc235faf1e233971573ca41166fc9b953/assessment_meta.xml",
+   "module": "m_30",
+   "week": 30,
+   "kind": "reading-quiz",
+   "points": 9.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g0412b8c00bb9828ec80ea00ed6d9cc59",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "d_30_6",
    "type": "discussion",
    "title": "Discussion: Was Imperialism About Profit, Power, or Duty?",
@@ -180,35 +235,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 14,
+   "resources": 18,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 5,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 8,
     "webcontent": 6,
-    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 9,
+   "organization_items": 12,
    "modules": 1,
-   "module_items": 9,
+   "module_items": 12,
    "module_item_types": {
-    "Quizzes::Quiz": 2,
+    "Quizzes::Quiz": 3,
     "WikiPage": 5,
-    "Assignment": 1,
+    "Assignment": 3,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 6,
-   "group_refs": 2,
-   "quizzes": 2,
-   "assignments": 1,
+   "group_refs": 6,
+   "quizzes": 3,
+   "assignments": 3,
    "discussions": 1,
    "files": 0,
-   "points_listed": 20.0
+   "points_listed": 40.0
   }
  },
  "status": "ready",
- "spec_sha": "659e9ae59bc3f7fc716f400f045a6f94ad8983699223570aeda11524b218d064",
+ "spec_sha": "fed679b85df2908d3e1edf3a5aedf0b69c56997dabab2cbbf333f5e4159df175",
  "art_pack": null
 }
