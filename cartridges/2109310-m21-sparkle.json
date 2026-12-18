@@ -4,29 +4,29 @@
  "code": "2109310",
  "title": "09 HS World Hist SP 2109310",
  "file": "cartridges/2109310-m21-sparkle.imscc",
- "bytes": 32126,
- "version": "2026.12.04",
- "built": "2026-12-04T21:01:48",
+ "bytes": 45982,
+ "version": "2026.12.18",
+ "built": "2026-12-18T10:51:47",
  "front_page": "wiki_content/course-home.html",
- "items": 10,
+ "items": 11,
  "modules": [
   {
    "id": "m_21",
    "title": "Sugar, Slaves, and the Atlantic World",
    "gid": "g1e3b04e0b64dd24cf74c4f14c2edd1a3",
    "published": true,
-   "items": 10,
+   "items": 11,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
   "assignments": 2,
-  "quizzes": 2,
+  "quizzes": 3,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 10
+  "items": 11
  },
  "weights": [
   {
@@ -168,6 +168,25 @@
    "lock_at": null
   },
   {
+   "id": "q_21_45",
+   "type": "quiz",
+   "title": "Reading Quiz: Sugar, Slaves, and the Atlantic World",
+   "gid": "gd0c4635d2e4306900c7a75ec32f09d79",
+   "xml": "gd0c4635d2e4306900c7a75ec32f09d79/assessment_meta.xml",
+   "module": "m_21",
+   "week": 21,
+   "kind": "reading-quiz",
+   "points": 9.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g0412b8c00bb9828ec80ea00ed6d9cc59",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "d_21_6",
    "type": "discussion",
    "title": "Discussion: Sugar and Slavery: Who Profited?",
@@ -198,18 +217,18 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 15,
+   "resources": 17,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 7,
     "webcontent": 6,
-    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 10,
+   "organization_items": 11,
    "modules": 1,
-   "module_items": 10,
+   "module_items": 11,
    "module_item_types": {
-    "Quizzes::Quiz": 2,
+    "Quizzes::Quiz": 3,
     "WikiPage": 5,
     "Assignment": 2,
     "DiscussionTopic": 1
@@ -218,15 +237,15 @@
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 6,
-   "group_refs": 3,
-   "quizzes": 2,
+   "group_refs": 5,
+   "quizzes": 3,
    "assignments": 2,
    "discussions": 1,
    "files": 0,
-   "points_listed": 36.0
+   "points_listed": 54.0
   }
  },
  "status": "ready",
- "spec_sha": "3accd24ee4912408c054d06b5777f8136a13f1af758843f984d4b9211fac7270",
+ "spec_sha": "31f50f16906096290efae7fd1fbf2b505d104d7ba0a84619f53601cfd5720087",
  "art_pack": null
 }

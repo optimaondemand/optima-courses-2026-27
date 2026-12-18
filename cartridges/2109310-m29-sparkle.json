@@ -4,29 +4,29 @@
  "code": "2109310",
  "title": "09 HS World Hist SP 2109310",
  "file": "cartridges/2109310-m29-sparkle.imscc",
- "bytes": 41991,
- "version": "2026.12.04",
- "built": "2026-12-04T21:02:37",
+ "bytes": 47111,
+ "version": "2026.12.18",
+ "built": "2026-12-18T10:51:58",
  "front_page": "wiki_content/course-home.html",
- "items": 10,
+ "items": 12,
  "modules": [
   {
    "id": "m_29",
    "title": "The Nation-State",
    "gid": "g297571c21a7d849d39050d242b563843",
    "published": true,
-   "items": 10,
+   "items": 12,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
-  "assignments": 1,
+  "assignments": 3,
   "quizzes": 3,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 10
+  "items": 12
  },
  "weights": [
   {
@@ -106,6 +106,42 @@
    "points_editable": true,
    "graded": true,
    "group": "g1daad3edb10362f5d0a996d2b452084d",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_29_35",
+   "type": "assignment",
+   "title": "Primary Source Reflection: Carlsbad Decrees (1819)",
+   "gid": "g61ad9ff3bc3da9b8b280f37f5a0b2c05",
+   "xml": "g61ad9ff3bc3da9b8b280f37f5a0b2c05/assignment_settings.xml",
+   "module": "m_29",
+   "week": 29,
+   "kind": "primary-source-reflection",
+   "points": 1.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gca74d26de16fb10d12732f9dcc833965",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_29_42",
+   "type": "assignment",
+   "title": "Primary Source Reflection: Bismarck, \"Blood and Iron\" speech (1862)",
+   "gid": "g3c19c735669b6c2d1ab5a50a2e13d0b0",
+   "xml": "g3c19c735669b6c2d1ab5a50a2e13d0b0/assignment_settings.xml",
+   "module": "m_29",
+   "week": 29,
+   "kind": "primary-source-reflection",
+   "points": 1.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gca74d26de16fb10d12732f9dcc833965",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -199,35 +235,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 16,
+   "resources": 18,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 8,
     "webcontent": 6,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 10,
+   "organization_items": 12,
    "modules": 1,
-   "module_items": 10,
+   "module_items": 12,
    "module_item_types": {
     "Quizzes::Quiz": 3,
     "WikiPage": 5,
-    "DiscussionTopic": 1,
-    "Assignment": 1
+    "Assignment": 3,
+    "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 6,
-   "group_refs": 4,
+   "group_refs": 6,
    "quizzes": 3,
-   "assignments": 1,
+   "assignments": 3,
    "discussions": 1,
    "files": 0,
-   "points_listed": 40.0
+   "points_listed": 42.0
   }
  },
  "status": "ready",
- "spec_sha": "8f828fb8e0a6f083cf0dea72af5192e01186cd88d8890e4de88a2ec02eff5b70",
+ "spec_sha": "35fb2e428c51eb7d4420a0c3764fc519202713ae634e89707708c5b1ae9b5fa7",
  "art_pack": null
 }

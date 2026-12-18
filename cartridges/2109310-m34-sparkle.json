@@ -4,29 +4,29 @@
  "code": "2109310",
  "title": "09 HS World Hist SP 2109310",
  "file": "cartridges/2109310-m34-sparkle.imscc",
- "bytes": 41431,
- "version": "2026.12.04",
- "built": "2026-12-04T21:03:22",
+ "bytes": 46639,
+ "version": "2026.12.18",
+ "built": "2026-12-18T10:52:04",
  "front_page": "wiki_content/course-home.html",
- "items": 10,
+ "items": 12,
  "modules": [
   {
    "id": "m_34",
    "title": "The Cold War and Communism",
    "gid": "g11aa5bd9e9729ac8160ac1d9abb0b5ae",
    "published": true,
-   "items": 10,
+   "items": 12,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
-  "assignments": 1,
+  "assignments": 3,
   "quizzes": 3,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 10
+  "items": 12
  },
  "weights": [
   {
@@ -106,6 +106,42 @@
    "points_editable": true,
    "graded": true,
    "group": "g1daad3edb10362f5d0a996d2b452084d",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_34_35",
+   "type": "assignment",
+   "title": "Primary Source Reflection: George Kennan, The Long Telegram (1946)",
+   "gid": "gffa957210b8346e6ae54bcd161e2c17f",
+   "xml": "gffa957210b8346e6ae54bcd161e2c17f/assignment_settings.xml",
+   "module": "m_34",
+   "week": 34,
+   "kind": "primary-source-reflection",
+   "points": 1.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gca74d26de16fb10d12732f9dcc833965",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_34_42",
+   "type": "assignment",
+   "title": "Primary Source Reflection: Ronald Reagan, Brandenburg Gate speech (1987)",
+   "gid": "g1cddaed18125eb542009d122c21ce7ae",
+   "xml": "g1cddaed18125eb542009d122c21ce7ae/assignment_settings.xml",
+   "module": "m_34",
+   "week": 34,
+   "kind": "primary-source-reflection",
+   "points": 1.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gca74d26de16fb10d12732f9dcc833965",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -199,35 +235,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 16,
+   "resources": 18,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 8,
     "webcontent": 6,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 10,
+   "organization_items": 12,
    "modules": 1,
-   "module_items": 10,
+   "module_items": 12,
    "module_item_types": {
     "Quizzes::Quiz": 3,
     "WikiPage": 5,
-    "DiscussionTopic": 1,
-    "Assignment": 1
+    "Assignment": 3,
+    "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 6,
-   "group_refs": 4,
+   "group_refs": 6,
    "quizzes": 3,
-   "assignments": 1,
+   "assignments": 3,
    "discussions": 1,
    "files": 0,
-   "points_listed": 40.0
+   "points_listed": 42.0
   }
  },
  "status": "ready",
- "spec_sha": "0ce3b7f6852aa83e8201c0fe053fce4ba8e0a03f41c1c5d4cc0cc747d953b2aa",
+ "spec_sha": "dba132fa74a5ef3396184bd5dafda9138b7ebd6977b9cc1a565950e1517a35ed",
  "art_pack": null
 }

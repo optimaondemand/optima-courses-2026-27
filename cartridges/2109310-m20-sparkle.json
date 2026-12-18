@@ -4,29 +4,29 @@
  "code": "2109310",
  "title": "09 HS World Hist SP 2109310",
  "file": "cartridges/2109310-m20-sparkle.imscc",
- "bytes": 41357,
- "version": "2026.12.04",
- "built": "2026-12-04T21:01:42",
+ "bytes": 46559,
+ "version": "2026.12.18",
+ "built": "2026-12-18T10:51:45",
  "front_page": "wiki_content/course-home.html",
- "items": 10,
+ "items": 12,
  "modules": [
   {
    "id": "m_20",
    "title": "The Dutch Republic",
    "gid": "gae18d7db9a092d15f8c9d94fb505b35a",
    "published": true,
-   "items": 10,
+   "items": 12,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
-  "assignments": 1,
+  "assignments": 3,
   "quizzes": 3,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 10
+  "items": 12
  },
  "weights": [
   {
@@ -106,6 +106,42 @@
    "points_editable": true,
    "graded": true,
    "group": "g1daad3edb10362f5d0a996d2b452084d",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_20_35",
+   "type": "assignment",
+   "title": "Primary Source Reflection: Act of Abjuration (1581)",
+   "gid": "gd3292f0d1de44a0266032d7b1f3de942",
+   "xml": "gd3292f0d1de44a0266032d7b1f3de942/assignment_settings.xml",
+   "module": "m_20",
+   "week": 20,
+   "kind": "primary-source-reflection",
+   "points": 1.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gca74d26de16fb10d12732f9dcc833965",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_20_42",
+   "type": "assignment",
+   "title": "Primary Source Reflection: Hugo Grotius, Mare Liberum (1609, excerpt)",
+   "gid": "g7fa8134391d8ac22de01bbc11571d1ce",
+   "xml": "g7fa8134391d8ac22de01bbc11571d1ce/assignment_settings.xml",
+   "module": "m_20",
+   "week": 20,
+   "kind": "primary-source-reflection",
+   "points": 1.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gca74d26de16fb10d12732f9dcc833965",
    "published": true,
    "due_at": null,
    "unlock_at": null,
@@ -199,35 +235,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 16,
+   "resources": 18,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 6,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 8,
     "webcontent": 6,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 10,
+   "organization_items": 12,
    "modules": 1,
-   "module_items": 10,
+   "module_items": 12,
    "module_item_types": {
     "Quizzes::Quiz": 3,
     "WikiPage": 5,
-    "DiscussionTopic": 1,
-    "Assignment": 1
+    "Assignment": 3,
+    "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 6,
-   "group_refs": 4,
+   "group_refs": 6,
    "quizzes": 3,
-   "assignments": 1,
+   "assignments": 3,
    "discussions": 1,
    "files": 0,
-   "points_listed": 38.0
+   "points_listed": 40.0
   }
  },
  "status": "ready",
- "spec_sha": "9bf34f164b431f1ee8c3bfad75ae5c1b31dd9af2ce929321554d5a42ab494578",
+ "spec_sha": "2560628f89c1a74c757370254bb92027e1dad098627f6b733052e96ca46feda9",
  "art_pack": null
 }

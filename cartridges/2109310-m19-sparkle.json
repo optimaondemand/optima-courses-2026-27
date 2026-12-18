@@ -4,29 +4,29 @@
  "code": "2109310",
  "title": "09 HS World Hist SP 2109310",
  "file": "cartridges/2109310-m19-sparkle.imscc",
- "bytes": 27938,
- "version": "2026.12.04",
- "built": "2026-12-04T21:01:36",
+ "bytes": 46827,
+ "version": "2026.12.18",
+ "built": "2026-12-18T10:51:44",
  "front_page": "wiki_content/course-home.html",
- "items": 9,
+ "items": 12,
  "modules": [
   {
    "id": "m_19",
    "title": "Spain's Silver Empire",
    "gid": "ga87b431111428b2741a3b4f051435d76",
    "published": true,
-   "items": 9,
+   "items": 12,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 6,
-  "assignments": 1,
-  "quizzes": 2,
+  "assignments": 3,
+  "quizzes": 3,
   "discussions": 1,
   "files": 0,
   "modules": 1,
-  "items": 9
+  "items": 12
  },
  "weights": [
   {
@@ -112,6 +112,42 @@
    "lock_at": null
   },
   {
+   "id": "a_19_35",
+   "type": "assignment",
+   "title": "Primary Source Reflection: Bernal Díaz del Castillo, True History of the Conquest of New Spain (Cortés enters Tenochtitlán)",
+   "gid": "g2c523571de9e764fe3c9a100cc48a6b8",
+   "xml": "g2c523571de9e764fe3c9a100cc48a6b8/assignment_settings.xml",
+   "module": "m_19",
+   "week": 19,
+   "kind": "primary-source-reflection",
+   "points": 1.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gca74d26de16fb10d12732f9dcc833965",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_19_42",
+   "type": "assignment",
+   "title": "Primary Source Reflection: Bartolomé de las Casas, A Short Account of the Destruction of the Indies (excerpt)",
+   "gid": "gebebbc03849e1bcf495148b264369588",
+   "xml": "gebebbc03849e1bcf495148b264369588/assignment_settings.xml",
+   "module": "m_19",
+   "week": 19,
+   "kind": "primary-source-reflection",
+   "points": 1.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "gca74d26de16fb10d12732f9dcc833965",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "q_19_0",
    "type": "quiz",
    "title": "Module Intro: Spain's Silver Empire",
@@ -150,6 +186,25 @@
    "lock_at": null
   },
   {
+   "id": "q_19_45",
+   "type": "quiz",
+   "title": "Reading Quiz: Spain's Silver Empire",
+   "gid": "ga24f701577cb4a67b5450f40f266a818",
+   "xml": "ga24f701577cb4a67b5450f40f266a818/assessment_meta.xml",
+   "module": "m_19",
+   "week": 19,
+   "kind": "reading-quiz",
+   "points": 9.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g0412b8c00bb9828ec80ea00ed6d9cc59",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "d_19_6",
    "type": "discussion",
    "title": "Discussion: Why Did Two Empires Fall to a Few Hundred Spaniards?",
@@ -180,35 +235,35 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 14,
+   "resources": 18,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 5,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 8,
     "webcontent": 6,
-    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 9,
+   "organization_items": 12,
    "modules": 1,
-   "module_items": 9,
+   "module_items": 12,
    "module_item_types": {
-    "Quizzes::Quiz": 2,
+    "Quizzes::Quiz": 3,
     "WikiPage": 5,
-    "Assignment": 1,
+    "Assignment": 3,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 6,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 6,
-   "group_refs": 2,
-   "quizzes": 2,
-   "assignments": 1,
+   "group_refs": 6,
+   "quizzes": 3,
+   "assignments": 3,
    "discussions": 1,
    "files": 0,
-   "points_listed": 20.0
+   "points_listed": 40.0
   }
  },
  "status": "ready",
- "spec_sha": "d59ef4c2641b56117920747dcb10de77d67c257e3937bf7577adf90504ac7fb8",
+ "spec_sha": "ae5ed031c507176f0ce04ea9a11b3e921fecf9dcba5c3693bb5a74d03dc5de97",
  "art_pack": null
 }
