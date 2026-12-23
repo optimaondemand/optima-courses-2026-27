@@ -1,0 +1,2857 @@
+{
+ "course": {
+  "title": "English 1 · Shakespeare’s Sonnets (Sparkle)",
+  "code": "1001310",
+  "default_view": "wiki",
+  "weighted": true
+ },
+ "assignment_groups": [
+  {
+   "id": "sn_ag_homework",
+   "title": "Homework and Completion",
+   "weight": 60
+  },
+  {
+   "id": "sn_ag_projects",
+   "title": "Projects and Assessments",
+   "weight": 40
+  }
+ ],
+ "rubrics": [
+  {
+   "id": "sn_r_w1_l1",
+   "title": "Fourteen Lines Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Respond: the summary",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Two sentences in the student’s own words that say what the passage is mainly about and why it matters, in the right order, without small details or borrowed wording.",
+       "points": 5.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Marks and notes on the sonnet",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "At least 4 marks (rhyming words and the word where the poem changes direction) and at least 1 margin note on what changes.",
+       "points": 5.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sn_r_w1_l2",
+   "title": "Summer’s Lease Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Respond: what saves the beloved",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Answers in the first sentence, quotes a line or a few words cited like this: (Sonnet 18, line 9), and says how the words support the answer.",
+       "points": 3.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Respond: one technique",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Names apostrophe or extended metaphor, quotes a few words that show it with the line number, and says what it does for the argument.",
+       "points": 3.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "The argument, part by part",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Each of the four parts has its move named and one sentence saying what it argues.",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Marks and notes on the sonnet",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "At least 4 marks (faults and promises) and at least 1 margin note on what “this” means.",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sn_r_w1_l3",
+   "title": "The Writer’s Desk: A Claim and Three Lines Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Style Lab sentences",
+     "long_description": "",
+     "points": 4,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Two sentences with appositives, the couplet restated as one sentence with a semicolon, and a contrast sentence with a semicolon.",
+       "points": 4.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Say It Aloud",
+     "long_description": "",
+     "points": 1,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The five beats of line 1 of Sonnet 18 are marked.",
+       "points": 1.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Subject and claim",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "One plain sentence that names the subject and makes a claim a reader could disagree with.",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Three lines",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Three lines of the student’s own, aiming at ten syllables each, with the stressed syllables in capitals.",
+       "points": 3.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sn_r_w1_l4",
+   "title": "A Summer’s Day Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Summer day answers",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "At each of the four places, both questions are answered, using words from the lines where the question asks.",
+       "points": 3.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Verdict and the other side",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "States in the first sentence whether the poem is more about the beloved or about itself, supports it with at least two lines quoted exactly and cited like this: (Sonnet 18, line 12), then gives the other side’s best line and answers it.",
+       "points": 5.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Revised line",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Says where the voice stumbled, shows the old line and the new one with stresses in capitals, and adds what improved.",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sn_r_w2_l1",
+   "title": "The Lark at Break of Day Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Respond: the turn",
+     "long_description": "",
+     "points": 4,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Names the word where Sonnet 29 turns and its line, says what is different after it, and quotes a few words cited like this: (Sonnet 29, line 9).",
+       "points": 4.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Respond: what stays the same",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Says what stays exactly as it was in the speaker’s circumstances and what is different by line 14.",
+       "points": 3.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Marks and notes on the sonnet",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "At least 4 marks (troubles, wishes and the first change of mood) and at least 1 margin note in the student’s own words.",
+       "points": 3.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sn_r_w2_l2",
+   "title": "Nothing Like the Sun Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Respond: the claim",
+     "long_description": "",
+     "points": 4,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Says what the last two lines of Sonnet 130 claim about the speaker’s love, with a few quoted words cited like this: (Sonnet 130, line 13).",
+       "points": 4.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Respond: the accusation",
+     "long_description": "",
+     "points": 4,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Says what “false compare” accuses other love poems of doing, names one refused compliment and why this speaker would not pay it, and uses the word blazon or parody.",
+       "points": 4.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Marks and notes on the sonnet",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Four refusals and the place where the refusing stops are marked, with at least 1 margin note.",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sn_r_w2_l3",
+   "title": "The Writer’s Desk: First Quatrain Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Style Lab sentences",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Three sentences that begin with the same words, one periodic rewrite and one cumulative rewrite.",
+       "points": 3.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Say It Aloud",
+     "long_description": "",
+     "points": 1,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The two lines are marked for the words leaned on and one pause, with a sentence saying where and why.",
+       "points": 1.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "First quatrain",
+     "long_description": "",
+     "points": 4,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Four lines of the student’s own, rhymed ABAB, aiming at five beats a line with stressed syllables in capitals.",
+       "points": 4.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Figure and plan",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "One figure is named with its line number and reason, and the plan says what quatrain 2 adds, where the turn falls and what the couplet decides.",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sn_r_w2_l4",
+   "title": "False Compare Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Gallery answers",
+     "long_description": "",
+     "points": 4,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "At each of the six places, both questions are answered, using a few words from the lines.",
+       "points": 4.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Verdict and the other side",
+     "long_description": "",
+     "points": 4,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Answers mockery, love poem or both in the first sentence, defends it with one exact quotation cited like this: (Sonnet 130, line 12), then gives the other reader’s best reason fairly and answers it.",
+       "points": 4.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Revised quatrain",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "One line is shown before and after, and all four lines are written again with the change.",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sn_r_w3_l1",
+   "title": "The Ever-Fixed Mark Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Respond: the turn",
+     "long_description": "",
+     "points": 4,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Says where Sonnet 116 turns, quotes the turning words, cites them like this: (Sonnet 116, line 5), and says what changes in how the speaker talks.",
+       "points": 4.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Respond: the wager",
+     "long_description": "",
+     "points": 4,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Says what the speaker puts on the line in lines 13 and 14, judges whether the bet is safe and gives one reason from the poem.",
+       "points": 4.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Marks and notes on the sonnet",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "At least 3 marks on what love is not and at least 1 margin note on where the poem starts saying what love is.",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sn_r_w3_l2",
+   "title": "The Last Two Lines Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Respond: the riskiest couplet",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Names the sonnet, quotes one line of its couplet with a citation like this: (Sonnet 116, line 13), and says what move the couplet makes and why it is a risk.",
+       "points": 5.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Respond: the safest couplet",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Names the couplet that risks the least and says why.",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Marks and notes on the four sonnets",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The turning word is marked in each sonnet and a margin note stands beside each couplet.",
+       "points": 3.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sn_r_forum",
+   "title": "Which sonnet’s definition of love holds up best? Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Post and reply",
+     "long_description": "",
+     "points": 10,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "A clear position on one sonnet, a quoted line that is accurate and located in the poem, the claim tested against a real example, and a reply to a classmate with a different sonnet that adds something (a concession, a counter-case, a new line).",
+       "points": 10.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Both a post and a reply, but the position is vague, the quotation is missing, inaccurate or not located, or the reply only agrees.",
+       "points": 5.0
+      },
+      {
+       "description": "None",
+       "long_description": "No post, no reply, or off topic.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sn_r_w3_l3",
+   "title": "The Writer’s Desk: The Full Draft Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Style Lab sentences",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "A matched pair of phrases, the pair rewritten to break the match with its effect, and one turning line with a sentence saying what is new.",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Say It Aloud",
+     "long_description": "",
+     "points": 1,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Lines 13 and 14 of Sonnet 116 are marked for weight and pause.",
+       "points": 1.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Argument sentence",
+     "long_description": "",
+     "points": 1,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "One plain sentence that starts “My sonnet argues that”.",
+       "points": 1.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Fourteen lines",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "All fourteen lines stand in the four parts, rhymed ABAB CDCD EFEF GG, with stressed syllables in capitals.",
+       "points": 5.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Stumble list",
+     "long_description": "",
+     "points": 1,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The draft has been read aloud and each stumble is listed by line number, or the student says there were none.",
+       "points": 1.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sn_r_w3_l4",
+   "title": "The Wandering Bark Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Shore answers",
+     "long_description": "",
+     "points": 4,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "At each of the four places, both questions are answered, using a few words from the passage.",
+       "points": 4.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Verdict",
+     "long_description": "",
+     "points": 4,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "First says what a sonnet the student did not pick gets right about love, then tests the chosen sonnet against something seen, read or known, with one line quoted and cited like this: (Sonnet 116, line 11).",
+       "points": 4.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Revision",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The turn or couplet is shown before and after, with one sentence naming the trap it escapes and what changed.",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sn_r_recitation",
+   "title": "Recitation Showcase Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Recited from memory",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "You recite the whole sonnet, all fourteen lines, from memory, after your one-sentence introduction.",
+       "points": 5.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Delivery",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Your delivery is clear and audible, follows the punctuation, and marks the turn.",
+       "points": 5.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Submitted",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "You submit your recording to this assignment.",
+       "points": 5.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sn_r_proj_l1",
+   "title": "Test Your Sonnet Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Draft and argument",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Fourteen lines and one plain sentence saying what the sonnet argues.",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Tests",
+     "long_description": "",
+     "points": 4,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The frame is filled (rhyme letters, beats, the turn), all three traps are answered, and the stumble list is written.",
+       "points": 4.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Revised sonnet",
+     "long_description": "",
+     "points": 4,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "All fourteen lines are written again, with each listed stumble or found trap fixed or explained.",
+       "points": 4.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sn_r_proj_l2",
+   "title": "Finish and Perform Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Final sonnet",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "A title and all fourteen lines.",
+       "points": 3.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Craft statement",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "One paragraph of about 5 to 8 sentences that names the argument, two techniques with line numbers and honest reasons, and where the turn falls and what changes.",
+       "points": 5.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Performance rehearsal",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The turn is marked for a pause, the closing sentence is written and the rehearsal checks are done.",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sn_r_project",
+   "title": "Your Sonnet: Fourteen Lines That Argue Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Form",
+     "long_description": "",
+     "points": 25,
+     "ratings": [
+      {
+       "description": "Strong",
+       "long_description": "Fourteen lines of natural-sounding iambic pentameter; the full ABAB CDCD EFEF GG scheme with genuine rhymes; any metrical variation is deliberate and named in the craft statement.",
+       "points": 25.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "The frame is present, but several lines force their stress or a rhyme feels reached for; one section of the scheme wobbles.",
+       "points": 22.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Line count, meter, or rhyme scheme is substantially missing; the form is asserted rather than built.",
+       "points": 17.0
+      }
+     ]
+    },
+    {
+     "description": "Argument & voice",
+     "long_description": "",
+     "points": 25,
+     "ratings": [
+      {
+       "description": "Strong",
+       "long_description": "One clear claim develops across three distinct quatrains; the volta is earned (something genuinely changes); the couplet delivers a verdict; the poem sounds like its author, not a greeting card.",
+       "points": 25.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "A subject is clear but the argument repeats itself across quatrains, the volta is a flag without a turn, or the couplet summarizes.",
+       "points": 22.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Description without claim; no identifiable turn; the poem could end anywhere.",
+       "points": 17.0
+      }
+     ]
+    },
+    {
+     "description": "Craft statement",
+     "long_description": "",
+     "points": 25,
+     "ratings": [
+      {
+       "description": "Strong",
+       "long_description": "Names the argument, two deliberate techniques with line numbers and honest reasons, and the volta's location and effect; uses the craft vocabulary accurately.",
+       "points": 25.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Covers the required elements but stays vague (\"I used imagery to make it vivid\"), or misnames a technique, or skips the line numbers.",
+       "points": 22.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Missing, one sentence long, or a plot summary of the poem instead of a defense of its decisions.",
+       "points": 17.0
+      }
+     ]
+    },
+    {
+     "description": "Performance",
+     "long_description": "",
+     "points": 25,
+     "ratings": [
+      {
+       "description": "Strong",
+       "long_description": "Complete, audible recording of all fourteen lines at a natural pace; the volta pause lands; the closing \"My sonnet argues that…\" matches the poem the listener just heard.",
+       "points": 25.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "The recording is complete but rushed or flat, the pause is inaudible, or the closing claim is missing or does not match the poem.",
+       "points": 22.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Recording missing, partial, or inaudible.",
+       "points": 17.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [],
+ "assignments": [
+  {
+   "id": "sn_a_w1_l1",
+   "title": "Fourteen Lines",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-4-sonnets-sparkle/w1-lesson1-fourteen-lines.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Upload the PDF you saved at the end of this lesson.</td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sn_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "kind": "lesson-assignment",
+   "rubric": "sn_r_w1_l1",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sn_a_w1_l2",
+   "title": "Summer’s Lease",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-4-sonnets-sparkle/w1-lesson2-summers-lease.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Upload the PDF you saved at the end of this lesson.</td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sn_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "kind": "lesson-assignment",
+   "rubric": "sn_r_w1_l2",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sn_a_w1_l3",
+   "title": "The Writer’s Desk: A Claim and Three Lines",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-4-sonnets-sparkle/w1-lesson3-writers-desk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Upload the PDF you saved at the end of this lesson.</td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sn_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "kind": "lesson-assignment",
+   "rubric": "sn_r_w1_l3",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sn_a_w1_l4",
+   "title": "A Summer’s Day",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-4-sonnets-sparkle/w1-lesson4-a-summers-day.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Upload the PDF you saved at the end of this lesson.</td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sn_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "kind": "lesson-assignment",
+   "rubric": "sn_r_w1_l4",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sn_a_w2_l1",
+   "title": "The Lark at Break of Day",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-4-sonnets-sparkle/w2-lesson1-the-lark-at-break-of-day.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Upload the PDF you saved at the end of this lesson.</td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sn_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "kind": "lesson-assignment",
+   "rubric": "sn_r_w2_l1",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sn_a_w2_l2",
+   "title": "Nothing Like the Sun",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-4-sonnets-sparkle/w2-lesson2-nothing-like-the-sun.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Upload the PDF you saved at the end of this lesson.</td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sn_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "kind": "lesson-assignment",
+   "rubric": "sn_r_w2_l2",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sn_a_w2_l3",
+   "title": "The Writer’s Desk: First Quatrain",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-4-sonnets-sparkle/w2-lesson3-writers-desk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Upload the PDF you saved at the end of this lesson.</td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sn_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "kind": "lesson-assignment",
+   "rubric": "sn_r_w2_l3",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sn_a_w2_l4",
+   "title": "False Compare",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-4-sonnets-sparkle/w2-lesson4-false-compare.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Upload the PDF you saved at the end of this lesson.</td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sn_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "kind": "lesson-assignment",
+   "rubric": "sn_r_w2_l4",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sn_a_w3_l1",
+   "title": "The Ever-Fixed Mark",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-4-sonnets-sparkle/w3-lesson1-the-ever-fixed-mark.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Upload the PDF you saved at the end of this lesson.</td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sn_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "kind": "lesson-assignment",
+   "rubric": "sn_r_w3_l1",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sn_a_w3_l2",
+   "title": "The Last Two Lines",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-4-sonnets-sparkle/w3-lesson2-the-last-two-lines.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Upload the PDF you saved at the end of this lesson.</td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sn_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "kind": "lesson-assignment",
+   "rubric": "sn_r_w3_l2",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sn_a_w3_l3",
+   "title": "The Writer’s Desk: The Full Draft",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-4-sonnets-sparkle/w3-lesson3-writers-desk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Upload the PDF you saved at the end of this lesson.</td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sn_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "kind": "lesson-assignment",
+   "rubric": "sn_r_w3_l3",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sn_a_w3_l4",
+   "title": "The Wandering Bark",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-4-sonnets-sparkle/w3-lesson4-the-wandering-bark.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Upload the PDF you saved at the end of this lesson.</td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sn_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "kind": "lesson-assignment",
+   "rubric": "sn_r_w3_l4",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sn_a_recitation",
+   "title": "The Sonnet Showcase: Recite Shakespeare from Memory",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">The Sonnet Showcase: Recite Shakespeare from Memory</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 1 &middot; Shakespeare's Sonnets &middot; Recitation Showcase</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">15 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">14 lines &middot; one sonnet</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Record or upload media</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Choose <strong>one</strong> of the module's four sonnets (18, 29, 116, or 130), learn it <strong>by heart</strong>, and recite all fourteen lines <strong>from memory</strong>, recorded. Before you recite, introduce the poem in <strong>one sentence of your own words</strong>: what the sonnet argues.</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How to prepare</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Understand it first.</strong> Reread your lesson notes and write the one-sentence introduction you will speak: what the sonnet argues. You cannot perform what you do not understand, and this sentence is graded.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Learn it quatrain by quatrain, two lines at a time.</strong> The rhyme scheme is your memory map: every A calls its A, every B calls its B. Say the lines aloud from the start; silent memorizing does not survive a recording.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Rehearse with the beat:</strong> tap the five stresses in each line. Find the volta and let your voice mark it; the turn is where an audience leans in, and it is where Expression is won.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">4</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Record in one take when you are ready.</strong> A small stumble is fine: recover and keep going, the way a live performer would.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Choose one sonnet</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:20px 28px 10px 28px;margin:4px 0 18px 0;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 12px 0;\"><tbody><tr><td style=\"width:52px;min-width:52px;color:#C8706A;font-size:46px;line-height:1;vertical-align:top;\">A</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Sonnet 18</strong></div><div style=\"font-size:13px;color:#0F5560;line-height:1.5;\">William Shakespeare &middot; 14 lines</div></td></tr></tbody></table><div style=\"font-size:17px;color:#1F2A2C;line-height:1.85;\"><p style=\"margin:0 0 12px 0;\">1 Shall I compare thee to a summer&rsquo;s day?</p><p style=\"margin:0 0 12px 0;\">2 Thou art more lovely and more temperate:</p><p style=\"margin:0 0 12px 0;\">3 Rough winds do shake the darling buds of May,</p><p style=\"margin:0 0 12px 0;\">4 And summer&rsquo;s lease hath all too short a date:</p><p style=\"margin:0 0 12px 0;\">5 Sometime too hot the eye of heaven shines,</p><p style=\"margin:0 0 12px 0;\">6 And often is his gold complexion dimm&rsquo;d,</p><p style=\"margin:0 0 12px 0;\">7 And every fair from fair sometime declines,</p><p style=\"margin:0 0 12px 0;\">8 By chance, or nature&rsquo;s changing course untrimm&rsquo;d:</p><p style=\"margin:0 0 12px 0;\">9 But thy eternal summer shall not fade,</p><p style=\"margin:0 0 12px 0;\">10 Nor lose possession of that fair thou ow&rsquo;st,</p><p style=\"margin:0 0 12px 0;\">11 Nor shall death brag thou wander&rsquo;st in his shade,</p><p style=\"margin:0 0 12px 0;\">12 When in eternal lines to time thou grow&rsquo;st,</p><p style=\"margin:0 0 12px 0;\">13   So long as men can breathe, or eyes can see,</p><p style=\"margin:0 0 12px 0;\">14   So long lives this, and this gives life to thee.</p></div><div style=\"font-size:12px;color:#5C5648;line-height:1.5;margin:0 0 10px 0;\">Shakespeare&rsquo;s Sonnets, modern-spelling text, Project Gutenberg eBook 1041</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:20px 28px 10px 28px;margin:4px 0 18px 0;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 12px 0;\"><tbody><tr><td style=\"width:52px;min-width:52px;color:#C8706A;font-size:46px;line-height:1;vertical-align:top;\">B</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Sonnet 29</strong></div><div style=\"font-size:13px;color:#0F5560;line-height:1.5;\">William Shakespeare &middot; 14 lines</div></td></tr></tbody></table><div style=\"font-size:17px;color:#1F2A2C;line-height:1.85;\"><p style=\"margin:0 0 12px 0;\">1 When in disgrace with fortune and men&rsquo;s eyes</p><p style=\"margin:0 0 12px 0;\">2 I all alone beweep my outcast state,</p><p style=\"margin:0 0 12px 0;\">3 And trouble deaf heaven with my bootless cries,</p><p style=\"margin:0 0 12px 0;\">4 And look upon myself, and curse my fate,</p><p style=\"margin:0 0 12px 0;\">5 Wishing me like to one more rich in hope,</p><p style=\"margin:0 0 12px 0;\">6 Featur&rsquo;d like him, like him with friends possess&rsquo;d,</p><p style=\"margin:0 0 12px 0;\">7 Desiring this man&rsquo;s art, and that man&rsquo;s scope,</p><p style=\"margin:0 0 12px 0;\">8 With what I most enjoy contented least;</p><p style=\"margin:0 0 12px 0;\">9 Yet in these thoughts my self almost despising,</p><p style=\"margin:0 0 12px 0;\">10 Haply I think on thee, and then my state,</p><p style=\"margin:0 0 12px 0;\">11 Like to the lark at break of day arising</p><p style=\"margin:0 0 12px 0;\">12 From sullen earth, sings hymns at heaven&rsquo;s gate;</p><p style=\"margin:0 0 12px 0;\">13   For thy sweet love remember&rsquo;d such wealth brings</p><p style=\"margin:0 0 12px 0;\">14   That then I scorn to change my state with kings.</p></div><div style=\"font-size:12px;color:#5C5648;line-height:1.5;margin:0 0 10px 0;\">Shakespeare&rsquo;s Sonnets, modern-spelling text, Project Gutenberg eBook 1041</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:20px 28px 10px 28px;margin:4px 0 18px 0;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 12px 0;\"><tbody><tr><td style=\"width:52px;min-width:52px;color:#C8706A;font-size:46px;line-height:1;vertical-align:top;\">C</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Sonnet 116</strong></div><div style=\"font-size:13px;color:#0F5560;line-height:1.5;\">William Shakespeare &middot; 14 lines</div></td></tr></tbody></table><div style=\"font-size:17px;color:#1F2A2C;line-height:1.85;\"><p style=\"margin:0 0 12px 0;\">1 Let me not to the marriage of true minds</p><p style=\"margin:0 0 12px 0;\">2 Admit impediments. Love is not love</p><p style=\"margin:0 0 12px 0;\">3 Which alters when it alteration finds,</p><p style=\"margin:0 0 12px 0;\">4 Or bends with the remover to remove:</p><p style=\"margin:0 0 12px 0;\">5 O, no! it is an ever-fixed mark,</p><p style=\"margin:0 0 12px 0;\">6 That looks on tempests and is never shaken;</p><p style=\"margin:0 0 12px 0;\">7 It is the star to every wandering bark,</p><p style=\"margin:0 0 12px 0;\">8 Whose worth&rsquo;s unknown, although his height be taken.</p><p style=\"margin:0 0 12px 0;\">9 Love&rsquo;s not Time&rsquo;s fool, though rosy lips and cheeks</p><p style=\"margin:0 0 12px 0;\">10 Within his bending sickle&rsquo;s compass come;</p><p style=\"margin:0 0 12px 0;\">11 Love alters not with his brief hours and weeks,</p><p style=\"margin:0 0 12px 0;\">12 But bears it out even to the edge of doom.</p><p style=\"margin:0 0 12px 0;\">13   If this be error and upon me prov&rsquo;d,</p><p style=\"margin:0 0 12px 0;\">14   I never writ, nor no man ever lov&rsquo;d.</p></div><div style=\"font-size:12px;color:#5C5648;line-height:1.5;margin:0 0 10px 0;\">Shakespeare&rsquo;s Sonnets, modern-spelling text, Project Gutenberg eBook 1041</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:20px 28px 10px 28px;margin:4px 0 18px 0;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 12px 0;\"><tbody><tr><td style=\"width:52px;min-width:52px;color:#C8706A;font-size:46px;line-height:1;vertical-align:top;\">D</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Sonnet 130</strong></div><div style=\"font-size:13px;color:#0F5560;line-height:1.5;\">William Shakespeare &middot; 14 lines</div></td></tr></tbody></table><div style=\"font-size:17px;color:#1F2A2C;line-height:1.85;\"><p style=\"margin:0 0 12px 0;\">1 My mistress&rsquo; eyes are nothing like the sun;</p><p style=\"margin:0 0 12px 0;\">2 Coral is far more red, than her lips red:</p><p style=\"margin:0 0 12px 0;\">3 If snow be white, why then her breasts are dun;</p><p style=\"margin:0 0 12px 0;\">4 If hairs be wires, black wires grow on her head.</p><p style=\"margin:0 0 12px 0;\">5 I have seen roses damask&rsquo;d, red and white,</p><p style=\"margin:0 0 12px 0;\">6 But no such roses see I in her cheeks;</p><p style=\"margin:0 0 12px 0;\">7 And in some perfumes is there more delight</p><p style=\"margin:0 0 12px 0;\">8 Than in the breath that from my mistress reeks.</p><p style=\"margin:0 0 12px 0;\">9 I love to hear her speak, yet well I know</p><p style=\"margin:0 0 12px 0;\">10 That music hath a far more pleasing sound:</p><p style=\"margin:0 0 12px 0;\">11 I grant I never saw a goddess go;</p><p style=\"margin:0 0 12px 0;\">12 My mistress, when she walks, treads on the ground:</p><p style=\"margin:0 0 12px 0;\">13   And yet by heaven, I think my love as rare,</p><p style=\"margin:0 0 12px 0;\">14   As any she belied with false compare.</p></div><div style=\"font-size:12px;color:#5C5648;line-height:1.5;margin:0 0 10px 0;\">Shakespeare&rsquo;s Sonnets, modern-spelling text, Project Gutenberg eBook 1041</div></div>\n<div style=\"margin:0 0 4px 0;line-height:2.8;\"><a href=\"https://www.gutenberg.org/ebooks/1041\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;background:#0F5560;border-left:6px solid #C8706A;padding:9px 20px;margin:0 10px 0 0;color:#ffffff;font-size:15px;line-height:1.5;text-decoration:none;\">The complete 1609 collection (Project Gutenberg, eBook 1041) &#8599;</a></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Record and submit</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Record audio or video however is easiest for you:</div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">the <strong>Canvas media recorder</strong> built into this assignment, or</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">your <strong>phone</strong> (then upload the file), or</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">your <strong>VR platform's</strong> recording tool, in any location you choose (then upload).</td></tr></tbody></table>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Any of these is accepted equally. Say your name, name your sonnet, give your one-sentence introduction, then recite from memory: no paper, no screen with the text on it.</div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Submit your recording to this Canvas assignment (upload the file or use the built-in media recorder).</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><thead><tr><th style=\"padding:0 0 8px 0;font-size:12.5px;color:#5C5648;text-align:left;border-bottom:2px solid #0F5560;\">Points</th><th style=\"padding:0 0 8px 0;font-size:12.5px;color:#5C5648;text-align:left;border-bottom:2px solid #0F5560;\">Earned when</th></tr></thead><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">5</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">You recite the whole sonnet, all fourteen lines, from memory, after your one-sentence introduction.</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">5</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">Your delivery is clear and audible, follows the punctuation, and marks the turn.</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">5</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">You submit your recording to this assignment.</td></tr></tbody></table>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">This is a completion grade: attempt it in full and submit it, and you earn the points.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">What a strong recitation shows</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">›</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\"><strong>Memorization &amp; accuracy:</strong> All fourteen lines from memory, words right and in order; a small self-corrected slip does not break the performance.</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">›</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\"><strong>Pace &amp; clarity:</strong> Every word audible and unhurried; the five-beat line is steady without turning sing-song; the recording is easy to follow.</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">›</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\"><strong>Expression &amp; interpretation:</strong> The lines sound understood, not chanted: the volta lands audibly, and the couplet is delivered like the verdict it is.</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">›</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\"><strong>Understanding (the one-sentence intro):</strong> One clear sentence, in the student's own words, that accurately names what the sonnet argues.</td></tr></tbody></table>",
+   "points": 15.0,
+   "group": "sn_ag_projects",
+   "grading_type": "points",
+   "submission_types": "media_recording,online_upload",
+   "rubric": "sn_r_recitation",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "kind": "recitation"
+  },
+  {
+   "id": "sn_a_proj_l1",
+   "title": "Test Your Sonnet",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-4-sonnets-sparkle/project-lesson1-test-your-sonnet.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Upload the PDF you saved at the end of this lesson.</td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sn_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "kind": "lesson-assignment",
+   "rubric": "sn_r_proj_l1",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sn_a_proj_l2",
+   "title": "Finish and Perform",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-4-sonnets-sparkle/project-lesson2-finish-and-perform.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Upload the PDF you saved at the end of this lesson.</td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sn_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "kind": "lesson-assignment",
+   "rubric": "sn_r_proj_l2",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sn_a_project",
+   "title": "Your Sonnet: Fourteen Lines That Argue",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Your Sonnet: Fourteen Lines That Argue</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 1 &middot; Shakespeare's Sonnets</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">100 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">14 lines + craft statement</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Recording</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Write an original Shakespearean sonnet that makes one clear argument about a subject you actually care about.</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">The subject is yours: a person, a place, a fear, a season, a question. What is not optional is the arguing. Shakespeare's sonnets do not merely describe; they claim something and earn it across three quatrains. Yours should too, and your couplet should do more than wave goodbye.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">All six, in one submission</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>1</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"><strong>Fourteen lines of iambic pentameter.</strong> Ten syllables per line, five da-DUM beats, with natural word stress. A deliberate variation for emphasis is welcome if your craft statement can name it.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>2</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"><strong>The Shakespearean rhyme scheme:</strong> ABAB CDCD EFEF GG. Real rhymes throughout; one near-rhyme is acceptable if it is a choice, not an escape.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>3</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"><strong>A deliberate volta.</strong> A pivot word plus a genuine change in what the speaker knows, sees, or feels. Line 9 is the home position; turn earlier or later only on purpose, the way Sonnet 116 turns at line 5.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>4</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"><strong>A couplet that delivers a verdict.</strong> The last two lines must do something the poem could not have done at line 1: judge, wager, concede, or turn to the reader. Not a summary.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>5</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"><strong>A craft statement</strong> (one paragraph, about 5 to 8 sentences) below the poem. It must state what your sonnet argues, name <strong>two techniques</strong> you used deliberately (with the line numbers where they appear) and why you chose them, and say where your volta falls and what changes there. Use the module's craft vocabulary accurately: quatrain, couplet, volta, iambic pentameter, and the technique names themselves.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>6</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"><strong>Your recorded performance.</strong> Attach a fresh take of the finished poem: all fourteen lines, a one-beat pause at the volta, ending with the spoken sentence \"My sonnet argues that…\" Any recording tool is accepted (Canvas recorder, phone, or your VR platform).</div></div></div></div>\n<div style=\"margin:38px 0 0 0;\">\n<div style=\"border: 1px solid #D9D3C7; border-top: 5px solid #1F4E79; border-radius: 12px; padding: 20px 24px; max-width: 860px;\">\n  <p style=\"font-size: 13px;    color: #1F4E79; margin: 0 0 6px;\">AI Disclosure</p>\n  <h3 style=\"margin: 0 0 8px;\">AI use on this project</h3>\n  <p>Every project includes this record. Using an AI program is optional. Recording it is not. Add it as the last page of your submission.</p>\n  <p><strong>1. Write one of these two sentences.</strong></p>\n  <ul>\n    <li>I did not use an AI program on this project.</li>\n    <li>I used an AI program on this project.</li>\n  </ul>\n  <p><strong>2. If you used one, add an entry for each prompt you sent.</strong></p>\n  <table style=\"border-collapse: collapse; width: 100%;\">\n    <tbody>\n      <tr>\n        <th scope=\"row\" style=\"border: 1px solid #D9D3C7; padding: 8px 10px; text-align: left; width: 30%;\">AI program</th>\n        <td style=\"border: 1px solid #D9D3C7; padding: 8px 10px;\">The name and version shown in the program.</td>\n      </tr>\n      <tr>\n        <th scope=\"row\" style=\"border: 1px solid #D9D3C7; padding: 8px 10px; text-align: left;\">My prompt</th>\n        <td style=\"border: 1px solid #D9D3C7; padding: 8px 10px;\">Paste it exactly as you sent it.</td>\n      </tr>\n      <tr>\n        <th scope=\"row\" style=\"border: 1px solid #D9D3C7; padding: 8px 10px; text-align: left;\">What came back</th>\n        <td style=\"border: 1px solid #D9D3C7; padding: 8px 10px;\">Paste the answer exactly as the program gave it.</td>\n      </tr>\n      <tr>\n        <th scope=\"row\" style=\"border: 1px solid #D9D3C7; padding: 8px 10px; text-align: left;\">What I did with it</th>\n        <td style=\"border: 1px solid #D9D3C7; padding: 8px 10px;\">What you kept, what you changed, what you left out, and how you checked it.</td>\n      </tr>\n    </tbody>\n  </table>\n  <p style=\"margin-top: 12px;\"><strong>3. End with this sentence.</strong> This record is complete and accurate.</p>\n</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Upload</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Name your Word document:</div>\n<div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">LastName_FirstName_OriginalSonnet_ELA9</span></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Put your name, the date and your sonnet&rsquo;s title at the top; poem first, craft statement below it.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Set the poem single-spaced with a stanza break before the couplet, so the shape of the sonnet is visible on the page.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Attach or link your performance recording in the same submission.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;min-width:640px;margin:0;\"><thead><tr><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Criterion</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Strong</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Developing</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Beginning</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">25</div><strong>Form</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Fourteen lines of natural-sounding iambic pentameter; the full ABAB CDCD EFEF GG scheme with genuine rhymes; any metrical variation is deliberate and named in the craft statement.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">The frame is present, but several lines force their stress or a rhyme feels reached for; one section of the scheme wobbles.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Line count, meter, or rhyme scheme is substantially missing; the form is asserted rather than built.</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">25</div><strong>Argument &amp; voice</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">One clear claim develops across three distinct quatrains; the volta is earned (something genuinely changes); the couplet delivers a verdict; the poem sounds like its author, not a greeting card.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">A subject is clear but the argument repeats itself across quatrains, the volta is a flag without a turn, or the couplet summarizes.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Description without claim; no identifiable turn; the poem could end anywhere.</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">25</div><strong>Craft statement</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Names the argument, two deliberate techniques with line numbers and honest reasons, and the volta's location and effect; uses the craft vocabulary accurately.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Covers the required elements but stays vague (\"I used imagery to make it vivid\"), or misnames a technique, or skips the line numbers.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Missing, one sentence long, or a plot summary of the poem instead of a defense of its decisions.</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">25</div><strong>Performance</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Complete, audible recording of all fourteen lines at a natural pace; the volta pause lands; the closing \"My sonnet argues that…\" matches the poem the listener just heard.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">The recording is complete but rushed or flat, the pause is inaudible, or the closing claim is missing or does not match the poem.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Recording missing, partial, or inaudible.</td></tr></tbody></table></div>",
+   "points": 100.0,
+   "group": "sn_ag_projects",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "docx,mp3,m4a,wav,mp4,mov,webm",
+   "rubric": "sn_r_project",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "kind": "module-project"
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "sn_q_w1",
+   "title": "Week 1 Quiz",
+   "quiz_type": "assignment",
+   "points": 15.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": false,
+   "group": "sn_ag_projects",
+   "published": true,
+   "kind": "weekly-quiz",
+   "description": "<div style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><span style=\"color:#ffffff;font-size:27px;line-height:1.2;\">Week 1 Quiz</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 1 &middot; Shakespeare's Sonnets &middot; Week 1</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">15 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">15 questions</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">One attempt</span></div>",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>How are the fourteen lines of a Shakespearean sonnet grouped?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "eight lines, followed by six lines that answer them",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "three quatrains, followed by a couplet",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "seven rhyming pairs, one after another",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "two equal stanzas of seven lines each",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which is the rhyme scheme of a Shakespearean sonnet?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "ABBA ABBA CDC DCD",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "AABB CCDD EEFF GG",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "ABAB CDCD EFEF GG",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "ABAB ABAB ABAB CC",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>What is a line of iambic pentameter?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "ten syllables, light then heavy, five times",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "five heavy syllables placed anywhere in the line",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "any line at all that has exactly ten syllables",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "five pairs of words that rhyme with one another",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Where does Sonnet 18 turn, changing direction?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "at “Thou” (Sonnet 18, line 2)",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "at “Sometime” (Sonnet 18, line 5)",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "at “So long” (Sonnet 18, line 13)",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "at “But” (Sonnet 18, line 9)",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>What do the second four lines, lines 5 to 8, do in the poem’s argument?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "They name the beloved and say where the two first met.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "They show what goes wrong with summer and with lovely things.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "They promise that the beloved will go on living in these lines.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "They describe the face and the figure of the beloved in detail.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The speaker talks straight to an absent person, as in “Thou art more lovely and more temperate:” (Sonnet 18, line 2). What is this move called?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "apostrophe",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "an appositive",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a volta",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a couplet",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>According to the couplet, what keeps the beloved alive?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "the return of summer, which comes again each year",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the beloved’s beauty, which is too great for time to touch",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the poem, for as long as there are people to read it",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "the speaker’s love, which death is not able to reach",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word means this? <em>Moderate in degree or quality; restrained.</em></p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "eternal",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "untrimmed",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "possession",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "temperate",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p><em>A contract granting use or occupation of property during a specified period; also the term or duration of such a contract.</em> Which word has this meaning?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "lease",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "possession",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "complexion",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "brag",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Without water, the young plants began to ______ a little more each day.</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "brag",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "decline",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "possession",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "temperate",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word means this? <em>Continuing without interruption; perpetual.</em></p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "brag",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "possession",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "eternal",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "lease",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word means this? <em>To say (something about oneself) boastfully.</em></p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "decline",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "lease",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "untrimmed",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "brag",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>In this sentence, which words are the appositive? My neighbor, a retired baker, brought us warm rolls.</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "My neighbor",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a retired baker",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "brought us warm rolls",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "warm rolls",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence is punctuated correctly?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "The harbor, a ring of gray stone shelters the boats.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The harbor a ring of gray stone, shelters the boats.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The harbor, a ring of gray stone, shelters the boats.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The harbor, a ring of gray stone, shelters, the boats.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence uses a semicolon correctly?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "The tide went out; the boats sat on the mud.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "When the tide went out; the boats sat on the mud.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The tide went out; and leaving the boats on the mud.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The boats sat on the mud; because the tide went out.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "sn_q_w2",
+   "title": "Week 2 Quiz",
+   "quiz_type": "assignment",
+   "points": 15.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": false,
+   "group": "sn_ag_projects",
+   "published": true,
+   "kind": "weekly-quiz",
+   "description": "<div style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><span style=\"color:#ffffff;font-size:27px;line-height:1.2;\">Week 2 Quiz</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 1 &middot; Shakespeare's Sonnets &middot; Week 2</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">15 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">15 questions</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">One attempt</span></div>",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word begins the turn of Sonnet 29?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "“When” (Sonnet 29, line 1)",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "“Yet” (Sonnet 29, line 9)",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "“For” (Sonnet 29, line 13)",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "“Wishing” (Sonnet 29, line 5)",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>In the grammar of the sentence, what is it that “sings hymns at heaven’s gate” (Sonnet 29, line 12)?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "the beloved, whom the speaker has been thinking about all along",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the lark alone, as it rises from the ground",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the speaker’s state, which is compared to the lark",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "heaven, which answers the speaker at last",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>By the end of Sonnet 29, what has the thought of the beloved changed?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "how the speaker feels about the speaker’s own state",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "the speaker’s luck, which has now turned for the better",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the number of friends the speaker can count on for help",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the speaker’s wealth, which is now as great as a king’s",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>What does the couplet of Sonnet 29 claim?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "The speaker will win back good fortune and the respect of others.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Heaven at last hears the speaker’s cries and sends down the help that was asked for.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The beloved has promised to rescue the speaker from being poor.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Remembered love is wealth the speaker would not swap for a king’s place.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>What is a blazon?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "a poem that copies a well-known style very closely in order to mock it",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a list that praises a beloved’s features, one feature at a time",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a phrase repeated at the start of one line after another",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a speech made to someone who is not there to hear it",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>How does Sonnet 130 answer the old habit of praising a beloved feature by feature?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "It stretches each old compliment until it sounds too large to believe.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It leaves the habit alone and tells how two people met.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It goes through the familiar compliments and turns each one down.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "It repeats each old compliment and agrees that every one of them is true.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>In “Than in the breath that from my mistress reeks.” (Sonnet 130, line 8), what did the last word mean?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "is breathed out",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "stinks badly enough to offend",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "smells sweet",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "sounds like a pleasant song",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word means this? <em>To consider or reject (doing something) as beneath one’s dignity.</em></p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "disgrace",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "belie",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "outcast",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "scorn",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p><em>The opportunity or possibility to function or be active.</em> Which word has this meaning?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "disgrace",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "scope",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "damask",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "dun",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The two friends had not planned to meet, but they ______ took the same late bus.</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "haply",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "bootless",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "dun",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "outcast",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word means this? <em>To give a false representation to; misrepresent.</em></p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "dun",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "damask",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "belie",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "disgrace",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word means this? <em>Gloomy or somber in tone, color, or portent.</em></p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "outcast",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "bootless",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "dun",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "sullen",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which pair of lines from Sonnet 29 uses anaphora?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "“Yet in these thoughts my self almost despising, / Haply I think on thee, and then my state,” (Sonnet 29, lines 9-10)",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "“And trouble deaf heaven with my bootless cries, / And look upon myself, and curse my fate,” (Sonnet 29, lines 3-4)",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "“Like to the lark at break of day arising / From sullen earth, sings hymns at heaven’s gate;” (Sonnet 29, lines 11-12)",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "“For thy sweet love remember’d such wealth brings / That then I scorn to change my state with kings.” (Sonnet 29, lines 13-14)",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence is periodic?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "The team walked off the field, muddy to the knees, laughing, arms around one another.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The team won the match and then went out for supper together at the corner diner.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "After the rain, after two missed kicks, after the last long whistle, the team cheered.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The team practised every evening, running laps, passing drills and shooting until dark.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence is cumulative?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "The cat slept on the sill, one paw hanging, its tail curled, its ears twitching.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "When the house was quiet and the sun had reached the sill, the cat at last lay down.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "If the sill is warm, and if nobody is running the vacuum, and if supper is late, it sleeps.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Because the window faces south and the afternoon light falls there, the cat likes it.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "sn_q_w3",
+   "title": "Week 3 Quiz",
+   "quiz_type": "assignment",
+   "points": 15.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": false,
+   "group": "sn_ag_projects",
+   "published": true,
+   "kind": "weekly-quiz",
+   "description": "<div style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><span style=\"color:#ffffff;font-size:27px;line-height:1.2;\">Week 3 Quiz</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 1 &middot; Shakespeare's Sonnets &middot; Week 3</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">15 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">15 questions</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">One attempt</span></div>",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>How do the first four lines of Sonnet 116 mainly build a definition of love?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "by comparing a beloved to a season",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "by saying what love is not and will not do",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "by listing a beloved’s features one after another",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "by telling how two people met and later married",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The word “impediments” (Sonnet 116, line 2) picks up a question from which setting?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "a court of law, where a judge asked whether a contract had been broken",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a ship at sea, where a captain asked about hidden rocks",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a harvest field, where a farmer asked about a dulled blade",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a marriage service, where a couple was asked about any barrier",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>“It is the star to every wandering bark,” (Sonnet 116, line 7). What would a sailor use such a star for?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "to find the way when the ship is lost",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "to judge how strong a coming storm will be",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "to stop an oncoming storm",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "to count the hours until the voyage is over",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>In “Within his bending sickle’s compass come;” (Sonnet 116, line 10), whose sickle is it?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "Love’s, which cuts away whatever is false",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a sailor’s, for cutting ropes",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Time’s, which cuts down what fades",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "the speaker’s, who cuts off a false friend",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>At which words does Sonnet 116 stop saying what love is not and start saying what it is?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "“Admit impediments.” (Sonnet 116, line 2)",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "“O, no!” (Sonnet 116, line 5)",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "“Love’s not Time’s fool” (Sonnet 116, line 9)",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "“If this be error” (Sonnet 116, line 13)",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>What does the couplet of Sonnet 116 do?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "It promises that these lines will keep the beloved alive for as long as people read them.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It tells how one memory of the beloved lifts the speaker out of a very low mood.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It admits that the speaker may be wrong and asks the reader to forgive the mistake.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It makes a wager: if this is wrong, the speaker never wrote and no one ever loved.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>In which case does a couplet only repeat, so that it does not earn its place?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "It says again what the twelve lines before it said and judges nothing.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "It passes a judgment on the twelve lines that a reader could argue with.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It turns to the reader and dares the reader to test the claim.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "It stakes something the speaker would lose if the claim proved false.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word means this? <em>A violent windstorm, frequently accompanied by rain, snow, or hail.</em></p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "compass",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "impediment",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "tempest",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "sickle",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The fisher pushed the little ______ off the sand and began to row.</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "doom",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "bark",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "compass",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "tempest",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word means this? <em>Range or scope, as of understanding, perception, or authority.</em></p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "compass",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "impediment",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "sickle",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "doom",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p><em>Judgment Day.</em> Which word has this meaning?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "bark",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "tempest",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "alter",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "doom",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word means this? <em>To change or become different.</em></p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "writ",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "bark",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "alter",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "compass",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence keeps a matched shape all the way through?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "The new coach wants us running hard, to pass early, and a calm defense.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The new coach wants us to run hard, to pass early, and to stay calm.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The new coach wants hard running, that we pass early, and to be calm at the back.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The new coach wants us to run hard, passing early, and we should stay calm.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Read this made-up sentence: She waters the beans, she ties the vines, she pulls the weeds. Which change breaks the match on purpose at the end?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "Change the last part to: she clears the weeds.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Change the last part to: she pulls out every one of the weeds.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Change the last part to: she weeds the rows.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Change the last part to: and the weeds wait.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Before the turn, a made-up poem says: The radio has hissed and crackled since noon. Which line keeps the promise of its first word, Yet?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "Yet now a voice comes through as clear as day.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Yet still it hisses just the way it did before.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Yet now the clock says it is nearly half past five in the afternoon.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Yet it goes on crackling, hour after hour.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  }
+ ],
+ "discussions": [
+  {
+   "id": "sn_d_w3",
+   "title": "Which sonnet’s definition of love holds up best?",
+   "html": "<div style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><span style=\"color:#ffffff;font-size:27px;line-height:1.2;\">Which sonnet’s definition of love holds up best?</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 1 &middot; Shakespeare's Sonnets &middot; Week 3</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">10 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">1 post</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">1 reply</span></div><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">The question</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Four sonnets, four different claims about love. Sonnet 18 promises that love (and poetry) can preserve what time destroys. Sonnet 29 shows love as a rescue: one thought of the beloved outweighs every misery. Sonnet 116 defines love as the fixed star that never alters, holding to the edge of doom. Sonnet 130 argues that honest love, without flattery, is rarer and truer than any exaggerated praise. They cannot all be the whole truth. Which sonnet's account of love holds up best against real human experience, the love you have actually seen in families, friendships, books, or history?</div><div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\"><strong>In your initial post (about 5–7 sentences):</strong></div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Name your sonnet and state your position clearly: what does this poem claim about love, and why does that claim hold up best?</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Cite lines:</strong> quote at least one line (or line-pair) from your chosen sonnet and name where it falls (for example, \"the couplet,\" \"the volta at line 9\"). Every quotation must be a real line you can point to.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Test the claim against one specific example of real experience: something you have seen, read, or know from history. Explain in a sentence or two how the line and the example fit.</td></tr></tbody></table><div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\"><strong>Then reply to at least one classmate (about 3–4 sentences):</strong> respond to someone who chose a <em>different</em> sonnet than you did. Grant what their sonnet gets right before you push back, then give one reason your sonnet's definition survives a test that theirs does not, or concede a case their sonnet handles better. Be courteous: disagree with the idea, not the person.</div>",
+   "graded": true,
+   "points": 10.0,
+   "group": "sn_ag_projects",
+   "rubric": "sn_r_forum",
+   "rubric_use_for_grading": true,
+   "require_initial_post": true,
+   "discussion_type": "threaded",
+   "published": true,
+   "kind": "forum"
+  }
+ ],
+ "files": [],
+ "modules": [
+  {
+   "id": "sn_m_w1",
+   "title": "Shakespeare’s Sonnets: Week 1",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "sn_a_w1_l1",
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sn_a_w1_l2",
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sn_a_w1_l3",
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sn_a_w1_l4",
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "sn_q_w1"
+    }
+   ]
+  },
+  {
+   "id": "sn_m_w2",
+   "title": "Shakespeare’s Sonnets: Week 2",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "sn_a_w2_l1",
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sn_a_w2_l2",
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sn_a_w2_l3",
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sn_a_w2_l4",
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "sn_q_w2"
+    }
+   ]
+  },
+  {
+   "id": "sn_m_w3",
+   "title": "Shakespeare’s Sonnets: Week 3",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "sn_a_w3_l1",
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sn_a_w3_l2",
+     "completion": "must_submit"
+    },
+    {
+     "type": "discussion",
+     "ref": "sn_d_w3"
+    },
+    {
+     "type": "assignment",
+     "ref": "sn_a_w3_l3",
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sn_a_w3_l4",
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "sn_q_w3"
+    },
+    {
+     "type": "assignment",
+     "ref": "sn_a_recitation",
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "sn_m_project",
+   "title": "Shakespeare’s Sonnets: Project",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "sn_a_proj_l1",
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sn_a_proj_l2",
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sn_a_project",
+     "completion": "must_submit"
+    }
+   ]
+  }
+ ],
+ "source": {
+  "note": "Built by _src/canvas-deploy/make_kit_spec.py from the build folder 'Module 4 - Sonnets_Sparkle' (canvas-native/*.md and *.html, logistics.json). Lessons will be hosted at https://optimaondemand.github.io/hs-english-1/module-4-sonnets-sparkle/ . Every lesson (12, plus the 2 project lessons) is its own 10-pt assignment (PDF upload) wrapping the GitHub iframe; 3 weekly quizzes (15), the Week 3 forum (10) and recitation (15), the 100-pt project. Sparkle = the integrated-week redesign of Module 4; the original Module 4 ships in 1001310-s1."
+ }
+}
