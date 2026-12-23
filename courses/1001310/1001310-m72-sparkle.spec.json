@@ -1,0 +1,3843 @@
+{
+ "course": {
+  "title": "English 1 · American Seminal Documents (MS Alternate, Sparkle)",
+  "code": "1001310",
+  "default_view": "wiki",
+  "weighted": true
+ },
+ "assignment_groups": [
+  {
+   "id": "sd_ag_homework",
+   "title": "Homework and Completion",
+   "weight": 60
+  },
+  {
+   "id": "sd_ag_projects",
+   "title": "Projects and Assessments",
+   "weight": 40
+  }
+ ],
+ "rubrics": [
+  {
+   "id": "sd_r_w1_l1",
+   "title": "What a Declaration Does Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Respond answers",
+     "long_description": "",
+     "points": 8,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Two answers, each quoting one phrase of the Declaration exactly, cited like this: (Declaration of Independence), and saying what the phrase shows. 8 points, 4 for each.",
+       "points": 8.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Marks and notes in the text",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "At least 3 marks and at least 1 margin note in the student’s own words. They appear under “In the margin” in the PDF.",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sd_r_w1_l2",
+   "title": "The Grievances as Evidence Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Rewrite and trial",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "One grievance rewritten as a plain sentence with a subject and a deed, and the trial note filled in.",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Respond answers",
+     "long_description": "",
+     "points": 6,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Two answers, each quoting one phrase exactly and citing it (Declaration of Independence), and saying what it shows (3 points each).",
+       "points": 6.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Marks and notes in the text",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "At least 4 marks and at least 2 margin notes in the student’s own words.",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sd_r_w1_l3",
+   "title": "The Writer’s Desk: A Promise on Paper Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Style Lab",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The paragraph-sentence task and the repeated-subject rewrite are complete and typed (3 points).",
+       "points": 3.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Say It Aloud",
+     "long_description": "",
+     "points": 1,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The marked line and the tone note are complete (1 point).",
+       "points": 1.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Paragraph",
+     "long_description": "",
+     "points": 6,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "A paragraph of 7 to 10 sentences with a claim, a lead-in, a quotation cited (Declaration of Independence) and what it shows (6 points).",
+       "points": 6.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sd_r_w1_l4",
+   "title": "The Room Where It Was Signed Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "The walk",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The room-walk answers are complete (2 points).",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Three questions and the fix",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The three questions are answered and the flaw is fixed (2 points).",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Verdict",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "A verdict with a reason from the text, and a reader who would disagree (3 points).",
+       "points": 3.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Revision",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The before and after versions are both typed and the change is named (3 points).",
+       "points": 3.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sd_r_w2_l1",
+   "title": "A Promise Written as Procedure Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Respond answers",
+     "long_description": "",
+     "points": 6,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Two answers, each quoting one phrase of the Preamble or the Bill of Rights exactly, cited like this: (U.S. Constitution), and saying what it shows (3 points each).",
+       "points": 6.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Gift rewrite",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "One clause rewritten as a plain statement of what it gives people (2 points).",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Marks and notes in the text",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "At least 3 marks and at least 1 margin note in the student’s own words.",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sd_r_w2_l2",
+   "title": "Watching a Writer Define a Word Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Definition and door",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "A definition in the student’s own words and the door example are complete (2 points).",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "What it cannot show",
+     "long_description": "",
+     "points": 1,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "One sentence names what the writer’s method cannot show (1 point).",
+       "points": 1.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Respond answers",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Two answers, each quoting a phrase of (Madison) exactly and saying what it shows (5 points).",
+       "points": 5.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Marks and notes in the text",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "At least 3 marks and at least 2 margin notes in the student’s own words.",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sd_r_w2_l3",
+   "title": "The Writer’s Desk: What the Words Mean Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Style Lab",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The application sentence and two further sentences are complete (3 points).",
+       "points": 3.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Works Cited entry",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "One Works Cited entry for a document in MLA form (2 points).",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Paragraph",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "A paragraph with a claim, a lead-in, a cited quotation and what it shows (5 points).",
+       "points": 5.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sd_r_w2_l4",
+   "title": "The Hall Where Congress Met Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "The walk",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The room-walk answers are complete (2 points).",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Funnel and test",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The funnel is filled in and the cover test is done (2 points).",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Verdict and other side",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "A verdict with a reason from the text, and a reader who would disagree (3 points).",
+       "points": 3.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Revision",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The before and after versions, and a Works Cited entry in MLA form (3 points).",
+       "points": 3.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sd_r_w3_l1",
+   "title": "A Speech for a Cemetery Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Respond answers",
+     "long_description": "",
+     "points": 8,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Two answers, each quoting one phrase of (Lincoln, “Gettysburg Address”) exactly and saying what it shows (4 points each).",
+       "points": 8.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Marks and notes in the text",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "At least 3 marks and at least 1 margin note in the student’s own words.",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sd_r_w3_l2",
+   "title": "Speeches That Refuse to Celebrate Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Own question and reason",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "A question the student asks of the speeches and one reason drawn from (Washington) (2 points).",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "What the source cannot show",
+     "long_description": "",
+     "points": 1,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "A source card with one limit named (1 point).",
+       "points": 1.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Respond answers",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Two answers quoting exactly and citing (Lincoln, “Second Inaugural Address”) or (Washington) (2 and 3 points).",
+       "points": 5.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Marks and notes in the text",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "At least 4 marks and at least 2 margin notes in the student’s own words.",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sd_r_w3_l3",
+   "title": "The Writer’s Desk: The Promise and the Scaffold Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Style Lab",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The balanced sentence and the three-ways rewrite are complete (3 points).",
+       "points": 3.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Say It Aloud",
+     "long_description": "",
+     "points": 1,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The marked line and the tone note are complete (1 point).",
+       "points": 1.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Paragraph",
+     "long_description": "",
+     "points": 6,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "A paragraph of 9 to 12 sentences with a claim, a cited quotation and what it shows (6 points).",
+       "points": 6.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sd_r_w3_l4",
+   "title": "The Cemetery on the Hill Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "The walk",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The room-walk answers are complete (2 points).",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Slide",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The between-the-texts slide plan is complete (2 points).",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Verdict",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "A verdict with a reason from the text, and a reader who would disagree (3 points).",
+       "points": 3.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Revision",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The before and after versions are both typed and the change is named (3 points).",
+       "points": 3.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sd_r_forum",
+   "title": "The Sentence They Did Not Have to Say Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Post and reply",
+     "long_description": "",
+     "points": 10,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Quotes a specific sentence, names a real cost to part of the audience, explains what the argument gains, and tests a classmate’s claim about risk.",
+       "points": 10.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Posts and replies, but the risk is asserted without the audience, or the reply only agrees.",
+       "points": 5.0
+      },
+      {
+       "description": "None",
+       "long_description": "No post, no reply, or off topic.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sd_r_w4_l1",
+   "title": "The Four Freedoms Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Respond answers",
+     "long_description": "",
+     "points": 8,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Two answers, each quoting one phrase of (Roosevelt) exactly and saying what it shows (4 points each).",
+       "points": 8.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Marks and notes in the text",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "At least 4 marks and at least 1 margin note in the student’s own words.",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sd_r_w4_l2",
+   "title": "Answering the Objections Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Objection ledger",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Eight typed lines, each one an objection or an answer, from the student’s own copy of the letter (3 points).",
+       "points": 3.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Quote Book",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "At least 3 lines typed from the student’s own copy and cited (King) (2 points).",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Respond answers",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Two answers, in the student’s own words (3 and 2 points).",
+       "points": 5.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sd_r_w4_l3",
+   "title": "The Writer’s Desk: Two Texts, One Question Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Blended sentence",
+     "long_description": "",
+     "points": 1,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "One quotation blended into the student’s own sentence, cited in MLA form (1 point).",
+       "points": 1.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Works Cited entry",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "One Works Cited entry in MLA form (2 points).",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Paragraph",
+     "long_description": "",
+     "points": 7,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "A paragraph of 9 to 12 sentences using both texts (7 points).",
+       "points": 7.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sd_r_w4_l4",
+   "title": "Making Two Texts Talk Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "The walk",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The room-walk answers are complete (2 points).",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Pairing cards",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The pairing cards are complete (2 points).",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Verdict and other side",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "A verdict with a reason from the text, and a reader who would disagree (3 points).",
+       "points": 3.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Revision",
+     "long_description": "",
+     "points": 3,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The before and after versions are both typed and the change is named (3 points).",
+       "points": 3.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sd_r_classdecl",
+   "title": "Class Declaration Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Article",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Posted in the section’s shared document, in role, three to four sentences; opens with a subject and a deed, names a specific harm and cites the text. Completion credit, checked in the version history.",
+       "points": 5.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Revision",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "One or two substantive tracked-changes revisions to a classmate’s article, with a comment on each. Completion credit, checked in the version history.",
+       "points": 5.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Reflection",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "About 150 words: names the role, quotes the student’s own strongest line, says what the revision changed and why.",
+       "points": 5.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sd_r_proj_l1",
+   "title": "Build the Case Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Pair and question",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "A document and a literary work are named and a research question is written as a question (2 points).",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Four sources",
+     "long_description": "",
+     "points": 4,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Four sources are logged with an MLA entry, a reason to trust each and a limit (4 points).",
+       "points": 4.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Reasoning audit",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The audit of the student’s own reasoning is complete (2 points).",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Check-in",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The check-in is complete (2 points).",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sd_r_proj_l2",
+   "title": "Write and Present Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Plan",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "The plan for the six parts is complete (2 points).",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Draft",
+     "long_description": "",
+     "points": 4,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Each of the six parts is drafted in the lesson (4 points).",
+       "points": 4.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Revision",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "A revision of one part, with the change named (2 points).",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Slide and script",
+     "long_description": "",
+     "points": 2,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "A slide plan and a short script for the presentation (2 points).",
+       "points": 2.0
+      },
+      {
+       "description": "No credit",
+       "long_description": "Missing or not yet there.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sd_r_project",
+   "title": "The Promise and the Story: Research Paper Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Argument and synthesis",
+     "long_description": "",
+     "points": 30,
+     "ratings": [
+      {
+       "description": "Strong",
+       "long_description": "A clear, arguable thesis that could only be written by someone holding both texts at once. Every body paragraph uses both. The counterargument is real and fairly stated.",
+       "points": 30.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "A thesis is present and defended, but some paragraphs handle one text at a time, or the counterargument is a weak version of the objection.",
+       "points": 26.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "The paper summarizes each text in turn and asserts a connection, usually in the conclusion.",
+       "points": 20.0
+      }
+     ]
+    },
+    {
+     "description": "Use of research",
+     "long_description": "",
+     "points": 25,
+     "ratings": [
+      {
+       "description": "Strong",
+       "long_description": "Four sources meeting the required mix, each doing work the anchor texts cannot. Sources are weighed, not just quoted.",
+       "points": 25.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "The required sources appear and are relevant, but mostly confirm points already made.",
+       "points": 22.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Sources are missing, do not meet the required mix, or are dropped in without being used.",
+       "points": 17.0
+      }
+     ]
+    },
+    {
+     "description": "Evidence and reasoning",
+     "long_description": "",
+     "points": 25,
+     "ratings": [
+      {
+       "description": "Strong",
+       "long_description": "Specific, well-chosen quotations, integrated into your own sentences, each followed by your explanation of what it shows.",
+       "points": 25.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Adequate evidence, but some quotations are long, dropped in, or left to speak for themselves.",
+       "points": 22.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Evidence is thin, inaccurate, or unconnected to the claims it is meant to support.",
+       "points": 17.0
+      }
+     ]
+    },
+    {
+     "description": "Craft and citation",
+     "long_description": "",
+     "points": 20,
+     "ratings": [
+      {
+       "description": "Strong",
+       "long_description": "Controlled sentences, deliberate structure, and MLA correct in text and on the Works Cited page.",
+       "points": 20.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Generally clear with some awkwardness; citation is present but inconsistent.",
+       "points": 17.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Errors interfere with meaning, or citation is largely absent.",
+       "points": 13.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sd_r_presentation",
+   "title": "Presentation: Your Findings Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Argument",
+     "long_description": "",
+     "points": 7,
+     "ratings": [
+      {
+       "description": "Strong",
+       "long_description": "A clear claim stated early, with a real objection answered.",
+       "points": 7.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "A claim is present but arrives late or no objection is engaged.",
+       "points": 5.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Summarizes the texts rather than arguing about them.",
+       "points": 3.0
+      }
+     ]
+    },
+    {
+     "description": "Evidence",
+     "long_description": "",
+     "points": 7,
+     "ratings": [
+      {
+       "description": "Strong",
+       "long_description": "Specific evidence from both texts, and the point where they part company is made explicit.",
+       "points": 7.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Evidence from both texts, but the comparison is asserted rather than shown.",
+       "points": 5.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "One text carries the presentation; the other is mentioned.",
+       "points": 3.0
+      }
+     ]
+    },
+    {
+     "description": "Use of media",
+     "long_description": "",
+     "points": 5,
+     "ratings": [
+      {
+       "description": "Strong",
+       "long_description": "The visual does work speech cannot; it shows something rather than repeating words.",
+       "points": 5.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "A visual is present and mostly supports the talk.",
+       "points": 4.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Slides duplicate the script, or no visual is used.",
+       "points": 2.0
+      }
+     ]
+    },
+    {
+     "description": "Delivery",
+     "long_description": "",
+     "points": 6,
+     "ratings": [
+      {
+       "description": "Strong",
+       "long_description": "Audible, paced, within time, and adapted to an audience rather than read.",
+       "points": 6.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Clear but read closely from notes, or noticeably over or under time.",
+       "points": 4.0
+      },
+      {
+       "description": "Beginning",
+       "long_description": "Hard to follow, or substantially outside the time limit.",
+       "points": 2.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [],
+ "assignments": [
+  {
+   "id": "sd_a_w1_l1",
+   "title": "What a Declaration Does",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-7-ms-alternate-american-seminal-documents-sparkle/w1-lesson1-what-a-declaration-does.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.55;\">Upload the PDF you saved at the end of this lesson.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sd_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 14,
+   "kind": "lesson-assignment",
+   "rubric": "sd_r_w1_l1",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sd_a_w1_l2",
+   "title": "The Grievances as Evidence",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-7-ms-alternate-american-seminal-documents-sparkle/w1-lesson2-the-grievances-as-evidence.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.55;\">Upload the PDF you saved at the end of this lesson.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sd_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 14,
+   "kind": "lesson-assignment",
+   "rubric": "sd_r_w1_l2",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sd_a_w1_l3",
+   "title": "The Writer’s Desk: A Promise on Paper",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-7-ms-alternate-american-seminal-documents-sparkle/w1-lesson3-writers-desk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.55;\">Upload the PDF you saved at the end of this lesson.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sd_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 14,
+   "kind": "lesson-assignment",
+   "rubric": "sd_r_w1_l3",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sd_a_w1_l4",
+   "title": "The Room Where It Was Signed",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-7-ms-alternate-american-seminal-documents-sparkle/w1-lesson4-the-room-where-it-was-signed.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.55;\">Upload the PDF you saved at the end of this lesson.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sd_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 14,
+   "kind": "lesson-assignment",
+   "rubric": "sd_r_w1_l4",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sd_a_w2_l1",
+   "title": "A Promise Written as Procedure",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-7-ms-alternate-american-seminal-documents-sparkle/w2-lesson1-a-promise-written-as-procedure.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.55;\">Upload the PDF you saved at the end of this lesson.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sd_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 15,
+   "kind": "lesson-assignment",
+   "rubric": "sd_r_w2_l1",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sd_a_w2_l2",
+   "title": "Watching a Writer Define a Word",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-7-ms-alternate-american-seminal-documents-sparkle/w2-lesson2-watching-a-writer-define-a-word.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.55;\">Upload the PDF you saved at the end of this lesson.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sd_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 15,
+   "kind": "lesson-assignment",
+   "rubric": "sd_r_w2_l2",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sd_a_w2_l3",
+   "title": "The Writer’s Desk: What the Words Mean",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-7-ms-alternate-american-seminal-documents-sparkle/w2-lesson3-writers-desk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.55;\">Upload the PDF you saved at the end of this lesson.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sd_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 15,
+   "kind": "lesson-assignment",
+   "rubric": "sd_r_w2_l3",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sd_a_w2_l4",
+   "title": "The Hall Where Congress Met",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-7-ms-alternate-american-seminal-documents-sparkle/w2-lesson4-the-hall-where-congress-met.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.55;\">Upload the PDF you saved at the end of this lesson.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sd_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 15,
+   "kind": "lesson-assignment",
+   "rubric": "sd_r_w2_l4",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sd_a_w3_l1",
+   "title": "A Speech for a Cemetery",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-7-ms-alternate-american-seminal-documents-sparkle/w3-lesson1-a-speech-for-a-cemetery.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.55;\">Upload the PDF you saved at the end of this lesson.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sd_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 16,
+   "kind": "lesson-assignment",
+   "rubric": "sd_r_w3_l1",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sd_a_w3_l2",
+   "title": "Speeches That Refuse to Celebrate",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-7-ms-alternate-american-seminal-documents-sparkle/w3-lesson2-speeches-that-refuse-to-celebrate.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.55;\">Upload the PDF you saved at the end of this lesson.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sd_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 16,
+   "kind": "lesson-assignment",
+   "rubric": "sd_r_w3_l2",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sd_a_w3_l3",
+   "title": "The Writer’s Desk: The Promise and the Scaffold",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-7-ms-alternate-american-seminal-documents-sparkle/w3-lesson3-writers-desk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.55;\">Upload the PDF you saved at the end of this lesson.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sd_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 16,
+   "kind": "lesson-assignment",
+   "rubric": "sd_r_w3_l3",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sd_a_w3_l4",
+   "title": "The Cemetery on the Hill",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-7-ms-alternate-american-seminal-documents-sparkle/w3-lesson4-the-cemetery-on-the-hill.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.55;\">Upload the PDF you saved at the end of this lesson.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sd_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 16,
+   "kind": "lesson-assignment",
+   "rubric": "sd_r_w3_l4",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sd_a_recitation",
+   "title": "Recitation: The Gettysburg Address",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Recitation: The Gettysburg Address</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 1 &middot; American Seminal Documents</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">3 points (completion)</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">About 2 minutes</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Live or recorded</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Due in Week 3</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Deliver the whole address from memory: 264 words, about two minutes spoken. Reading from a page is not the assignment.</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">What to do</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Memorize three sections and the sentences that open them:</div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">1. The past</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>&ldquo;Fourscore and seven years ago…&rdquo;</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">One sentence. What the nation was founded on.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">2. The present</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>&ldquo;Now we are engaged…&rdquo;</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Four sentences. Where we are and why we came.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">3. The task</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>&ldquo;But in a larger sense…&rdquo;</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">The rest. What the living have to do.</div></div></div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Learn.</strong> Learn section 1 on day one. Add section 2 on day two and say both. Add section 3 across days three and four, and say the whole address on day five.</td></tr></tbody></table></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Pace it.</strong> Slow the three &ldquo;we cannot&rdquo; phrases; do not push them louder. Do not race the last sentence.</td></tr></tbody></table></div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:20px 28px 10px 28px;margin:4px 0 18px 0;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 12px 0;\"><tbody><tr><td style=\"width:52px;min-width:52px;color:#C8706A;font-size:46px;line-height:1;vertical-align:top;\">1</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>The Gettysburg Address</strong></div><div style=\"font-size:13px;color:#0F5560;line-height:1.5;\">Abraham Lincoln &middot; 264 words &middot; three sections, one paragraph</div></td></tr></tbody></table><div style=\"font-size:17px;color:#1F2A2C;line-height:1.85;\"><p style=\"margin:0 0 12px 0;\">Fourscore and seven years ago our fathers brought forth on this continent a new nation, conceived in liberty and dedicated to the proposition that all men are created equal. Now we are engaged in a great civil war, testing whether that nation or any nation so conceived and so dedicated can long endure. We are met on a great battlefield of that war. We have come to dedicate a portion of that field as a final resting-place for those who here gave their lives that that nation might live. It is altogether fitting and proper that we should do this. But in a larger sense, we cannot dedicate, we cannot consecrate, we cannot hallow this ground. The brave men, living and dead who struggled here have consecrated it far above our poor power to add or detract. The world will little note nor long remember what we say here, but it can never forget what they did here. It is for us the living rather to be dedicated here to the unfinished work which they who fought here have thus far so nobly advanced. It is rather for us to be here dedicated to the great task remaining before us--that from these honored dead we take increased devotion to that cause for which they gave the last full measure of devotion--that we here highly resolve that these dead shall not have died in vain, that this nation under God shall have a new birth of freedom, and that government of the people, by the people, for the people shall not perish from the earth.</p></div><div style=\"font-size:12px;color:#5C5648;line-height:1.5;margin:0 0 10px 0;\">THE GETTYSBURG ADDRESS, PRINTED WORD FOR WORD FROM THE AVALON PROJECT, YALE LAW SCHOOL</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Record and submit</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Live</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Deliver it in class. Your teacher marks it there. No upload needed.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">On demand</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Record with the <strong>Canvas media recorder</strong> built into this assignment, or with your <strong>phone</strong>, then upload. Name the file <strong>LastName_FirstName_Recitation_ELA9</strong>.</div></div></div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Either way earns full credit. Say your name at the start. One take is fine.</div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Add one line as a submission comment: a delivery decision you are glad about, and a phrase that meant something different after a dozen readings aloud.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><thead><tr><th style=\"padding:0 0 8px 0;font-size:12.5px;color:#5C5648;text-align:left;border-bottom:2px solid #0F5560;\">Point</th><th style=\"padding:0 0 8px 0;font-size:12.5px;color:#5C5648;text-align:left;border-bottom:2px solid #0F5560;\">You earn it when…</th></tr></thead><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">You deliver the full address from memory, all three sections.</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">Your delivery is clear and audible, with deliberate pacing at the three &ldquo;we cannot&rdquo; phrases.</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">You deliver live or submit your recording on time.</td></tr></tbody></table>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Attempt the whole address from memory and submit it to earn the points.</div>",
+   "points": 3.0,
+   "group": "sd_ag_projects",
+   "grading_type": "points",
+   "submission_types": "media_recording,online_upload",
+   "published": true,
+   "week": 16,
+   "kind": "recitation"
+  },
+  {
+   "id": "sd_a_w4_l1",
+   "title": "The Four Freedoms",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-7-ms-alternate-american-seminal-documents-sparkle/w4-lesson1-the-four-freedoms.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.55;\">Upload the PDF you saved at the end of this lesson.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sd_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 17,
+   "kind": "lesson-assignment",
+   "rubric": "sd_r_w4_l1",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sd_a_w4_l2",
+   "title": "Answering the Objections",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-7-ms-alternate-american-seminal-documents-sparkle/w4-lesson2-answering-the-objections.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.55;\">Upload the PDF you saved at the end of this lesson.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sd_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 17,
+   "kind": "lesson-assignment",
+   "rubric": "sd_r_w4_l2",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sd_a_w4_l3",
+   "title": "The Writer’s Desk: Two Texts, One Question",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-7-ms-alternate-american-seminal-documents-sparkle/w4-lesson3-writers-desk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.55;\">Upload the PDF you saved at the end of this lesson.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sd_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 17,
+   "kind": "lesson-assignment",
+   "rubric": "sd_r_w4_l3",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sd_a_w4_l4",
+   "title": "Making Two Texts Talk",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-7-ms-alternate-american-seminal-documents-sparkle/w4-lesson4-making-two-texts-talk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.55;\">Upload the PDF you saved at the end of this lesson.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sd_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 17,
+   "kind": "lesson-assignment",
+   "rubric": "sd_r_w4_l4",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sd_a_classdecl",
+   "title": "Your Article in the Class Declaration",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Your Article in the Class Declaration</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 1 &middot; American Seminal Documents</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">15 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Shared Word document</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Due in Week 4</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">The class builds a declaration modeled on the Declaration of Independence. Write one article of grievance in role, then improve a classmate's.</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Choose the world</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Your teacher names your section's scenario and gives the link to its shared document. Take a role inside that world, such as a citizen of Argos or a named knight, and write as that person, not as yourself.</div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:210px;margin:0 1% 14px 1%;\"><div style=\"border:1px solid #E2D6BA;border-top:5px solid #C8706A;background:#ffffff;padding:16px 18px 14px 18px;\"><div style=\"font-size:44px;line-height:1;color:#C8706A;margin:0 0 8px 0;\">A</div><div style=\"font-size:18px;line-height:1.3;color:#1F2A2C;margin:0 0 6px 0;\"><strong>The Citizens of Argos.</strong></div><div style=\"font-size:15px;line-height:1.55;color:#1F2A2C;\">After the killings in the house of Atreus, the city declares that blood-vengeance will no longer settle a matter of justice, and that the household must answer to a court like anyone else. (Electra)</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:210px;margin:0 1% 14px 1%;\"><div style=\"border:1px solid #E2D6BA;border-top:5px solid #C8706A;background:#ffffff;padding:16px 18px 14px 18px;\"><div style=\"font-size:44px;line-height:1;color:#C8706A;margin:0 0 8px 0;\">B</div><div style=\"font-size:18px;line-height:1.3;color:#1F2A2C;margin:0 0 6px 0;\"><strong>The Round Table.</strong></div><div style=\"font-size:15px;line-height:1.55;color:#1F2A2C;\">Gawain comes home wearing the green girdle and the court laughs. The knights sit down to set out what a vow must be if human beings are actually going to keep one. (Sir Gawain)</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:210px;margin:0 1% 14px 1%;\"><div style=\"border:1px solid #E2D6BA;border-top:5px solid #C8706A;background:#ffffff;padding:16px 18px 14px 18px;\"><div style=\"font-size:44px;line-height:1;color:#C8706A;margin:0 0 8px 0;\">C</div><div style=\"font-size:18px;line-height:1.3;color:#1F2A2C;margin:0 0 6px 0;\"><strong>The Company on the Road.</strong></div><div style=\"font-size:15px;line-height:1.55;color:#1F2A2C;\">The pilgrims fix the terms of their fellowship for the rest of the journey, naming the abuses of office they have all watched happen. (The Canterbury Tales)</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:210px;margin:0 1% 14px 1%;\"><div style=\"border:1px solid #E2D6BA;border-top:5px solid #C8706A;background:#ffffff;padding:16px 18px 14px 18px;\"><div style=\"font-size:44px;line-height:1;color:#C8706A;margin:0 0 8px 0;\">D</div><div style=\"font-size:18px;line-height:1.3;color:#1F2A2C;margin:0 0 6px 0;\"><strong>The Inhabitants Against the Machine.</strong></div><div style=\"font-size:15px;line-height:1.55;color:#1F2A2C;\">A people declare independence from the system that has arranged every hour of their lives, and that they have been grateful to. (The Machine Stops)</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:210px;margin:0 1% 14px 1%;\"><div style=\"border:1px solid #E2D6BA;border-top:5px solid #C8706A;background:#ffffff;padding:16px 18px 14px 18px;\"><div style=\"font-size:44px;line-height:1;color:#C8706A;margin:0 0 8px 0;\">E</div><div style=\"font-size:18px;line-height:1.3;color:#1F2A2C;margin:0 0 6px 0;\"><strong>The Town of Boston.</strong></div><div style=\"font-size:15px;line-height:1.55;color:#1F2A2C;\">Townspeople set limits on what the magistrates may punish in a person's private conscience. (The Scarlet Letter)</div></div></div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Write your article</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">1. Preamble</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>Provided</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Why this group is speaking now.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">2. The principle</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>Provided</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">The thing held to be self-evident in that world.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">3. Articles of grievance</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>You, one article each</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">The evidence that the principle has been violated.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">4. Resolution</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>Agreed at the end</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">What the group binds itself to.</div></div></div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Three or four sentences.</strong> Begin the way the Declaration's grievances begin, with a subject and a deed: He has... They have... Then give the specific harm.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Cite the text.</strong> Add a short quotation or a precise reference to the moment in the book that supports it.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Stay in the book.</strong> No complaints about Optima, your teachers, or anyone you know.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Revise a classmate's article</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">After you post your article, take one that someone else has posted and improve it. Use tracked changes so your edit is visible, and leave a comment saying what you changed and why. One or two substantive edits, not a spelling pass.</div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Worth making:</strong> Sharpening a vague charge into a specific deed</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Not worth making:</strong> Fixing a typo and nothing else</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Worth making:</strong> Adding or correcting the citation to the text</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Not worth making:</strong> Rewriting a classmate's article in your own voice</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Worth making:</strong> Cutting a modern word that breaks the register</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Not worth making:</strong> Deleting someone's work because you disagree with it</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Worth making:</strong> Tightening a sentence so the grievance lands at the end</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Not worth making:</strong> Adding a compliment in the comment and no change</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Submit</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Submit the link to your section's shared document, and your reflection as a Word document through the OneDrive tab, named LastName_FirstName_ClassDeclaration_ELA9.</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><thead><tr><th style=\"padding:0 0 8px 0;font-size:12.5px;color:#5C5648;text-align:left;border-bottom:2px solid #0F5560;\">Points</th><th style=\"padding:0 0 8px 0;font-size:12.5px;color:#5C5648;text-align:left;border-bottom:2px solid #0F5560;\">Earned when</th></tr></thead><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">5</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">Your article is posted in your section's shared document, written in role, three to four sentences. It opens with a subject and a deed, names a specific harm, and cites the source text.</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">5</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">You made one or two substantive tracked-changes revisions to another student's article, with a comment explaining each.</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">5</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">Your reflection (about 150 words) names your role, quotes your own strongest line, and says what your revision to a classmate's article changed and why.</td></tr></tbody></table>",
+   "points": 15.0,
+   "group": "sd_ag_projects",
+   "grading_type": "points",
+   "submission_types": "online_text_entry,online_url,online_upload",
+   "published": true,
+   "week": 17,
+   "kind": "class-declaration",
+   "allowed_extensions": "docx",
+   "rubric": "sd_r_classdecl",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sd_a_proj_l1",
+   "title": "Build the Case",
+   "html": "<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">School JSTOR login</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:24px 28px;margin:4px 0 12px 0;font-size:21px;line-height:1.5;color:#1F2A2C;\">Username: optimaonline<br />Password: wisdom359</div><p style=\"font-size:15px;line-height:1.5;color:#1F2A2C;margin:0 0 8px 0;\">Go to the JSTOR login page, www.jstor.org/action/showLogin. Type the username and password, then choose Login. &ldquo;Access provided by&rdquo; and your school&rsquo;s name at the top of the page means you are in.</p><p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-7-ms-alternate-american-seminal-documents-sparkle/project-lesson1-build-the-case.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.55;\">Upload the PDF you saved at the end of this lesson.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sd_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 17,
+   "kind": "lesson-assignment",
+   "rubric": "sd_r_proj_l1",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sd_a_proj_l2",
+   "title": "Write and Present",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-english-1/module-7-ms-alternate-american-seminal-documents-sparkle/project-lesson2-write-and-present.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"allowfullscreen\" allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe></p><div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Turn in</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><table style=\"border-collapse:collapse;width:100%;margin:8px 0 0 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:30px;vertical-align:top;padding:0 0 16px 0;line-height:1.1;\">1</td><td style=\"vertical-align:top;padding:4px 0 16px 4px;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.55;\">Upload the PDF you saved at the end of this lesson.</div></td></tr></tbody></table>",
+   "points": 10.0,
+   "group": "sd_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 17,
+   "kind": "lesson-assignment",
+   "rubric": "sd_r_proj_l2",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sd_a_project",
+   "title": "The Promise and the Story: Research Paper",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">The Promise and the Story: Research Paper</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 1 &middot; American Seminal Documents</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">100 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Word paper, 1,200 to 1,500 words</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Project PDF</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Put one American document into genuine conversation with one work of literature you read this year, use four researched sources to support the argument, and answer a question you chose yourself.</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">The paper must</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>1 question</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"><strong>A question you chose,</strong> stated as a question in your introduction. You may revise it as many times as it needs.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>1 document</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"><strong>One document.</strong> The Declaration, the Preamble or Bill of Rights, Federalist No. 10, the Gettysburg Address, Lincoln's Second Inaugural, Washington's Farewell, or the Four Freedoms. If you want to work on King's letter, use your own licensed copy and quote briefly.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>1 work</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"><strong>One literary work from this year.</strong> Electra, Sir Gawain and the Green Knight, The Canterbury Tales, Shakespeare's sonnets, a short story from this course, or The Scarlet Letter.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>4 sources</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"><strong>Four researched sources.</strong> At least one scholarly source from JSTOR; at least two primary sources; no more than one general reference source. These are in addition to your two anchor texts.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>1 counter</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"><strong>A counterargument.</strong> One genuine objection to your reading, stated in a form its holder would accept, and answered.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>MLA</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"><strong>MLA throughout.</strong> In-text citations for everything borrowed, and a Works Cited page. The page does not count toward your word total.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>2 texts</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"><strong>Both texts in every body paragraph.</strong> Run the cover test on each one.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>1,200 to 1,500</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"><strong>Words,</strong> not counting the Works Cited page.</div></div></div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Research: JSTOR</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div><div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:24px 28px;margin:4px 0 12px 0;font-size:21px;line-height:1.5;color:#1F2A2C;\"><b>School JSTOR login</b><br />Username: optimaonline<br />Password: wisdom359</div><p style=\"font-size:15px;line-height:1.5;color:#1F2A2C;margin:0 0 8px 0;\">Go to the JSTOR login page, www.jstor.org/action/showLogin. Type the username and password, then choose Login. &ldquo;Access provided by&rdquo; and your school&rsquo;s name at the top of the page means you are in.</p>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Use what you have made</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Quotes.</strong> The lines you marked in the documents, and any you typed from your own copy, with their citations.</td></tr></tbody></table></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Paragraphs.</strong> Any paragraph you built from a claim, a lead-in, a quotation and what it shows.</td></tr></tbody></table></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>The other side.</strong> Any verdict where you answered a reader who disagreed.</td></tr></tbody></table></div></div>\n<div style=\"margin:38px 0 0 0;\"><!-- OPTIMA AI DISCLOSURE (Canvas-native): paste into the project's assignment description. No script. -->\n<div style=\"border: 1px solid #D9D3C7; border-top: 5px solid #1F4E79; border-radius: 12px; padding: 20px 24px; max-width: 860px;\">\n  <p style=\"font-size: 13px;    color: #1F4E79; margin: 0 0 6px;\">AI Disclosure</p>\n  <h3 style=\"margin: 0 0 8px;\">AI use on this project</h3>\n  <p>Every project includes this record. Using an AI program is optional. Recording it is not. Add it as the last page of your submission.</p>\n  <p><strong>1. Write one of these two sentences.</strong></p>\n  <ul>\n    <li>I did not use an AI program on this project.</li>\n    <li>I used an AI program on this project.</li>\n  </ul>\n  <p><strong>2. If you used one, add an entry for each prompt you sent.</strong></p>\n  <table style=\"border-collapse: collapse; width: 100%;\">\n    <tbody>\n      <tr>\n        <th scope=\"row\" style=\"border: 1px solid #D9D3C7; padding: 8px 10px; text-align: left; width: 30%;\">AI program</th>\n        <td style=\"border: 1px solid #D9D3C7; padding: 8px 10px;\">The name and version shown in the program.</td>\n      </tr>\n      <tr>\n        <th scope=\"row\" style=\"border: 1px solid #D9D3C7; padding: 8px 10px; text-align: left;\">My prompt</th>\n        <td style=\"border: 1px solid #D9D3C7; padding: 8px 10px;\">Paste it exactly as you sent it.</td>\n      </tr>\n      <tr>\n        <th scope=\"row\" style=\"border: 1px solid #D9D3C7; padding: 8px 10px; text-align: left;\">What came back</th>\n        <td style=\"border: 1px solid #D9D3C7; padding: 8px 10px;\">Paste the answer exactly as the program gave it.</td>\n      </tr>\n      <tr>\n        <th scope=\"row\" style=\"border: 1px solid #D9D3C7; padding: 8px 10px; text-align: left;\">What I did with it</th>\n        <td style=\"border: 1px solid #D9D3C7; padding: 8px 10px;\">What you kept, what you changed, what you left out, and how you checked it.</td>\n      </tr>\n    </tbody>\n  </table>\n  <p style=\"margin-top: 12px;\"><strong>3. End with this sentence.</strong> This record is complete and accurate.</p>\n</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Upload</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Name your Word paper LastName_FirstName_PromisePaper_ELA9. Submit it through the Canvas OneDrive tab and upload your project PDF to the same submission.</div></div>\n<div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Word paper + project PDF</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Typed</span></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Cite only sources you opened. Quote accurately. A paraphrase still needs a citation.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;min-width:640px;margin:0;\"><thead><tr><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Criterion</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Strong</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Developing</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Beginning</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">30</div><strong>Argument and synthesis</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">A clear, arguable thesis that could only be written by someone holding both texts at once. Every body paragraph uses both. The counterargument is real and fairly stated.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">A thesis is present and defended, but some paragraphs handle one text at a time, or the counterargument is a weak version of the objection.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">The paper summarizes each text in turn and asserts a connection, usually in the conclusion.</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">25</div><strong>Use of research</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Four sources meeting the required mix, each doing work the anchor texts cannot. Sources are weighed, not just quoted.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">The required sources appear and are relevant, but mostly confirm points already made.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Sources are missing, do not meet the required mix, or are dropped in without being used.</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">25</div><strong>Evidence and reasoning</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Specific, well-chosen quotations, integrated into your own sentences, each followed by your explanation of what it shows.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Adequate evidence, but some quotations are long, dropped in, or left to speak for themselves.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Evidence is thin, inaccurate, or unconnected to the claims it is meant to support.</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">20</div><strong>Craft and citation</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Controlled sentences, deliberate structure, and MLA correct in text and on the Works Cited page.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Generally clear with some awkwardness; citation is present but inconsistent.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Errors interfere with meaning, or citation is largely absent.</td></tr></tbody></table></div>",
+   "points": 100.0,
+   "group": "sd_ag_projects",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "published": true,
+   "week": 17,
+   "kind": "module-project",
+   "allowed_extensions": "docx,pdf",
+   "rubric": "sd_r_project",
+   "rubric_use_for_grading": true
+  },
+  {
+   "id": "sd_a_presentation",
+   "title": "Presentation: Your Findings",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Presentation: Your Findings</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 1 &middot; American Seminal Documents</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">25 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">4 to 5 minutes</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Live or recorded</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Present your own findings to an audience, with something on screen to help them follow, in four to five minutes. It is not a summary of the paper read aloud; it is the argument, made to people, in the time available.</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">What to say, and in what order</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Four to five minutes is roughly 500 to 650 words spoken. That is not enough for everything in your paper, so choose. This shape works:</div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">0:00&ndash;0:45</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">The question. Say what you set out to find out and why anyone should care. Do not open with &ldquo;my paper is about.&rdquo;</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">0:45&ndash;1:30</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Your answer, stated plainly. Give away the conclusion early; a presentation is not a mystery.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">1:30&ndash;3:30</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Two pieces of evidence, one from each of your texts, and the point where they pull apart. This is the heart; spend the most time here.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">3:30&ndash;4:15</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">The strongest objection to your reading, and your reply. Taking this on is what makes it an argument rather than a report.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">4:15&ndash;5:00</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">What it means. One sentence on what changes if you are right.</div></div></div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">The visual</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">You must use something on screen: slides, a document camera, a diagram, a shared image of a passage. Two rules, and they are the ones that separate a helpful visual from a harmful one.</div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Do:</strong> Put the two quotations you are comparing side by side, so the audience can see the thing you are describing</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Do not:</strong> Put your script on the slides. An audience reading cannot listen.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Do:</strong> Use an image or diagram where a shape does the explaining: the four-part structure, the fork, the two-column comparison</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Do not:</strong> Fill slides with bullet points that repeat what you are saying</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Do:</strong> Keep it to four or five slides</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Do not:</strong> Read your slides aloud</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Live or recorded</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Live</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Present in class, then upload your slides or visual to this assignment so it can be scored alongside the delivery.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">On demand</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Record yourself with your visual on screen, using the Canvas recorder, your phone or screen-recording software. Upload your recording and your visual.</div></div></div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Both paths are graded identically. Rehearse with a timer at least twice. The fix for running long is to cut one piece of evidence, not to speak faster.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;min-width:640px;margin:0;\"><thead><tr><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Criterion</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Strong</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Developing</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Beginning</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">7</div><strong>Argument</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">A clear claim stated early, with a real objection answered.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">A claim is present but arrives late or no objection is engaged.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Summarizes the texts rather than arguing about them.</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">7</div><strong>Evidence</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Specific evidence from both texts, and the point where they part company is made explicit.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Evidence from both texts, but the comparison is asserted rather than shown.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">One text carries the presentation; the other is mentioned.</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">5</div><strong>Use of media</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">The visual does work speech cannot; it shows something rather than repeating words.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">A visual is present and mostly supports the talk.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Slides duplicate the script, or no visual is used.</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">6</div><strong>Delivery</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Audible, paced, within time, and adapted to an audience rather than read.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Clear but read closely from notes, or noticeably over or under time.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Hard to follow, or substantially outside the time limit.</td></tr></tbody></table></div>",
+   "points": 25.0,
+   "group": "sd_ag_projects",
+   "grading_type": "points",
+   "submission_types": "media_recording,online_upload",
+   "published": true,
+   "week": 17,
+   "kind": "module-presentation",
+   "rubric": "sd_r_presentation",
+   "rubric_use_for_grading": true
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "sd_q_w1",
+   "title": "Week 1 Quiz",
+   "quiz_type": "assignment",
+   "points": 15.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": false,
+   "group": "sd_ag_projects",
+   "published": true,
+   "week": 14,
+   "kind": "weekly-quiz",
+   "description": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Week 1 Quiz</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 1 &middot; American Seminal Documents &middot; Week 1</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">15 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">15 questions</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">One attempt</span></div><span data-ob-end=\"optima-brand-v2\"></span>",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>The Declaration has four parts. Which list gives them in order?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "principle, opening, conclusion, grievances",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "opening, principle, grievances, conclusion",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "opening, grievances, principle, conclusion",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "grievances, principle, opening, conclusion",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The Declaration says “a decent respect to the opinions of mankind requires that they should declare the causes which impel them to the separation.” What does this show about who the writers are speaking to?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "only the king, who must hear the reasons for the break",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "only the soldiers, who must be told why they are asked to fight",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "only later generations, who will read the document many years on",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "readers beyond the colonies, whose opinion the writers want",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The sentence that begins “We hold these truths to be self-evident” does one particular job in the argument. What is it?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "it states the standard against which every charge is measured",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "it lists the rights the colonists say the king has taken",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "it describes the king’s worst offenses in the order they happened",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "it explains why the document had to be written in haste",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Here is a line from the Declaration, with three complaints a writer might have used instead. Which one names an action that a reader can check?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "The king was very unfair to us in how he governed.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Life under the king grew harder for everyone each year.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "“He has dissolved Representative Houses repeatedly”",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The colonists were angry about the way they were ruled.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The Declaration lists charge after charge instead of naming only the strongest one. Why does a long list make the argument stronger?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "a long list shows how angry the writers were and asks readers to share it",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a doubtful reader needs many facts to check, not one claim",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "each charge adds a new principle, so many rules are stated",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a long list leaves the king no time to answer",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Not one charge gives a reason the king might have offered for what he did. What does that tell a reader about the document?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "it argues one side, so a reader should look for the other",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "it must be false, because an honest account gives both sides",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the writers did not know why the king acted",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the king had no reasons, so there was nothing to give",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The last sentence says “we mutually pledge to each other our Lives, our Fortunes and our sacred Honor” (Declaration of Independence). What does a pledge add that a plain statement does not?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "it proves that every charge in the list is true",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "it forces the king to answer each of the charges",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "it shows the signers hoped to settle the quarrel without a war",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "it binds the signers to each other and risks their own lives",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word means “Passing with time; transitory”?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "unalienable",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "usurpation",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "transient",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "formidable",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Standing at the foot of the steep, icy cliff, the climbers saw how ______ the mountain was.</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "formidable",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "transient",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "unalienable",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "perfidy",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word means “To give up or abandon (control of something or a claim, for example).”?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "unalienable",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "acquiesce",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "evince",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "relinquish",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>After years of patient ______, the townspeople finally spoke up against the unfair tax.</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "perfidy",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "sufferance",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "rectitude",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "usurpation",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word means “Deliberate breach of faith; calculated violation of trust; treachery”?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "rectitude",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "sufferance",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "perfidy",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "evince",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence keeps every item in its series in the same form?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "The scouts built a fire, pitched the tents, and cooked supper for the whole camp.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The scouts built a fire, pitching the tents, and the supper was cooked by them.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The scouts built a fire, pitched the tents, and a supper for everyone in the camp.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The scouts were building a fire, to pitch the tents, and cooking the supper too.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>A writer wants to show that a warning was given again and again. Which choice repeats the opening on purpose to show it?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "We asked the council to act, and the mayor was asked, and so was the whole town of Pine Mill.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "We asked the council to act. We asked the mayor to act. We asked the whole of Pine Mill to act.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The council was asked to act. After that, the mayor heard the same request, and then the town did.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "First we asked the council to act. The mayor was the next person we turned to for help. Last of all we asked the town.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>A writer opens four sentences in a row with the same words, then opens the fifth with different words on purpose. What does the change do?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "it shows a different writer has taken over from the first one",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "it adds one more item to the list, so the pattern is made even stronger",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "it signals that the pattern is over and the point is about to land",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "it cancels the four sentences before it, because the pattern has stopped",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "sd_q_w2",
+   "title": "Week 2 Quiz",
+   "quiz_type": "assignment",
+   "points": 15.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": false,
+   "group": "sd_ag_projects",
+   "published": true,
+   "week": 15,
+   "kind": "weekly-quiz",
+   "description": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Week 2 Quiz</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 1 &middot; American Seminal Documents &middot; Week 2</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">15 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">15 questions</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">One attempt</span></div><span data-ob-end=\"optima-brand-v2\"></span>",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>The Preamble lists six purposes (U.S. Constitution). Which of these is not one of them?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "to provide for the common defence",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "to promote the general welfare",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "to collect taxes from the states",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "to keep peace at home",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Amendment IV says the right of the people to be secure in their persons, houses, papers, and effects “shall not be violated” without a warrant based on “probable cause” (U.S. Constitution). Which case does it protect against?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "officers searching a person’s house with no warrant and no good reason",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a soldier living in a house in time of peace without the owner’s consent",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a person held to answer for a serious crime with no grand jury at all",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a court that refuses the accused a speedy and public trial by jury",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Madison writes, “By a faction, I understand a number of citizens, whether amounting to a majority or a minority of the whole.” What else must be true of a group for Madison to call it a faction?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "it is a small group that has lost an election and wants to be heard again",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "it is a group of citizens who agree with one another about every question",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "it is a majority that holds the power of the government in its own hands",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "it is united by one passion or interest set against the rights of others",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Madison names two ways to cure the mischiefs of faction: removing its causes, or controlling its effects. Which cure does he say can actually be used?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "by ending liberty, so that faction cannot grow",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "by controlling its effects after it has appeared",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "by giving every citizen the same opinions and interests",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "by dividing the property of all the citizens equally",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Madison writes, “Liberty is to faction what air is to fire.” What is he saying about ending faction by ending liberty?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "it would destroy something people need to live, as removing air would",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "it would work well, since a fire cannot burn without air",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "it would be easy to do, since liberty can be taken away as air can be taken from a room",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "it would cure faction in the small states, though not in the large ones",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Madison writes, “Extend the sphere, and you take in a greater variety of parties and interests.” Why does a larger sphere help?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "a larger nation can gather every citizen in one place to vote on each law together",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a larger nation has fewer parties, so there are fewer quarrels over the laws that it makes",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "with many kinds of interests, a majority is less likely to share a motive to harm others",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a larger sphere lets the biggest party rule without being challenged by the smaller ones",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Amendment IX says the list of rights in the Constitution “shall not be construed to deny or disparage others retained by the people.” What does it say about the list?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "the list is complete, so no other right may be claimed by the people",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the list is not complete, and other rights stay with the people themselves",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "only the rights on the list may be protected by the courts of the nation",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the list gives the government power over every right that is not named in it",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word means “A defendant's risk or danger of conviction when put on trial.”?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "propensity",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "predominant",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "animosity",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "jeopardy",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Every winter the family showed a ______ to catch cold, so they kept spare blankets near the door.</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "tranquility",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "propensity",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "animosity",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "jeopardy",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word means “Bitter hostility or open enmity; active hatred.”?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "animosity",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "posterity",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "disparage",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "tranquility",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The old oak was planted for ______, so that the town’s grandchildren would sit in its shade.</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "animosity",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "propensity",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "posterity",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "tranquility",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word means “To speak of in a slighting or disrespectful way.”?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "infringe",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "predominant",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "jeopardy",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "disparage",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence punctuates its appositive correctly?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "Ms. Ortiz the coach of the debate team, praised every speaker.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Ms. Ortiz, the coach of the debate team, praised every speaker.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Ms. Ortiz, the coach of the debate team praised every speaker.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Ms. Ortiz, the coach, of the debate team, praised every speaker.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence defines its key word inside the sentence by announcing its own meaning with the words by and I mean?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "Patience is a word that many people find hard to define in a few words.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Many writers have defined patience in many different ways over the years.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "By patience, I mean the ability to wait calmly without any complaining.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Patience, which is a quality, is needed in every part of a person’s life.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence is punctuated correctly?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "Pine Mill, which stands by the river, is closed.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Pine Mill, which stands by the river is closed.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Pine Mill which stands by the river, is closed.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Pine Mill, which stands, by the river, is closed.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "sd_q_w3",
+   "title": "Week 3 Quiz",
+   "quiz_type": "assignment",
+   "points": 15.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": false,
+   "group": "sd_ag_projects",
+   "published": true,
+   "week": 16,
+   "kind": "weekly-quiz",
+   "description": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Week 3 Quiz</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 1 &middot; American Seminal Documents &middot; Week 3</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">15 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">15 questions</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">One attempt</span></div><span data-ob-end=\"optima-brand-v2\"></span>",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>Lincoln begins “Fourscore and seven years ago our fathers brought forth on this continent a new nation.” A score is twenty. Which year is he counting back to?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "1776",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "1787",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "1789",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "1861",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Lincoln says “we cannot dedicate, we cannot consecrate, we cannot hallow this ground.” Who does he say has already made the ground sacred?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "the speakers at the dedication that day",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the government that chose the field for a cemetery",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the soldiers who struggled on that field",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "the families who came to the field to pray",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Lincoln says “The world will little note nor long remember what we say here, but it can never forget what they did here.” What is he saying about words and deeds?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "words matter more than deeds, since deeds are soon forgotten",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "what people do is remembered longer than what is said",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "words and deeds will be remembered equally well",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "no speech is ever worth remembering by anyone",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Lincoln asks the living to take up “the unfinished work which they who fought here have thus far so nobly advanced.” What is the work?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "building a monument that will stand on the battlefield for ever",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "ending the war at once by making peace on whatever terms are offered",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "keeping silent about the war so the dead may rest in peace for ever",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "taking up what the soldiers fought for, so they did not die in vain",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Lincoln says “Both parties deprecated war, but one of them would make war rather than let the nation survive, and the other would accept war rather than let it perish.” What does the sentence say?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "both sides wanted war, and each one began it for the same reason as the other",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "neither side wanted war, and the war came by accident with no one to blame for it",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "both sides dreaded war, but one side chose it and the other side accepted it",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "the Union began the war because it did not want the nation to survive any longer",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Lincoln says “Both read the same Bible and pray to the same God, and each invokes His aid against the other” and adds “The prayers of both could not be answered.” What does he point out?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "only one side was allowed to pray during the war, so the other side kept silent",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "both sides ask for the same help against each other, so both cannot receive it",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "the two sides read different Bibles, so they could not agree on what to ask for",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the prayers of the North were answered, and the prayers of the South were not",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Washington writes “The great rule of conduct for us in regard to foreign nations is in extending our commercial relations, to have with them as little political connection as possible.” What does he advise?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "trade with other nations, but form as few political ties with them as possible",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "stop all trade with Europe so that the country is never drawn into its quarrels",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "join one favored nation in a close alliance and trade with it above all others",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "form as many political ties as possible so that trade will grow with every nation",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word means “A source of widespread dreadful affliction and devastation such as that caused by pestilence or war.”?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "vicissitude",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "scourge",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "palladium",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "deprecate",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The mystery was so exciting that it would ______ her for the whole afternoon.</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "detract",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "alienate",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "consecrate",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "engross",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word means “To declare or set apart as sacred”?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "deprecate",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "indispensable",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "consecrate",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "alienate",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Sailors accept the ______ of the sea, which is calm one hour and stormy the next.</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "vicissitude",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "palladium",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "scourge",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "indispensable",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word means “To express disapproval of; deplore.”?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "detract",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "deprecate",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "alienate",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "insurgent",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence is balanced, with two halves of the same shape?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "The old law protected the wealthy, and now a new law has been made for the poor.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The old law protected the wealthy of the town, but the poor can use a new law.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The wealthy were protected by the old law, and the new law is for the poor.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The old law protected the wealthy of the town; the new law protects the poor.",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>A writer wants a claim that puts two ideas side by side. Which claim keeps its two halves the same shape?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "The speech honors the dead soldiers; the work belongs to the living citizens.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "The speech is about the dead, and the living have work left to do now.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Honoring the dead is the speech’s purpose, and the living have the work.",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "The dead are honored by the speech, while the living are given work to finish.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>A student pairs a speech with a story. Which claim would fall apart if one of the two texts were covered?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "both the speech and the story are about promises, and each one is worth reading with great care",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the speech is a very good speech, and its writer chose each of the words with a lot of thought",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the speech asks a crowd to promise together, while the story shows one person promising alone",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "the story is set in a small town, and the people in it are shown in their ordinary lives there",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  },
+  {
+   "id": "sd_q_w4",
+   "title": "Week 4 Quiz",
+   "quiz_type": "assignment",
+   "points": 15.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": true,
+   "show_correct_answers": false,
+   "group": "sd_ag_projects",
+   "published": true,
+   "week": 17,
+   "kind": "weekly-quiz",
+   "description": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Week 4 Quiz</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 1 &middot; American Seminal Documents &middot; Week 4</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">15 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">15 questions</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">One attempt</span></div><span data-ob-end=\"optima-brand-v2\"></span>",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>Roosevelt names four freedoms. Which two name a freedom from something harmful?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "freedom of speech and freedom of worship",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "freedom of speech and freedom from want",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "freedom of worship and freedom from fear",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "freedom from want and freedom from fear",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Roosevelt opens each of his four sentences in the same way: “The first is freedom of speech and expression” and then “The third is freedom from want” and so on. What does the repeated form do?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "it shows that Roosevelt could not think of any other way to begin",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "it makes the new freedoms sound as settled as the old, familiar ones",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "it tells the listener that the four freedoms are listed in order of danger",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "it proves that all four freedoms were already written into the Bill of Rights",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Roosevelt says freedom from fear means “a world-wide reduction of armaments.” What does he say would then be true?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "every nation would have an army of the same size",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "no nation would trade with any other nation",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "no nation could commit an attack on a neighbor",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "every nation would give up its own government",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Roosevelt says “That is no vision of a distant millennium.” What is he saying about the world he describes?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "it can be reached in the speaker’s own time",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "it will not come for a thousand years",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "it is only a dream, and no one can plan for it",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "it has already been reached by every free country",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The Four Freedoms speech is a primary source. Which question could only a researched source, written afterward about the speech, answer?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "what Roosevelt said about freedom of speech",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "which words Roosevelt chose to end the speech",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "how many freedoms Roosevelt named in the speech",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "how listeners and newspapers reacted in 1941",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>A writer states an opponent’s view in a weaker form than the opponent would accept, then defeats that weaker form. What is this called?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "a straw man",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "a fair statement",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a signal phrase",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "a counterclaim",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>A student runs the cover test on a paragraph about a document and a story. With the story covered, the point still stands. What does that show?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "the paragraph is a strong one, since it holds up with either text taken away",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the paragraph has too many quotations from the document and too few from the story",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "the paragraph is really about the document, and the story is only mentioned",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "the paragraph needs a longer conclusion that says the two texts are similar",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word means “Supreme power or authority.”?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "supremacy",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "domination",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "tyranny",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "destiny",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>The arsenal held a vast store of ______, from cannons to rifles.</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "inhabitants",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "millennium",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "armaments",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "antithesis",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word means “Unjust or oppressive governmental power”?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "supremacy",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "tyranny",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "aggression",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "domination",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Her ______ was to become a famous pilot, as if the stars had written it before she was born.</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "conception",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "aggression",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "millennium",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "destiny",
+       "correct": true,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which word means “Something conceived in the mind or believed by a group of people; a concept, thought, or belief”?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "conception",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "antithesis",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "aggression",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "inhabitant",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which sentence brings the quotation into the writer’s own sentence?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "Roosevelt names the nation’s strength. “Our strength is our unity of purpose.” (Roosevelt)",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "Roosevelt names “unity of purpose” as the nation’s real strength.",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "Roosevelt says: “Our strength is our unity of purpose” as his claim (Roosevelt).",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "“Our strength is our unity of purpose.” (Roosevelt) is his claim.",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Which in-text citation fits words taken from the Fourth Amendment?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "(Constitution, Fourth Amendment, 1791)",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "(U.S. Const.)",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "(U.S. Constitution)",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "(National Archives, Bill of Rights)",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>A government document names no author. How does its Works Cited entry begin?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "with the word Anonymous and then the title",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "with its title, since it has no author to name",
+       "correct": true,
+       "feedback": ""
+      },
+      {
+       "text": "with the name of the agency that hosts the site",
+       "correct": false,
+       "feedback": ""
+      },
+      {
+       "text": "with the year the document was published",
+       "correct": false,
+       "feedback": ""
+      }
+     ],
+     "feedback_correct": "",
+     "feedback_incorrect": "",
+     "feedback_general": ""
+    }
+   ]
+  }
+ ],
+ "discussions": [
+  {
+   "id": "sd_d_w3",
+   "title": "The Sentence They Did Not Have to Say",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">The Sentence They Did Not Have to Say</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 1 &middot; American Seminal Documents</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">10 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Post: 5 to 7 sentences</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Reply: 3 to 4 sentences</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Find the line a speaker did not have to include. Lincoln at Gettysburg could have stayed with the cemetery. Lincoln in 1865 could have declared victory and blamed the South. Washington could have left office without warnings.</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Your post (5 to 7 sentences)</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Choose one of the three speeches and quote <strong>one sentence the speaker did not have to say</strong>, a line that took a risk with the audience in front of them. Type it exactly and cite it: (Lincoln, &ldquo;Gettysburg Address&rdquo;), (Lincoln, &ldquo;Second Inaugural Address&rdquo;) or (Washington).</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Explain what it cost. Who in that audience would not have wanted to hear it, and why?</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Explain what it bought. What does the argument gain that it could not have gained otherwise?</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Your reply (3 to 4 sentences)</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Reply to at least one classmate who wrote about a different speech. Test whether the line really was risky for that audience, or whether it only sounds risky to us now. That distinction is worth arguing about.</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">These speeches are about a war fought over slavery, and Lincoln says so directly. Discuss the arguments the speakers actually make and the evidence in the texts. Keep the conversation on what is on the page.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;min-width:640px;margin:0;\"><thead><tr><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Criterion</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Full credit</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Partial</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">None</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">10</div><strong>Post and reply</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Quotes a specific sentence, identifies a real cost to a named part of the audience, explains what the argument gains, and tests a classmate's claim about risk.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Posts and replies, but the risk is asserted without reference to the 1863, 1865 or 1796 audience, or the reply only agrees.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">No initial post, no reply, or off topic.</td></tr></tbody></table></div>",
+   "graded": true,
+   "points": 10.0,
+   "group": "sd_ag_projects",
+   "rubric": "sd_r_forum",
+   "rubric_use_for_grading": true,
+   "require_initial_post": true,
+   "discussion_type": "threaded",
+   "published": true,
+   "week": 16,
+   "kind": "forum"
+  }
+ ],
+ "files": [],
+ "modules": [
+  {
+   "id": "sd_m_w1",
+   "title": "American Seminal Documents: Week 1",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "sd_a_w1_l1",
+     "week": 14,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sd_a_w1_l2",
+     "week": 14,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sd_a_w1_l3",
+     "week": 14,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sd_a_w1_l4",
+     "week": 14,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "sd_q_w1",
+     "week": 14
+    }
+   ]
+  },
+  {
+   "id": "sd_m_w2",
+   "title": "American Seminal Documents: Week 2",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "sd_a_w2_l1",
+     "week": 15,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sd_a_w2_l2",
+     "week": 15,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sd_a_w2_l3",
+     "week": 15,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sd_a_w2_l4",
+     "week": 15,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "sd_q_w2",
+     "week": 15
+    }
+   ]
+  },
+  {
+   "id": "sd_m_w3",
+   "title": "American Seminal Documents: Week 3",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "sd_a_w3_l1",
+     "week": 16,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sd_a_w3_l2",
+     "week": 16,
+     "completion": "must_submit"
+    },
+    {
+     "type": "discussion",
+     "ref": "sd_d_w3",
+     "week": 16
+    },
+    {
+     "type": "assignment",
+     "ref": "sd_a_w3_l3",
+     "week": 16,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sd_a_recitation",
+     "week": 16,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sd_a_w3_l4",
+     "week": 16,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "sd_q_w3",
+     "week": 16
+    }
+   ]
+  },
+  {
+   "id": "sd_m_w4",
+   "title": "American Seminal Documents: Week 4",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "sd_a_w4_l1",
+     "week": 17,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sd_a_w4_l2",
+     "week": 17,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sd_a_classdecl",
+     "week": 17,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sd_a_w4_l3",
+     "week": 17,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sd_a_w4_l4",
+     "week": 17,
+     "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "sd_q_w4",
+     "week": 17
+    }
+   ]
+  },
+  {
+   "id": "sd_m_project",
+   "title": "American Seminal Documents: Project",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "sd_a_proj_l1",
+     "week": 17,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sd_a_proj_l2",
+     "week": 17,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sd_a_project",
+     "week": 17,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "sd_a_presentation",
+     "week": 17,
+     "completion": "must_submit"
+    }
+   ]
+  }
+ ],
+ "source": {
+  "note": "Built by _src/canvas-deploy/make_kit_spec.py from OneDrive 9th Grade ELA 03_Development 'Module 7 (MS Alternate) - American Seminal Documents_Sparkle' (canvas-native, _src/wN/week.json, logistics.json). Lessons are hosted at https://optimaondemand.github.io/hs-english-1/module-7-ms-alternate-american-seminal-documents-sparkle/. Each of the 18 lessons is its own 10-pt assignment wrapping the iframe; 4 quizzes (15), Week 3 forum (10), Gettysburg recitation (3), Class Declaration (15), project (100), presentation (25)."
+ }
+}
