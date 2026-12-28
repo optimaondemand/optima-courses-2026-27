@@ -94822,9 +94822,9 @@
     }
    ]
   },
-  "1001370-m2-sparkle:ac_a_recorded_reading": {
+  "1001370-m2-sparkle:ac_d_recorded_reading": {
    "title": "Recorded Reading & Reflection: Module 2",
-   "type": "assignment",
+   "type": "discussion",
    "tags": [
     {
      "fw": "fl",
@@ -94921,14 +94921,142 @@
      "evidence": "Steady pace a listener can follow. Audible throughout.",
      "source": "claude",
      "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "110.38(c)(1)(A)",
+     "role": "assess",
+     "evidence": "Says the host's point back accurately, names one word or sentence of the host's and what it did to a listener, and asks a question the recording raises.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tx",
+     "code": "110.38(c)(1)(B)",
+     "role": "assess",
+     "evidence": "One question that would help you understand the host's point better.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "fl",
+     "code": "ELA.K12.EE.4.1",
+     "role": "assess",
+     "evidence": "Says the host's point back accurately, names one word or sentence of the host's and what it did to a listener, and asks a question the recording raises.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "mde",
+     "code": "SL.11.1",
+     "role": "assess",
+     "evidence": "Reply under the call. Answer the question that was asked, in two or three sentences, spoken or typed.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "mde",
+     "code": "SL.11.3",
+     "role": "assess",
+     "evidence": "Says the host's point back accurately, names one word or sentence of the host's and what it did to a listener, and asks a question the recording raises.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "mde2",
+     "code": "SL.11-12.1",
+     "role": "assess",
+     "evidence": "Reply under the call. Answer the question that was asked, in two or three sentences, spoken or typed.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "mde2",
+     "code": "SL.11-12.3",
+     "role": "assess",
+     "evidence": "Says the host's point back accurately, names one word or sentence of the host's and what it did to a listener, and asks a question the recording raises.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "dj",
+     "code": "DJ.ELA.11.SL.CC.1.3",
+     "role": "assess",
+     "evidence": "One question that would help you understand the host's point better.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "dj",
+     "code": "DJ.ELA.11.SL.CC.3",
+     "role": "assess",
+     "evidence": "Says the host's point back accurately, names one word or sentence of the host's and what it did to a listener, and asks a question the recording raises.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tn",
+     "code": "11-12.SL.CC.1",
+     "role": "assess",
+     "evidence": "Reply under the call. Answer the question that was asked, in two or three sentences, spoken or typed.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "tn",
+     "code": "11-12.SL.CC.3",
+     "role": "assess",
+     "evidence": "Says the host's point back accurately, names one word or sentence of the host's and what it did to a listener, and asks a question the recording raises.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "ar",
+     "code": "11.CC.1.SLC",
+     "role": "assess",
+     "evidence": "Answers the caller's question directly and points at words from the passage.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "ar",
+     "code": "11.CC.6.SLC",
+     "role": "assess",
+     "evidence": "Was the host's point clear, and did it hold together?",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "mo",
+     "code": "11-12.SL.1.B",
+     "role": "assess",
+     "evidence": "Says the host's point back accurately, names one word or sentence of the host's and what it did to a listener, and asks a question the recording raises.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "al",
+     "code": "R3",
+     "role": "assess",
+     "evidence": "Choose an hour that has no caller yet, so that every host gets one. Listen to all of it, once through.",
+     "source": "claude",
+     "status": "proposed"
+    },
+    {
+     "fw": "al",
+     "code": "21",
+     "role": "assess",
+     "evidence": "Says the host's point back accurately, names one word or sentence of the host's and what it did to a listener, and asks a question the recording raises.",
+     "source": "claude",
+     "status": "proposed"
     }
    ],
    "blocks": [
     {
      "id": "opening",
      "label": "opening",
-     "hash": "235ecabc1fb2",
-     "words": 1657,
+     "hash": "7a020755852a",
+     "words": 1763,
      "tags": []
     },
     {
@@ -94948,8 +95076,8 @@
     {
      "id": "to-min-3",
      "label": "To  Min",
-     "hash": "0c44adbcacf2",
-     "words": 246,
+     "hash": "d6ae531c22c4",
+     "words": 554,
      "tags": [
       {
        "fw": "fl",
@@ -95044,6 +95172,134 @@
        "code": "11.CC.10.P",
        "role": "assess",
        "evidence": "Steady pace a listener can follow. Audible throughout.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "tx",
+       "code": "110.38(c)(1)(A)",
+       "role": "assess",
+       "evidence": "Name one word the host chose, or the way one sentence was built, and what it did to you as a listener.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "tx",
+       "code": "110.38(c)(1)(B)",
+       "role": "assess",
+       "evidence": "One question that would help you understand the host's point better.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "fl",
+       "code": "ELA.K12.EE.4.1",
+       "role": "assess",
+       "evidence": "Say what you heard before you say what you think of it.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "mde",
+       "code": "SL.11.1",
+       "role": "assess",
+       "evidence": "Reply under the call. Answer the question that was asked, in two or three sentences, spoken or typed.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "mde",
+       "code": "SL.11.3",
+       "role": "assess",
+       "evidence": "Name one word the host chose, or the way one sentence was built, and what it did to you as a listener.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "mde2",
+       "code": "SL.11-12.1",
+       "role": "assess",
+       "evidence": "Reply under the call. Answer the question that was asked, in two or three sentences, spoken or typed.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "mde2",
+       "code": "SL.11-12.3",
+       "role": "assess",
+       "evidence": "Name one word the host chose, or the way one sentence was built, and what it did to you as a listener.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "dj",
+       "code": "DJ.ELA.11.SL.CC.1.3",
+       "role": "assess",
+       "evidence": "One question that would help you understand the host's point better.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "dj",
+       "code": "DJ.ELA.11.SL.CC.3",
+       "role": "assess",
+       "evidence": "Name one word the host chose, or the way one sentence was built, and what it did to you as a listener.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "tn",
+       "code": "11-12.SL.CC.1",
+       "role": "assess",
+       "evidence": "Reply under the call. Answer the question that was asked, in two or three sentences, spoken or typed.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "tn",
+       "code": "11-12.SL.CC.3",
+       "role": "assess",
+       "evidence": "Name one word the host chose, or the way one sentence was built, and what it did to you as a listener.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "ar",
+       "code": "11.CC.1.SLC",
+       "role": "assess",
+       "evidence": "Reply under the call. Answer the question that was asked, in two or three sentences, spoken or typed.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "ar",
+       "code": "11.CC.6.SLC",
+       "role": "assess",
+       "evidence": "Was the host's point clear, and did it hold together?",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "mo",
+       "code": "11-12.SL.1.B",
+       "role": "assess",
+       "evidence": "One question that would help you understand the host's point better.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "al",
+       "code": "R3",
+       "role": "assess",
+       "evidence": "Say what you heard before you say what you think of it.",
+       "source": "claude",
+       "status": "proposed"
+      },
+      {
+       "fw": "al",
+       "code": "21",
+       "role": "assess",
+       "evidence": "Name one word the host chose, or the way one sentence was built, and what it did to you as a listener.",
        "source": "claude",
        "status": "proposed"
       }

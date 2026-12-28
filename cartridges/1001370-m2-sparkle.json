@@ -4,9 +4,9 @@
  "code": "1001370",
  "title": "The American Conscience · Sparkle",
  "file": "cartridges/1001370-m2-sparkle.imscc",
- "bytes": 96625,
+ "bytes": 98247,
  "version": "2026.12.28",
- "built": "2026-12-28T08:55:05",
+ "built": "2026-12-28T09:12:07",
  "front_page": "wiki_content/course-home.html",
  "items": 40,
  "modules": [
@@ -77,9 +77,9 @@
  ],
  "counts": {
   "pages": 1,
-  "assignments": 37,
+  "assignments": 36,
   "quizzes": 0,
-  "discussions": 3,
+  "discussions": 4,
   "files": 0,
   "modules": 8,
   "items": 40
@@ -686,24 +686,6 @@
    "lock_at": null
   },
   {
-   "id": "ac_a_recorded_reading",
-   "type": "assignment",
-   "title": "Recorded Reading & Reflection: Module 2",
-   "gid": "gede136cbfeb6be526a3218ec31a575c5",
-   "xml": "gede136cbfeb6be526a3218ec31a575c5/assignment_settings.xml",
-   "module": "ac_m_w5",
-   "week": 5,
-   "kind": "recorded-reading",
-   "points": 25.0,
-   "points_editable": true,
-   "graded": true,
-   "group": "g0c9b2fb273997c9aed9491ad46f3b796",
-   "published": true,
-   "due_at": null,
-   "unlock_at": null,
-   "lock_at": null
-  },
-  {
    "id": "ac_a_recitation",
    "type": "assignment",
    "title": "Graded Recitation: Speak Douglass",
@@ -794,6 +776,24 @@
    "lock_at": null
   },
   {
+   "id": "ac_d_recorded_reading",
+   "type": "discussion",
+   "title": "Recorded Reading & Reflection: Module 2",
+   "gid": "g5631db62b526ab8921c6697335682e35",
+   "xml": "g950da7b8c129979dddec49fb4dacffa7.xml",
+   "module": "ac_m_w5",
+   "week": 5,
+   "kind": "recorded-reading",
+   "points": 25.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g0c9b2fb273997c9aed9491ad46f3b796",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "ac_d_pitch",
    "type": "discussion",
    "title": "Publius Returns: Pitch Your Angle",
@@ -842,18 +842,18 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 45,
+   "resources": 46,
    "resource_types": {
     "associatedcontent/imscc_xmlv1p1/learning-application-resource": 41,
     "webcontent": 1,
-    "imsdt_xmlv1p1": 3
+    "imsdt_xmlv1p1": 4
    },
    "organization_items": 40,
    "modules": 8,
    "module_items": 40,
    "module_item_types": {
-    "Assignment": 37,
-    "DiscussionTopic": 3
+    "Assignment": 36,
+    "DiscussionTopic": 4
    },
    "default_view": "wiki",
    "pages": 1,
@@ -861,13 +861,13 @@
    "assignment_groups": 2,
    "group_refs": 40,
    "quizzes": 0,
-   "assignments": 37,
-   "discussions": 3,
+   "assignments": 36,
+   "discussions": 4,
    "files": 0,
    "points_listed": 475.0
   }
  },
  "status": "ready",
- "spec_sha": "4e8112464a0ba93e9ea868ac5db1df5036f280a5f2cf3c77a55da65a686dafec",
+ "spec_sha": "51bee663661ea7c514eac4426ee7678f1120c7282aa6960cbee49d335ee26084",
  "art_pack": null
 }
