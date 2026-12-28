@@ -1,0 +1,1019 @@
+{
+ "course": {
+  "title": "Hamlet · Sparkle",
+  "code": "1001370",
+  "default_view": "wiki",
+  "weighted": true
+ },
+ "assignment_groups": [
+  {
+   "id": "h1_ag_homework",
+   "title": "Homework and Completion",
+   "weight": 60
+  },
+  {
+   "id": "h1_ag_projects",
+   "title": "Projects and Assessments",
+   "weight": 40
+  }
+ ],
+ "rubrics": [
+  {
+   "id": "h1_r_forum",
+   "title": "Module 1 Forum: Conviction or Excuse? Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Post and reply",
+     "long_description": "Post: Clear position, exact cited line, text-based reasoning that engages the couplet Reply: Engages a different reading and tests it against the text",
+     "points": 10.0,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "Post: Clear position, exact cited line, text-based reasoning that engages the couplet Reply: Engages a different reading and tests it against the text",
+       "points": 10.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Post: Position without a cited line, or summary instead of argument Reply: Generic agreement, no textual engagement",
+       "points": 6.0
+      },
+      {
+       "description": "Missing",
+       "long_description": "Post: No post Reply: No reply",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h1_r_pitch",
+   "title": "The Elsinore Stage: Pitch It Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Post and replies",
+     "long_description": "Post: Names character, act/scene gap, want, and at least one concrete line/image Replies: Two replies, each naming something specific and asking a real question",
+     "points": 10.0,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "Post: Names character, act/scene gap, want, and at least one concrete line/image Replies: Two replies, each naming something specific and asking a real question",
+       "points": 10.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Post: Pitch is vague on the gap or the want, or has no concrete detail Replies: Only one reply, or replies are generic (\"sounds cool\")",
+       "points": 6.0
+      },
+      {
+       "description": "Missing",
+       "long_description": "Post: No post Replies: No replies",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h1_r_recitation",
+   "title": "Graded Recitation: Speak the Speech Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Accuracy of text",
+     "long_description": "From memory, eyes covered, faithful to the words; slips are rare and self-recovered.",
+     "points": 7.0,
+     "ratings": [
+      {
+       "description": "Strong",
+       "long_description": "From memory, eyes covered, faithful to the words; slips are rare and self-recovered.",
+       "points": 7.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Frequent errors, long stalls, or eyes open / clearly reading.",
+       "points": 4.0
+      }
+     ]
+    },
+    {
+     "description": "Vocal delivery",
+     "long_description": "Clear and controlled; pace, pause, and stress serve the sense.",
+     "points": 7.0,
+     "ratings": [
+      {
+       "description": "Strong",
+       "long_description": "Clear and controlled; pace, pause, and stress serve the sense.",
+       "points": 7.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Rushed or flat; pauses fall mechanically at line-ends; hard to follow.",
+       "points": 4.0
+      }
+     ]
+    },
+    {
+     "description": "Interpretation",
+     "long_description": "Delivery choices show real understanding of the passage's meaning and mood.",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "Strong",
+       "long_description": "Delivery choices show real understanding of the passage's meaning and mood.",
+       "points": 6.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Recited correctly but with little sense of what the words mean.",
+       "points": 3.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h1_r_qrc",
+   "title": "Quarterly Reading Check: Module 1 Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Evidence of actual reading",
+     "long_description": "Specific details only a reader would know: a named moment, a line, where it falls in the book.",
+     "points": 7.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Specific details only a reader would know: a named moment, a line, where it falls in the book.",
+       "points": 7.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Accurate but general enough to have come from a summary.",
+       "points": 4.0
+      },
+      {
+       "description": "None",
+       "long_description": "No evidence of having read it.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Insight beyond summary",
+     "long_description": "Explains a character's motive or makes a claim about the book, in the student's own words, and points at something specific.",
+     "points": 7.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Explains a character's motive or makes a claim about the book, in the student's own words, and points at something specific.",
+       "points": 7.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Names a character or a claim but retells plot instead of explaining it.",
+       "points": 4.0
+      },
+      {
+       "description": "None",
+       "long_description": "Plot summary only, or not addressed.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Oral delivery",
+     "long_description": "Clear, audible, well paced; speaks to the listener; not read off a script.",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Clear, audible, well paced; speaks to the listener; not read off a script.",
+       "points": 6.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Understandable but flat or script-bound.",
+       "points": 3.0
+      },
+      {
+       "description": "None",
+       "long_description": "Cannot be understood.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "h1_r_final",
+   "title": "The Elsinore Stage: Final Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Voice & character",
+     "long_description": "The character is unmistakable and wants something; the scene deepens our sense of them.",
+     "points": 15.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "The character is unmistakable and wants something; the scene deepens our sense of them.",
+       "points": 15.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Recognizable voice with a clear want; a few off notes.",
+       "points": 12.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Generic voice; unclear what the character wants.",
+       "points": 8.0
+      }
+     ]
+    },
+    {
+     "description": "Craft of the verse",
+     "long_description": "Blank verse mostly holds; a deliberate antithesis; strong, controlled images and diction.",
+     "points": 15.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Blank verse mostly holds; a deliberate antithesis; strong, controlled images and diction.",
+       "points": 15.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Verse mostly works; antithesis present; language generally apt.",
+       "points": 12.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Little sense of the line; no real antithesis; flat or off-register diction.",
+       "points": 8.0
+      }
+     ]
+    },
+    {
+     "description": "Fidelity to the play",
+     "long_description": "Fits a real gap; contradicts nothing; the director's note defends the fit convincingly.",
+     "points": 12.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Fits a real gap; contradicts nothing; the director's note defends the fit convincingly.",
+       "points": 12.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Mostly consistent; note explains the fit with minor gaps.",
+       "points": 10.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Contradicts the play or ignores the timeline; weak or missing note.",
+       "points": 6.0
+      }
+     ]
+    },
+    {
+     "description": "Revision & polish",
+     "long_description": "Clearly revised beyond the draft; clean mechanics; correct citation if used.",
+     "points": 8.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Clearly revised beyond the draft; clean mechanics; correct citation if used.",
+       "points": 8.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Some revision; a few errors.",
+       "points": 6.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Little changed from the draft; distracting errors.",
+       "points": 4.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [],
+ "assignments": [
+  {
+   "id": "h1_a_w1_l1",
+   "title": "The Watch and the Court",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w1-lesson1-the-watch-and-the-court.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w1_l2",
+   "title": "The Ghost's Charge",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w1-lesson2-the-ghosts-charge.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w1_l3",
+   "title": "The Writer's Desk (Week 1)",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w1-lesson3-writers-desk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w1_l4",
+   "title": "The Platform at Elsinore",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w1-lesson4-the-platform-at-elsinore.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w2_l1",
+   "title": "Spies at Elsinore",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w2-lesson1-spies-at-elsinore.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w2_l2",
+   "title": "The Players",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w2-lesson2-the-players.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w2_l3",
+   "title": "The Writer's Desk (Week 2)",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w2-lesson3-writers-desk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w2_l4",
+   "title": "The Lobby",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w2-lesson4-the-lobby.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w3_l1",
+   "title": "To Be",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w3-lesson1-to-be.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w3_l2",
+   "title": "The Mousetrap",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w3-lesson2-the-mousetrap.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w3_l3",
+   "title": "The Writer’s Desk (Week 3)",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w3-lesson3-writers-desk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w3_l4",
+   "title": "The Hall Set for a Play",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w3-lesson4-the-hall-set-for-a-play.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w4_l1",
+   "title": "The Prayer and the Closet",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w4-lesson1-the-prayer-and-the-closet.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w4_l2",
+   "title": "Hide Fox",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w4-lesson2-hide-fox.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w4_l3",
+   "title": "The Writer's Desk (Week 4)",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w4-lesson3-writers-desk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w4_l4",
+   "title": "The Queen's Closet",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w4-lesson4-the-queens-closet.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w5_l1",
+   "title": "Ophelia",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w5-lesson1-ophelia.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w5_l2",
+   "title": "The Trap",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w5-lesson2-the-trap.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w5_l3",
+   "title": "The Writer's Desk (Week 5)",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w5-lesson3-writers-desk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w5_l4",
+   "title": "The Hall in Revolt",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w5-lesson4-the-hall-in-revolt.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w6_l1",
+   "title": "The Graveyard",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w6-lesson1-the-graveyard.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w6_l2",
+   "title": "The Rest Is Silence",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w6-lesson2-the-rest-is-silence.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w6_l3",
+   "title": "The Writer's Desk (Week 6)",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w6-lesson3-writers-desk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w6_l4",
+   "title": "The Churchyard",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w6-lesson4-the-churchyard.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w7_l1",
+   "title": "The Examined Self",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w7-lesson1-the-examined-self.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 7,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w7_l2",
+   "title": "The Workshop",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w7-lesson2-the-workshop.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 7,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w8_l1",
+   "title": "The Draft",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w8-lesson1-the-draft.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 8,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_w9_l1",
+   "title": "Opening Night",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/w9-lesson1-opening-night.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 9,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "h1_a_recitation",
+   "title": "Graded Recitation: Speak the Speech",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Graded Recitation: Speak the Speech</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 3 &middot; Module 1</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">20 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Recording, or live with your teacher</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Eyes covered</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Due in Week 7</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Can a listener hear that you understand the speech, and not just that you memorized it?</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">What to do</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Choose one passage.</strong> A continuous 15 to 25 lines from the menu below. Read the whole speech in context before you decide.</td></tr></tbody></table></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Learn it by heart.</strong> Use the marks you made for pace, pause and stress when you practiced it, and let the meaning lead. Aim for interpretation, not speed.</td></tr></tbody></table></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Perform it.</strong> From memory and with your eyes covered. Wear a blindfold, close your eyes, or turn away from any page or screen. No reading.</td></tr></tbody></table></div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Choose one passage</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:20px 28px 10px 28px;margin:4px 0 18px 0;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 12px 0;\"><tbody><tr><td style=\"width:52px;min-width:52px;color:#C8706A;font-size:46px;line-height:1;vertical-align:top;\">1</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Hamlet's first soliloquy</strong></div><div style=\"font-size:13px;color:#0F5560;line-height:1.5;\">Act 1, Scene 2 (Hamlet 1.2) &middot; 31 lines of verse &middot; Suggested stretch: &ldquo;But two months dead&rdquo; to &ldquo;I must hold my tongue.&rdquo; (22 lines, marked at the left). You may choose another continuous 15 to 25 lines of this speech.</div><div style=\"font-size:15px;line-height:1.5;\">Grief, disgust at his mother&rsquo;s hasty marriage, and the first crack of the play&rsquo;s darkness.</div></td></tr></tbody></table><div style=\"font-size:17px;color:#1F2A2C;line-height:1.85;\"><div style=\"padding:0 0 0 22px;text-indent:-22px;\">O that this too too solid flesh would melt,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Thaw, and resolve itself into a dew!</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Or that the Everlasting had not fix&rsquo;d</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">His canon &rsquo;gainst self-slaughter. O God! O God!</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">How weary, stale, flat, and unprofitable</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Seem to me all the uses of this world!</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Fie on&rsquo;t! Oh fie! &rsquo;tis an unweeded garden</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">That grows to seed; things rank and gross in nature</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Possess it merely. That it should come to this!</div><div style=\"border-left:5px solid #0F5560;padding:0 0 0 14px;margin:0 0 12px -19px;\"><div style=\"padding:0 0 0 22px;text-indent:-22px;\">But two months dead&mdash;nay, not so much, not two:</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">So excellent a king; that was to this</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Hyperion to a satyr; so loving to my mother,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">That he might not beteem the winds of heaven</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Visit her face too roughly. Heaven and earth!</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Must I remember? Why, she would hang on him</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">As if increase of appetite had grown</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">By what it fed on; and yet, within a month&mdash;</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Let me not think on&rsquo;t&mdash;Frailty, thy name is woman!</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">A little month, or ere those shoes were old</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">With which she followed my poor father&rsquo;s body</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Like Niobe, all tears.&mdash;Why she, even she&mdash;</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">O God! A beast that wants discourse of reason</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Would have mourn&rsquo;d longer,&mdash;married with mine uncle,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">My father&rsquo;s brother; but no more like my father</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Than I to Hercules. Within a month,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Ere yet the salt of most unrighteous tears</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Had left the flushing in her galled eyes,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">She married. O most wicked speed, to post</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">With such dexterity to incestuous sheets!</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">It is not, nor it cannot come to good.</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">But break, my heart, for I must hold my tongue.</div></div></div><div style=\"font-size:12px;color:#5C5648;line-height:1.5;margin:0 0 10px 0;\">Shakespeare, Hamlet. Project Gutenberg #1524. Public domain.</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:20px 28px 10px 28px;margin:4px 0 18px 0;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 12px 0;\"><tbody><tr><td style=\"width:52px;min-width:52px;color:#C8706A;font-size:46px;line-height:1;vertical-align:top;\">2</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>To be, or not to be</strong></div><div style=\"font-size:13px;color:#0F5560;line-height:1.5;\">Act 3, Scene 1 (Hamlet 3.1) &middot; 33 lines of verse &middot; Suggested stretch: &ldquo;For who would bear&rdquo; to &ldquo;lose the name of action.&rdquo; (19 lines, marked at the left). You may choose another continuous 15 to 25 lines of this speech.</div><div style=\"font-size:15px;line-height:1.5;\">The most famous speech in English.</div></td></tr></tbody></table><div style=\"font-size:17px;color:#1F2A2C;line-height:1.85;\"><div style=\"padding:0 0 0 22px;text-indent:-22px;\">To be, or not to be, that is the question:</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Whether &rsquo;tis nobler in the mind to suffer</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">The slings and arrows of outrageous fortune,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Or to take arms against a sea of troubles,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">And by opposing end them? To die&mdash;to sleep,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">No more; and by a sleep to say we end</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">The heart-ache, and the thousand natural shocks</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">That flesh is heir to: &rsquo;tis a consummation</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Devoutly to be wish&rsquo;d. To die, to sleep.</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">To sleep, perchance to dream&mdash;ay, there&rsquo;s the rub,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">For in that sleep of death what dreams may come,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">When we have shuffled off this mortal coil,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Must give us pause. There&rsquo;s the respect</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">That makes calamity of so long life.</div><div style=\"border-left:5px solid #0F5560;padding:0 0 0 14px;margin:0 0 12px -19px;\"><div style=\"padding:0 0 0 22px;text-indent:-22px;\">For who would bear the whips and scorns of time,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">The oppressor&rsquo;s wrong, the proud man&rsquo;s contumely,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">The pangs of dispriz&rsquo;d love, the law&rsquo;s delay,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">The insolence of office, and the spurns</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">That patient merit of the unworthy takes,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">When he himself might his quietus make</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">With a bare bodkin? Who would these fardels bear,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">To grunt and sweat under a weary life,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">But that the dread of something after death,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">The undiscover&rsquo;d country, from whose bourn</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">No traveller returns, puzzles the will,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">And makes us rather bear those ills we have</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Than fly to others that we know not of?</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Thus conscience does make cowards of us all,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">And thus the native hue of resolution</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Is sicklied o&rsquo;er with the pale cast of thought,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">And enterprises of great pith and moment,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">With this regard their currents turn awry</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">And lose the name of action.</div></div></div><div style=\"font-size:12px;color:#5C5648;line-height:1.5;margin:0 0 10px 0;\">Shakespeare, Hamlet. Project Gutenberg #1524. Public domain.</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:20px 28px 10px 28px;margin:4px 0 18px 0;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 12px 0;\"><tbody><tr><td style=\"width:52px;min-width:52px;color:#C8706A;font-size:46px;line-height:1;vertical-align:top;\">3</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Rogue and peasant slave</strong></div><div style=\"font-size:13px;color:#0F5560;line-height:1.5;\">Act 2, Scene 2 (Hamlet 2.2) &middot; 57 lines of verse &middot; Suggested stretch: &ldquo;About, my brain!&rdquo; to &ldquo;conscience of the King.&rdquo; (18 lines, marked at the left). You may choose another continuous 15 to 25 lines of this speech.</div><div style=\"font-size:15px;line-height:1.5;\">Self-disgust that turns into a plan.</div></td></tr></tbody></table><div style=\"font-size:17px;color:#1F2A2C;line-height:1.85;\"><div style=\"padding:0 0 0 22px;text-indent:-22px;\">O what a rogue and peasant slave am I!</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Is it not monstrous that this player here,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">But in a fiction, in a dream of passion,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Could force his soul so to his own conceit</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">That from her working all his visage wan&rsquo;d;</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Tears in his eyes, distraction in&rsquo;s aspect,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">A broken voice, and his whole function suiting</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">With forms to his conceit? And all for nothing!</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">For Hecuba?</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">What&rsquo;s Hecuba to him, or he to Hecuba,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">That he should weep for her? What would he do,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Had he the motive and the cue for passion</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">That I have? He would drown the stage with tears</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">And cleave the general ear with horrid speech;</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Make mad the guilty, and appal the free,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Confound the ignorant, and amaze indeed,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">The very faculties of eyes and ears. Yet I,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">A dull and muddy-mettled rascal, peak</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Like John-a-dreams, unpregnant of my cause,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">And can say nothing. No, not for a king</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Upon whose property and most dear life</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">A damn&rsquo;d defeat was made. Am I a coward?</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Who calls me villain, breaks my pate across?</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Plucks off my beard and blows it in my face?</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Tweaks me by the nose, gives me the lie i&rsquo; th&rsquo; throat</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">As deep as to the lungs? Who does me this?</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Ha! &rsquo;Swounds, I should take it: for it cannot be</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">But I am pigeon-liver&rsquo;d, and lack gall</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">To make oppression bitter, or ere this</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">I should have fatted all the region kites</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">With this slave&rsquo;s offal. Bloody, bawdy villain!</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Remorseless, treacherous, lecherous, kindless villain!</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Oh vengeance!</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Why, what an ass am I! This is most brave,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">That I, the son of a dear father murder&rsquo;d,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Prompted to my revenge by heaven and hell,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Must, like a whore, unpack my heart with words</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">And fall a-cursing like a very drab,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">A scullion! Fie upon&rsquo;t! Foh!</div><div style=\"border-left:5px solid #0F5560;padding:0 0 0 14px;margin:0 0 12px -19px;\"><div style=\"padding:0 0 0 22px;text-indent:-22px;\">About, my brain! I have heard</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">That guilty creatures sitting at a play,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Have by the very cunning of the scene,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Been struck so to the soul that presently</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">They have proclaim&rsquo;d their malefactions.</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">For murder, though it have no tongue, will speak</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">With most miraculous organ. I&rsquo;ll have these players</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Play something like the murder of my father</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Before mine uncle. I&rsquo;ll observe his looks;</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">I&rsquo;ll tent him to the quick. If he but blench,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">I know my course. The spirit that I have seen</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">May be the devil, and the devil hath power</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">T&rsquo;assume a pleasing shape, yea, and perhaps</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Out of my weakness and my melancholy,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">As he is very potent with such spirits,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Abuses me to damn me. I&rsquo;ll have grounds</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">More relative than this. The play&rsquo;s the thing</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Wherein I&rsquo;ll catch the conscience of the King.</div></div></div><div style=\"font-size:12px;color:#5C5648;line-height:1.5;margin:0 0 10px 0;\">Shakespeare, Hamlet. Project Gutenberg #1524. Public domain.</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:20px 28px 10px 28px;margin:4px 0 18px 0;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 12px 0;\"><tbody><tr><td style=\"width:52px;min-width:52px;color:#C8706A;font-size:46px;line-height:1;vertical-align:top;\">4</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>How all occasions do inform against me</strong></div><div style=\"font-size:13px;color:#0F5560;line-height:1.5;\">Act 4, Scene 4 (Hamlet 4.4) &middot; 35 lines of verse &middot; Suggested stretch: &ldquo;Witness this army&rdquo; to &ldquo;be nothing worth.&rdquo; (20 lines, marked at the left). You may choose another continuous 15 to 25 lines of this speech.</div><div style=\"font-size:15px;line-height:1.5;\">Hamlet shamed into resolve by watching an army march to die for &ldquo;an eggshell.&rdquo;</div></td></tr></tbody></table><div style=\"font-size:17px;color:#1F2A2C;line-height:1.85;\"><div style=\"padding:0 0 0 22px;text-indent:-22px;\">How all occasions do inform against me,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">And spur my dull revenge. What is a man</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">If his chief good and market of his time</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Be but to sleep and feed? A beast, no more.</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Sure he that made us with such large discourse,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Looking before and after, gave us not</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">That capability and godlike reason</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">To fust in us unus&rsquo;d. Now whether it be</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Bestial oblivion, or some craven scruple</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Of thinking too precisely on th&rsquo;event,&mdash;</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">A thought which, quarter&rsquo;d, hath but one part wisdom</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">And ever three parts coward,&mdash;I do not know</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Why yet I live to say this thing&rsquo;s to do,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Sith I have cause, and will, and strength, and means</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">To do&rsquo;t. Examples gross as earth exhort me,</div><div style=\"border-left:5px solid #0F5560;padding:0 0 0 14px;margin:0 0 12px -19px;\"><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Witness this army of such mass and charge,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Led by a delicate and tender prince,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Whose spirit, with divine ambition puff&rsquo;d,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Makes mouths at the invisible event,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Exposing what is mortal and unsure</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">To all that fortune, death, and danger dare,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Even for an eggshell. Rightly to be great</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Is not to stir without great argument,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">But greatly to find quarrel in a straw</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">When honour&rsquo;s at the stake. How stand I then,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">That have a father kill&rsquo;d, a mother stain&rsquo;d,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Excitements of my reason and my blood,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">And let all sleep, while to my shame I see</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">The imminent death of twenty thousand men</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">That, for a fantasy and trick of fame,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Go to their graves like beds, fight for a plot</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Whereon the numbers cannot try the cause,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">Which is not tomb enough and continent</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">To hide the slain? O, from this time forth,</div><div style=\"padding:0 0 0 22px;text-indent:-22px;\">My thoughts be bloody or be nothing worth.</div></div></div><div style=\"font-size:12px;color:#5C5648;line-height:1.5;margin:0 0 10px 0;\">Shakespeare, Hamlet. Project Gutenberg #1524. Public domain.</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:20px 28px 10px 28px;margin:4px 0 18px 0;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 12px 0;\"><tbody><tr><td style=\"width:52px;min-width:52px;color:#C8706A;font-size:46px;line-height:1;vertical-align:top;\">5</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Advice to the players</strong></div><div style=\"font-size:13px;color:#0F5560;line-height:1.5;\">Act 3, Scene 2 (Hamlet 3.2) &middot; prose, 262 words of Hamlet&rsquo;s to speak &middot; Speak all of it.</div><div style=\"font-size:15px;line-height:1.5;\">Not verse but prose, and secretly about how to perform well: truthful, proportioned, never overdone.</div></td></tr></tbody></table><div style=\"font-size:17px;color:#1F2A2C;line-height:1.85;\"><p style=\"margin:0 0 12px 0;\">HAMLET.<br />Speak the speech, I pray you, as I pronounced it to you, trippingly on the tongue. But if you mouth it, as many of your players do, I had as lief the town-crier spoke my lines. Nor do not saw the air too much with your hand, thus, but use all gently; for in the very torrent, tempest, and, as I may say, whirlwind of passion, you must acquire and beget a temperance that may give it smoothness. O, it offends me to the soul to hear a robustious periwig-pated fellow tear a passion to tatters, to very rags, to split the ears of the groundlings, who, for the most part, are capable of nothing but inexplicable dumb shows and noise. I would have such a fellow whipped for o&rsquo;erdoing Termagant. It out-Herods Herod. Pray you avoid it.</p><p style=\"margin:0 0 12px 0;\">FIRST PLAYER.<br />I warrant your honour.</p><p style=\"margin:0 0 12px 0;\">HAMLET.<br />Be not too tame neither; but let your own discretion be your tutor. Suit the action to the word, the word to the action, with this special observance, that you o&rsquo;erstep not the modesty of nature; for anything so overdone is from the purpose of playing, whose end, both at the first and now, was and is, to hold as &rsquo;twere the mirror up to nature; to show virtue her own feature, scorn her own image, and the very age and body of the time his form and pressure. Now, this overdone, or come tardy off, though it make the unskilful laugh, cannot but make the judicious grieve; the censure of the which one must in your allowance o&rsquo;erweigh a whole theatre of others.</p></div><div style=\"font-size:12px;color:#5C5648;line-height:1.5;margin:0 0 10px 0;\">Shakespeare, Hamlet. Project Gutenberg #1524. Public domain.</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Record and submit</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Option A: record</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Record a video of yourself reciting with eyes covered and submit it here: upload the file or paste a link. Capture clear audio of your voice. The voice and the delivery are what is graded.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Option B: live</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Your teacher may instead schedule a live recitation with you, also with eyes closed. If so, they will tell you, and you do not submit a video.</div></div></div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Include a caption or a short transcript of the passage with your submission (the lines you recited, with the act and scene citation, like this: (Hamlet 3.1)), so your recording can be reviewed.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Name the file <strong>LastName_FirstName_Recitation_ELA11</strong>.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;min-width:640px;margin:0;\"><thead><tr><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Criterion</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Strong</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Developing</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">7</div><strong>Accuracy of text</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">From memory, eyes covered, faithful to the words; slips are rare and self-recovered. (7 points)</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Frequent errors, long stalls, or eyes open / clearly reading. (4 points)</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">7</div><strong>Vocal delivery</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Clear and controlled; pace, pause, and stress serve the sense. (7 points)</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Rushed or flat; pauses fall mechanically at line-ends; hard to follow. (4 points)</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">6</div><strong>Interpretation</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Delivery choices show real understanding of the passage's meaning and mood. (6 points)</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Recited correctly but with little sense of what the words mean. (3 points)</td></tr></tbody></table></div><div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:12px 0 0 0;\"><strong>Total: 20 points.</strong></div>",
+   "points": 20.0,
+   "group": "h1_ag_projects",
+   "rubric": "h1_r_recitation",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "week": 7,
+   "kind": "recitation",
+   "grading_type": "points",
+   "submission_types": "media_recording,online_upload,online_url,online_text_entry"
+  },
+  {
+   "id": "h1_a_qrc",
+   "title": "Quarterly Reading Check: Module 1",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Quarterly Reading Check: Module 1</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 3 &middot; Module 1 &middot; Independent Reading</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">20 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Record / Upload Media</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">About 3 minutes</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Due in Week 8</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">The book</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">One book of choice per quarter, from the Optima Independent Reading library.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Not a book the class reads this year, so not Hamlet. No book used twice.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">A title not on the list is subject to teacher approval.</td></tr></tbody></table>\n<div style=\"margin:0 0 4px 0;line-height:2.8;\"><a href=\"https://optimaondemand.github.io/optima-assets/optima-independent-reading.html\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;background:#0F5560;border-left:6px solid #C8706A;padding:9px 20px;margin:0 10px 0 0;color:#ffffff;font-size:15px;line-height:1.5;text-decoration:none;\">Open the Optima Independent Reading library &#8599;</a></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Record one of four, equal weight</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:280px;margin:0 1% 14px 1%;\"><div style=\"border:1px solid #E2D6BA;border-top:5px solid #C8706A;background:#ffffff;padding:16px 18px 8px 18px;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 8px 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:40px;line-height:1;vertical-align:top;\">1</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Oral Book Response</strong></div><div style=\"font-size:12.5px;color:#5C5648;line-height:1.5;\">about 3 minutes</div></td></tr></tbody></table><div style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;margin:0 0 9px 0;\">Answer these five out loud, in order. Notes in front of you are fine; a script read word for word is not.</div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">1</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">What is the book, and how far did you get?</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">2</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Pick one character. What do they want, and what is in the way?</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">3</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Describe a moment where that character makes a choice you would not have made. Why did they make it?</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">4</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Read one sentence or short passage you marked, and say why that one.</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">5</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Who should read this book, and who should skip it?</td></tr></tbody></table></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:280px;margin:0 1% 14px 1%;\"><div style=\"border:1px solid #E2D6BA;border-top:5px solid #C8706A;background:#ffffff;padding:16px 18px 8px 18px;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 8px 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:40px;line-height:1;vertical-align:top;\">2</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Dramatic Reading</strong></div><div style=\"font-size:12.5px;color:#5C5648;line-height:1.5;\">about 3 minutes</div></td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">1</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Choose a passage of roughly 150 to 300 words where a character is under pressure: deciding, arguing, afraid, or hiding something.</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">2</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Read it aloud as that character. Decide before you record what they want in this moment, then let your pace, volume and pauses show it.</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">3</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Then talk for about a minute: who is this character, what do they want here, and what did you do with your voice to show it? Name one specific choice you made.</td></tr></tbody></table></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:280px;margin:0 1% 14px 1%;\"><div style=\"border:1px solid #E2D6BA;border-top:5px solid #C8706A;background:#ffffff;padding:16px 18px 8px 18px;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 8px 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:40px;line-height:1;vertical-align:top;\">3</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Make the Case</strong></div><div style=\"font-size:12.5px;color:#5C5648;line-height:1.5;\">about 3 minutes</div></td></tr></tbody></table><div style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;margin:0 0 9px 0;\">You are a guest on a books podcast and the host has given you three minutes to make one argument. House rule of the show: you have to take the side most listeners will not.</div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">1</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Name what you are arguing about, and say where it falls in the book. Pick something people genuinely disagree over: a moral dilemma, a turn nobody saw coming, or a decision a character made that readers still argue about.</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">2</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Take the unpopular side and say it in your first sentence. If most readers think the character was right, argue that they were wrong. If nobody could disagree with your claim, it is not an argument yet.</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">3</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Give two pieces of evidence from the text: a line, a scene, something a character says or does. Say roughly where each one falls.</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">4</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Answer the strongest objection, the one the host would come back at you with. State it fairly first, then answer it.</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">5</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Land it. Finish with one sentence a listener would still be turning over after the episode ends.</td></tr></tbody></table></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:280px;margin:0 1% 14px 1%;\"><div style=\"border:1px solid #E2D6BA;border-top:5px solid #C8706A;background:#ffffff;padding:16px 18px 8px 18px;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 8px 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:40px;line-height:1;vertical-align:top;\">4</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>A Different Ending</strong></div><div style=\"font-size:12.5px;color:#5C5648;line-height:1.5;\">about 3 minutes</div></td></tr></tbody></table><div style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;margin:0 0 9px 0;\">Only take this one if you finished the book. You are going to replace the ending, and you cannot rewrite an ending you never got to.</div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">1</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Say how the book actually ends, in two or three sentences. Be accurate. The rest of this only works if your listener knows what you are changing.</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">2</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Name the exact point where your version branches off, then describe your ending in detail. What happens, who it happens to, and how does it finish?</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">3</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Explain why yours is better for this book. Not happier, and not kinder to your favourite character, but truer to what the story has been about. Name the idea or theme you are serving.</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">4</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Say what your ending costs. Every ending gives something up. Name what is lost by not keeping the one the author wrote.</td></tr></tbody></table></div></div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">What your teacher listens for</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Where you are</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Give a page, a chapter, or &ldquo;about two thirds through.&rdquo;</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Something exact</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Read or quote one short line.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Something yours</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">A judgement, a disagreement, a question.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">One moment</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">One scene closely beats the whole story vaguely.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">How far you got</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">&ldquo;I stopped at chapter nine because ___&rdquo; earns more than a confident account of an ending you never reached.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">A clear voice</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">You can be heard the whole way through.</div></div></div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">A note on AI tools</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">A summary tool can tell you what happens in a book. It cannot tell you which page you stopped on, which line you read twice, or what you thought was wrong. Those are the things these options ask for.</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Delivery</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Record / Upload Media</strong> records into Canvas, or upload an audio or video file. Say the title and author in your first sentence.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Audio only is complete. Video is permitted, never required.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Two attempts. The later one is graded.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;min-width:640px;margin:0;\"><thead><tr><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Criterion</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Full credit</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Partial</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">None</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">7</div><strong>Evidence of actual reading</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Specific details only a reader would know: a named moment, a line, where it falls in the book. (7 points)</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Accurate but general enough to have come from a summary. (4 points)</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">No evidence of having read it. (0 points)</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">7</div><strong>Insight beyond summary</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Explains a character's motive or makes a claim about the book, in the student's own words, and points at something specific. (7 points)</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Names a character or a claim but retells plot instead of explaining it. (4 points)</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Plot summary only, or not addressed. (0 points)</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">6</div><strong>Oral delivery</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Clear, audible, well paced; speaks to the listener; not read off a script. (6 points)</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Understandable but flat or script-bound. (3 points)</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Cannot be understood. (0 points)</td></tr></tbody></table></div><div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:12px 0 0 0;\"><strong>Total: 20 points.</strong></div>",
+   "points": 20.0,
+   "group": "h1_ag_projects",
+   "rubric": "h1_r_qrc",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "week": 8,
+   "kind": "quarterly-reading-check",
+   "grading_type": "points",
+   "submission_types": "media_recording,online_upload"
+  },
+  {
+   "id": "h1_a_final",
+   "title": "The Elsinore Stage: Final",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">The Elsinore Stage: Final</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 3 &middot; Module 1</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">50 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Teacher-graded rubric</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">20 to 40 lines of verse</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Due in Week 9</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">If Shakespeare had written this moment, what would your character have said, and how would they have said it?</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">This is the finished version of the scene you drafted: an original missing scene or soliloquy, 20 to 40 lines of loose blank verse, in a secondary character&rsquo;s voice, that could belong in the real Hamlet.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">What to do</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Revise your draft in three passes (shape and sense, then the line, then proofreading), using any feedback you have received.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Submit the finished scene (20 to 40 lines), with the seam named at the top and your antithesis underlined, followed by your revised <strong>director&rsquo;s note</strong> (about 4 to 6 sentences) explaining your character&rsquo;s want and how the scene stays true to the play.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Before you submit</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>Voice</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">The character's voice is convincing and consistent; they clearly want something.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>Verse</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">The verse mostly holds five beats; the antithesis lands; the language keeps the play's register.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>Fit</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">The scene fits a real gap and contradicts nothing in the play (fidelity).</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>Clean</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">The final is visibly revised and clean: proofread, no em dashes, any citation in correct MLA. Cite by act and scene, like this: (Hamlet 3.1).</div></div></div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Use what you have made</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>The scene.</strong> Your draft, the gap you named, and the want you gave your speaker.</td></tr></tbody></table></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>The verse.</strong> Any lines you scanned for five beats, and any antithesis you wrote.</td></tr></tbody></table></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>The fit.</strong> Any note showing how a moment agrees with what happens before and after it.</td></tr></tbody></table></div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Upload</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Two accepted formats: a <strong>typed (Word) document</strong>, or, if you revised directly on a printed copy, a <strong>handwritten version, scanned or photographed</strong>.</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;overflow-wrap:anywhere;\">Save your revised file as LastName_FirstName_ElsinoreStage_ELA11_Final in OneDrive (Optima → ELA → ELA11), and submit it through the OneDrive tab.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;min-width:640px;margin:0;\"><thead><tr><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Criterion</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Excellent</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Proficient</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Developing</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">15</div><strong>Voice &amp; character</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">The character is unmistakable and wants something; the scene deepens our sense of them. (15 points)</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Recognizable voice with a clear want; a few off notes. (12 points)</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Generic voice; unclear what the character wants. (8 points)</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">15</div><strong>Craft of the verse</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Blank verse mostly holds; a deliberate antithesis; strong, controlled images and diction. (15 points)</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Verse mostly works; antithesis present; language generally apt. (12 points)</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Little sense of the line; no real antithesis; flat or off-register diction. (8 points)</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">12</div><strong>Fidelity to the play</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Fits a real gap; contradicts nothing; the director's note defends the fit convincingly. (12 points)</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Mostly consistent; note explains the fit with minor gaps. (10 points)</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Contradicts the play or ignores the timeline; weak or missing note. (6 points)</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">8</div><strong>Revision &amp; polish</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Clearly revised beyond the draft; clean mechanics; correct citation if used. (8 points)</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Some revision; a few errors. (6 points)</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Little changed from the draft; distracting errors. (4 points)</td></tr></tbody></table></div><div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:12px 0 0 0;\"><strong>Total: 50 points.</strong></div>\n<div style=\"margin:38px 0 0 0;\">\n<!-- OPTIMA AI DISCLOSURE (Canvas-native): paste into the project's assignment description. No script. -->\n<div style=\"border: 1px solid #D9D3C7; border-top: 5px solid #1F4E79; border-radius: 12px; padding: 20px 24px; max-width: 860px;\">\n  <p style=\"font-size: 13px; font-weight: bold; letter-spacing: 1px; text-transform: uppercase; color: #1F4E79; margin: 0 0 6px;\">AI Disclosure</p>\n  <h3 style=\"margin: 0 0 8px;\">AI use on this project</h3>\n  <p>Every project includes this record. Using an AI program is optional. Recording it is not. Add it as the last page of your submission.</p>\n  <p><strong>1. Write one of these two sentences.</strong></p>\n  <ul>\n    <li>I did not use an AI program on this project.</li>\n    <li>I used an AI program on this project.</li>\n  </ul>\n  <p><strong>2. If you used one, add an entry for each prompt you sent.</strong></p>\n  <table style=\"border-collapse: collapse; width: 100%;\">\n    <tbody>\n      <tr>\n        <th scope=\"row\" style=\"border: 1px solid #D9D3C7; padding: 8px 10px; text-align: left; width: 30%;\">AI program</th>\n        <td style=\"border: 1px solid #D9D3C7; padding: 8px 10px;\">The name and version shown in the program.</td>\n      </tr>\n      <tr>\n        <th scope=\"row\" style=\"border: 1px solid #D9D3C7; padding: 8px 10px; text-align: left;\">My prompt</th>\n        <td style=\"border: 1px solid #D9D3C7; padding: 8px 10px;\">Paste it exactly as you sent it.</td>\n      </tr>\n      <tr>\n        <th scope=\"row\" style=\"border: 1px solid #D9D3C7; padding: 8px 10px; text-align: left;\">What came back</th>\n        <td style=\"border: 1px solid #D9D3C7; padding: 8px 10px;\">Paste the answer exactly as the program gave it.</td>\n      </tr>\n      <tr>\n        <th scope=\"row\" style=\"border: 1px solid #D9D3C7; padding: 8px 10px; text-align: left;\">What I did with it</th>\n        <td style=\"border: 1px solid #D9D3C7; padding: 8px 10px;\">What you kept, what you changed, what you left out, and how you checked it.</td>\n      </tr>\n    </tbody>\n  </table>\n  <p style=\"margin-top: 12px;\"><strong>3. End with this sentence.</strong> This record is complete and accurate.</p>\n</div>\n</div>",
+   "points": 50.0,
+   "group": "h1_ag_projects",
+   "rubric": "h1_r_final",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "week": 9,
+   "kind": "module-project",
+   "grading_type": "points",
+   "submission_types": "online_upload"
+  }
+ ],
+ "quizzes": [],
+ "discussions": [
+  {
+   "id": "h1_d_forum",
+   "title": "Module 1 Forum: Conviction or Excuse?",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Module 1 Forum: Conviction or Excuse?</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 3 &middot; Module 1</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">10 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Graded discussion</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">One post, one reply</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Due in Week 4</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">In Act III, scene 3, Hamlet finds Claudius alone, defenseless, apparently at prayer, and does not kill him.</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">His stated reason: striking now would send the king&rsquo;s soul to heaven, which would be &ldquo;hire and salary, not revenge&rdquo; (Hamlet 3.3).</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Post and reply</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Post (by mid-week):</strong> Do you read Hamlet's reason as sincere conviction or as one more excuse to delay? Take a side. Quote the line you build your reading on (cite act and scene, like this: (Hamlet 3.3)), and explain in three to five sentences why the text supports your view. Consider the closing couplet, which tells the audience the prayer never truly rose, in your answer.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Reply (by end of week):</strong> Respond to one classmate who took a different side or leaned on a different line. Where does their evidence hold, and where would you push back?</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Guidance</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">This is a question careful readers have argued for centuries; there is no official answer. Your grade rests on how well the text supports your reading, not on which side you pick.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Anchor to a specific line. \"He is stalling\" is a hunch until the words back it.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;min-width:640px;margin:0;\"><thead><tr><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Level</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Post</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Reply</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">10</div><strong>Full</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Clear position, exact cited line, text-based reasoning that engages the couplet</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Engages a different reading and tests it against the text</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">6</div><strong>Partial</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Position without a cited line, or summary instead of argument</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Generic agreement, no textual engagement</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">0</div><strong>Missing</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">No post</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">No reply</td></tr></tbody></table></div><div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:12px 0 0 0;\"><strong>Total: 10 points.</strong></div>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "rubric": "h1_r_forum",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "week": 4,
+   "kind": "module-discussion",
+   "graded": true,
+   "require_initial_post": true,
+   "discussion_type": "threaded"
+  },
+  {
+   "id": "h1_d_pitch",
+   "title": "The Elsinore Stage: Pitch It",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">The Elsinore Stage: Pitch It</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 3 &middot; Module 1</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">10 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Graded discussion</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">One post, two replies</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Due in Week 7</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">You have chosen a gap in Hamlet to fill: a scene or soliloquy for a secondary character the play leaves silent at a key moment.</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Before you draft it, pitch it here the way you would pitch an idea to someone who has thirty seconds to listen.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Post</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\"><strong>Post (by mid-week), your elevator pitch: 3 to 5 sentences.</strong></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">Who is your character, and where exactly does your scene sit in the play (which act, which gap)?</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">What does this character want in this moment that the play never lets them say?</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\">What is one specific line, image, or piece of blank verse you already have, or plan to write?</td></tr></tbody></table>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">An elevator pitch is short on purpose. If your post runs long, you have not found the core of the idea yet.</div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">You may instead record your elevator pitch (30 to 60 seconds) and post the link or file with a caption, rather than typing it. Either format meets the same rubric.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Reply</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\"><strong>Reply (by end of week) to at least TWO classmates.</strong> For each, name one specific thing that is working in their pitch, and ask one honest question that would help them before they draft: a place the scene might contradict the play, a chance to sharpen the character&rsquo;s want, or a line that could be stronger.</div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Feedback is not praise. \"I like it\" does not help a classmate; \"Your Reynaldo scene could open right after Polonius sends him off in 2.1, since that's the last time he's on stage\" does.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">You are not co-writing anyone's scene. Every Elsinore Stage submission stays a solo piece; this discussion only trades feedback before the draft.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;min-width:640px;margin:0;\"><thead><tr><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Level</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Post</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Replies</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">10</div><strong>Full</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Names character, act/scene gap, want, and at least one concrete line/image</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Two replies, each naming something specific and asking a real question</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">6</div><strong>Partial</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Pitch is vague on the gap or the want, or has no concrete detail</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Only one reply, or replies are generic (\"sounds cool\")</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">0</div><strong>Missing</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">No post</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">No replies</td></tr></tbody></table></div><div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:12px 0 0 0;\"><strong>Total: 10 points.</strong></div>",
+   "points": 10.0,
+   "group": "h1_ag_homework",
+   "rubric": "h1_r_pitch",
+   "rubric_use_for_grading": true,
+   "published": true,
+   "week": 7,
+   "kind": "module-discussion",
+   "graded": true,
+   "require_initial_post": true,
+   "discussion_type": "threaded"
+  }
+ ],
+ "files": [],
+ "modules": [
+  {
+   "id": "h1_m_w1",
+   "title": "Hamlet: Week 1",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "h1_a_w1_l1",
+     "week": 1,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_w1_l2",
+     "week": 1,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_w1_l3",
+     "week": 1,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_w1_l4",
+     "week": 1,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "h1_m_w2",
+   "title": "Hamlet: Week 2",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "h1_a_w2_l1",
+     "week": 2,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_w2_l2",
+     "week": 2,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_w2_l3",
+     "week": 2,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_w2_l4",
+     "week": 2,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "h1_m_w3",
+   "title": "Hamlet: Week 3",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "h1_a_w3_l1",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_w3_l2",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_w3_l3",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_w3_l4",
+     "week": 3,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "h1_m_w4",
+   "title": "Hamlet: Week 4",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "h1_a_w4_l1",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_w4_l2",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_w4_l3",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_w4_l4",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "discussion",
+     "ref": "h1_d_forum",
+     "week": 4
+    }
+   ]
+  },
+  {
+   "id": "h1_m_w5",
+   "title": "Hamlet: Week 5",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "h1_a_w5_l1",
+     "week": 5,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_w5_l2",
+     "week": 5,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_w5_l3",
+     "week": 5,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_w5_l4",
+     "week": 5,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "h1_m_w6",
+   "title": "Hamlet: Week 6",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "h1_a_w6_l1",
+     "week": 6,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_w6_l2",
+     "week": 6,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_w6_l3",
+     "week": 6,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_w6_l4",
+     "week": 6,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "h1_m_w7",
+   "title": "Hamlet: Week 7",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "h1_a_w7_l1",
+     "week": 7,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_w7_l2",
+     "week": 7,
+     "completion": "must_submit"
+    },
+    {
+     "type": "discussion",
+     "ref": "h1_d_pitch",
+     "week": 7
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_recitation",
+     "week": 7
+    }
+   ]
+  },
+  {
+   "id": "h1_m_w8",
+   "title": "Hamlet: Week 8",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "h1_a_w8_l1",
+     "week": 8,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_qrc",
+     "week": 8
+    }
+   ]
+  },
+  {
+   "id": "h1_m_w9",
+   "title": "Hamlet: Week 9",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "h1_a_w9_l1",
+     "week": 9,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "h1_a_final",
+     "week": 9
+    }
+   ]
+  }
+ ],
+ "source": {
+  "note": "Built by _src/kit/make_kit_spec.py from OneDrive 11th Grade ELA / 03_Development / \"Module 1 - Hamlet_Sparkle\": logistics.json (28 lessons, order and weeks), week.json files (titles), and _src/canvas/ (setup notes and rendered pages). Lessons are served from https://optimaondemand.github.io/hs-english-3/module-1-hamlet-sparkle/ (deployed 2026-12-28). 28 lessons x 10 + Forum 10 + Pitch 10 (Homework and Completion, 300, weight 60) + Recitation 20 + Quarterly Reading Check 20 + Final 50 (Projects and Assessments, 90, weight 40) = 390 points. Rubric level points follow _src/canvas/levels.py: Proficient = 80% and Partial/Developing = half of the criterion."
+ }
+}
