@@ -94,11 +94,12 @@ destination Canvas needs the tool installed; the cartridge carries the link, not
 Teachers who see `Invalid Nonce`, a login timeout or "already logged in" on first launch
 should hard-refresh the page; those come from the tool's session handling, not the kit.
 
-**quizzes** `[{id, title, description, quiz_type, points, allowed_attempts, shuffle_answers,
+**quizzes** `[{id, title, description, quiz_type, points, allowed_attempts, time_limit, shuffle_answers,
 show_correct_answers, group, published, due_at, unlock_at, lock_at, week, kind, questions}]`.
 `quiz_type` is `assignment` (graded), `practice_quiz`, `graded_survey` or `survey` `grading_type` (default `points`; `pass_fail` = complete/incomplete) applies to the assignment Canvas creates for an `assignment` or `graded_survey` quiz.
 (ungraded; the intro/outro pattern). `allowed_attempts: -1` means unlimited. `points`
-may be omitted; the build sums the questions.
+may be omitted; the build sums the questions. `time_limit` is in minutes;
+leave it out for no limit.
 
 Question: `{type, text, points, answers: [{text, correct, feedback}], feedback_correct,
 feedback_incorrect, feedback_general}` with `type` one of `multiple_choice`, `true_false`,

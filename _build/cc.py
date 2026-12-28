@@ -21,7 +21,7 @@ Spec (a dict, usually loaded from JSON):
                    "external_tool_custom", "resource_link_lookup_uuid",
                    "lti_title", "lti_description", "external_tool_new_tab"}],
   "quizzes": [{"id", "title", "description", "quiz_type", "points", "grading_type",
-               "allowed_attempts", "shuffle_answers", "show_correct_answers",
+               "allowed_attempts", "time_limit", "shuffle_answers", "show_correct_answers",
                "group", "published", "questions": [QUESTION]}],
   "discussions": [{"id", "title", "html", "graded", "points", "group",
                    "published", "require_initial_post"}],
@@ -680,6 +680,8 @@ class Cartridge:
                        attempts, b(state == 'published'), assignment_block,
                        ('  <assignment_group_identifierref>%s</assignment_group_identifierref>\n' % self.group_ref(q.get('group'), 'quiz %s' % q['id']))
                        if qtype in ('assignment', 'graded_survey') else ''))
+            if q.get('time_limit'):   # minutes; absent = no limit, and the file is byte-identical to before
+                meta = meta.replace('  <disable_timer_autosubmission>', '  <time_limit>%d</time_limit>\n  <disable_timer_autosubmission>' % int(q['time_limit']), 1)
             self.add('%s/assessment_qti.xml' % g, cc_qti)
             self.add('%s/assessment_meta.xml' % g, meta)
             self.add('non_cc_assessments/%s.xml.qti' % g, canvas_qti)
