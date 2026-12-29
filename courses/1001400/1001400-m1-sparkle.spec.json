@@ -1,0 +1,1238 @@
+{
+ "course": {
+  "title": "English 4 · Ancient Wisdom (Sparkle)",
+  "code": "1001400",
+  "default_view": "wiki",
+  "weighted": true
+ },
+ "assignment_groups": [
+  {
+   "id": "aw_ag_homework",
+   "title": "Homework and Completion",
+   "weight": 60
+  },
+  {
+   "id": "aw_ag_projects",
+   "title": "Projects and Assessments",
+   "weight": 40
+  }
+ ],
+ "rubrics": [
+  {
+   "id": "aw_r_recorded_reading",
+   "title": "Recorded Reading & Reflection: Module 1 Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Set-up and context",
+     "long_description": "Names where the passage comes from, and says accurately who is speaking and what has led to this moment.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Names where the passage comes from, and says accurately who is speaking and what has led to this moment.",
+       "points": 4.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Location named, but the set-up is vague or describes the wrong moment.",
+       "points": 2.0
+      },
+      {
+       "description": "None",
+       "long_description": "No set-up.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Accuracy of reading",
+     "long_description": "Reads the passage as written. Unfamiliar words and names are attempted and clear.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Reads the passage as written. Unfamiliar words and names are attempted and clear.",
+       "points": 4.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Frequent misreadings, or lines skipped.",
+       "points": 2.0
+      },
+      {
+       "description": "None",
+       "long_description": "Passage not read, or far under length.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "Pace, volume, and expression",
+     "long_description": "Steady pace a listener can follow. Audible throughout. Phrasing and emphasis match what the sentence means.",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Steady pace a listener can follow. Audible throughout. Phrasing and emphasis match what the sentence means.",
+       "points": 6.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Rushed, flat, or hard to hear in places.",
+       "points": 3.0
+      },
+      {
+       "description": "None",
+       "long_description": "Inaudible or unintelligible.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "The response",
+     "long_description": "Completes the chosen angle and points at something specific in the passage just read.",
+     "points": 5.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Completes the chosen angle and points at something specific in the passage just read.",
+       "points": 5.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Starts the angle but stays general, or answers only part of it.",
+       "points": 3.0
+      },
+      {
+       "description": "None",
+       "long_description": "No response after the reading.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "The reply",
+     "long_description": "Says the reader’s point back accurately, names one thing the reader’s voice or words did to a listener, and asks a question the recording raises. Fair throughout.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Says the reader’s point back accurately, names one thing the reader’s voice or words did to a listener, and asks a question the recording raises. Fair throughout.",
+       "points": 4.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Replies in general terms: praise or agreement with nothing exact from the recording, or no question.",
+       "points": 2.0
+      },
+      {
+       "description": "None",
+       "long_description": "No reply.",
+       "points": 0.0
+      }
+     ]
+    },
+    {
+     "description": "The answer",
+     "long_description": "Answers the listener’s question directly and points at words from the passage.",
+     "points": 2.0,
+     "ratings": [
+      {
+       "description": "Full credit",
+       "long_description": "Answers the listener’s question directly and points at words from the passage.",
+       "points": 2.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Replies to the listener without answering the question.",
+       "points": 1.0
+      },
+      {
+       "description": "None",
+       "long_description": "No answer.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aw_r_forum",
+   "title": "Module 1 Forum: Doing and Letting Go Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Post and reply",
+     "long_description": "Post: A clear position on doing and letting go, with at least one exact quotation, cited, that the post explains. Reply: States the classmate’s view fairly, then answers it.",
+     "points": 10.0,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "Post: A clear position on doing and letting go, with at least one exact quotation, cited, that the post explains. Reply: States the classmate’s view fairly, then answers it.",
+       "points": 10.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Post: No clear position, or the quotation is missing, uncited or left unexplained. Reply: Answers without first stating the classmate’s view, or only agrees.",
+       "points": 6.0
+      },
+      {
+       "description": "Missing",
+       "long_description": "Post: No post. Reply: No reply.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aw_r_recitation",
+   "title": "Quarter 1 Recitation: Ancient Words, Your Voice Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Accuracy",
+     "long_description": "Recited from memory, faithful to the text; a small slip recovered gracefully is fine.",
+     "points": 8.0,
+     "ratings": [
+      {
+       "description": "What excellent looks like",
+       "long_description": "Recited from memory, faithful to the text; a small slip recovered gracefully is fine.",
+       "points": 8.0
+      }
+     ]
+    },
+    {
+     "description": "Delivery",
+     "long_description": "Pace, pauses, and emphasis show you understand what the words mean, not just their order.",
+     "points": 8.0,
+     "ratings": [
+      {
+       "description": "What excellent looks like",
+       "long_description": "Pace, pauses, and emphasis show you understand what the words mean, not just their order.",
+       "points": 8.0
+      }
+     ]
+    },
+    {
+     "description": "Completion",
+     "long_description": "The whole passage, submitted on time, audible and clear.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "What excellent looks like",
+       "long_description": "The whole passage, submitted on time, audible and clear.",
+       "points": 4.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aw_r_studio_brief",
+   "title": "Senior Studios: The Audience & Problem Brief Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Audience fit",
+     "long_description": "The investors are specific and believable; the brief shows you know what they value and doubt.",
+     "points": 7.0,
+     "ratings": [
+      {
+       "description": "What excellent looks like",
+       "long_description": "The investors are specific and believable; the brief shows you know what they value and doubt.",
+       "points": 7.0
+      }
+     ]
+    },
+    {
+     "description": "Persuasion",
+     "long_description": "The problem feels real and urgent; the evidence is verified, sourced, and actually supports the claim.",
+     "points": 7.0,
+     "ratings": [
+      {
+       "description": "What excellent looks like",
+       "long_description": "The problem feels real and urgent; the evidence is verified, sourced, and actually supports the claim.",
+       "points": 7.0
+      }
+     ]
+    },
+    {
+     "description": "Structure",
+     "long_description": "Three clear sections in order; each sentence earns its place.",
+     "points": 5.0,
+     "ratings": [
+      {
+       "description": "What excellent looks like",
+       "long_description": "Three clear sections in order; each sentence earns its place.",
+       "points": 5.0
+      }
+     ]
+    },
+    {
+     "description": "Polish & precision",
+     "long_description": "Clean conventions, exact word choices, correct file name and submission.",
+     "points": 6.0,
+     "ratings": [
+      {
+       "description": "What excellent looks like",
+       "long_description": "Clean conventions, exact word choices, correct file name and submission.",
+       "points": 6.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aw_r_essay",
+   "title": "Module 1 Synthesis Essay Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Thesis & Position",
+     "long_description": "A clear, arguable, specific answer sustained throughout.",
+     "points": 20.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "A clear, arguable, specific answer sustained throughout.",
+       "points": 20.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "A clear position, but general or drifts at points.",
+       "points": 16.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "No clear thesis; mostly summary.",
+       "points": 10.0
+      }
+     ]
+    },
+    {
+     "description": "Synthesis & Evidence",
+     "long_description": "4+ traditions woven by idea; quotes integrated, accurate, and explained.",
+     "points": 25.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "4+ traditions woven by idea; quotes integrated, accurate, and explained.",
+       "points": 25.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Several traditions used; some quotes under-explained or text-by-text.",
+       "points": 20.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Few sources; quotes dropped in or missing.",
+       "points": 13.0
+      }
+     ]
+    },
+    {
+     "description": "Counterargument",
+     "long_description": "Opposing view stated at full strength, then answered convincingly.",
+     "points": 15.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Opposing view stated at full strength, then answered convincingly.",
+       "points": 15.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Objection named; response thin.",
+       "points": 12.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Objection missing or strawman.",
+       "points": 8.0
+      }
+     ]
+    },
+    {
+     "description": "Organization & Coherence",
+     "long_description": "Logical structure; each paragraph advances the thesis; smooth transitions.",
+     "points": 20.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Logical structure; each paragraph advances the thesis; smooth transitions.",
+       "points": 20.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Mostly organized; some paragraphs loosely connected.",
+       "points": 16.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Disorganized; hard to follow.",
+       "points": 10.0
+      }
+     ]
+    },
+    {
+     "description": "Style, Conventions & Submission",
+     "long_description": "Precise prose; quarter’s grammar applied well; clean; named and submitted right.",
+     "points": 20.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Precise prose; quarter’s grammar applied well; clean; named and submitted right.",
+       "points": 20.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Minor errors; submission mostly right.",
+       "points": 16.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Frequent errors; naming/length off.",
+       "points": 10.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "id": "aw_p_start_here",
+   "title": "Start Here: The Enduring Quest",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Start Here: The Enduring Quest</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 4 &middot; Your year, in one page</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">Read Me First</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">0 points</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Senior year asks the largest questions there are. This course gives you a year to answer them in your own voice.</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">What this year is about</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">This course returns to the oldest motif in literature, the quest, and asks the questions every quest is really about: What endures when everything else falls away? What does it mean to be human? How do we flourish? You will put those questions to some of the most demanding texts ever written, from the Bhagavad Gita and the Book of Psalms to Frankenstein, Nietzsche, Kafka, and Tolkien. None of them agree with each other. By the end of the year, the position that matters is yours.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">The year at a glance</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Quarter 1</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>Ancient Wisdom</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Seven traditions on how to live: the Bhagavad Gita, the Bible, the Confucian Analects, Buddhist parables, the Qur&rsquo;an, Plato, and Aristotle.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Quarter 2</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>The Creature and the Creator</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Mary Shelley&rsquo;s Frankenstein, then Nietzsche&rsquo;s challenge: who decides what is good?</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Quarter 3</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>What We Become</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Kafka&rsquo;s The Metamorphosis, stories by Mansfield and Joyce, Emerson, Marcus Aurelius, and poems by Herbert, Blake, and Dickinson.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Quarter 4</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>The Fellowship of the Ring</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Tolkien&rsquo;s The Fellowship of the Ring.</div></div></div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How each week works</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Four lessons a week: two readings, the Writer&rsquo;s Desk, and a fourth that brings the week together.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Each lesson is its own assignment. Do the work on the page, save its PDF and turn it in.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Running all year</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Senior Studios:</strong> you build one approved app concept into The Pitch, a Shark Tank-style investor pitch. It is required and graded.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Independent reading:</strong> one book you choose, each quarter, at your own pace.</td></tr></tbody></table>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:20px 28px 10px 28px;margin:4px 0 18px 0;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 12px 0;\"><tbody><tr><td style=\"width:52px;min-width:52px;color:#C8706A;font-size:46px;line-height:1;vertical-align:top;\">&ldquo;</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Where the year begins</strong></div><div style=\"font-size:13px;color:#0F5560;line-height:1.5;\">The Bhagavad Gita. You will meet these lines again in Week 1.</div></td></tr></tbody></table><div style=\"font-size:17px;color:#1F2A2C;line-height:1.85;\"><p style=\"margin:0 0 12px 0;\">Never the spirit was born; the spirit shall cease to be never;<br />\nNever was time it was not; End and Beginning are dreams!</p></div><div style=\"font-size:12px;color:#5C5648;line-height:1.5;margin:0 0 10px 0;overflow-wrap:anywhere;word-break:break-word;\">(Bhagavad Gita, ch. 2) &middot; The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata), translated by Sir Edwin Arnold, Truslove, Hanson &amp; Comba, 1900, Project Gutenberg #2388, https://www.gutenberg.org/ebooks/2388. Public domain.</div></div>",
+   "published": true
+  },
+  {
+   "id": "aw_p_studios_briefing",
+   "title": "Senior Studios Briefing: The Pitch",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Senior Studios Briefing: The Pitch</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 4 &middot; Start Here &middot; Senior Studios</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">Required, all year</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">About 30 minutes a week</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">0 points</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">One approved idea. Four courses. In English, you learn to sell it to a room.</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">What Senior Studios is</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Before senior year begins, every Optima senior proposes an app concept to school leadership and gets it approved. That approval happens outside of any course, so no class time is spent inventing the idea or asking permission. You arrive with an approved concept and carry the same concept into whichever core courses you take. Each course turns it into a different professional artifact:</div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">English</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>A Shark Tank-style investor pitch</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Rhetoric, narrative, delivery</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">History</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>Market &amp; Ethics Report</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Research, responsible innovation</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Science</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>Technical Design Doc</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">How the app works, and its limits</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Math</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>Financial &amp; Feasibility Model</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">The numbers behind the idea</div></div></div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Every stream stands alone. If English is your only Studios course, you will finish a complete pitch and lose nothing. If you take several, the streams share research and your artifacts collect in one Portfolio you carry out of Optima.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">What you deliver in English</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">By the end of Quarter 4: a six-slide deck built in PowerPoint, a delivered pitch of about three minutes, and prepared answers to the questions a panel of investors (the &ldquo;sharks&rdquo;) would ask. The deck follows a standard sequence you will learn and then adapt to your own app:</div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">1</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>The Hook</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Thirty seconds that earn attention</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">2</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>The Problem</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Who has it, how real, how widespread</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">3</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>The App</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">One plain sentence, no jargon</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">4</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>Why It Works</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Evidence a non-specialist can follow</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">5</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>The Story</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">One user, before and after</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">6</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>The Ask</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">What you want, what they get</div></div></div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How it is built: one graded step per quarter</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">You do not build a pitch in a week. Each quarter has one graded Studio assignment that feeds the final; each week gives it about thirty minutes, carved out of your existing course time, not added on top.</div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><thead><tr><th style=\"padding:0 0 8px 0;font-size:12.5px;color:#5C5648;text-align:left;border-bottom:2px solid #0F5560;\">Quarter</th><th style=\"padding:0 0 8px 0;font-size:12.5px;color:#5C5648;text-align:left;border-bottom:2px solid #0F5560;\">Graded step</th></tr></thead><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 14px 12px 0;border-bottom:1px solid #E2D6BA;\">Q1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\"><strong>Audience &amp; Problem Brief.</strong> Name your investors, state the problem your app answers, and prove the problem is real. Due at the end of Module 1.</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 14px 12px 0;border-bottom:1px solid #E2D6BA;\">Q2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\"><strong>Pitch Deck Draft.</strong> Build the six-slide deck in PowerPoint and map your persuasive appeals to each slide.</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 14px 12px 0;border-bottom:1px solid #E2D6BA;\">Q3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\"><strong>Delivery Run.</strong> Rehearse and record the pitch; self-assess pace and presence.</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 14px 12px 0;border-bottom:1px solid #E2D6BA;\">Q4</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\"><strong>The Final Pitch.</strong> Deliver the deck, the pitch, and the Q&amp;A. Stored in your Portfolio.</td></tr></tbody></table>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">This semester covers Q1 and Q2. Reading, discussion, and weekly craft work support these steps but are not extra Studio assignments.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">The tools you will use</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>PowerPoint (Microsoft 365):</strong> the six-slide deck lives here.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Studio Notebook:</strong> a Word document named ENG4_SeniorStudios_LastName.docx in a OneDrive folder named English IV Senior Studios. It holds your app concept, your research and your drafts all year.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Canvas:</strong> where every Studio assignment is submitted.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How it is graded: one running rubric</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Every Studio assignment this year is judged on the same five criteria, so the final pitch is graded on skills you have practiced all year, not on a single performance:</div>\n<div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">01 Persuasion</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">02 Structure</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">03 Audience fit</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">04 Delivery (from Q3 on)</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">05 Polish &amp; precision</span></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">It takes courage to present to a panel, honesty to make only claims you can defend, and perseverance to revise one piece of work for a year. That is the point.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Where English ends and the other streams begin</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">English grades how well the case is made: argument, story, audience, and delivery. Whether the numbers hold is Math&rsquo;s stream; how the app actually works is Science&rsquo;s; the market and its ethics are History&rsquo;s. If English is your only stream, make basic, good-faith claims in those areas; you are scored on persuasion, not on the accuracy of the finance. If you are in those courses too, you may reuse your own shared research, as long as each course&rsquo;s submission does its own discipline&rsquo;s work.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">If you do not have an approved concept yet</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">If you enrolled mid-year or your concept has not been approved yet, message your teacher this week. They will connect you with the approval process. In the meantime, keep up with the weekly Studio steps using a working idea; everything you build transfers once your concept is approved.</div>",
+   "published": true
+  }
+ ],
+ "assignments": [
+  {
+   "id": "aw_a_w1_l1",
+   "title": "The Pause Before the Battle",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w1-lesson1-the-pause-before-the-battle.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w1_l2",
+   "title": "Act, and Let Go",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w1-lesson2-act-and-let-go.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w1_l3",
+   "title": "The Writer's Desk (Week 1)",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w1-lesson3-writers-desk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w1_l4",
+   "title": "The Steadfast Soul",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w1-lesson4-the-steadfast-soul.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w2_l1",
+   "title": "In the Beginning",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w2-lesson1-in-the-beginning.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w2_l2",
+   "title": "The Blessed Life",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w2-lesson2-the-blessed-life.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w2_l3",
+   "title": "The Writer's Desk (Week 2)",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w2-lesson3-writers-desk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w2_l4",
+   "title": "The Word, the Shepherd, and Hope",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w2-lesson4-the-word-the-shepherd-and-hope.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w3_l1",
+   "title": "Learning and the Examined Self",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w3-lesson1-learning-and-the-examined-self.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w3_l2",
+   "title": "The True Gentleman",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w3-lesson2-the-true-gentleman.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w3_l3",
+   "title": "The Writer's Desk (Week 3)",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w3-lesson3-writers-desk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w3_l4",
+   "title": "Virtue Among Neighbors",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w3-lesson4-virtue-among-neighbors.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w4_l1",
+   "title": "The Grateful Elephant",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w4-lesson1-the-grateful-elephant.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w4_l2",
+   "title": "The Blind Men and the Elephant",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w4-lesson2-the-blind-men-and-the-elephant.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w4_l3",
+   "title": "The Writer's Desk (Week 4)",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w4-lesson3-writers-desk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w4_l4",
+   "title": "Suffering, and the Scale of Grief",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w4-lesson4-the-scale-of-grief.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w5_l1",
+   "title": "The Opening",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w5-lesson1-the-opening.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w5_l2",
+   "title": "The Best of Forms, and the Lowest of the Low",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w5-lesson2-the-best-of-forms.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w5_l3",
+   "title": "The Writer's Desk (Week 5)",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w5-lesson3-writers-desk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w5_l4",
+   "title": "The Unity",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w5-lesson4-the-unity.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w6_l1",
+   "title": "The Ring of Gyges",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w6-lesson1-the-ring-of-gyges.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w6_l2",
+   "title": "The Allegory of the Cave",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w6-lesson2-the-allegory-of-the-cave.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w6_l3",
+   "title": "The Writer's Desk (Week 6)",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w6-lesson3-writers-desk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w6_l4",
+   "title": "The Return to the Cave",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w6-lesson4-the-return-to-the-cave.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w7_l1",
+   "title": "What Is Happiness For?",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w7-lesson1-what-is-happiness-for.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 7,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w7_l2",
+   "title": "We Become What We Repeatedly Do",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w7-lesson2-we-become-what-we-repeatedly-do.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 7,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w7_l3",
+   "title": "The Writer's Desk (Week 7)",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w7-lesson3-writers-desk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 7,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w7_l4",
+   "title": "The Highest Activity",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w7-lesson4-the-highest-activity.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 7,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w8_l1",
+   "title": "Seven Answers",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w8-lesson1-seven-answers.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 8,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w8_l2",
+   "title": "From Notes to Thesis",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w8-lesson2-from-notes-to-thesis.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 8,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w8_l3",
+   "title": "Structure and Evidence",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w8-lesson3-structure-and-evidence.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 8,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_w8_l4",
+   "title": "Revise and Submit",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/w8-lesson4-revise-and-submit.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 9,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "aw_a_recitation",
+   "title": "Quarter 1 Recitation: Ancient Words, Your Voice",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Quarter 1 Recitation: Ancient Words, Your Voice</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 4 &middot; Module 1 &middot; Recitation 1 of 4</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">20 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">Recorded recitation</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">audio or video, any device</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">Assigned in Week 6, due at the end of Week 7</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Choose one passage you have studied this quarter, learn it by heart, and record yourself reciting it.</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">For most of history, wisdom texts were carried in the memory and the voice, not on the page. Once each quarter you will do what readers did for millennia: take a passage into memory and give it back aloud. Each is one you have already met in a lesson this quarter, so learning it deepens work you have already done.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">What to do</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Choose and learn your passage.</strong> Read it aloud several times a day across the two weeks; memory comes from repetition, not cramming.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Practice aloud, ungraded.</strong> Before you record for real, do at least one full practice run and notice where you rush or flatten. The passage has a shape; let the pauses and emphases show you found it.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Record and submit.</strong> Record yourself reciting from memory, audio or video, on any device (your phone, your computer). One take you are proud of is enough.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Choose one passage</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:20px 28px 10px 28px;margin:4px 0 18px 0;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 12px 0;\"><tbody><tr><td style=\"width:52px;min-width:52px;color:#C8706A;font-size:46px;line-height:1;vertical-align:top;\">1</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Psalm 23</strong></div><div style=\"font-size:13px;color:#0F5560;line-height:1.5;\">From Week 2. The verse numbers are not recited.</div></td></tr></tbody></table><div style=\"font-size:17px;color:#1F2A2C;line-height:1.85;\"><p style=\"margin:0 0 12px 0;\">23:1 The LORD is my shepherd; I shall not want.</p><p style=\"margin:0 0 12px 0;\">23:2 He maketh me to lie down in green pastures: he leadeth me beside the still waters.</p><p style=\"margin:0 0 12px 0;\">23:3 He restoreth my soul: he leadeth me in the paths of righteousness for his name&rsquo;s sake.</p><p style=\"margin:0 0 12px 0;\">23:4 Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.</p><p style=\"margin:0 0 12px 0;\">23:5 Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over.</p><p style=\"margin:0 0 12px 0;\">23:6 Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever.</p></div><div style=\"font-size:12px;color:#5C5648;line-height:1.5;margin:0 0 10px 0;overflow-wrap:anywhere;word-break:break-word;\">(Ps. 23) &middot; The King James Version of the Bible, Project Gutenberg #10, https://www.gutenberg.org/ebooks/10. Public domain.</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:20px 28px 10px 28px;margin:4px 0 18px 0;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 12px 0;\"><tbody><tr><td style=\"width:52px;min-width:52px;color:#C8706A;font-size:46px;line-height:1;vertical-align:top;\">2</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>&ldquo;Never the spirit was born&rdquo;</strong></div><div style=\"font-size:13px;color:#0F5560;line-height:1.5;\">The Bhagavad Gita, from Week 1.</div></td></tr></tbody></table><div style=\"font-size:17px;color:#1F2A2C;line-height:1.85;\"><p style=\"margin:0 0 12px 0;\">Never the spirit was born; the spirit shall cease to be never;<br />\nNever was time it was not; End and Beginning are dreams!<br />\nBirthless and deathless and changeless remaineth the spirit for ever;<br />\nDeath hath not touched it at all, dead though the house of it seems!</p><p style=\"margin:0 0 12px 0;\">Who knoweth it exhaustless, self-sustained,<br />\nImmortal, indestructible,--shall such<br />\nSay, \"I have killed a man, or caused to kill?\"</p><p style=\"margin:0 0 12px 0;\">Nay, but as when one layeth<br />\nHis worn-out robes away,<br />\nAnd taking new ones, sayeth,<br />\n\"These will I wear to-day!\"</p></div><div style=\"font-size:12px;color:#5C5648;line-height:1.5;margin:0 0 10px 0;overflow-wrap:anywhere;word-break:break-word;\">(Bhagavad Gita, ch. 2) &middot; The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata), translated by Sir Edwin Arnold, Truslove, Hanson &amp; Comba, 1900, Project Gutenberg #2388, https://www.gutenberg.org/ebooks/2388. Public domain.</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:20px 28px 10px 28px;margin:4px 0 18px 0;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 12px 0;\"><tbody><tr><td style=\"width:52px;min-width:52px;color:#C8706A;font-size:46px;line-height:1;vertical-align:top;\">3</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>&ldquo;At fifteen, my mind was bent on learning&rdquo;</strong></div><div style=\"font-size:13px;color:#0F5560;line-height:1.5;\">The Confucian Analects, from Week 3.</div></td></tr></tbody></table><div style=\"font-size:17px;color:#1F2A2C;line-height:1.85;\"><p style=\"margin:0 0 12px 0;\">At fifteen, my mind was bent on learning. At thirty, I stood firm. At forty, I was free from delusions. At fifty, I understood the laws of Providence. At sixty, my ears were attentive to the truth. At seventy, I could follow the promptings of my heart without overstepping the mean.</p></div><div style=\"font-size:12px;color:#5C5648;line-height:1.5;margin:0 0 10px 0;overflow-wrap:anywhere;word-break:break-word;\">(Confucius, Analects) &middot; The Sayings of Confucius, translated by Lionel Giles, E. P. Dutton and Company, 1910, Project Gutenberg #46389, https://www.gutenberg.org/ebooks/46389. Public domain.</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><thead><tr><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Criterion</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">What excellent looks like</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">8</div><strong>Accuracy</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Recited from memory, faithful to the text; a small slip recovered gracefully is fine.</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">8</div><strong>Delivery</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Pace, pauses, and emphasis show you understand what the words mean, not just their order.</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">4</div><strong>Completion</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">The whole passage, submitted on time, audible and clear.</td></tr></tbody></table></div><div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:12px 0 0 0;\"><strong>Total: 20 points</strong></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How to submit</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Upload your recording (audio or video file) to this Canvas assignment.</div></div>\n<div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">LastName_ENG4_Q1_Recitation with your file&rsquo;s extension</span></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Keep a copy in your Module 1 folder in OneDrive.</div>",
+   "points": 20.0,
+   "group": "aw_ag_projects",
+   "published": true,
+   "week": 6,
+   "kind": "recitation",
+   "rubric": "aw_r_recitation",
+   "rubric_use_for_grading": true,
+   "grading_type": "points",
+   "submission_types": "media_recording,online_upload"
+  },
+  {
+   "id": "aw_a_studio_brief",
+   "title": "Senior Studios: The Audience & Problem Brief",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Senior Studios: The Audience &amp; Problem Brief</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 4 &middot; Module 1 &middot; Senior Studios</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">25 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">Studio Step 1 of 4</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">400&ndash;600 words</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">Due in Week 8</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Before you can pitch anything, you have to know who is in the room and what problem you are solving.</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">What you&rsquo;ll make, start to finish</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Open</strong> your Studio Notebook</td></tr></tbody></table></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Research</strong> investors &amp; the problem</td></tr></tbody></table></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Draft</strong> the three sections</td></tr></tbody></table></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">4</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Save &amp; name</strong> the Word file</td></tr></tbody></table></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">5</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Submit</strong> in Canvas</td></tr></tbody></table></div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Your Studio Notebook is a Word document named ENG4_SeniorStudios_LastName.docx in your English IV Senior Studios folder. If you have not made it yet, make it now.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">What this is</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">The first graded step toward your final pitch. All quarter you have spent seven weeks asking how a person ought to live; a pitch asks a smaller version of the same question: <strong>whose life does your app make better, and who needs to be convinced?</strong> In one short Word document, you will name your investor audience, make the case that the problem your app answers is real, and connect the two. Everything you write here becomes Slide 2 of your deck next quarter.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">The three sections</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>The Investors.</strong> Who are the &ldquo;sharks&rdquo; for an app like yours? Describe your target audience of investors: what kinds of people or organizations fund apps in your area, what they value, and what they are skeptical of. Be specific enough that a reader could pick your investors out of a crowd.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>The Problem.</strong> State the problem your app answers: who has it, how real it is, and how widespread. A real problem is specific, has real people attached, and is unmet or badly met by what exists now. Support it with <strong>at least two pieces of evidence you have verified yourself</strong> (a statistic, a named source, or a concrete observed example), and say where each comes from.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Why This, Why You.</strong> Your app in one plain sentence, and two or three sentences on why this problem is worth your year. If a thinker you studied this quarter sharpens the case (what we owe others, what a good life requires), use the connection; do not force it.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Pressure-test your draft</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Alone, or with one trusted reader, answer these in writing. Then decide what to change.</div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Which claim in your problem statement would a skeptical investor call the weakest?</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">What would that investor say people already use for this, and why is it not enough?</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Which piece of your evidence would the investor check first, and what would the check find?</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Success criteria</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>Audience</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">A specific investor audience, described by what it values and doubts, not just named.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>Problem</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">A problem statement with real people attached and at least two verified pieces of evidence, sources named.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>App</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Your app in one plain sentence a non-specialist would understand.</div></div></div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><thead><tr><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Criterion</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">What excellent looks like</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">7</div><strong>Audience fit</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">The investors are specific and believable; the brief shows you know what they value and doubt.</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">7</div><strong>Persuasion</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">The problem feels real and urgent; the evidence is verified, sourced, and actually supports the claim.</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">5</div><strong>Structure</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Three clear sections in order; each sentence earns its place.</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">6</div><strong>Polish &amp; precision</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Clean conventions, exact word choices, correct file name and submission.</td></tr></tbody></table></div><div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:12px 0 0 0;\"><strong>Total: 25 points</strong></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">The same criteria follow you to the final pitch. Delivery joins the rubric in Quarter 3, when you start speaking.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How to submit</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Write in <strong>Microsoft Word</strong>. Save the file in your <strong>English IV Senior Studios</strong> folder in OneDrive. Then submit the file to this Canvas assignment.</div></div>\n<div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">LastName_ENG4_Q1_AudienceProblemBrief.docx</span></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">M365 Skill You&rsquo;re Practicing: consistent professional file naming and folder organization (OneDrive).</div>",
+   "points": 25.0,
+   "group": "aw_ag_projects",
+   "published": true,
+   "week": 8,
+   "kind": "studio",
+   "rubric": "aw_r_studio_brief",
+   "rubric_use_for_grading": true,
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "docx"
+  },
+  {
+   "id": "aw_a_essay",
+   "title": "Module 1 Synthesis Essay",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Module 1 Synthesis Essay</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 4 &middot; Module 1 &middot; How Ought a Person to Live?</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">100 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">~900&ndash;1,200 words</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">Formal essay</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">Draft due in Week 8, final due in Week 9</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Drawing on the traditions of this module, argue your own answer to the question: <strong>how ought a person to live?</strong> Use the thinkers as evidence and as opposition, not as a checklist to summarize.</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">What this is</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">A formal synthesis essay in which you answer the module&rsquo;s central question with your own considered position, drawing on the seven traditions you have studied. This is the full-scale version of the paragraphs you have written at the Writer&rsquo;s Desk: claim, evidence from multiple sources, a fair answer to the strongest objection, sustained across a complete essay.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Requirements</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>A clear thesis.</strong> State your answer in the introduction as an arguable claim: the thesis you built.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>At least four of the seven traditions,</strong> genuinely synthesized: organized by idea, not one paragraph per text. Quote each one accurately and frame it in its own terms.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>At least three integrated quotations,</strong> each with a signal phrase, correct punctuation, a citation, and your own explanation. Copy quotes exactly from your evidence cards, your Writer&rsquo;s Desk paragraphs or the lesson readings. Cite each like this: (Ps. 23.4), (Bhagavad Gita, ch. 2), (Aristotle, Ethics, bk. 2).</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">4</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>A counterargument paragraph.</strong> State the strongest tradition or view against your thesis at full strength, then answer it.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">5</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Clean conventions.</strong> Put this quarter&rsquo;s grammar to work (semicolons and conjunctive adverbs to join ideas, colons to introduce quotations, correct quotation punctuation) and proofread.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Success criteria</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">An arguable thesis stated in the introduction.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Four or more traditions, organized by idea and quoted accurately.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Three or more integrated, explained quotations.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">A counterargument stated fairly and answered.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Clean conventions; ~900&ndash;1,200 words; correct file name and submission.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Draft, then final</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Week 8</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">submit a <strong>complete draft</strong>: full intro, body, and conclusion. The draft is graded for completion and gets you feedback.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Week 9</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">revise using that feedback and submit the <strong>final essay</strong> for the 100-point grade.</div></div></div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><thead><tr><th style=\"padding:7px 4px;font-size:11.5px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Criteria</th><th style=\"padding:7px 4px;font-size:11.5px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Excellent</th><th style=\"padding:7px 4px;font-size:11.5px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Proficient</th><th style=\"padding:7px 4px;font-size:11.5px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Developing</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:28px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">20</div><strong><span style=\"font-size:11px;\">Thesis &amp; Position</span></strong><br><span style=\"font-size:11px;color:#5C5648;\">points</span></td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">A clear, arguable, specific answer sustained throughout.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">A clear position, but general or drifts at points.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">No clear thesis; mostly summary.</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:28px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">25</div><strong><span style=\"font-size:11px;\">Synthesis &amp; Evidence</span></strong><br><span style=\"font-size:11px;color:#5C5648;\">points</span></td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">4+ traditions woven by idea; quotes integrated, accurate, and explained.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Several traditions used; some quotes under-explained or text-by-text.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Few sources; quotes dropped in or missing.</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:28px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">15</div><strong><span style=\"font-size:11px;\">Counterargument</span></strong><br><span style=\"font-size:11px;color:#5C5648;\">points</span></td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Opposing view stated at full strength, then answered convincingly.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Objection named; response thin.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Objection missing or strawman.</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:28px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">20</div><strong><span style=\"font-size:11px;\">Organization &amp; Coherence</span></strong><br><span style=\"font-size:11px;color:#5C5648;\">points</span></td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Logical structure; each paragraph advances the thesis; smooth transitions.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Mostly organized; some paragraphs loosely connected.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Disorganized; hard to follow.</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:28px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">20</div><strong><span style=\"font-size:11px;\">Style, Conventions &amp; Submission</span></strong><br><span style=\"font-size:11px;color:#5C5648;\">points</span></td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Precise prose; quarter&rsquo;s grammar applied well; clean; named and submitted right.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Minor errors; submission mostly right.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Frequent errors; naming/length off.</td></tr></tbody></table></div><div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:12px 0 0 0;\"><strong>Total: 100 pts</strong></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How to submit</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Write the essay in <strong>Microsoft Word</strong> and save it in your <strong>Module 1 folder</strong> in OneDrive.</div></div>\n<div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">LastName_ENG4_Q1_HowToLiveWell_Essay.docx</span></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Submit the <strong>draft</strong> here in Week 8 and the <strong>final</strong> version in Week 9. Keep both versions in your Module 1 folder so you can see how the essay grew. Before you revise, save a copy of the draft with _Draft added to the end of the file name.</td></tr></tbody></table>",
+   "points": 100.0,
+   "group": "aw_ag_projects",
+   "published": true,
+   "week": 8,
+   "kind": "module-project",
+   "rubric": "aw_r_essay",
+   "rubric_use_for_grading": true,
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "docx"
+  },
+  {
+   "id": "aw_a_irc",
+   "title": "Independent Reading Check: Quarter 1",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Independent Reading Check: Quarter 1</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 4 &middot; Module 1 &middot; Independent Reading</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">10 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">Completion</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">Choose in Week 1</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">Due at the end of Week 9</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Read one book you choose, each quarter, for the pleasure of it</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Alongside the works we study together, you keep a reading life of your own. This is meant to be enjoyable, not another heavy assignment, so the way you are held accountable is deliberately light.</div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">The strongest readers are people who read on their own, by choice, for years. This is your last year with a class supporting the habit; after graduation, your reading life is entirely your own. The menu below is the same approved list you have used in past years at Optima. The point is to finish each quarter having genuinely read and enjoyed something, not to be tested on it.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">The senior rule: no re-reads</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Because this list carries over from your earlier English courses, <strong>choose only titles you have not already read</strong>: not for independent reading in a past year, and not as a class text (for example, Fahrenheit 451 and Douglass&rsquo;s Narrative were English III study texts; skip them if you read them there). Four quarters, four new books. If you have genuinely exhausted a genre you love, propose a title of your own for quick teacher approval.</div>\n<div style=\"margin:0 0 4px 0;line-height:2.8;\"><a href=\"https://optimaondemand.github.io/optima-assets/optima-independent-reading.html\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;background:#0F5560;border-left:6px solid #C8706A;padding:9px 20px;margin:0 10px 0 0;color:#ffffff;font-size:15px;line-height:1.5;text-decoration:none;\">Open the book menu &#8599;</a></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How the quarter works</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Choose a book (Week 1).</strong> Pick one title from the menu that you have not read before, or propose your own for quick teacher approval.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Keep a one-line reading log (as you go).</strong> Keep a plain list and add a line whenever you read: the date, the pages or minutes, and one sentence of reaction. That is the whole log. Write your first line the day you start.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Share one short response.</strong> Near the end of the quarter, do one of the four below and submit it here. This is not an essay and is not graded like one.</td></tr></tbody></table>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\"><strong>Reading log, an example</strong></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Sep 9 &middot; 20 min &middot; Hooked already; the narrator is funnier than I expected.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Sep 12 &middot; 25 pp &middot; Slower here, but I want to know what she decides.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Sep 16 &middot; 30 min &middot; That twist changes how I read the first chapter.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Choose one response</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">1</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>Book talk</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">A two-to-three minute recording: what it is, one thing you loved, and who should read it.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">2</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>Recommendation letter</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">A short letter to a friend making the case for (or against) the book.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">3</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>Favorite passage</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Copy one passage you love and add a few sentences on why it stayed with you.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">4</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>Connection</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">One page linking your book to a Module 1 tradition (a shared theme, a mirrored choice).</div></div></div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\"><strong>Prefer talking?</strong> Book a three-minute conference with your teacher instead; same credit.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">What counts as complete</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>Response</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">One genuine response in any of the four formats (or a completed teacher conference).</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>Log</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Your reading log lines included, showing the book was actually read across the quarter.</div></div></div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How to submit</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Copy your log lines to the top of your document, or mention your reading rhythm at the start of your recording. A handful of honest one-liners is exactly right.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Written response:</strong> a Word document, saved in your Module 1 folder and submitted here.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Book talk:</strong> upload the audio or video file with the same name and your file&rsquo;s extension.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Conference:</strong> after it happens, submit one line here (&ldquo;conference completed with [teacher], [date]&rdquo;).</td></tr></tbody></table>\n<div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">LastName_ENG4_Q1_ReadingCheck.docx</span></div>",
+   "points": 10.0,
+   "group": "aw_ag_projects",
+   "published": true,
+   "week": 9,
+   "kind": "independent-reading-check",
+   "grading_type": "points",
+   "submission_types": "media_recording,online_upload,online_text_entry"
+  }
+ ],
+ "quizzes": [],
+ "discussions": [
+  {
+   "id": "aw_d_recorded_reading",
+   "title": "Recorded Reading & Reflection: Module 1",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Recorded Reading &amp; Reflection: Module 1</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 4 &middot; Module 1 &middot; The Listening Room</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">25 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">Graded discussion</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">One recording, one reply, one answer</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">Due in Week 4</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">The Listening Room. Each of these passages is told as words spoken to someone who is listening. A reader reads one aloud. A listener replies, and the reader answers.</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Step 1</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>Rehearse</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Choose a passage. Read it aloud twice before you record.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Step 2</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>Record</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Post one recording, 3 to 5 minutes.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Step 3</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>Reply</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Listen to one classmate&rsquo;s reading and reply.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Step 4</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>Answer</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Answer the question your listener asked.</div></div></div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Step 1 &middot; Rehearse</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Choose one of the three passages below.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Read it as written: no summarising, no skipping, no paraphrase.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Rehearse twice: first for the words that trip you, then for where the sentences breathe.</td></tr></tbody></table>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:20px 28px 10px 28px;margin:4px 0 18px 0;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 12px 0;\"><tbody><tr><td style=\"width:52px;min-width:52px;color:#C8706A;font-size:46px;line-height:1;vertical-align:top;\">1</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>The sage</strong></div><div style=\"font-size:13px;color:#0F5560;line-height:1.5;\">The Bhagavad Gita. One whole speech. 327 words.</div></td></tr></tbody></table><div style=\"font-size:17px;color:#1F2A2C;line-height:1.85;\"><p style=\"margin:0 0 12px 0;\">Krishna.<br />\nWhen one, O Pritha's Son!<br />\nAbandoning desires which shake the mind--<br />\nFinds in his soul full comfort for his soul,<br />\nHe hath attained the Yog--that man is such!<br />\nIn sorrows not dejected, and in joys<br />\nNot overjoyed; dwelling outside the stress<br />\nOf passion, fear, and anger; fixed in calms<br />\nOf lofty contemplation;--such an one<br />\nIs Muni, is the Sage, the true Recluse!<br />\nHe who to none and nowhere overbound<br />\nBy ties of flesh, takes evil things and good<br />\nNeither desponding nor exulting, such<br />\nBears wisdom's plainest mark! He who shall draw<br />\nAs the wise tortoise draws its four feet safe<br />\nUnder its shield, his five frail senses back<br />\nUnder the spirit's buckler from the world<br />\nWhich else assails them, such an one, my Prince!<br />\nHath wisdom's mark! Things that solicit sense<br />\nHold off from the self-governed; nay, it comes,<br />\nThe appetites of him who lives beyond<br />\nDepart,--aroused no more. Yet may it chance,<br />\nO Son of Kunti! that a governed mind<br />\nShall some time feel the sense-storms sweep, and wrest<br />\nStrong self-control by the roots. Let him regain<br />\nHis kingdom! let him conquer this, and sit<br />\nOn Me intent. That man alone is wise<br />\nWho keeps the mastery of himself! If one<br />\nPonders on objects of the sense, there springs<br />\nAttraction; from attraction grows desire,<br />\nDesire flames to fierce passion, passion breeds<br />\nRecklessness; then the memory--all betrayed--<br />\nLets noble purpose go, and saps the mind,<br />\nTill purpose, mind, and man are all undone.<br />\nBut, if one deals with objects of the sense<br />\nNot loving and not hating, making them<br />\nServe his free soul, which rests serenely lord,<br />\nLo! such a man comes to tranquillity;<br />\nAnd out of that tranquillity shall rise<br />\nThe end and healing of his earthly pains,<br />\nSince the will governed sets the soul at peace.<br />\nThe soul of the ungoverned is not his,<br />\nNor hath he knowledge of himself; which lacked,<br />\nHow grows serenity? and, wanting that,<br />\nWhence shall he hope for happiness?</p></div><div style=\"font-size:12px;color:#5C5648;line-height:1.5;margin:0 0 10px 0;overflow-wrap:anywhere;word-break:break-word;\">(Bhagavad Gita, ch. 2) &middot; The Song Celestial; Or, Bhagavad-Gîtâ (from the Mahâbhârata), translated by Sir Edwin Arnold, Truslove, Hanson &amp; Comba, 1900, Project Gutenberg #2388, https://www.gutenberg.org/ebooks/2388. Public domain.</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:20px 28px 10px 28px;margin:4px 0 18px 0;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 12px 0;\"><tbody><tr><td style=\"width:52px;min-width:52px;color:#C8706A;font-size:46px;line-height:1;vertical-align:top;\">2</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>The Beatitudes</strong></div><div style=\"font-size:13px;color:#0F5560;line-height:1.5;\">Matthew 5, verses 1 to 12. Do not read the verse numbers aloud. 172 words.</div></td></tr></tbody></table><div style=\"font-size:17px;color:#1F2A2C;line-height:1.85;\"><p style=\"margin:0 0 12px 0;\">5:1 And seeing the multitudes, he went up into a mountain: and when he was set, his disciples came unto him: 5:2 And he opened his mouth, and taught them, saying, 5:3 Blessed are the poor in spirit: for theirs is the kingdom of heaven.</p><p style=\"margin:0 0 12px 0;\">5:4 Blessed are they that mourn: for they shall be comforted.</p><p style=\"margin:0 0 12px 0;\">5:5 Blessed are the meek: for they shall inherit the earth.</p><p style=\"margin:0 0 12px 0;\">5:6 Blessed are they which do hunger and thirst after righteousness: for they shall be filled.</p><p style=\"margin:0 0 12px 0;\">5:7 Blessed are the merciful: for they shall obtain mercy.</p><p style=\"margin:0 0 12px 0;\">5:8 Blessed are the pure in heart: for they shall see God.</p><p style=\"margin:0 0 12px 0;\">5:9 Blessed are the peacemakers: for they shall be called the children of God.</p><p style=\"margin:0 0 12px 0;\">5:10 Blessed are they which are persecuted for righteousness&rsquo; sake: for theirs is the kingdom of heaven.</p><p style=\"margin:0 0 12px 0;\">5:11 Blessed are ye, when men shall revile you, and persecute you, and shall say all manner of evil against you falsely, for my sake.</p><p style=\"margin:0 0 12px 0;\">5:12 Rejoice, and be exceeding glad: for great is your reward in heaven: for so persecuted they the prophets which were before you.</p></div><div style=\"font-size:12px;color:#5C5648;line-height:1.5;margin:0 0 10px 0;overflow-wrap:anywhere;word-break:break-word;\">(Matt. 5) &middot; The King James Version of the Bible, Project Gutenberg #10, https://www.gutenberg.org/ebooks/10. Public domain.</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:20px 28px 10px 28px;margin:4px 0 18px 0;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 12px 0;\"><tbody><tr><td style=\"width:52px;min-width:52px;color:#C8706A;font-size:46px;line-height:1;vertical-align:top;\">3</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>The elephant repays the carpenters</strong></div><div style=\"font-size:13px;color:#0F5560;line-height:1.5;\">&ldquo;The Grateful Elephant.&rdquo; Three whole paragraphs. 305 words.</div></td></tr></tbody></table><div style=\"font-size:17px;color:#1F2A2C;line-height:1.85;\"><p style=\"margin:0 0 12px 0;\">When the elephant was well, he thought: &ldquo;I owe my life to these carpenters; now I ought to do something for them.&rdquo; From that time on he helped the carpenters remove trees, rolled them over and held them for the carpenters while they were fashioning them, brought them their tools, and held the measuring-cord, taking it by the end and wrapping his trunk about it. As for the carpenters, when it was time to eat, each one of them gave the elephant a morsel of food; thus in all they gave him five hundred morsels of food.</p><p style=\"margin:0 0 12px 0;\">Now that elephant had a son, and he was pure white, a noble son of a noble sire. So the following thought occurred to the elephant: &ldquo;I am now old. I ought therefore to give my son to these carpenters to help them in their work, and myself go away.&rdquo; Without saying a word to the carpenters, he entered the forest, and leading his son to the carpenters, said: &ldquo;This young elephant is my son. You gave me my life; I give you this elephant by way of paying the fee which I owe to my physicians. Henceforth he will work for you.&rdquo;</p><p style=\"margin:0 0 12px 0;\">Then he admonished his son: &ldquo;Henceforth you are to do whatever it was my duty to do.&rdquo; Having so said, he gave his son to the carpenters and himself entered the forest. From that time on the young elephant obeyed the commands of the carpenters, was patient of admonition, performed all of the duties. They fed him also with five hundred morsels of food. After doing his work, he would descend into the river and play, and then come back. And the carpenters&rsquo; children used to take hold of him by the trunk and play with him, both in the water and on dry land.</p></div><div style=\"font-size:12px;color:#5C5648;line-height:1.5;margin:0 0 10px 0;overflow-wrap:anywhere;word-break:break-word;\">(&ldquo;The Grateful Elephant&rdquo;) &middot; The Grateful Elephant, And Other Stories, translated from the Pāli by Eugene Watson Burlingame, Yale University Press, 1923, Project Gutenberg #74064, https://www.gutenberg.org/ebooks/74064. Public domain.</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Step 2 &middot; Record</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">:20 to :30</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>Opening</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Name the text, who is speaking and what has led to this moment.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">1:30 to 3:00</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>The reading</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Read the passage aloud, as written.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">1:00 to 2:00</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>After the reading</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">One angle from the three below.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">:10</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>Sign-off</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Close in one sentence.</div></div></div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">One recording. All four parts in order, no stopping between them.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Open with: &ldquo;This is from ______. ______ is speaking. Just before this, ______. I chose it because ______.&rdquo;</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\"><strong>Record / Upload Media</strong> in the reply box records straight into Canvas, or upload a recording. Audio only is complete. Video is never required.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">You will see your classmates&rsquo; readings once your own is posted.</td></tr></tbody></table>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\"><strong>After the reading, complete one angle: what reading it aloud showed you about how the passage is made</strong></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:280px;margin:0 1% 14px 1%;\"><div style=\"border:1px solid #E2D6BA;border-top:5px solid #C8706A;background:#ffffff;padding:16px 18px 8px 18px;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 8px 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:40px;line-height:1;vertical-align:top;\">A</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Its sound</strong></div><div style=\"font-size:12.5px;color:#5C5648;line-height:1.5;\">1 TO 2 MIN</div></td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">1</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Which words did your voice have to slow down for?</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">2</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Which one word is doing the most work?</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">3</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">What did reading it aloud show you that reading it silently did not?</td></tr></tbody></table></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:280px;margin:0 1% 14px 1%;\"><div style=\"border:1px solid #E2D6BA;border-top:5px solid #C8706A;background:#ffffff;padding:16px 18px 8px 18px;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 8px 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:40px;line-height:1;vertical-align:top;\">B</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Its repetitions</strong></div><div style=\"font-size:12.5px;color:#5C5648;line-height:1.5;\">1 TO 2 MIN</div></td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">1</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Name a word, phrase or sentence shape that comes back.</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">2</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Say what changed each time it came back.</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">3</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Say what your voice did with it.</td></tr></tbody></table></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:280px;margin:0 1% 14px 1%;\"><div style=\"border:1px solid #E2D6BA;border-top:5px solid #C8706A;background:#ffffff;padding:16px 18px 8px 18px;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 8px 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:40px;line-height:1;vertical-align:top;\">C</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Where it turns</strong></div><div style=\"font-size:12.5px;color:#5C5648;line-height:1.5;\">1 TO 2 MIN</div></td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">1</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Name the exact line where the passage turns.</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">2</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Say what comes before the turn and what comes after.</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">3</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">Say how you let a listener hear it.</td></tr></tbody></table></div></div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Step 3 &middot; Reply</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Choose a reading that has no reply yet, so that every reader gets one. Listen to all of it, once through.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Reply under that post. Record your reply (about one minute) or type it (four to six sentences).</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Speak about the reader&rsquo;s own work: the opening, the voice, the angle and the sign-off.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Be exact and be fair. Say what you heard before you say what you think of it.</td></tr></tbody></table>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:280px;margin:0 1% 14px 1%;\"><div style=\"border:1px solid #E2D6BA;border-top:5px solid #C8706A;background:#ffffff;padding:16px 18px 8px 18px;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 8px 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:40px;line-height:1;vertical-align:top;\">1</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Say it back</strong></div></td></tr></tbody></table><div style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;margin:0 0 9px 0;\">Was the reader&rsquo;s point clear, and did it hold together?</div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">1</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">&ldquo;The point I heard you make after the reading was ______.&rdquo;</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">2</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">&ldquo;I followed you most easily when ______. I lost the thread at ______.&rdquo;</td></tr></tbody></table></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:280px;margin:0 1% 14px 1%;\"><div style=\"border:1px solid #E2D6BA;border-top:5px solid #C8706A;background:#ffffff;padding:16px 18px 8px 18px;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 8px 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:40px;line-height:1;vertical-align:top;\">2</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Voice and words</strong></div></td></tr></tbody></table><div style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;margin:0 0 9px 0;\">Name one thing the reader&rsquo;s voice did, or one word the reader chose, and what it did to you as a listener.</div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">1</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">&ldquo;When you reached ______, your voice ______. That made me ______.&rdquo;</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">2</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">&ldquo;You called it ______. That word made me ______.&rdquo;</td></tr></tbody></table></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:280px;margin:0 1% 14px 1%;\"><div style=\"border:1px solid #E2D6BA;border-top:5px solid #C8706A;background:#ffffff;padding:16px 18px 8px 18px;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 8px 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:40px;line-height:1;vertical-align:top;\">3</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Ask</strong></div></td></tr></tbody></table><div style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;margin:0 0 9px 0;\">One question that would help you understand the reader&rsquo;s point better.</div><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">1</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">&ldquo;When you said ______, did you mean ______ or ______?&rdquo;</td></tr><tr><td style=\"width:24px;min-width:24px;color:#0F5560;font-size:16px;vertical-align:top;padding:0 0 9px 0;line-height:1.5;\">2</td><td style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;padding:0 0 9px 2px;\">&ldquo;Where in the passage do you hear ______?&rdquo;</td></tr></tbody></table></div></div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Step 4 &middot; Answer your listener</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Reply under your listener&rsquo;s reply. Answer the question that was asked, in two or three sentences, spoken or typed.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Point at words from the passage. If you have more than one reply, answer one.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><thead><tr><th style=\"padding:7px 4px;font-size:11.5px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Criterion</th><th style=\"padding:7px 4px;font-size:11.5px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Full credit</th><th style=\"padding:7px 4px;font-size:11.5px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Partial</th><th style=\"padding:7px 4px;font-size:11.5px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">None</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:28px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">4</div><strong><span style=\"font-size:11px;\">Set-up and context</span></strong><br><span style=\"font-size:11px;color:#5C5648;\">points</span></td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Names where the passage comes from, and says accurately who is speaking and what has led to this moment.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Location named, but the set-up is vague or describes the wrong moment.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">No set-up.</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:28px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">4</div><strong><span style=\"font-size:11px;\">Accuracy of reading</span></strong><br><span style=\"font-size:11px;color:#5C5648;\">points</span></td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Reads the passage as written. Unfamiliar words and names are attempted and clear.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Frequent misreadings, or lines skipped.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Passage not read, or far under length.</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:28px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">6</div><strong><span style=\"font-size:11px;\">Pace, volume, and expression</span></strong><br><span style=\"font-size:11px;color:#5C5648;\">points</span></td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Steady pace a listener can follow. Audible throughout. Phrasing and emphasis match what the sentence means.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Rushed, flat, or hard to hear in places.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Inaudible or unintelligible.</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:28px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">5</div><strong><span style=\"font-size:11px;\">The response</span></strong><br><span style=\"font-size:11px;color:#5C5648;\">points</span></td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Completes the chosen angle and points at something specific in the passage just read.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Starts the angle but stays general, or answers only part of it.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">No response after the reading.</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:28px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">4</div><strong><span style=\"font-size:11px;\">The reply</span></strong><br><span style=\"font-size:11px;color:#5C5648;\">points</span></td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Says the reader&rsquo;s point back accurately, names one thing the reader&rsquo;s voice or words did to a listener, and asks a question the recording raises. Fair throughout.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Replies in general terms: praise or agreement with nothing exact from the recording, or no question.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">No reply.</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:28px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">2</div><strong><span style=\"font-size:11px;\">The answer</span></strong><br><span style=\"font-size:11px;color:#5C5648;\">points</span></td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Answers the listener&rsquo;s question directly and points at words from the passage.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Replies to the listener without answering the question.</td><td style=\"padding:7px 4px;font-size:12.5px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">No answer.</td></tr></tbody></table></div><div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:12px 0 0 0;\"><strong>Total: 25 points.</strong></div>",
+   "points": 25.0,
+   "group": "aw_ag_homework",
+   "published": true,
+   "week": 4,
+   "kind": "recorded-reading",
+   "rubric": "aw_r_recorded_reading",
+   "rubric_use_for_grading": true,
+   "graded": true,
+   "require_initial_post": true,
+   "discussion_type": "threaded"
+  },
+  {
+   "id": "aw_d_forum",
+   "title": "Module 1 Forum: Doing and Letting Go",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Module 1 Forum: Doing and Letting Go</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 4 &middot; Module 1 &middot; Discussion</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">10 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">Graded discussion</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">One post, one reply</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;max-width:100%;overflow-wrap:anywhere;word-break:break-word;\">Due in Week 5</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Is a good life mainly a matter of what a person does, or of what a person lets go of?</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Argue from how the texts themselves answer: the Gita, the Bible readings, the Analects or the two parables.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Post and reply</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Post:</strong> In four to six sentences, take a position and defend it. Quote at least one of the texts exactly and cite it, like this: (Bhagavad Gita, ch. 2), (Matt. 5.5), (Confucius, Analects) or (&ldquo;Blind Men and Elephant&rdquo;).</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Reply:</strong> Answer a classmate who took a different position, or reached yours from a different text. First state their view fairly, so that they would agree it is theirs. Then answer it.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Guidance</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">&ldquo;Both&rdquo; is only an answer once you say which one the other depends on, or where each one stops.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">The quotation has to do work in your argument. Say what in its words supports you.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Argue about how to live as the text argues it, not about which tradition is right.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><thead><tr><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Level</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Post</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Reply</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">10</div><strong>Full</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">A clear position on doing and letting go, with at least one exact quotation, cited, that the post explains.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">States the classmate&rsquo;s view fairly, then answers it.</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">6</div><strong>Partial</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">No clear position, or the quotation is missing, uncited or left unexplained.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Answers without first stating the classmate&rsquo;s view, or only agrees.</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">0</div><strong>Missing</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">No post.</td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">No reply.</td></tr></tbody></table></div><div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:12px 0 0 0;\"><strong>Total: 10 points.</strong></div>",
+   "points": 10.0,
+   "group": "aw_ag_homework",
+   "published": true,
+   "week": 5,
+   "kind": "module-discussion",
+   "rubric": "aw_r_forum",
+   "rubric_use_for_grading": true,
+   "graded": true,
+   "require_initial_post": true,
+   "discussion_type": "threaded"
+  }
+ ],
+ "files": [],
+ "modules": [
+  {
+   "id": "aw_m_w1",
+   "title": "Module 1, Week 1: The Bhagavad Gita",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "page",
+     "ref": "aw_p_start_here",
+     "week": 1,
+     "completion": "must_view"
+    },
+    {
+     "type": "page",
+     "ref": "aw_p_studios_briefing",
+     "week": 1,
+     "completion": "must_view"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w1_l1",
+     "week": 1,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w1_l2",
+     "week": 1,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w1_l3",
+     "week": 1,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w1_l4",
+     "week": 1,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "aw_m_w2",
+   "title": "Module 1, Week 2: The Bible",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "aw_a_w2_l1",
+     "week": 2,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w2_l2",
+     "week": 2,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w2_l3",
+     "week": 2,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w2_l4",
+     "week": 2,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "aw_m_w3",
+   "title": "Module 1, Week 3: The Analects of Confucius",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "aw_a_w3_l1",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w3_l2",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w3_l3",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w3_l4",
+     "week": 3,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "aw_m_w4",
+   "title": "Module 1, Week 4: Buddhist Parables",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "aw_a_w4_l1",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w4_l2",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w4_l3",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w4_l4",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "discussion",
+     "ref": "aw_d_recorded_reading",
+     "week": 4
+    }
+   ]
+  },
+  {
+   "id": "aw_m_w5",
+   "title": "Module 1, Week 5: The Qur'an",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "aw_a_w5_l1",
+     "week": 5,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w5_l2",
+     "week": 5,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w5_l3",
+     "week": 5,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w5_l4",
+     "week": 5,
+     "completion": "must_submit"
+    },
+    {
+     "type": "discussion",
+     "ref": "aw_d_forum",
+     "week": 5
+    }
+   ]
+  },
+  {
+   "id": "aw_m_w6",
+   "title": "Module 1, Week 6: Plato's Republic",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "aw_a_w6_l1",
+     "week": 6,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w6_l2",
+     "week": 6,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w6_l3",
+     "week": 6,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w6_l4",
+     "week": 6,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_recitation",
+     "week": 6
+    }
+   ]
+  },
+  {
+   "id": "aw_m_w7",
+   "title": "Module 1, Week 7: Aristotle's Nicomachean Ethics",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "aw_a_w7_l1",
+     "week": 7,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w7_l2",
+     "week": 7,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w7_l3",
+     "week": 7,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w7_l4",
+     "week": 7,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "aw_m_w8",
+   "title": "Module 1, Week 8: Project",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "aw_a_w8_l1",
+     "week": 8,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w8_l2",
+     "week": 8,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_w8_l3",
+     "week": 8,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_studio_brief",
+     "week": 8
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_essay",
+     "week": 8
+    }
+   ]
+  },
+  {
+   "id": "aw_m_w9",
+   "title": "Module 1, Week 9: Project",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "aw_a_w8_l4",
+     "week": 9,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "aw_a_irc",
+     "week": 9
+    }
+   ]
+  }
+ ],
+ "source": {
+  "note": "Built by _src/kit/make_kit_spec.py from OneDrive 12th Grade ELA / 03_Development / \"English 4 S1 Sparkle - Standard\" / \"Module 1 - Ancient Wisdom\": logistics.json (32 lessons, order), week.json files (titles), _src/canvas/ (setup notes, rubric tables, GRADEBOOK.md) and canvas/*.html (item bodies). Lessons will be served from https://optimaondemand.github.io/hs-english-4/module-1-ancient-wisdom-sparkle/ (planned; not published). 32 lessons x 10 + Recorded Reading 25 + Forum 10 + Recitation 20 + Audience & Problem Brief 25 + Synthesis Essay 100 (draft Week 8, final Week 9) + Independent Reading Check 10 = 510 points. Homework and Completion 60% (355 points), Projects and Assessments 40% (155 points). Start Here and the Senior Studios Briefing are ungraded pages. Rubric level points: the pages print points per criterion; Proficient = 80 percent, Partial / Developing = half rounded up, None = 0; the recitation and Brief rubrics have one level. The Independent Reading Check has no rubric. No quizzes."
+ }
+}
