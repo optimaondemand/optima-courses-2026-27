@@ -1,0 +1,1178 @@
+{
+ "course": {
+  "title": "English 4 · The Creature and the Creator (Sparkle)",
+  "code": "1001400",
+  "default_view": "wiki",
+  "weighted": true
+ },
+ "assignment_groups": [
+  {
+   "id": "cc_ag_homework",
+   "title": "Homework and Completion",
+   "weight": 60
+  },
+  {
+   "id": "cc_ag_projects",
+   "title": "Projects and Assessments",
+   "weight": 40
+  }
+ ],
+ "rubrics": [
+  {
+   "id": "cc_r_investor_email",
+   "title": "The Investor Outreach Email Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Professional structure & tone",
+     "long_description": "Subject line, greeting, and close all read as genuinely professional; register is warm but not casual.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Subject line, greeting, and close all read as genuinely professional; register is warm but not casual.",
+       "points": 4.0
+      }
+     ]
+    },
+    {
+     "description": "Grounded, specific ask",
+     "long_description": "The problem is drawn from the Q1 brief; the ask is small, clear, and answerable.",
+     "points": 3.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "The problem is drawn from the Q1 brief; the ask is small, clear, and answerable.",
+       "points": 3.0
+      }
+     ]
+    },
+    {
+     "description": "Conventions & submission",
+     "long_description": "Clean grammar and spelling; correctly named and submitted.",
+     "points": 3.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Clean grammar and spelling; correctly named and submitted.",
+       "points": 3.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cc_r_pitch_deck",
+   "title": "The Pitch Deck Draft Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Persuasion",
+     "long_description": "The case builds; appeals are chosen deliberately and named in the notes; claims are defensible.",
+     "points": 15.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "The case builds; appeals are chosen deliberately and named in the notes; claims are defensible.",
+       "points": 15.0
+      }
+     ]
+    },
+    {
+     "description": "Structure",
+     "long_description": "Six slides in sequence, each doing one job; the walk from Hook to Ask feels inevitable.",
+     "points": 12.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Six slides in sequence, each doing one job; the walk from Hook to Ask feels inevitable.",
+       "points": 12.0
+      }
+     ]
+    },
+    {
+     "description": "Audience fit",
+     "long_description": "The deck is visibly aimed at the investors from your Q1 brief, not at a generic room.",
+     "points": 12.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "The deck is visibly aimed at the investors from your Q1 brief, not at a generic room.",
+       "points": 12.0
+      }
+     ]
+    },
+    {
+     "description": "Polish & precision",
+     "long_description": "Clean design theme, no wasted words, correct file name and submission, honest testing note.",
+     "points": 11.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Clean design theme, no wasted words, correct file name and submission, honest testing note.",
+       "points": 11.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cc_r_forum",
+   "title": "What Does a Maker Owe? Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Post and replies",
+     "long_description": "Post: States a side, supports it with one cited quotation from the novel through Chapter 20, says what it shows, and states another answer fairly and answers it. Replies: Both replies are present and do their distinct jobs: the first adds a real missed moment, and the second takes up a post with a different side (or a different reason) and says whether it changes the position.",
+     "points": 10.0,
+     "ratings": [
+      {
+       "description": "Full",
+       "long_description": "Post: States a side, supports it with one cited quotation from the novel through Chapter 20, says what it shows, and states another answer fairly and answers it. Replies: Both replies are present and do their distinct jobs: the first adds a real missed moment, and the second takes up a post with a different side (or a different reason) and says whether it changes the position.",
+       "points": 10.0
+      },
+      {
+       "description": "Partial",
+       "long_description": "Post: No side is taken, the quotation or its citation is missing, or the other answer is absent or unfair. Replies: Only one reply, or both do the same job, or the replies are generic (“good point”) rather than specific.",
+       "points": 6.0
+      },
+      {
+       "description": "Missing",
+       "long_description": "Post: No post. Replies: No replies.",
+       "points": 0.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cc_r_recitation",
+   "title": "Recitation Q2: The Creature Speaks Through You Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Accuracy",
+     "long_description": "Recited from memory, faithful to Shelley’s words; a small slip recovered gracefully is fine.",
+     "points": 8.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Recited from memory, faithful to Shelley’s words; a small slip recovered gracefully is fine.",
+       "points": 8.0
+      }
+     ]
+    },
+    {
+     "description": "Delivery",
+     "long_description": "The speaker’s want comes through; pace, pauses, and emphasis are choices, not accidents.",
+     "points": 8.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "The speaker’s want comes through; pace, pauses, and emphasis are choices, not accidents.",
+       "points": 8.0
+      }
+     ]
+    },
+    {
+     "description": "Completion",
+     "long_description": "The whole passage, submitted on time, audible and clear.",
+     "points": 4.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "The whole passage, submitted on time, audible and clear.",
+       "points": 4.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cc_r_project",
+   "title": "Module 2 Project: The Creature and the Creator Rubric",
+   "free_form_comments": true,
+   "criteria": [
+    {
+     "description": "Interpretation and claim",
+     "long_description": "A clear, arguable, specific interpretation drives the whole project.",
+     "points": 25.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "A clear, arguable, specific interpretation drives the whole project.",
+       "points": 25.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "An interpretation, but general or inconsistent.",
+       "points": 20.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Mostly retelling; no real claim.",
+       "points": 13.0
+      }
+     ]
+    },
+    {
+     "description": "Use of the texts and research",
+     "long_description": "Specific, accurate evidence from Frankenstein (and beyond), plus at least two scholarly sources and at least one primary source besides the novel, accurately quoted or paraphrased and cited, woven in and explained.",
+     "points": 25.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Specific, accurate evidence from Frankenstein (and beyond), plus at least two scholarly sources and at least one primary source besides the novel, accurately quoted or paraphrased and cited, woven in and explained.",
+       "points": 25.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Some evidence; thin or loosely connected, or fewer than two scholarly sources, or no primary source besides the novel.",
+       "points": 20.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Vague references; little textual grounding; sources missing or misrepresented.",
+       "points": 13.0
+      }
+     ]
+    },
+    {
+     "description": "Depth and insight",
+     "long_description": "Engages real complexity — a counter-view, a tension, or the both/and; genuine thinking.",
+     "points": 20.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Engages real complexity — a counter-view, a tension, or the both/and; genuine thinking.",
+       "points": 20.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "One-sided but competent.",
+       "points": 16.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Surface-level; obvious only.",
+       "points": 10.0
+      }
+     ]
+    },
+    {
+     "description": "Craft and execution",
+     "long_description": "Fully realized in the format, to the standard in the table below.",
+     "points": 20.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Fully realized in the format, to the standard in the table below.",
+       "points": 20.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Solid but uneven execution.",
+       "points": 16.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Rough or unfinished for the format.",
+       "points": 10.0
+      }
+     ]
+    },
+    {
+     "description": "Completion, conventions, and submission",
+     "long_description": "Complete, polished, accurate, with a Works Cited in MLA 9; named and submitted correctly.",
+     "points": 10.0,
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Complete, polished, accurate, with a Works Cited in MLA 9; named and submitted correctly.",
+       "points": 10.0
+      },
+      {
+       "description": "Proficient",
+       "long_description": "Minor errors or submission slips; Works Cited has errors.",
+       "points": 8.0
+      },
+      {
+       "description": "Developing",
+       "long_description": "Incomplete; errors; Works Cited missing; submission off.",
+       "points": 5.0
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "id": "cc_p_studio_1",
+   "title": "Studio Session 1: The Pitch and Its Audience",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Studio Session 1: The Pitch and Its Audience</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 4 &middot; Module 2 &middot; Senior Studios &middot; Session 1</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">No points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Deck Plan: about 15 minutes</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Today you learn how the pitch works as a piece of rhetoric: what each slide does, and which of the three classical appeals it leans on.</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Last quarter you named your investors and proved your problem was real. This quarter you build the six-slide deck that carries your case.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Warm-up</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">In your Studio Notebook: think of the last time someone convinced you to try something new (an app, a show, a food). What moved you: the person, a story you could see yourself in, or facts that it worked?</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Three appeals</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">An investor pitch is an old situation in modern clothes: a speaker, a skeptical audience, and a case made in minutes. Every strong pitch uses all three.</div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Ethos</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Credibility: the audience&rsquo;s sense that you know your problem, tell the truth about your evidence, and can be trusted with their money.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Logos</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Reason: the numbers, the demonstration, the logic that holds when someone pushes on it.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Pathos</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Feeling: the story that makes an abstract problem belong to a real person.</div></div></div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">A pitch that is all logos is a spreadsheet read aloud; all pathos, a commercial; all ethos, a résumé.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Victor Frankenstein makes something extraordinary and imagines a new species that will bless him, but he makes no plan for who will welcome it. You are learning the discipline he skipped.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">The six slides</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><thead><tr><th style=\"padding:0 0 8px 0;font-size:12.5px;color:#5C5648;text-align:left;border-bottom:2px solid #0F5560;\">Slide</th><th style=\"padding:0 0 8px 0;font-size:12.5px;color:#5C5648;text-align:left;border-bottom:2px solid #0F5560;\">Its job, and what it leans on</th></tr></thead><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;overflow-wrap:anywhere;word-break:break-word;\"><strong>The Hook.</strong> Thirty seconds that earn the room&rsquo;s attention. Leans on: pathos, with ethos in your composure.</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;overflow-wrap:anywhere;word-break:break-word;\"><strong>The Problem.</strong> Who has it, how real, how widespread (your Q1 brief lives here). Leans on: logos, warmed by pathos.</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;overflow-wrap:anywhere;word-break:break-word;\"><strong>The App.</strong> One plain sentence: what the AI does, without jargon. Leans on: logos, and ethos in the plainness.</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">4</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;overflow-wrap:anywhere;word-break:break-word;\"><strong>Why It Works.</strong> Evidence a non-specialist can follow. Leans on: logos.</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">5</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;overflow-wrap:anywhere;word-break:break-word;\"><strong>The Story.</strong> One user&rsquo;s experience, before and after. Leans on: pathos.</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">6</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;overflow-wrap:anywhere;word-break:break-word;\"><strong>The Ask.</strong> What you want and what the investor receives. Leans on: ethos. Only claims you can defend.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Check your read</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">A Why It Works slide says: &ldquo;Everyone who tries the app loves it. My whole family said they would use it every day, and my little brother said it was the best thing I have ever made.&rdquo; In your Studio Notebook, write the weakness an investor would see.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Do this now</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Deck Plan.</strong> Under the heading Deck Plan in your Studio Notebook, list your six slides.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>One sentence each.</strong> Write what each slide will say and name the appeal it leans on. Where a slide has nothing to say yet, write the question you need to answer.</td></tr></tbody></table>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Model row: &ldquo;Slide 2, The Problem (logos + pathos): New students eat lunch alone for weeks. My Q1 evidence: the two stats from my brief. Still need: one real face for the story slide.&rdquo;</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Your book</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Pick your Quarter 2 independent-reading book from the approved list (never a re-read) and write your first log line.</div>\n<div style=\"margin:0 0 4px 0;line-height:2.8;\"><a href=\"https://optimaondemand.github.io/optima-assets/optima-independent-reading.html\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;background:#0F5560;border-left:6px solid #C8706A;padding:9px 20px;margin:0 10px 0 0;color:#ffffff;font-size:15px;line-height:1.5;text-decoration:none;\">Open the library &#8599;</a></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Check your read, after answering: no one can check &ldquo;everyone loves it,&rdquo; and family is not a fair sample.</td></tr></tbody></table>",
+   "published": true
+  },
+  {
+   "id": "cc_p_studio_2",
+   "title": "Studio Session 2: Test Your Pitch",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Studio Session 2: Test Your Pitch</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 4 &middot; Module 2 &middot; Senior Studios &middot; Session 2</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">No points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">About 20 minutes to launch the deck</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">You write every slide and every sentence yourself, and you use no number you have not checked.</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Do this now</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Create the file.</strong> Open PowerPoint from your school Microsoft account. Create LastName_ENG4_Q2_PitchDeck_Draft1.pptx in your English IV &mdash; Senior Studios folder.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Six slides.</strong> Give each its title from your Deck Plan and put your one planned sentence on each. Apply one design theme.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Keep building.</strong> Ugly is fine.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Three jobs on your pitch</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Audience research.</strong> Find out what investors in apps like yours care about, what has been funded and what has failed. Read investors&rsquo; own websites, news reports on funded and failed apps, and company announcements, or ask a person in your audience. Treat every answer as a lead to check, not a fact to repeat.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Message testing.</strong> Before a slide is final, read it aloud to a classmate, a family member or your teacher playing a cautious investor who has seen a hundred student apps. Ask: &ldquo;What is the first question you would ask about this slide? Do not rewrite it.&rdquo; With no listener, read it aloud and ask yourself.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Concision check.</strong> Mark by hand every word that could be cut without losing meaning. Then make the cuts.</td></tr></tbody></table>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Do job 1 this week: in your Studio Notebook, write three things you found and where. Do jobs 2 and 3 as you finish each slide, noting who heard it, the question and what you changed.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Check the line</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">You ask someone to help with your deck. Which request makes them the author? Write your choice and your reason in your Studio Notebook.</div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">A</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">&ldquo;Here is my Ask slide. As a skeptical investor, what is the weakest claim on it?&rdquo;</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">B</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">&ldquo;My hook is boring. Rewrite it to be punchier, keeping my idea.&rdquo;</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">C</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">&ldquo;What kinds of investors typically fund education apps, and what do they look for?&rdquo;</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">D</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">&ldquo;List any words on this slide that could be cut without losing meaning. Do not rewrite it.&rdquo;</div></div></div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Your deck in VR</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Once your Deck Plan has a sentence for each slide, go into your VR space. Choose any Location that helps you think, place six boards or panels in a row, and put one slide&rsquo;s content on each.</div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Walk the line of boards, looking for where the argument jumps, which slide carries too many words, and whether the story sits in the right place.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Rearrange until the walk feels right. Nothing to submit; this is your rehearsal room in Quarter 3.</td></tr></tbody></table>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Check the line, after answering: B. The hook&rsquo;s words are the work, so whoever rewrites them is the author.</td></tr></tbody></table>",
+   "published": true
+  }
+ ],
+ "assignments": [
+  {
+   "id": "cc_a_w1_l1",
+   "title": "The Dream and the Want",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w1-lesson1-the-dream-and-the-want.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w1_l2",
+   "title": "How Dangerous Is Knowledge?",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w1-lesson2-how-dangerous-is-knowledge.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w1_l3",
+   "title": "Before Victor Speaks",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w1-lesson3-before-victor-speaks.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w1_l4",
+   "title": "The Creator Runs",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w1-lesson4-the-creator-runs.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w2_l1",
+   "title": "The Murderer",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w2-lesson1-the-murderer.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w2_l2",
+   "title": "Justine",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w2-lesson2-justine.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w2_l3",
+   "title": "I Know the Murderer",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w2-lesson3-i-know-the-murderer.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w2_l4",
+   "title": "I Ought to Be Thy Adam",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w2-lesson4-i-ought-to-be-thy-adam.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w3_l1",
+   "title": "The Good Spirit",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w3-lesson1-the-good-spirit.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w3_l2",
+   "title": "Reading Himself in a Book",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w3-lesson2-reading-himself-in-a-book.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w3_l3",
+   "title": "Who Made the Monster?",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w3-lesson3-who-made-the-monster.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w3_l4",
+   "title": "Rejected",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w3-lesson4-rejected.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w3_l5",
+   "title": "Project: Choose Your Format",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/m2-project1-choose.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w4_l1",
+   "title": "The Demand for a Mate",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w4-lesson1-the-demand-for-a-mate.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w4_l2",
+   "title": "The Bargain Broken",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w4-lesson2-the-bargain-broken.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w4_l3",
+   "title": "I Do Break My Promise",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w4-lesson3-i-do-break-my-promise.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w4_l4",
+   "title": "The Cost",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w4-lesson4-the-cost.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w5_l1",
+   "title": "The Wedding Night",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w5-lesson1-the-wedding-night.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w5_l2",
+   "title": "Into the Ice",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w5-lesson2-into-the-ice.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w5_l3",
+   "title": "Follow Me",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w5-lesson3-follow-me.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w5_l4",
+   "title": "I Am Alone",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w5-lesson4-i-am-alone.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w5_l5",
+   "title": "Project: The Research Desk",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/m2-project2-research-desk.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w6_l1",
+   "title": "“God Is Dead”",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w6-lesson1-god-is-dead.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w6_l2",
+   "title": "“I Teach You the Superman”",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w6-lesson2-i-teach-you-the-superman.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w6_l3",
+   "title": "Create Your Own Values",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w6-lesson3-create-your-own-values.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w6_l4",
+   "title": "Reading a Dangerous Thinker",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w6-lesson4-reading-a-dangerous-thinker.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w7_l1",
+   "title": "Where “Good” Came From",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w7-lesson1-where-good-came-from.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 7,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w7_l2",
+   "title": "Beyond Good and Evil",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w7-lesson2-beyond-good-and-evil.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 7,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w7_l3",
+   "title": "Did Victor Become a Monster?",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w7-lesson3-did-victor-become-a-monster.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 7,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w7_l4",
+   "title": "Who Decides What Is Good?",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/w7-lesson4-who-decides-what-is-good.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 7,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w7_l5",
+   "title": "Project: Build It",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/m2-project3-build.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 7,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w8_l1",
+   "title": "Project: Revise",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/m2-project4-revise.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 8,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_w9_l2",
+   "title": "Project: Finish and Submit",
+   "html": "<iframe src=\"https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/m2-project5-finish-and-submit.html\" style=\"width:100%;height:2400px;height:88vh;min-height:640px;border:none;\" allowfullscreen allow=\"fullscreen\" title=\"Lesson content\" loading=\"lazy\"></iframe>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 9,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "cc_a_investor_email",
+   "title": "The Investor Outreach Email",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">The Investor Outreach Email</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 4 &middot; Module 2 &middot; Senior Studios</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">10 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Due in Week 4</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">One professional email</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Write a short, professional email you would be willing to send to a prospective investor or mentor, requesting a meeting or a first look at your work.</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Use the audience you named in your Q1 Audience &amp; Problem Brief.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">The email must have</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>A working subject line.</strong> It names the problem or the ask, not &ldquo;Hello&rdquo; or &ldquo;My App.&rdquo;</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>A greeting and one sentence of introduction:</strong> who you are and what you&rsquo;re building.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>The problem,</strong> in one or two sentences from your Q1 brief, said as you would to a real person.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">4</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>One clear ask:</strong> small and answerable, such as a 15-minute call, a look at your deck, or one question, not &ldquo;tell me what you think of my idea.&rdquo;</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">5</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>A professional close:</strong> your name and one way to reach you. No slang, no emoji, no &ldquo;hey.&rdquo;</td></tr></tbody></table>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Warmer and shorter than the brief, more careful than a text to a friend. Read it aloud: if it sounds stiff, cut a phrase; if it sounds too casual, tighten it.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Submit</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Compose it in Outlook (school Microsoft account) or Word, put the final text in a document in your English IV &mdash; Senior Studios folder, and submit that file. Do not send it to a real person.</div></div>\n<div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">LastName_ENG4_Q2_InvestorEmail.docx</span></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><thead><tr><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Criterion</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">What excellent looks like</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">4</div><strong>Professional structure &amp; tone</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Subject line, greeting, and close all read as genuinely professional; register is warm but not casual.</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">3</div><strong>Grounded, specific ask</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">The problem is drawn from the Q1 brief; the ask is small, clear, and answerable.</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">3</div><strong>Conventions &amp; submission</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Clean grammar and spelling; correctly named and submitted.</td></tr></tbody></table></div><div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:12px 0 0 0;\"><strong>Total: 10 pts</strong></div>",
+   "points": 10.0,
+   "group": "cc_ag_projects",
+   "published": true,
+   "week": 4,
+   "kind": "studio",
+   "rubric": "cc_r_investor_email",
+   "rubric_use_for_grading": true,
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "docx"
+  },
+  {
+   "id": "cc_a_pitch_deck",
+   "title": "The Pitch Deck Draft",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">The Pitch Deck Draft</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 4 &middot; Module 2 &middot; Senior Studios &middot; E2</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">50 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Assigned Week 2, due in Week 8</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">PowerPoint, 6 slides + speaker notes</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Build a complete draft of your six-slide deck. A draft means every slide is genuinely attempted, not that every slide is perfect.</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">From start to finish</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Week 3.</strong> Open your Week 2 skeleton deck. Build Slide 2 from your Q1 brief, then rough in Slide 1.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Week 4.</strong> Build Slides 3 and 4.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Week 5.</strong> Build Slide 5.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">4</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Week 6.</strong> Build Slide 6 and write speaker notes for every slide.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">5</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Week 7.</strong> Read each slide aloud to someone playing a cautious investor. If no one is free, read it aloud and play the investor yourself. Write the first question in your Studio Notebook. Cut extra words. Walk the deck in your VR space.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">6</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Week 8.</strong> Save as _Final and submit in Canvas.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">The draft must contain</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Six slides in order:</strong> Hook, Problem, App, Why It Works, Story, Ask. Slide 2 carries the strongest material from your Q1 Audience &amp; Problem Brief.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>A visual argument:</strong> few words, deliberate layout, one design theme. A slide that reads like a paragraph is a script.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Speaker notes on every slide:</strong> two or three sentences on what you will say, which appeal it leans on (ethos, logos or pathos), and why it fits your investors.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">4</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>A final note on Slide 6:</strong> in the notes pane, three lines on your testing (the questions you heard or asked yourself, what you kept, what you checked) and one sentence on what the VR walk-through changed.</td></tr></tbody></table>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Check every number, and name its source on the slide or in the notes for Slides 2 and 4.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">You write every slide, hook and story. Every claim must be one you can defend to a live panel; that standard is the whole assignment.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Submit</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">In your English IV &mdash; Senior Studios folder, use Save As on your draft to make the final file, and submit that. Keep the draft; the revision record is part of the year&rsquo;s story.</div></div>\n<div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Working file: LastName_ENG4_Q2_PitchDeck_Draft1.pptx</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Submit: LastName_ENG4_Q2_PitchDeck_Final.pptx</span></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><thead><tr><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Criterion</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">What excellent looks like</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">15</div><strong>Persuasion</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">The case builds; appeals are chosen deliberately and named in the notes; claims are defensible.</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">12</div><strong>Structure</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Six slides in sequence, each doing one job; the walk from Hook to Ask feels inevitable.</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">12</div><strong>Audience fit</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">The deck is visibly aimed at the investors from your Q1 brief, not at a generic room.</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">11</div><strong>Polish &amp; precision</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Clean design theme, no wasted words, correct file name and submission, honest testing note.</td></tr></tbody></table></div><div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:12px 0 0 0;\"><strong>Total: 50 pts. Delivery joins the rubric next quarter, when the deck meets your voice.</strong></div>",
+   "points": 50.0,
+   "group": "cc_ag_projects",
+   "published": true,
+   "week": 8,
+   "kind": "studio",
+   "rubric": "cc_r_pitch_deck",
+   "rubric_use_for_grading": true,
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pptx"
+  },
+  {
+   "id": "cc_a_recitation",
+   "title": "Recitation Q2: The Creature Speaks Through You",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Recitation Q2: The Creature Speaks Through You</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 4 &middot; Module 2 &middot; Quarter 2 Recitation</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">20 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Audio or video, any device</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Assigned Week 6, due at the end of Week 7</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Choose one passage from <em>Frankenstein</em>, learn it by heart, and record yourself reciting it.</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">What to do</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Choose and learn.</strong> A little each day beats one long session. Copy the passage out once. Ask who is speaking, to whom, and what they want.</td></tr></tbody></table></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Practice aloud, ungraded.</strong> Do at least one full practice run. Decide where the plea breaks, or where the farewell turns.</td></tr></tbody></table></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Record and submit.</strong> From memory, on any device or in your VR space. One take you are proud of is enough.</td></tr></tbody></table></div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Choose one passage</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:20px 28px 10px 28px;margin:4px 0 18px 0;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 12px 0;\"><tbody><tr><td style=\"width:52px;min-width:52px;color:#C8706A;font-size:46px;line-height:1;vertical-align:top;\">1</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>The Creature&rsquo;s plea</strong></div><div style=\"font-size:13px;color:#0F5560;line-height:1.5;\">The Creature to Victor, from the meeting on the ice &middot; Chapter 10 &middot; 83 words</div></td></tr></tbody></table><div style=\"font-size:17px;color:#1F2A2C;line-height:1.85;\"><p style=\"margin:0 0 12px 0;\">Oh, Frankenstein, be not equitable to every other and trample upon me alone, to whom thy justice, and even thy clemency and affection, is most due. Remember that I am thy creature; I ought to be thy Adam, but I am rather the fallen angel, whom thou drivest from joy for no misdeed. Everywhere I see bliss, from which I alone am irrevocably excluded. I was benevolent and good; misery made me a fiend. Make me happy, and I shall again be virtuous.</p></div><div style=\"font-size:12px;color:#5C5648;line-height:1.5;margin:0 0 10px 0;\">Mary Shelley, <em>Frankenstein</em>, 1831 text, Chapter 10</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:20px 28px 10px 28px;margin:4px 0 18px 0;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 12px 0;\"><tbody><tr><td style=\"width:52px;min-width:52px;color:#C8706A;font-size:46px;line-height:1;vertical-align:top;\">2</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Victor&rsquo;s farewell</strong></div><div style=\"font-size:13px;color:#0F5560;line-height:1.5;\">Victor to Walton, at the end &middot; Walton, in Continuation &middot; 93 words</div></td></tr></tbody></table><div style=\"font-size:17px;color:#1F2A2C;line-height:1.85;\"><p style=\"margin:0 0 12px 0;\">That he should live to be an instrument of mischief disturbs me; in other respects, this hour, when I momentarily expect my release, is the only happy one which I have enjoyed for several years. The forms of the beloved dead flit before me, and I hasten to their arms. Farewell, Walton! Seek happiness in tranquillity and avoid ambition, even if it be only the apparently innocent one of distinguishing yourself in science and discoveries. Yet why do I say this? I have myself been blasted in these hopes, yet another may succeed.</p></div><div style=\"font-size:12px;color:#5C5648;line-height:1.5;margin:0 0 10px 0;\">Mary Shelley, <em>Frankenstein</em>, 1831 text, Walton, in Continuation</div></div>\n<div style=\"margin:0 0 4px 0;line-height:2.8;\"><a href=\"https://www.gutenberg.org/ebooks/84\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;background:#0F5560;border-left:6px solid #C8706A;padding:9px 20px;margin:0 10px 0 0;color:#ffffff;font-size:15px;line-height:1.5;text-decoration:none;\">Read the novel &#8599;</a></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Record and submit</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Record in Canvas</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Use the <strong>Canvas media recorder</strong> built into this assignment.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">Or upload</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">An <strong>audio or video file</strong> from any device.</div></div></div></div>\n<div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">File name: LastName_ENG4_Q2_Recitation</span></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"overflow-x:auto;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><thead><tr><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">Criterion</th><th style=\"padding:10px 12px;font-size:13px;color:#ffffff;background:#0F5560;text-align:left;border:1px solid #0B4149;\">What excellent looks like</th></tr></thead><tbody><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">8</div><strong>Accuracy</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">Recited from memory, faithful to Shelley&rsquo;s words; a small slip recovered gracefully is fine.</td></tr><tr style=\"background:#F6EEDC;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">8</div><strong>Delivery</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">The speaker&rsquo;s want comes through; pace, pauses, and emphasis are choices, not accidents.</td></tr><tr style=\"background:#ffffff;\"><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\"><div style=\"font-size:30px;line-height:1;color:#C8706A;margin:0 0 4px 0;\">4</div><strong>Completion</strong><br><span style=\"font-size:12px;color:#5C5648;\">points</span></td><td style=\"padding:10px 12px;font-size:14px;color:#1F2A2C;border:1px solid #E2D6BA;vertical-align:top;\">The whole passage, submitted on time, audible and clear.</td></tr></tbody></table></div><div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:12px 0 0 0;\"><strong>Total: 20 pts</strong></div>",
+   "points": 20.0,
+   "group": "cc_ag_projects",
+   "published": true,
+   "week": 7,
+   "kind": "recitation",
+   "rubric": "cc_r_recitation",
+   "rubric_use_for_grading": true,
+   "grading_type": "points",
+   "submission_types": "media_recording,online_upload"
+  },
+  {
+   "id": "cc_a_project",
+   "title": "Module 2 Project: The Creature and the Creator",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Module 2 Project: The Creature and the Creator</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 4 &middot; Module 2 &middot; Final submission</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">100 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Due at the end of Week 9</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Your format, chosen in Week 3</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Make your argument in your format: a real interpretation of <em>Frankenstein</em> (and, where it helps, Nietzsche or the Module 1 thinkers) about one of the module&rsquo;s questions.</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Choose your question</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">The creator&rsquo;s responsibility</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Who gets to be human</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Ambition and its costs</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Who decides what is good</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">The project must</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>1 claim</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"><strong>Make a clear interpretation or argument,</strong> a point a reasonable person could dispute.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>Evidence</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"><strong>Ground it in</strong> <em>Frankenstein</em> with specific, accurate evidence: quotations, scenes or moments.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>Depth</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"><strong>Engage a complication,</strong> a counter-view, or two things the novel shows are both true.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>2 scholars</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"><strong>Two scholarly sources found on JSTOR,</strong> each read past the abstract: one on Mary Shelley or <em>Frankenstein</em>; one on Nietzsche, another module text, or one of the module&rsquo;s questions.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>1 primary</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"><strong>At least one primary source besides the novel,</strong> such as Mary Shelley&rsquo;s 1831 introduction, an 1818 review, or an account of galvanism from her time.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>Format</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"><strong>Be fully realized in your format.</strong></div></div></div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">A primary source comes from the time or the people you are studying. A secondary source is a later scholar writing about them.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Cite everything in MLA 9, with a Works Cited in every format. Cite the novel by chapter, as (Shelley, ch. 5).</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Across the three module projects (Modules 2, 3, and 4), no format repeats. At least one project has a recorded spoken component (a short film with spoken lines, a podcast or oration, a recorded debate, or a VR Experience walkthrough with your spoken narration), and at least one is argument-driven (an essay, a debate, or an oration). In the comments when you submit, say which of the two your project meets, or neither.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Find your sources</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">For JSTOR, go to jstor.org, select <strong>Log in</strong>, and enter the school&rsquo;s username and password shown here. Type them as shown.</div>\n<div style=\"margin:0 0 4px 0;line-height:2.8;\"><a href=\"https://www.jstor.org/\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;background:#0F5560;border-left:6px solid #C8706A;padding:9px 20px;margin:0 10px 0 0;color:#ffffff;font-size:15px;line-height:1.5;text-decoration:none;\">Open JSTOR &#8599;</a><a href=\"https://www.gutenberg.org/ebooks/42324\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;background:#0F5560;border-left:6px solid #C8706A;padding:9px 20px;margin:0 10px 0 0;color:#ffffff;font-size:15px;line-height:1.5;text-decoration:none;\">Read the 1831 introduction &#8599;</a></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">optimaonline</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>Username</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"></div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\">wisdom359</div><div style=\"font-size:15px;line-height:1.3;color:#1F2A2C;margin:0 0 4px 0;\"><strong>Password</strong></div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\"></div></div></div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Works Cited models:</div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Shelley, Mary Wollstonecraft. <em>Frankenstein; or, The Modern Prometheus</em>. 1831. <em>Project Gutenberg</em>, 1993, www.gutenberg.org/ebooks/84.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Shelley, Mary Wollstonecraft. Introduction. <em>Frankenstein; or, The Modern Prometheus</em>, by Shelley, 1831. <em>Project Gutenberg</em>, 2013, www.gutenberg.org/ebooks/42324.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">A journal article: Last name, First name. &ldquo;Title of Article.&rdquo; <em>Title of Journal</em>, vol. number, no. number, Year, pp. first&ndash;last. <em>JSTOR</em>, https://doi.org/ and the DOI, or the stable URL.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Use what you have made</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Verdicts and paragraphs.</strong> Any verdict or paragraph that makes a claim, uses a moment from a text, and says what it shows.</td></tr></tbody></table></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>The other side.</strong> Any place you answered a reader who disagreed, or changed your work after a reader&rsquo;s note.</td></tr></tbody></table></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:210px;margin:0 1% 14px 1%;\"><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Sources.</strong> Any source you judged and put in your own words, and any Works Cited entry you built.</td></tr></tbody></table></div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Upload</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Upload by format. Set sharing on any link so your teacher can open it.</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><thead><tr><th style=\"padding:0 0 8px 0;font-size:12.5px;color:#5C5648;text-align:left;border-bottom:2px solid #0F5560;\">Format</th><th style=\"padding:0 0 8px 0;font-size:12.5px;color:#5C5648;text-align:left;border-bottom:2px solid #0F5560;\">What to upload</th></tr></thead><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">A</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;overflow-wrap:anywhere;word-break:break-word;\"><strong>Essay.</strong> One Word document (.docx), with the Works Cited page at the end. File name: LastName_ENG4_Q2_Project_Essay.docx</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">B</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;overflow-wrap:anywhere;word-break:break-word;\"><strong>Debate.</strong> Written: one Word document (.docx), with the Works Cited at the end. Recorded: an audio or video file, or a link, and the Works Cited as one .docx or .pdf. File name: LastName_ENG4_Q2_Project_Debate</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">C</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;overflow-wrap:anywhere;word-break:break-word;\"><strong>Journal or Diary.</strong> One Word document (.docx) that holds the entries, the afterword and the Works Cited. File name: LastName_ENG4_Q2_Project_Journal.docx</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">D</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;overflow-wrap:anywhere;word-break:break-word;\"><strong>VR Experience.</strong> A walkthrough recording (video file or link), and the afterword and Works Cited as one .docx or .pdf. File name: LastName_ENG4_Q2_Project_VR</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">E</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;overflow-wrap:anywhere;word-break:break-word;\"><strong>Short Film or Screenplay.</strong> A film: a video file or link, and the afterword and Works Cited as one .docx or .pdf. A screenplay: one Word document (.docx) with all three. File name: LastName_ENG4_Q2_Project_Film</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">F</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;overflow-wrap:anywhere;word-break:break-word;\"><strong>Podcast or Oration.</strong> An audio or video file, or a link, and the show notes with the Works Cited as one .docx or .pdf. File name: LastName_ENG4_Q2_Project_Podcast</td></tr></tbody></table>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">A written part that goes with a recording or a film is named LastName_ENG4_Q2_Project_Notes. A screenplay is named as a film, and an oration as a podcast.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Sending a link? Paste it at the top of your written file and upload that file. Sending two files? Choose Add Another File, then submit once.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"border:1px solid #E2D6BA;border-top:5px solid #0F5560;background:#ffffff;padding:12px 14px 4px 14px;margin:0 0 12px 0;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.35;margin:0 0 10px 0;\"><span style=\"font-size:28px;color:#C8706A;\">25</span> points &middot; <strong>Interpretation and claim</strong></div><div style=\"font-size:14px;color:#1F2A2C;line-height:1.55;margin:0 0 9px 0;\"><span style=\"color:#0F5560;\"><strong>Excellent:</strong></span> A clear, arguable, specific interpretation drives the whole project.</div><div style=\"font-size:14px;color:#1F2A2C;line-height:1.55;margin:0 0 9px 0;\"><span style=\"color:#0F5560;\"><strong>Proficient:</strong></span> An interpretation, but general or inconsistent.</div><div style=\"font-size:14px;color:#1F2A2C;line-height:1.55;margin:0 0 9px 0;\"><span style=\"color:#0F5560;\"><strong>Developing:</strong></span> Mostly retelling; no real claim.</div></div><div style=\"border:1px solid #E2D6BA;border-top:5px solid #0F5560;background:#F6EEDC;padding:12px 14px 4px 14px;margin:0 0 12px 0;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.35;margin:0 0 10px 0;\"><span style=\"font-size:28px;color:#C8706A;\">25</span> points &middot; <strong>Use of the texts and research</strong></div><div style=\"font-size:14px;color:#1F2A2C;line-height:1.55;margin:0 0 9px 0;\"><span style=\"color:#0F5560;\"><strong>Excellent:</strong></span> Specific, accurate evidence from <em>Frankenstein</em> (and beyond), plus at least two scholarly sources and at least one primary source besides the novel, accurately quoted or paraphrased and cited, woven in and explained.</div><div style=\"font-size:14px;color:#1F2A2C;line-height:1.55;margin:0 0 9px 0;\"><span style=\"color:#0F5560;\"><strong>Proficient:</strong></span> Some evidence; thin or loosely connected, or fewer than two scholarly sources, or no primary source besides the novel.</div><div style=\"font-size:14px;color:#1F2A2C;line-height:1.55;margin:0 0 9px 0;\"><span style=\"color:#0F5560;\"><strong>Developing:</strong></span> Vague references; little textual grounding; sources missing or misrepresented.</div></div><div style=\"border:1px solid #E2D6BA;border-top:5px solid #0F5560;background:#ffffff;padding:12px 14px 4px 14px;margin:0 0 12px 0;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.35;margin:0 0 10px 0;\"><span style=\"font-size:28px;color:#C8706A;\">20</span> points &middot; <strong>Depth and insight</strong></div><div style=\"font-size:14px;color:#1F2A2C;line-height:1.55;margin:0 0 9px 0;\"><span style=\"color:#0F5560;\"><strong>Excellent:</strong></span> Engages real complexity &mdash; a counter-view, a tension, or the both/and; genuine thinking.</div><div style=\"font-size:14px;color:#1F2A2C;line-height:1.55;margin:0 0 9px 0;\"><span style=\"color:#0F5560;\"><strong>Proficient:</strong></span> One-sided but competent.</div><div style=\"font-size:14px;color:#1F2A2C;line-height:1.55;margin:0 0 9px 0;\"><span style=\"color:#0F5560;\"><strong>Developing:</strong></span> Surface-level; obvious only.</div></div><div style=\"border:1px solid #E2D6BA;border-top:5px solid #0F5560;background:#F6EEDC;padding:12px 14px 4px 14px;margin:0 0 12px 0;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.35;margin:0 0 10px 0;\"><span style=\"font-size:28px;color:#C8706A;\">20</span> points &middot; <strong>Craft and execution</strong></div><div style=\"font-size:14px;color:#1F2A2C;line-height:1.55;margin:0 0 9px 0;\"><span style=\"color:#0F5560;\"><strong>Excellent:</strong></span> Fully realized in the format, to the standard in the table below.</div><div style=\"font-size:14px;color:#1F2A2C;line-height:1.55;margin:0 0 9px 0;\"><span style=\"color:#0F5560;\"><strong>Proficient:</strong></span> Solid but uneven execution.</div><div style=\"font-size:14px;color:#1F2A2C;line-height:1.55;margin:0 0 9px 0;\"><span style=\"color:#0F5560;\"><strong>Developing:</strong></span> Rough or unfinished for the format.</div></div><div style=\"border:1px solid #E2D6BA;border-top:5px solid #0F5560;background:#ffffff;padding:12px 14px 4px 14px;margin:0 0 12px 0;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.35;margin:0 0 10px 0;\"><span style=\"font-size:28px;color:#C8706A;\">10</span> points &middot; <strong>Completion, conventions, and submission</strong></div><div style=\"font-size:14px;color:#1F2A2C;line-height:1.55;margin:0 0 9px 0;\"><span style=\"color:#0F5560;\"><strong>Excellent:</strong></span> Complete, polished, accurate, with a Works Cited in MLA 9; named and submitted correctly.</div><div style=\"font-size:14px;color:#1F2A2C;line-height:1.55;margin:0 0 9px 0;\"><span style=\"color:#0F5560;\"><strong>Proficient:</strong></span> Minor errors or submission slips; Works Cited has errors.</div><div style=\"font-size:14px;color:#1F2A2C;line-height:1.55;margin:0 0 9px 0;\"><span style=\"color:#0F5560;\"><strong>Developing:</strong></span> Incomplete; errors; Works Cited missing; submission off.</div></div><div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:12px 0 0 0;\"><strong>Total: 100 pts. The first three rows are 70 points and are the same for every format. The craft row is judged by the standard for the format you choose.</strong></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">Craft, by format:</div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><thead><tr><th style=\"padding:0 0 8px 0;font-size:12.5px;color:#5C5648;text-align:left;border-bottom:2px solid #0F5560;\">Format</th><th style=\"padding:0 0 8px 0;font-size:12.5px;color:#5C5648;text-align:left;border-bottom:2px solid #0F5560;\">Excellent craft means</th></tr></thead><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">A</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;overflow-wrap:anywhere;word-break:break-word;\"><strong>Analytical, Synthesis or Rhetorical Analysis Essay.</strong> A thesis stated up front; logical structure; quotations integrated (frame&ndash;quote&ndash;explain); a real counterargument answered; clean academic prose. ~900&ndash;1,300 words. A Works Cited page in MLA 9. A rhetorical analysis essay takes a speech in the novel, such as the Creature&rsquo;s plea, or a passage of Nietzsche, and argues how the speaker&rsquo;s choices work on a listener or reader. It still answers one of the module&rsquo;s questions and still uses <em>Frankenstein</em>.</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">B</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;overflow-wrap:anywhere;word-break:break-word;\"><strong>Debate.</strong> Both sides argued at full strength and fairly; each grounded in the text; a reasoned verdict that earns its conclusion. Written or recorded. Concessions and rebuttals named. A Works Cited in MLA 9, at the end (written) or as a file with the recording (recorded).</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">C</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;overflow-wrap:anywhere;word-break:break-word;\"><strong>Journal or Diary.</strong> A consistent, convincing voice for each writer; every entry tied to a real moment in the text; a clear arc across the entries that reveals an interpretation. At least two writers&rsquo; voices. A short analytical afterword of about 150 to 250 words carries the citations for your sources. A Works Cited in MLA 9.</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">D</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;overflow-wrap:anywhere;word-break:break-word;\"><strong>VR Experience.</strong> A clear journey for the visitor; each space or object carries meaning; the interpretation is legible without you there to explain it. Submit a walkthrough recording. A short analytical afterword of about 150 to 250 words carries the citations for your sources. A Works Cited in MLA 9.</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">E</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;overflow-wrap:anywhere;word-break:break-word;\"><strong>Short Film or Screenplay.</strong> Deliberate choices (framing, pacing, dialogue, sound) that carry the interpretation; a coherent scene or short film, or a screenplay of four to six pages; production quality appropriate to a student work. A short analytical afterword of about 150 to 250 words carries the citations for your sources. A Works Cited in MLA 9.</td></tr><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:38px;line-height:1;vertical-align:top;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;\">F</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:middle;padding:10px 0 12px 0;border-bottom:1px solid #E2D6BA;overflow-wrap:anywhere;word-break:break-word;\"><strong>Podcast or Oration.</strong> A clear spoken argument; strong delivery (pace, emphasis, clarity); audience awareness; at least one quoted passage read aloud to real effect. ~4&ndash;7 minutes. An introduction, transitions, a body and a conclusion. At least one rhetorical device used on purpose. Sources named aloud as you speak, and a Works Cited in the show notes.</td></tr></tbody></table>",
+   "points": 100.0,
+   "group": "cc_ag_projects",
+   "published": true,
+   "week": 9,
+   "kind": "module-project",
+   "rubric": "cc_r_project",
+   "rubric_use_for_grading": true,
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry",
+   "allowed_extensions": "docx,pdf,mp3,mp4,mov,m4a"
+  },
+  {
+   "id": "cc_a_irc",
+   "title": "Independent Reading Check: Q2",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Independent Reading Check: Q2</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 4 &middot; Module 2 &middot; Independent Reading</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">10 points (completion)</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">One short response</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Due at the end of Week 9</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">One short response about your Quarter 2 choice book, written or recorded.</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">The book</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">A book from the approved list, picked at the start of the module, that you had never read.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Write one line in your reading log each time you read.</td></tr></tbody></table>\n<div style=\"margin:0 0 4px 0;line-height:2.8;\"><a href=\"https://optimaondemand.github.io/optima-assets/optima-independent-reading.html\" target=\"_blank\" rel=\"noopener\" style=\"display:inline-block;background:#0F5560;border-left:6px solid #C8706A;padding:9px 20px;margin:0 10px 0 0;color:#ffffff;font-size:15px;line-height:1.5;text-decoration:none;\">Open the library &#8599;</a></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Pick one response format</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:280px;margin:0 1% 14px 1%;\"><div style=\"border:1px solid #E2D6BA;border-top:5px solid #C8706A;background:#ffffff;padding:16px 18px 8px 18px;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 8px 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:40px;line-height:1;vertical-align:top;\">1</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Book talk</strong></div></td></tr></tbody></table><div style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;margin:0 0 9px 0;\">A recording of 2 to 3 minutes about the book.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:280px;margin:0 1% 14px 1%;\"><div style=\"border:1px solid #E2D6BA;border-top:5px solid #C8706A;background:#ffffff;padding:16px 18px 8px 18px;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 8px 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:40px;line-height:1;vertical-align:top;\">2</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Recommendation letter</strong></div></td></tr></tbody></table><div style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;margin:0 0 9px 0;\">A letter that recommends the book to a reader.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:280px;margin:0 1% 14px 1%;\"><div style=\"border:1px solid #E2D6BA;border-top:5px solid #C8706A;background:#ffffff;padding:16px 18px 8px 18px;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 8px 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:40px;line-height:1;vertical-align:top;\">3</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Favorite passage</strong></div></td></tr></tbody></table><div style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;margin:0 0 9px 0;\">The passage, with a few sentences on why it stayed with you.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:280px;margin:0 1% 14px 1%;\"><div style=\"border:1px solid #E2D6BA;border-top:5px solid #C8706A;background:#ffffff;padding:16px 18px 8px 18px;\"><table style=\"border-collapse:collapse;width:100%;margin:0 0 8px 0;\"><tbody><tr><td style=\"width:44px;min-width:44px;color:#C8706A;font-size:40px;line-height:1;vertical-align:top;\">4</td><td style=\"vertical-align:top;\"><div style=\"font-size:19px;color:#1F2A2C;line-height:1.3;\"><strong>Connection</strong></div></td></tr></tbody></table><div style=\"font-size:14.5px;color:#1F2A2C;line-height:1.5;margin:0 0 9px 0;\">One page linking your book to <em>Frankenstein</em>, Nietzsche, or the question of who decides what is good.</div></div></div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Prefer talking? Book a three-minute conference with your teacher instead, for the same credit.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Done when</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>Response</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">One genuine response in one of the four formats, or a completed conference with your teacher.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:48%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>Log</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">Your reading log lines are included, showing the book was read across the quarter. In a recording, you may say at the start when and how often you read instead. For a conference, have your log with you.</div></div></div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Submit</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Written: a Word document, saved in your Module 2 folder and submitted here.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Recorded: upload the audio or video file.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Conference: after it happens, submit one line here: &ldquo;Conference completed with (teacher&rsquo;s name), (date).&rdquo;</td></tr></tbody></table>\n<div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">LastName_ENG4_Q2_ReadingCheck.docx, or your recording&rsquo;s file type</span></div>",
+   "points": 10.0,
+   "group": "cc_ag_projects",
+   "published": true,
+   "week": 9,
+   "kind": "independent-reading-check",
+   "grading_type": "points",
+   "submission_types": "media_recording,online_upload,online_text_entry"
+  },
+  {
+   "id": "cc_a_reflection",
+   "title": "Closing Reflection: The Creature and the Creator",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">Closing Reflection: The Creature and the Creator</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 4 &middot; Module 2 &middot; Quarter 2 Closing Reflection</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">15 points (completion)</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">250 to 350 words</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Due at the end of Week 9</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">You&rsquo;ve read a novel and a philosopher, argued every week, and built a real project. Say what you make of it, and where you stand on the questions that ran through it all.</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">This reflection closes Module 2 and Semester 1.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Respond to all four</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Your project.</strong> What did you make, and what is the one interpretation it argues? What part are you proudest of?</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>The big question.</strong> After <em>Frankenstein</em> and Nietzsche &mdash; is the good given or made? Where do you currently stand, and why?</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>The creator&rsquo;s question.</strong> What does this module leave you thinking about your own Senior Studios app: what you owe the people it is for, and how you will say so honestly in your pitch?</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">4</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Looking ahead.</strong> Which year-long rule did this project meet (multimedia-with-spoken, or argument-driven)? What format are you considering for Module 3, and why?</td></tr></tbody></table>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Write in your own honest voice; first person is welcome. Be specific about your own project and your own thinking.</td></tr><tr><td style=\"width:22px;min-width:22px;color:#C8706A;font-size:19px;vertical-align:top;padding:0 0 11px 0;line-height:1.35;\">&#8250;</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;padding:2px 0 11px 4px;\">Graded for thoughtful completion, not for a right answer; there isn&rsquo;t one.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Done when</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"margin:0 -1% 6px -1%;\"><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>Answered</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">All four prompts are answered, specifically and honestly.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>Position</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">A real position on &ldquo;given vs. made,&rdquo; with a reason.</div></div></div><div style=\"display:inline-block;vertical-align:top;width:31.3%;min-width:220px;margin:0 1% 14px 1%;\"><div style=\"border-left:5px solid #0F5560;background:#F6EEDC;padding:14px 16px 13px 16px;\"><div style=\"font-size:26px;line-height:1.15;color:#0F5560;margin:0 0 5px 0;\"><span style=\"color:#0F5560;font-size:19px;line-height:1;vertical-align:middle;margin:0 8px 0 0;\">&#9744;</span>Length</div><div style=\"font-size:14.5px;line-height:1.5;color:#1F2A2C;\">About 250 to 350 words, submitted correctly.</div></div></div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Submit</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">Write it in Microsoft Word, or type directly into the submission box, and save a copy in your Module 2 folder.</div></div>\n<div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">LastName_ENG4_Q2_Reflection.docx</span></div>",
+   "points": 15.0,
+   "group": "cc_ag_homework",
+   "published": true,
+   "week": 9,
+   "kind": "reflection",
+   "grading_type": "points",
+   "submission_types": "online_upload,online_text_entry"
+  }
+ ],
+ "quizzes": [],
+ "discussions": [
+  {
+   "id": "cc_d_forum",
+   "title": "What Does a Maker Owe?",
+   "html": "<div data-ob=\"optima-brand-v2\" style=\"background:#0F5560;border-bottom:5px solid #C8706A;padding:24px 26px;\"><img src=\"https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png\" alt=\"Optima Academy\" style=\"width:36px;height:29px;vertical-align:middle;margin-right:13px;\" /><span style=\"color:#ffffff;font-size:27px;line-height:1.2;vertical-align:middle;\">What Does a Maker Owe?</span><div style=\"color:#CFE3E0;font-size:12px;line-height:1.5;margin:10px 0 0 0;\">English 4 &middot; Module 2 &middot; Discussion</div></div><div style=\"margin:16px 0 4px 0;line-height:2.2;\"><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">10 points</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">One post</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Two replies</span><span style=\"display:inline-block;border:1px solid #E2D6BA;border-radius:20px;padding:5px 15px;margin:0 7px 0 0;font-size:12.5px;color:#5C5648;background:#ffffff;\">Due at the end of Week 4</span></div><span data-ob-end=\"optima-brand-v2\"></span>\n<div style=\"background:#F6EEDC;border-left:9px solid #C8706A;padding:22px 28px;margin:4px 0 16px 0;\"><div style=\"font-size:21px;color:#1F2A2C;line-height:1.45;\">What does a maker owe what he has made? In <em>Frankenstein</em>, the Creature asks Victor for a companion. Take a side on whether Victor owes him one, using only the novel up to the end of Chapter 20.</div></div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Your post, 150 to 200 words</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Your side.</strong> Say in one sentence whether Victor owes the Creature a companion, and why.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>One quotation.</strong> Quote a few words from the novel that support your side and cite them, as (Shelley, ch. 17).</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">3</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>What it shows.</strong> Say what the words show about what a maker owes.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">4</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>The other side.</strong> State the strongest case for another answer, fairly, and answer it.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Two replies, each doing a different job</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">1</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Reply 1: test the claim.</strong> Pick one classmate. Name a moment through Chapter 20 that their post missed, and say whether it supports their side or complicates it.</td></tr></tbody></table><table style=\"border-collapse:collapse;width:100%;margin:0;\"><tbody><tr><td style=\"width:50px;min-width:50px;color:#C8706A;font-size:42px;line-height:1;vertical-align:top;padding:0 0 12px 0;\">2</td><td style=\"font-size:15px;color:#1F2A2C;line-height:1.55;vertical-align:top;padding:3px 0 12px 0;\"><strong>Reply 2: answer the other side.</strong> Pick a post that took a different side from yours. Say which of its points is fair, whether it changes your position, and why. If no post takes a different side yet, pick one whose reason differs from yours.</td></tr></tbody></table>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">Prefer to speak it?</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:0 0 12px 0;\">You may record your post instead of typing it: 90 seconds to 2 minutes, audio or video, any device. Say the chapter number aloud when you quote. Post the link or file. Either format meets the same rubric.</div>\n<div style=\"margin:38px 0 16px 0;\"><div style=\"font-size:23px;color:#1F2A2C;line-height:1.25;\">How this is scored</div><div style=\"width:52px;border-bottom:4px solid #C8706A;margin:9px 0 0 0;font-size:1px;line-height:1px;\">&nbsp;</div></div>\n<div style=\"border:1px solid #E2D6BA;border-top:5px solid #0F5560;background:#ffffff;padding:12px 14px 4px 14px;margin:0 0 12px 0;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.35;margin:0 0 10px 0;\"><span style=\"font-size:28px;color:#C8706A;\">10</span> points &middot; <strong>Full</strong></div><div style=\"font-size:14px;color:#1F2A2C;line-height:1.55;margin:0 0 9px 0;\"><span style=\"color:#0F5560;\"><strong>Post:</strong></span> States a side, supports it with one cited quotation from the novel through Chapter 20, says what it shows, and states another answer fairly and answers it.</div><div style=\"font-size:14px;color:#1F2A2C;line-height:1.55;margin:0 0 9px 0;\"><span style=\"color:#0F5560;\"><strong>Replies:</strong></span> Both replies are present and do their distinct jobs: the first adds a real missed moment, and the second takes up a post with a different side (or a different reason) and says whether it changes the position.</div></div><div style=\"border:1px solid #E2D6BA;border-top:5px solid #0F5560;background:#F6EEDC;padding:12px 14px 4px 14px;margin:0 0 12px 0;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.35;margin:0 0 10px 0;\"><span style=\"font-size:28px;color:#C8706A;\">6</span> points &middot; <strong>Partial</strong></div><div style=\"font-size:14px;color:#1F2A2C;line-height:1.55;margin:0 0 9px 0;\"><span style=\"color:#0F5560;\"><strong>Post:</strong></span> No side is taken, the quotation or its citation is missing, or the other answer is absent or unfair.</div><div style=\"font-size:14px;color:#1F2A2C;line-height:1.55;margin:0 0 9px 0;\"><span style=\"color:#0F5560;\"><strong>Replies:</strong></span> Only one reply, or both do the same job, or the replies are generic (&ldquo;good point&rdquo;) rather than specific.</div></div><div style=\"border:1px solid #E2D6BA;border-top:5px solid #0F5560;background:#ffffff;padding:12px 14px 4px 14px;margin:0 0 12px 0;\"><div style=\"font-size:16px;color:#1F2A2C;line-height:1.35;margin:0 0 10px 0;\"><span style=\"font-size:28px;color:#C8706A;\">0</span> points &middot; <strong>Missing</strong></div><div style=\"font-size:14px;color:#1F2A2C;line-height:1.55;margin:0 0 9px 0;\"><span style=\"color:#0F5560;\"><strong>Post:</strong></span> No post.</div><div style=\"font-size:14px;color:#1F2A2C;line-height:1.55;margin:0 0 9px 0;\"><span style=\"color:#0F5560;\"><strong>Replies:</strong></span> No replies.</div></div><div style=\"font-size:16px;color:#1F2A2C;line-height:1.6;margin:12px 0 0 0;\"><strong>Total: 10 pts</strong></div>",
+   "points": 10.0,
+   "group": "cc_ag_homework",
+   "published": true,
+   "week": 4,
+   "kind": "module-discussion",
+   "rubric": "cc_r_forum",
+   "rubric_use_for_grading": true,
+   "graded": true,
+   "require_initial_post": true,
+   "discussion_type": "threaded"
+  }
+ ],
+ "files": [],
+ "modules": [
+  {
+   "id": "cc_m_w1",
+   "title": "Module 2, Week 1: Frankenstein, Letters to Chapter 5",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "page",
+     "ref": "cc_p_studio_1",
+     "week": 1,
+     "completion": "must_view"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w1_l1",
+     "week": 1,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w1_l2",
+     "week": 1,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w1_l3",
+     "week": 1,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w1_l4",
+     "week": 1,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "cc_m_w2",
+   "title": "Module 2, Week 2: Frankenstein, Chapters 6 to 10",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "page",
+     "ref": "cc_p_studio_2",
+     "week": 2,
+     "completion": "must_view"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w2_l1",
+     "week": 2,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w2_l2",
+     "week": 2,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w2_l3",
+     "week": 2,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w2_l4",
+     "week": 2,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_investor_email",
+     "week": 4
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_pitch_deck",
+     "week": 8
+    }
+   ]
+  },
+  {
+   "id": "cc_m_w3",
+   "title": "Module 2, Week 3: Frankenstein, Chapters 11 to 16",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "cc_a_w3_l1",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w3_l2",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w3_l3",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w3_l4",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w3_l5",
+     "week": 3,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_project",
+     "week": 9
+    }
+   ]
+  },
+  {
+   "id": "cc_m_w4",
+   "title": "Module 2, Week 4: Frankenstein, Chapters 17 to 21",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "cc_a_w4_l1",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w4_l2",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w4_l3",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w4_l4",
+     "week": 4,
+     "completion": "must_submit"
+    },
+    {
+     "type": "discussion",
+     "ref": "cc_d_forum",
+     "week": 4
+    }
+   ]
+  },
+  {
+   "id": "cc_m_w5",
+   "title": "Module 2, Week 5: Frankenstein, Chapter 22 to the End",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "cc_a_w5_l1",
+     "week": 5,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w5_l2",
+     "week": 5,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w5_l3",
+     "week": 5,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w5_l4",
+     "week": 5,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w5_l5",
+     "week": 5,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "cc_m_w6",
+   "title": "Module 2, Week 6: Thus Spake Zarathustra",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "cc_a_w6_l1",
+     "week": 6,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w6_l2",
+     "week": 6,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w6_l3",
+     "week": 6,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w6_l4",
+     "week": 6,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_recitation",
+     "week": 7
+    }
+   ]
+  },
+  {
+   "id": "cc_m_w7",
+   "title": "Module 2, Week 7: Nietzsche",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "cc_a_w7_l1",
+     "week": 7,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w7_l2",
+     "week": 7,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w7_l3",
+     "week": 7,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w7_l4",
+     "week": 7,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_w7_l5",
+     "week": 7,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "cc_m_w8",
+   "title": "Module 2, Week 8: Project",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "cc_a_w8_l1",
+     "week": 8,
+     "completion": "must_submit"
+    }
+   ]
+  },
+  {
+   "id": "cc_m_w9",
+   "title": "Module 2, Week 9: Project",
+   "published": true,
+   "sequential": false,
+   "items": [
+    {
+     "type": "assignment",
+     "ref": "cc_a_w9_l2",
+     "week": 9,
+     "completion": "must_submit"
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_irc",
+     "week": 9
+    },
+    {
+     "type": "assignment",
+     "ref": "cc_a_reflection",
+     "week": 9
+    }
+   ]
+  }
+ ],
+ "source": {
+  "note": "Built by _src/kit/make_kit_spec.py from OneDrive 12th Grade ELA / 03_Development / \"English 4 S1 Sparkle - Standard\" / \"Module 2 - The Creature and the Creator\": logistics.json (33 lessons, order, titles), _src/canvas/*.json (titles), canvas/*.md (setup notes, rubric tables, GRADEBOOK.md) and canvas/*.html (item bodies). Lessons are served from https://optimaondemand.github.io/hs-english-4/module-2-creature-and-creator-sparkle/. 33 lessons x 10 + Forum 10 + Closing Reflection 15 + Module 2 Project 100 + Recitation 20 + Investor Outreach Email 10 + Pitch Deck Draft 50 + Independent Reading Check 10 = 545 points. Homework and Completion 60% (355 points), Projects and Assessments 40% (190 points). The two Studio Sessions are ungraded pages. An item sits in the week it is assigned and carries the week it is due. Rubric level points: the pages print points per criterion; Proficient = 80 percent, Developing = half rounded up; the recitation and Studio rubrics have one level. No quizzes."
+ }
+}
