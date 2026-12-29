@@ -2112,7 +2112,7 @@
   {
    "id": "p_tr_overview",
    "title": "Teacher Resources: Start Here",
-   "html": "<h2>Teacher Resources: Start Here</h2><p style=\"font-family: Segoe UI, Arial, sans-serif;\">This module is unpublished and only visible to course staff. It holds the teacher manual, syllabus, and setup notes for Digital Art Imaging 1, Semester 2 (Modules 3 and 4, revised December 2026).</p><h3>Course setup at a glance</h3><ul style=\"font-family: Segoe UI, Arial, sans-serif;\"><li><strong>Module format:</strong> Module 3 = 8 content weeks plus a catch-up/flex week. Module 4 = 9 weeks with no catch-up week. Each week opens with a lesson page and closes with a submission checklist.</li><li><strong>Grading breakdown:</strong> Projects &amp; Portfolio 60% &middot; Classwork, Practice &amp; Reflections 30% &middot; Quizzes, Critiques &amp; Discussions 10% (assignment group weights are already configured in this course).</li><li><strong>Software:</strong> Pixlr E (free, browser-based), pixlr.com/e. Animation frames are drawn in Pixlr E and assembled into a GIF in a free browser GIF maker.</li><li><strong>Portfolio convention:</strong> students keep all work in a OneDrive folder named <code>DigitalArt_Portfolio_LastName</code>. Semester 2 files are named <code>DAI_M#W#_&lt;Item&gt;_LastName</code> (for example, <code>DAI_M3W1_Collage_LastName</code>).</li><li><strong>Project rubric</strong> (4 criteria): Understanding of the tools &middot; Quality of choices &middot; Craftsmanship &middot; Intellectual honesty. Each graded project carries a native Canvas rubric scaled to its point value. The Module 3 Week 8 capstone has its own rubric with five criteria.</li><li><strong>Connected projects:</strong> the Surrealism Collage has a 10-point completion checkpoint in Module 3 Week 3 and is graded in Week 4. In Module 4, the character designed in Week 2 is used in Weeks 3 to 7, and the Week 5 Character Loop is revised and graded again in Week 7.</li></ul><h3>Files</h3><ul style=\"font-family: Segoe UI, Arial, sans-serif;\"><li><a href=\"{{file:Teacher Resources/Digital-Art-Imaging-1-Teacher-Manual.pdf}}\">Teacher Manual (PDF)</a>: full course orientation. Written before the December 2026 revision, so its Semester 2 weeks, item names, and file names are out of date. Use the map and notes pages in this module for Semester 2.</li><li><a href=\"{{file:Teacher Resources/HS-Digital-Art-Imaging-1-Syllabus-2026-2027.pdf}}\">Syllabus 2026&ndash;2027 (PDF)</a>: student and family-facing syllabus. It lists the Final Portfolio in Module 4 Week 8; it is now Week 9. Add your name, office hours, and email before sharing.</li></ul><p style=\"font-family: Segoe UI, Arial, sans-serif;\">Quizzes are multiple-choice or true/false, with answer keys stored in the quiz itself.</p>",
+   "html": "<h2>Teacher Resources: Start Here</h2><p style=\"font-family: Segoe UI, Arial, sans-serif;\">This module is unpublished and only visible to course staff. It holds the teacher manual, syllabus, and setup notes for Digital Art Imaging 1, Semester 2 (Modules 3 and 4, revised December 2026).</p><h3>Course setup at a glance</h3><ul style=\"font-family: Segoe UI, Arial, sans-serif;\"><li><strong>Module format:</strong> Module 3 = 8 content weeks plus a catch-up/flex week. Module 4 = 9 weeks with no catch-up week. In Canvas, each week is its own module (17 in all). Each week opens with a lesson page and closes with a submission checklist.</li><li><strong>Grading breakdown:</strong> Projects &amp; Portfolio 60% &middot; Classwork, Practice &amp; Reflections 30% &middot; Quizzes, Critiques &amp; Discussions 10% (assignment group weights are already configured in this course).</li><li><strong>Software:</strong> Pixlr E (free, browser-based), pixlr.com/e. Animation frames are drawn in Pixlr E and assembled into a GIF in a free browser GIF maker.</li><li><strong>Portfolio convention:</strong> students keep all work in a OneDrive folder named <code>DigitalArt_Portfolio_LastName</code>. Semester 2 files are named <code>DAI_M#W#_&lt;Item&gt;_LastName</code> (for example, <code>DAI_M3W1_Collage_LastName</code>).</li><li><strong>Project rubric</strong> (4 criteria): Understanding of the tools &middot; Quality of choices &middot; Craftsmanship &middot; Intellectual honesty. Each graded project carries a native Canvas rubric scaled to its point value. The Module 3 Week 8 capstone has its own rubric with five criteria.</li><li><strong>Connected projects:</strong> the Surrealism Collage has a 10-point completion checkpoint in Module 3 Week 3 and is graded in Week 4. In Module 4, the character designed in Week 2 is used in Weeks 3 to 7, and the Week 5 Character Loop is revised and graded again in Week 7.</li></ul><h3>Files</h3><ul style=\"font-family: Segoe UI, Arial, sans-serif;\"><li><a href=\"{{file:Teacher Resources/Digital-Art-Imaging-1-Teacher-Manual.pdf}}\">Teacher Manual (PDF)</a>: full course orientation. Written before the December 2026 revision, so its Semester 2 weeks, item names, and file names are out of date. Use the map and notes pages in this module for Semester 2.</li><li><a href=\"{{file:Teacher Resources/HS-Digital-Art-Imaging-1-Syllabus-2026-2027.pdf}}\">Syllabus 2026&ndash;2027 (PDF)</a>: student and family-facing syllabus. It lists the Final Portfolio in Module 4 Week 8; it is now Week 9. Add your name, office hours, and email before sharing.</li></ul><p style=\"font-family: Segoe UI, Arial, sans-serif;\">Quizzes are multiple-choice or true/false, with answer keys stored in the quiz itself.</p>",
    "published": false
   },
   {
@@ -5385,8 +5385,8 @@
  ],
  "modules": [
   {
-   "id": "m_3",
-   "title": "Module 3: Collage & Typography",
+   "id": "m_3_wk01",
+   "title": "Module 3, Week 1: Intro to Digital Collage",
    "published": true,
    "sequential": false,
    "items": [
@@ -5437,7 +5437,15 @@
      "ref": "p_m3_w1_5_checklist",
      "week": 1,
      "completion": "must_view"
-    },
+    }
+   ]
+  },
+  {
+   "id": "m_3_wk02",
+   "title": "Module 3, Week 2: Balance in Collage",
+   "published": true,
+   "sequential": false,
+   "items": [
     {
      "type": "page",
      "ref": "p_m3_w2",
@@ -5467,7 +5475,15 @@
      "ref": "p_m3_w2_4_checklist",
      "week": 2,
      "completion": "must_view"
-    },
+    }
+   ]
+  },
+  {
+   "id": "m_3_wk03",
+   "title": "Module 3, Week 3: Surrealism Collage",
+   "published": true,
+   "sequential": false,
+   "items": [
     {
      "type": "page",
      "ref": "p_m3_w3",
@@ -5497,7 +5513,15 @@
      "ref": "p_m3_w3_4_checklist",
      "week": 3,
      "completion": "must_view"
-    },
+    }
+   ]
+  },
+  {
+   "id": "m_3_wk04",
+   "title": "Module 3, Week 4: Collage Studio",
+   "published": true,
+   "sequential": false,
+   "items": [
     {
      "type": "page",
      "ref": "p_m3_w4",
@@ -5527,7 +5551,15 @@
      "ref": "p_m3_w4_4_checklist",
      "week": 4,
      "completion": "must_view"
-    },
+    }
+   ]
+  },
+  {
+   "id": "m_3_wk05",
+   "title": "Module 3, Week 5: Intro to Typography & Rhythm",
+   "published": true,
+   "sequential": false,
+   "items": [
     {
      "type": "page",
      "ref": "p_m3_w5",
@@ -5563,7 +5595,15 @@
      "ref": "p_m3_w5_5_checklist",
      "week": 5,
      "completion": "must_view"
-    },
+    }
+   ]
+  },
+  {
+   "id": "m_3_wk06",
+   "title": "Module 3, Week 6: Expressive Type & Font Pairing",
+   "published": true,
+   "sequential": false,
+   "items": [
     {
      "type": "page",
      "ref": "p_m3_w6",
@@ -5599,7 +5639,15 @@
      "ref": "p_m3_w6_5_checklist",
      "week": 6,
      "completion": "must_view"
-    },
+    }
+   ]
+  },
+  {
+   "id": "m_3_wk07",
+   "title": "Module 3, Week 7: Type + Image: Words Inside Pictures",
+   "published": true,
+   "sequential": false,
+   "items": [
     {
      "type": "page",
      "ref": "p_m3_w7",
@@ -5635,7 +5683,15 @@
      "ref": "p_m3_w7_5_checklist",
      "week": 7,
      "completion": "must_view"
-    },
+    }
+   ]
+  },
+  {
+   "id": "m_3_wk08",
+   "title": "Module 3, Week 8: Capstone: Collage + Type Poster",
+   "published": true,
+   "sequential": false,
+   "items": [
     {
      "type": "page",
      "ref": "p_m3_w8",
@@ -5675,8 +5731,8 @@
    ]
   },
   {
-   "id": "m_4",
-   "title": "Module 4: Drawing, Animation & Final Portfolio",
+   "id": "m_4_wk10",
+   "title": "Module 4, Week 1: Digital Drawing: Proportion & Form",
    "published": true,
    "sequential": false,
    "items": [
@@ -5727,7 +5783,15 @@
      "ref": "p_m4_w1_5_checklist",
      "week": 10,
      "completion": "must_view"
-    },
+    }
+   ]
+  },
+  {
+   "id": "m_4_wk11",
+   "title": "Module 4, Week 2: Exaggeration & Character Design",
+   "published": true,
+   "sequential": false,
+   "items": [
     {
      "type": "page",
      "ref": "p_m4_char",
@@ -5763,7 +5827,15 @@
      "ref": "p_m4_char_checklist",
      "week": 11,
      "completion": "must_view"
-    },
+    }
+   ]
+  },
+  {
+   "id": "m_4_wk12",
+   "title": "Module 4, Week 3: Mosaic Art",
+   "published": true,
+   "sequential": false,
+   "items": [
     {
      "type": "page",
      "ref": "p_m4_w2",
@@ -5793,7 +5865,15 @@
      "ref": "p_m4_w2_5_checklist",
      "week": 12,
      "completion": "must_view"
-    },
+    }
+   ]
+  },
+  {
+   "id": "m_4_wk13",
+   "title": "Module 4, Week 4: Intro to Animation: Frames & Unity",
+   "published": true,
+   "sequential": false,
+   "items": [
     {
      "type": "page",
      "ref": "p_m4_w4",
@@ -5829,7 +5909,15 @@
      "ref": "p_m4_w4_5_checklist",
      "week": 13,
      "completion": "must_view"
-    },
+    }
+   ]
+  },
+  {
+   "id": "m_4_wk14",
+   "title": "Module 4, Week 5: Timing & the Loop",
+   "published": true,
+   "sequential": false,
+   "items": [
     {
      "type": "page",
      "ref": "p_m4_w5",
@@ -5859,7 +5947,15 @@
      "ref": "p_m4_w5_4_checklist",
      "week": 14,
      "completion": "must_view"
-    },
+    }
+   ]
+  },
+  {
+   "id": "m_4_wk15",
+   "title": "Module 4, Week 6: Pixel Art & Sprites",
+   "published": true,
+   "sequential": false,
+   "items": [
     {
      "type": "page",
      "ref": "p_m4_pixel",
@@ -5889,7 +5985,15 @@
      "ref": "p_m4_pixel_checklist",
      "week": 15,
      "completion": "must_view"
-    },
+    }
+   ]
+  },
+  {
+   "id": "m_4_wk16",
+   "title": "Module 4, Week 7: Critique & Revision",
+   "published": true,
+   "sequential": false,
+   "items": [
     {
      "type": "page",
      "ref": "p_m4_w6",
@@ -5919,7 +6023,15 @@
      "ref": "p_m4_w6_5_checklist",
      "week": 16,
      "completion": "must_view"
-    },
+    }
+   ]
+  },
+  {
+   "id": "m_4_wk17",
+   "title": "Module 4, Week 8: Final Project: Your Choice, Your Best Work",
+   "published": true,
+   "sequential": false,
+   "items": [
     {
      "type": "page",
      "ref": "p_m4_w7",
@@ -5949,7 +6061,15 @@
      "ref": "p_m4_w7_4_checklist",
      "week": 17,
      "completion": "must_view"
-    },
+    }
+   ]
+  },
+  {
+   "id": "m_4_wk18",
+   "title": "Module 4, Week 9: Building Your Final Portfolio",
+   "published": true,
+   "sequential": false,
+   "items": [
     {
      "type": "page",
      "ref": "p_m4_w8",
@@ -6020,6 +6140,6 @@
   }
  ],
  "source": {
-  "note": "Rebuilt 2026-12-22 from \"Digital Art Sem 2 Revised (1).pdf\" (188 pages, revised December 2026) and dai_images.zip: complete replacement of Semester 2 as Module 3 (weeks 1-8) and Module 4 (weeks 1-9), with maps, check-ins and checklists as in the PDF. Replaces the 2026-10-09 Modules 17-32 structure. Lesson pages iframe optimaondemand.github.io/hs-digital-art-imaging-1/s2-mN-week-NN.html; the earlier mN-week-NN-lesson.html pages stay up for courses already imported. Ids of continuing items are kept; Module 4 weeks moved, so an id can carry its earlier week number (p_m4_w2 = Week 3 Mosaic Art, p_m4_w6 = Week 7 Critique & Revision, p_m4_w7 = Week 8, p_m4_w8 = Week 9). Quiz keys: PDF shows none; carried from the earlier spec where the question matches, otherwise set from the lesson text. Weeks are semester-relative: Module 3 = 1-8, Module 4 = 10-18."
+  "note": "Rebuilt 2026-12-22 from \"Digital Art Sem 2 Revised (1).pdf\" (188 pages, revised December 2026) and dai_images.zip: complete replacement of Semester 2 as Module 3 (weeks 1-8) and Module 4 (weeks 1-9), with maps, check-ins and checklists as in the PDF. Replaces the 2026-10-09 Modules 17-32 structure. Lesson pages iframe optimaondemand.github.io/hs-digital-art-imaging-1/s2-mN-week-NN.html; the earlier mN-week-NN-lesson.html pages stay up for courses already imported. Ids of continuing items are kept; Module 4 weeks moved, so an id can carry its earlier week number (p_m4_w2 = Week 3 Mosaic Art, p_m4_w6 = Week 7 Critique & Revision, p_m4_w7 = Week 8, p_m4_w8 = Week 9). Quiz keys: PDF shows none; carried from the earlier spec where the question matches, otherwise set from the lesson text. Weeks are semester-relative: Module 3 = 1-8, Module 4 = 10-18. Regrouped 2026-12-29: every week is its own Canvas module, titled after its lesson page; items, ids and points unchanged."
  }
 }
