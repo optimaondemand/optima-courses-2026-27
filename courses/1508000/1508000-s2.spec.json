@@ -659,6 +659,118 @@
    ],
    "description": "<p>Final nine questions covering Modules 1.10–1.16. Includes teamwork, respecting diverse abilities, peer pressure, sportsmanship, the 5 fitness components, balance, safety, stress management, SMART goals, and periodization.</p>",
    "group": "ag_quizzes"
+  },
+  {
+   "id": "q_quiz-6-outdoor-pursuits-activity-opportunities",
+   "title": "Quiz 6: Outdoor Pursuits & Activity Opportunities",
+   "quiz_type": "assignment",
+   "allowed_attempts": -1,
+   "shuffle_answers": true,
+   "show_correct_answers": true,
+   "published": true,
+   "description": "<p>Five questions covering Module 1.17. Includes lightning safety and the 30-30 rule, heat and humidity, trail etiquette, pace count, and in-school activity opportunities.</p>",
+   "group": "ag_quizzes",
+   "questions": [
+    {
+     "type": "multiple_choice",
+     "text": "<p>You are at an outdoor practice and hear thunder about 20 seconds after seeing a flash. What does the 30-30 rule say to do?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "Keep playing; lightning only matters if it is raining.",
+       "correct": false
+      },
+      {
+       "text": "Take shelter immediately, and wait 30 minutes after the last thunder before returning.",
+       "correct": true
+      },
+      {
+       "text": "Move to the middle of the field, away from the trees, and continue.",
+       "correct": false
+      },
+      {
+       "text": "Wait 30 seconds and then resume.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>Why does high humidity make exercising in heat far more dangerous, even when the air temperature has not changed?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "Humidity raises the actual air temperature.",
+       "correct": false
+      },
+      {
+       "text": "Humidity reduces the evaporation of sweat, so the body&#39;s main cooling system stops working well.",
+       "correct": true
+      },
+      {
+       "text": "Humidity makes muscles contract harder.",
+       "correct": false
+      },
+      {
+       "text": "Humidity has no real effect on cooling.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "type": "multiple_choice",
+     "text": "<p>What is the main difference between an intramural program and an interscholastic team?</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "Intramurals compete within your own school and usually have no tryout or cut; interscholastic teams compete against other schools.",
+       "correct": true
+      },
+      {
+       "text": "Intramurals are only for students who already play a varsity sport.",
+       "correct": false
+      },
+      {
+       "text": "Interscholastic teams are always free and intramurals always cost money.",
+       "correct": false
+      },
+      {
+       "text": "There is no difference.",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "type": "true_false",
+     "text": "<p>On a shared trail, hikers traveling uphill have the right of way, and cyclists yield to hikers.</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "type": "short_answer",
+     "text": "<p>What is the term for the number of double-steps you take to cover a set distance, used by orienteers to estimate how far they have traveled? (Two words.)</p>",
+     "points": 1,
+     "answers": [
+      {
+       "text": "pace count",
+       "correct": true
+      },
+      {
+       "text": "pace-count",
+       "correct": true
+      }
+     ]
+    }
+   ]
   }
  ],
  "discussions": [],
@@ -991,11 +1103,18 @@
      "indent": 1,
      "week": 18,
      "completion": "must_submit"
+    },
+    {
+     "type": "quiz",
+     "ref": "q_quiz-6-outdoor-pursuits-activity-opportunities",
+     "indent": 1,
+     "week": 18,
+     "completion": "must_submit"
     }
    ]
   }
  ],
  "source": {
-  "note": "Course build 6th Grade PE (tools/build.py -> mission-move-6th-grade-pe.imscc); the duplicate '1.10 (Copy)' module is left out. Embedded demonstration videos travel in the companion media pack. Imported by optima-course-kit/_build/imscc_to_spec.py from mission-move-6th-grade-pe.imscc (cartridge title 'Mission: Move! — 6th Grade PE'), modules [9, 10, 11, 12, 13, 14, 15, 16] of 17 in cartridge order; titles, publish state, points, groups and question content exactly as the cartridge ships them. Unit 1.17 (Outdoor Pursuits and Activity Opportunities) was added on 2026-12-30 to carry the course through Weeks 33-34; it is adapted from unit 1.17 of the Grade 6/7 kit 1508060-s2 (two readings, three assignments), with unit numbers, cross-references and the course name changed to Grade 6's and the standards blocks removed, as Grade 6 pages carry none. It is not in the source cartridge."
+  "note": "Course build 6th Grade PE (tools/build.py -> mission-move-6th-grade-pe.imscc); the duplicate '1.10 (Copy)' module is left out. Embedded demonstration videos travel in the companion media pack. Imported by optima-course-kit/_build/imscc_to_spec.py from mission-move-6th-grade-pe.imscc (cartridge title 'Mission: Move! — 6th Grade PE'), modules [9, 10, 11, 12, 13, 14, 15, 16] of 17 in cartridge order; titles, publish state, points, groups and question content exactly as the cartridge ships them. Unit 1.17 (Outdoor Pursuits and Activity Opportunities) was added on 2026-12-30 to carry the course through Weeks 33-34; it is adapted from unit 1.17 of the Grade 6/7 kit 1508060-s2 (two readings, three assignments), with unit numbers, cross-references and the course name changed to Grade 6's and the standards blocks removed, as Grade 6 pages carry none. It is not in the source cartridge. Quiz 6 holds the five outdoor-pursuits questions of the Grade 6/7 kit's Quiz 7, unchanged."
  }
 }

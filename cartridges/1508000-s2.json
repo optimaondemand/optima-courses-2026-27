@@ -4,11 +4,11 @@
  "code": "1508000",
  "title": "M/J Fitness - Grade 6 (Mission: Move!) Sem 2",
  "file": "cartridges/1508000-s2.imscc",
- "bytes": 162010,
+ "bytes": 168080,
  "version": "2026.12.30",
- "built": "2026-12-30T12:50:09",
+ "built": "2026-12-30T12:56:23",
  "front_page": "wiki_content/course-home.html",
- "items": 39,
+ "items": 40,
  "modules": [
   {
    "id": "m_1-9-kicking-and-striking",
@@ -79,18 +79,18 @@
    "title": "1.17: Outdoor Pursuits and Activity Opportunities",
    "gid": "gba49262fdae75aeb549b449f25640bd6",
    "published": true,
-   "items": 5,
+   "items": 6,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 11,
   "assignments": 27,
-  "quizzes": 2,
+  "quizzes": 3,
   "discussions": 0,
   "files": 0,
   "modules": 9,
-  "items": 39
+  "items": 40
  },
  "weights": [
   {
@@ -650,6 +650,25 @@
    "due_at": null,
    "unlock_at": null,
    "lock_at": null
+  },
+  {
+   "id": "q_quiz-6-outdoor-pursuits-activity-opportunities",
+   "type": "quiz",
+   "title": "Quiz 6: Outdoor Pursuits & Activity Opportunities",
+   "gid": "g3575a732bf9e1670ce6a6e008e1f95c9",
+   "xml": "g3575a732bf9e1670ce6a6e008e1f95c9/assessment_meta.xml",
+   "module": "m_1-17-outdoor-pursuits-and-activity-oppo",
+   "week": 18,
+   "kind": null,
+   "points": 5.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g14522341f3cb509e68daee8492181781",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
   }
  ],
  "settings": {
@@ -664,33 +683,33 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 43,
+   "resources": 45,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 30,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 31,
     "webcontent": 11,
-    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 3
    },
-   "organization_items": 39,
+   "organization_items": 40,
    "modules": 9,
-   "module_items": 39,
+   "module_items": 40,
    "module_item_types": {
     "WikiPage": 10,
     "Assignment": 27,
-    "Quizzes::Quiz": 2
+    "Quizzes::Quiz": 3
    },
    "default_view": "wiki",
    "pages": 11,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 3,
-   "group_refs": 31,
-   "quizzes": 2,
+   "group_refs": 33,
+   "quizzes": 3,
    "assignments": 27,
    "discussions": 0,
    "files": 0,
-   "points_listed": 285.0
+   "points_listed": 295.0
   }
  },
  "status": "ready",
- "spec_sha": "947ae5ea4b8aa2af404333202031364611d210ae5f84a96e6c38a20fdbf4969c",
+ "spec_sha": "6e21673e8f5de459f3aa8e9cd237feaf2fcd459b675eec5f2caed3e73d156b41",
  "art_pack": null
 }
