@@ -1,14 +1,14 @@
 {
  "id": "1508000-s2-sparkle",
- "label": "Semester 2 · Sparkle (interactive lessons, units 1.9-1.16)",
+ "label": "Semester 2 · Sparkle (interactive lessons, units 1.9-1.17)",
  "code": "1508000",
  "title": "M/J Fitness - Grade 6 (Mission: Move!) Sem 2",
  "file": "cartridges/1508000-s2-sparkle.imscc",
- "bytes": 104831,
+ "bytes": 116796,
  "version": "2026.12.30",
- "built": "2026-12-30T12:28:52",
+ "built": "2026-12-30T12:50:21",
  "front_page": "wiki_content/course-home.html",
- "items": 34,
+ "items": 39,
  "modules": [
   {
    "id": "m_1-9-kicking-and-striking",
@@ -73,16 +73,24 @@
    "published": true,
    "items": 4,
    "xml": "course_settings/module_meta.xml"
+  },
+  {
+   "id": "m_1-17-outdoor-pursuits-and-activity-oppo",
+   "title": "1.17: Outdoor Pursuits and Activity Opportunities",
+   "gid": "gba49262fdae75aeb549b449f25640bd6",
+   "published": true,
+   "items": 5,
+   "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
-  "pages": 9,
-  "assignments": 24,
+  "pages": 11,
+  "assignments": 27,
   "quizzes": 2,
   "discussions": 0,
   "files": 0,
-  "modules": 8,
-  "items": 34
+  "modules": 9,
+  "items": 39
  },
  "weights": [
   {
@@ -552,6 +560,60 @@
    "lock_at": null
   },
   {
+   "id": "a_introductory-outdoor-pursuit",
+   "type": "assignment",
+   "title": "Introductory Outdoor Pursuit",
+   "gid": "ge6f87170b91267229ed6b43c4dd70d3b",
+   "xml": "ge6f87170b91267229ed6b43c4dd70d3b/assignment_settings.xml",
+   "module": "m_1-17-outdoor-pursuits-and-activity-oppo",
+   "week": 17,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g1fc60125f673e48ca53b50d5282ea829",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_extreme-weather-precautions-plan",
+   "type": "assignment",
+   "title": "Extreme Weather and Environment Precautions Plan",
+   "gid": "ge3965ba9c5debb84d311421116f5a848",
+   "xml": "ge3965ba9c5debb84d311421116f5a848/assignment_settings.xml",
+   "module": "m_1-17-outdoor-pursuits-and-activity-oppo",
+   "week": 17,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g1fc60125f673e48ca53b50d5282ea829",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "a_my-activity-opportunity-map",
+   "type": "assignment",
+   "title": "My Activity Opportunity Map",
+   "gid": "g4c5ef11a98c13dd9e092cd364e7186f7",
+   "xml": "g4c5ef11a98c13dd9e092cd364e7186f7/assignment_settings.xml",
+   "module": "m_1-17-outdoor-pursuits-and-activity-oppo",
+   "week": 18,
+   "kind": null,
+   "points": 10.0,
+   "points_editable": true,
+   "graded": true,
+   "group": "g1fc60125f673e48ca53b50d5282ea829",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "q_quiz-4-movement-ball-skills",
    "type": "quiz",
    "title": "Quiz 4: Movement & Ball Skills",
@@ -602,33 +664,33 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 38,
+   "resources": 43,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 27,
-    "webcontent": 9,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 30,
+    "webcontent": 11,
     "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2
    },
-   "organization_items": 34,
-   "modules": 8,
-   "module_items": 34,
+   "organization_items": 39,
+   "modules": 9,
+   "module_items": 39,
    "module_item_types": {
-    "WikiPage": 8,
-    "Assignment": 24,
+    "WikiPage": 10,
+    "Assignment": 27,
     "Quizzes::Quiz": 2
    },
    "default_view": "wiki",
-   "pages": 9,
+   "pages": 11,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 3,
-   "group_refs": 28,
+   "group_refs": 31,
    "quizzes": 2,
-   "assignments": 24,
+   "assignments": 27,
    "discussions": 0,
    "files": 0,
-   "points_listed": 255.0
+   "points_listed": 285.0
   }
  },
  "status": "ready",
- "spec_sha": "c6fdc2721f84340125019a2a35d105700302a32913bd2d7cea3e17b7c29532f2",
+ "spec_sha": "49c0b404c841569138c54f71287c920d2c49653f991d1a5ae9fc288b9fa919e9",
  "art_pack": null
 }
