@@ -8,6 +8,11 @@
  },
  "assignment_groups": [
   {
+   "id": "ag_lessons",
+   "title": "Lessons",
+   "weight": 0
+  },
+  {
    "id": "ag_assignments",
    "title": "Weekly Assignments",
    "weight": 0
@@ -469,12 +474,12 @@
      "ratings": [
       {
        "description": "Full",
-       "long_description": "Two messages (an advertisement, and a speech, announcement, or post) copied exactly with sources; each fallacy named correctly with an explanation of how the message uses it and what it offers in place of evidence.",
+       "long_description": "Two messages (an advertisement, and a speech, announcement, or post) copied exactly with sources; each fallacy named correctly with an explanation of how the message uses it and what it offers in place of evidence; each appeal (ethos, pathos, logos, kairos) the speech, announcement, or post relies on is named and judged as appropriate support or not, with a reason.",
        "points": 8
       },
       {
        "description": "Partial",
-       "long_description": "Both messages present, but one fallacy is misnamed or an explanation is missing.",
+       "long_description": "Both messages present, but one fallacy is misnamed, an explanation is missing, or the appeals are not evaluated with a reason.",
        "points": 4
       },
       {
@@ -677,237 +682,47 @@
    ]
   }
  ],
- "pages": [
+ "pages": [],
+ "assignments": [
   {
-   "id": "p_w1_1_01a",
+   "id": "a_w1_1_01a",
    "title": "Lesson 1.01a: What Is an Argument?",
    "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w01-1.01a-what-is-an-argument.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
   },
   {
-   "id": "p_w1_1_01b",
+   "id": "a_w1_1_01b",
    "title": "Lesson 1.01b: The Purpose of Arguments",
    "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w01-1.01b-the-purpose-of-arguments.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
   },
   {
-   "id": "p_w1_1_01c",
+   "id": "a_w1_1_01c",
    "title": "Lesson 1.01c: Arguments vs. Persuasion",
    "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w01-1.01c-arguments-vs-persuasion.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 1,
+   "kind": "lesson-assignment"
   },
-  {
-   "id": "p_w2_1_02a",
-   "title": "Lesson 1.02a: The Parts of Arguments",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w02-1.02a-the-parts-of-arguments.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w2_1_02b",
-   "title": "Lesson 1.02b: Identifying Arguments",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w02-1.02b-identifying-arguments.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w2_1_02c",
-   "title": "Lesson 1.02c: Deductive, Inductive, and Abductive Arguments",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w02-1.02c-deductive-inductive-and-abductive-arguments.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w2_1_03a",
-   "title": "Lesson 1.03a: The Two Tests of a Sound Argument",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w02-1.03a-the-two-tests-of-a-sound-argument.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w3_1_03b",
-   "title": "Lesson 1.03b: Venn Diagrams",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w03-1.03b-venn-diagrams.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w3_1_03c",
-   "title": "Lesson 1.03c: A Few Arguments in History",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w03-1.03c-a-few-arguments-in-history.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w4_2_01a",
-   "title": "Lesson 2.01a: Introducing Fallacies",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w04-2.01a-introducing-fallacies.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w4_2_01b",
-   "title": "Lesson 2.01b: Formal vs. Informal Fallacies",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w04-2.01b-formal-vs-informal-fallacies.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w4_2_02a",
-   "title": "Lesson 2.02a: Relevance",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w04-2.02a-relevance.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w4_2_02b",
-   "title": "Lesson 2.02b: The Ad Hominem Fallacy",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w04-2.02b-the-ad-hominem-fallacy.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w4_2_02c",
-   "title": "Lesson 2.02c: Fallacies of Force, Popularity, and Pity",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w04-2.02c-fallacies-of-force-popularity-and-pity.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w5_2_02d",
-   "title": "Lesson 2.02d: The Argument from Ignorance Fallacy",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w05-2.02d-the-argument-from-ignorance-fallacy.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w5_2_02e",
-   "title": "Lesson 2.02e: The Straw Man and Red Herring Fallacies",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w05-2.02e-straw-man-and-red-herring-fallacies.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w5_2_03a",
-   "title": "Lesson 2.03a: Univocity",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w05-2.03a-univocity.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w5_2_03b",
-   "title": "Lesson 2.03b: The Fallacies of Equivocation and Amphiboly",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w05-2.03b-equivocation-and-amphiboly.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w5_2_03c",
-   "title": "Lesson 2.03c: The Fallacies of Composition and Division",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w05-2.03c-composition-and-division.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w6_2_04a",
-   "title": "Lesson 2.04a: Warrant",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w06-2.04a-warrant.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w6_2_04b",
-   "title": "Lesson 2.04b: Begging the Question and Complex Question",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w06-2.04b-begging-the-question-and-complex-question.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w6_2_04c",
-   "title": "Lesson 2.04c: False Cause and False Dilemma",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w06-2.04c-false-cause-and-false-dilemma.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w6_2_04d",
-   "title": "Lesson 2.04d: Appealing to an Unreliable Authority",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w06-2.04d-appealing-to-an-unreliable-authority.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w7_2_05a",
-   "title": "Lesson 2.05a: Fallacies in Advertising and Political Speech",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w07-2.05a-fallacies-in-advertising-and-political-speech.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w7_2_05b",
-   "title": "Lesson 2.05b: Fallacies in Online and Social Media Contexts",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w07-2.05b-fallacies-in-online-and-social-media-contexts.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w7_2_05c",
-   "title": "Lesson 2.05c: Intellectual Virtues and Habits of Strong Thinkers",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w07-2.05c-intellectual-virtues-and-habits-of-strong-thinkers.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w8_3_01a",
-   "title": "Lesson 3.01a: Modus Ponens and Modus Tollens",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w08-3.01a-modus-ponens-and-modus-tollens.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w8_3_01b",
-   "title": "Lesson 3.01b: Hypothetical Syllogism",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w08-3.01b-hypothetical-syllogism.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w8_3_01c",
-   "title": "Lesson 3.01c: Disjunctive Syllogism and Constructive Dilemma",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w08-3.01c-disjunctive-syllogism-and-constructive-dilemma.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w8_3_02a",
-   "title": "Lesson 3.02a: Why Arguments Need Support",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w08-3.02a-why-arguments-need-support.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w8_3_02b",
-   "title": "Lesson 3.02b: Intermediate Conclusions",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w08-3.02b-intermediate-conclusions.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w8_3_02c",
-   "title": "Lesson 3.02c: Chaining Argument Forms Together",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w08-3.02c-chaining-argument-forms-together.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w8_3_02d",
-   "title": "Lesson 3.02d: Argument Trees and Maps",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w08-3.02d-argument-trees-and-maps.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w8_3_02e",
-   "title": "Lesson 3.02e: Analyzing a Complex Argument",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w08-3.02e-analyzing-a-complex-argument.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w9_3_03a",
-   "title": "Lesson 3.03a: What Is the Counterexample Method?",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w09-3.03a-what-is-the-counterexample-method.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w9_3_03b",
-   "title": "Lesson 3.03b: How to Construct a Counterexample",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w09-3.03b-how-to-construct-a-counterexample.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w9_3_03c",
-   "title": "Lesson 3.03c: Testing Famous Invalid Forms",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w09-3.03c-testing-famous-invalid-forms.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  },
-  {
-   "id": "p_w9_3_03d",
-   "title": "Lesson 3.03d: Strategies for Creating Counterexamples",
-   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w09-3.03d-strategies-for-creating-counterexamples.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
-   "published": true
-  }
- ],
- "assignments": [
   {
    "id": "a_w1",
    "title": "Week 1 Assignment: Arguments in the Wild",
@@ -922,6 +737,58 @@
    "published": true,
    "week": 1,
    "kind": "weekly-assignment"
+  },
+  {
+   "id": "a_w2_1_02a",
+   "title": "Lesson 1.02a: The Parts of Arguments",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w02-1.02a-the-parts-of-arguments.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w2_1_02b",
+   "title": "Lesson 1.02b: Identifying Arguments",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w02-1.02b-identifying-arguments.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w2_1_02c",
+   "title": "Lesson 1.02c: Deductive, Inductive, and Abductive Arguments",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w02-1.02c-deductive-inductive-and-abductive-arguments.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w2_1_03a",
+   "title": "Lesson 1.03a: The Two Tests of a Sound Argument",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w02-1.03a-the-two-tests-of-a-sound-argument.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 2,
+   "kind": "lesson-assignment"
   },
   {
    "id": "a_w2",
@@ -939,6 +806,32 @@
    "kind": "weekly-assignment"
   },
   {
+   "id": "a_w3_1_03b",
+   "title": "Lesson 1.03b: Venn Diagrams",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w03-1.03b-venn-diagrams.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w3_1_03c",
+   "title": "Lesson 1.03c: A Few Arguments in History",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w03-1.03c-a-few-arguments-in-history.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 3,
+   "kind": "lesson-assignment"
+  },
+  {
    "id": "a_w3",
    "title": "Week 3 Assignment: Draw the Argument",
    "html": "<h2>Week 3 Assignment: Draw the Argument</h2>\n<table>\n  <tbody>\n    <tr><th>Points</th><td>20</td></tr>\n    <tr><th>Submit</th><td>One PDF</td></tr>\n    <tr><th>Time</th><td>About 45 minutes</td></tr>\n  </tbody>\n</table>\n<h3>Steps</h3>\n<ol>\n  <li>Open the assignment page: <a href=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w03-assignment-draw-the-argument.html\" target=\"_blank\" rel=\"noopener\">Draw the Argument</a>.</li>\n  <li>Complete Tasks 1, 2, and 3. Your answers save as you go.</li>\n  <li>On the Submit sheet, select <strong>Download my PDF</strong>.</li>\n  <li>Upload the PDF here and submit.</li>\n</ol>",
@@ -952,6 +845,71 @@
    "published": true,
    "week": 3,
    "kind": "weekly-assignment"
+  },
+  {
+   "id": "a_w4_2_01a",
+   "title": "Lesson 2.01a: Introducing Fallacies",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w04-2.01a-introducing-fallacies.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w4_2_01b",
+   "title": "Lesson 2.01b: Formal vs. Informal Fallacies",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w04-2.01b-formal-vs-informal-fallacies.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w4_2_02a",
+   "title": "Lesson 2.02a: Relevance",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w04-2.02a-relevance.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w4_2_02b",
+   "title": "Lesson 2.02b: The Ad Hominem Fallacy",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w04-2.02b-the-ad-hominem-fallacy.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w4_2_02c",
+   "title": "Lesson 2.02c: Fallacies of Force, Popularity, and Pity",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w04-2.02c-fallacies-of-force-popularity-and-pity.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 4,
+   "kind": "lesson-assignment"
   },
   {
    "id": "a_w4",
@@ -969,6 +927,71 @@
    "kind": "weekly-assignment"
   },
   {
+   "id": "a_w5_2_02d",
+   "title": "Lesson 2.02d: The Argument from Ignorance Fallacy",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w05-2.02d-the-argument-from-ignorance-fallacy.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w5_2_02e",
+   "title": "Lesson 2.02e: The Straw Man and Red Herring Fallacies",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w05-2.02e-straw-man-and-red-herring-fallacies.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w5_2_03a",
+   "title": "Lesson 2.03a: Univocity",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w05-2.03a-univocity.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w5_2_03b",
+   "title": "Lesson 2.03b: The Fallacies of Equivocation and Amphiboly",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w05-2.03b-equivocation-and-amphiboly.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w5_2_03c",
+   "title": "Lesson 2.03c: The Fallacies of Composition and Division",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w05-2.03c-composition-and-division.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 5,
+   "kind": "lesson-assignment"
+  },
+  {
    "id": "a_w5",
    "title": "Week 5 Assignment: Catching Fallacies",
    "html": "<h2>Week 5 Assignment: Catching Fallacies</h2>\n<table>\n  <tbody>\n    <tr><th>Points</th><td>20</td></tr>\n    <tr><th>Submit</th><td>One PDF</td></tr>\n    <tr><th>Time</th><td>About 45 minutes</td></tr>\n  </tbody>\n</table>\n<h3>Steps</h3>\n<ol>\n  <li>Open the assignment page: <a href=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w05-assignment-catching-fallacies.html\" target=\"_blank\" rel=\"noopener\">Catching Fallacies</a>.</li>\n  <li>Complete Tasks 1, 2, and 3. Your answers save as you go.</li>\n  <li>On the Submit sheet, select <strong>Download my PDF</strong>.</li>\n  <li>Upload the PDF here and submit.</li>\n</ol>",
@@ -982,6 +1005,58 @@
    "published": true,
    "week": 5,
    "kind": "weekly-assignment"
+  },
+  {
+   "id": "a_w6_2_04a",
+   "title": "Lesson 2.04a: Warrant",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w06-2.04a-warrant.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w6_2_04b",
+   "title": "Lesson 2.04b: Begging the Question and Complex Question",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w06-2.04b-begging-the-question-and-complex-question.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w6_2_04c",
+   "title": "Lesson 2.04c: False Cause and False Dilemma",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w06-2.04c-false-cause-and-false-dilemma.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w6_2_04d",
+   "title": "Lesson 2.04d: Appealing to an Unreliable Authority",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w06-2.04d-appealing-to-an-unreliable-authority.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 6,
+   "kind": "lesson-assignment"
   },
   {
    "id": "a_w6",
@@ -999,6 +1074,45 @@
    "kind": "weekly-assignment"
   },
   {
+   "id": "a_w7_2_05a",
+   "title": "Lesson 2.05a: Fallacies in Advertising and Political Speech",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w07-2.05a-fallacies-in-advertising-and-political-speech.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 7,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w7_2_05b",
+   "title": "Lesson 2.05b: Fallacies in Online and Social Media Contexts",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w07-2.05b-fallacies-in-online-and-social-media-contexts.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 7,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w7_2_05c",
+   "title": "Lesson 2.05c: Intellectual Virtues and Habits of Strong Thinkers",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w07-2.05c-intellectual-virtues-and-habits-of-strong-thinkers.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 7,
+   "kind": "lesson-assignment"
+  },
+  {
    "id": "a_w7",
    "title": "Week 7 Assignment: Fallacies in Persuasion",
    "html": "<h2>Week 7 Assignment: Fallacies in Persuasion</h2>\n<table>\n  <tbody>\n    <tr><th>Points</th><td>20</td></tr>\n    <tr><th>Submit</th><td>One PDF</td></tr>\n    <tr><th>Time</th><td>About 45 minutes</td></tr>\n  </tbody>\n</table>\n<h3>Steps</h3>\n<ol>\n  <li>Open the assignment page: <a href=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w07-assignment-fallacies-in-persuasion.html\" target=\"_blank\" rel=\"noopener\">Fallacies in Persuasion</a>.</li>\n  <li>Complete Tasks 1, 2, and 3. Your answers save as you go.</li>\n  <li>On the Submit sheet, select <strong>Download my PDF</strong>.</li>\n  <li>Upload the PDF here and submit.</li>\n</ol>",
@@ -1014,6 +1128,110 @@
    "kind": "weekly-assignment"
   },
   {
+   "id": "a_w8_3_01a",
+   "title": "Lesson 3.01a: Modus Ponens and Modus Tollens",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w08-3.01a-modus-ponens-and-modus-tollens.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 8,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w8_3_01b",
+   "title": "Lesson 3.01b: Hypothetical Syllogism",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w08-3.01b-hypothetical-syllogism.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 8,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w8_3_01c",
+   "title": "Lesson 3.01c: Disjunctive Syllogism and Constructive Dilemma",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w08-3.01c-disjunctive-syllogism-and-constructive-dilemma.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 8,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w8_3_02a",
+   "title": "Lesson 3.02a: Why Arguments Need Support",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w08-3.02a-why-arguments-need-support.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 8,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w8_3_02b",
+   "title": "Lesson 3.02b: Intermediate Conclusions",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w08-3.02b-intermediate-conclusions.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 8,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w8_3_02c",
+   "title": "Lesson 3.02c: Chaining Argument Forms Together",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w08-3.02c-chaining-argument-forms-together.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 8,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w8_3_02d",
+   "title": "Lesson 3.02d: Argument Trees and Maps",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w08-3.02d-argument-trees-and-maps.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 8,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w8_3_02e",
+   "title": "Lesson 3.02e: Analyzing a Complex Argument",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w08-3.02e-analyzing-a-complex-argument.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 8,
+   "kind": "lesson-assignment"
+  },
+  {
    "id": "a_w8",
    "title": "Week 8 Assignment: Argument Forms and Chains",
    "html": "<h2>Week 8 Assignment: Argument Forms and Chains</h2>\n<table>\n  <tbody>\n    <tr><th>Points</th><td>20</td></tr>\n    <tr><th>Submit</th><td>One PDF</td></tr>\n    <tr><th>Time</th><td>About 60 minutes</td></tr>\n  </tbody>\n</table>\n<h3>Steps</h3>\n<ol>\n  <li>Open the assignment page: <a href=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w08-assignment-argument-forms-and-chains.html\" target=\"_blank\" rel=\"noopener\">Argument Forms and Chains</a>.</li>\n  <li>Complete Tasks 1, 2, and 3. Your answers save as you go.</li>\n  <li>On the Submit sheet, select <strong>Download my PDF</strong>.</li>\n  <li>Upload the PDF here and submit.</li>\n</ol>",
@@ -1027,6 +1245,58 @@
    "published": true,
    "week": 8,
    "kind": "weekly-assignment"
+  },
+  {
+   "id": "a_w9_3_03a",
+   "title": "Lesson 3.03a: What Is the Counterexample Method?",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w09-3.03a-what-is-the-counterexample-method.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 9,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w9_3_03b",
+   "title": "Lesson 3.03b: How to Construct a Counterexample",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w09-3.03b-how-to-construct-a-counterexample.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 9,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w9_3_03c",
+   "title": "Lesson 3.03c: Testing Famous Invalid Forms",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w09-3.03c-testing-famous-invalid-forms.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 9,
+   "kind": "lesson-assignment"
+  },
+  {
+   "id": "a_w9_3_03d",
+   "title": "Lesson 3.03d: Strategies for Creating Counterexamples",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/w09-3.03d-strategies-for-creating-counterexamples.html\" style=\"width:100%;height:2200px;height:88vh;min-height:640px;border:none;\" allowfullscreen=\"\" title=\"Lesson content\" loading=\"lazy\"></iframe></p>",
+   "points": 10,
+   "group": "ag_lessons",
+   "grading_type": "points",
+   "submission_types": "online_upload",
+   "allowed_extensions": "pdf",
+   "published": true,
+   "week": 9,
+   "kind": "lesson-assignment"
   },
   {
    "id": "a_w9",
@@ -2665,22 +2935,22 @@
    "sequential": false,
    "items": [
     {
-     "type": "page",
-     "ref": "p_w1_1_01a",
+     "type": "assignment",
+     "ref": "a_w1_1_01a",
      "week": 1,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w1_1_01b",
+     "type": "assignment",
+     "ref": "a_w1_1_01b",
      "week": 1,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w1_1_01c",
+     "type": "assignment",
+     "ref": "a_w1_1_01c",
      "week": 1,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
      "type": "assignment",
@@ -2701,28 +2971,28 @@
    "sequential": false,
    "items": [
     {
-     "type": "page",
-     "ref": "p_w2_1_02a",
+     "type": "assignment",
+     "ref": "a_w2_1_02a",
      "week": 2,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w2_1_02b",
+     "type": "assignment",
+     "ref": "a_w2_1_02b",
      "week": 2,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w2_1_02c",
+     "type": "assignment",
+     "ref": "a_w2_1_02c",
      "week": 2,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w2_1_03a",
+     "type": "assignment",
+     "ref": "a_w2_1_03a",
      "week": 2,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
      "type": "assignment",
@@ -2743,16 +3013,16 @@
    "sequential": false,
    "items": [
     {
-     "type": "page",
-     "ref": "p_w3_1_03b",
+     "type": "assignment",
+     "ref": "a_w3_1_03b",
      "week": 3,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w3_1_03c",
+     "type": "assignment",
+     "ref": "a_w3_1_03c",
      "week": 3,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
      "type": "assignment",
@@ -2773,34 +3043,34 @@
    "sequential": false,
    "items": [
     {
-     "type": "page",
-     "ref": "p_w4_2_01a",
+     "type": "assignment",
+     "ref": "a_w4_2_01a",
      "week": 4,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w4_2_01b",
+     "type": "assignment",
+     "ref": "a_w4_2_01b",
      "week": 4,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w4_2_02a",
+     "type": "assignment",
+     "ref": "a_w4_2_02a",
      "week": 4,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w4_2_02b",
+     "type": "assignment",
+     "ref": "a_w4_2_02b",
      "week": 4,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w4_2_02c",
+     "type": "assignment",
+     "ref": "a_w4_2_02c",
      "week": 4,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
      "type": "assignment",
@@ -2821,34 +3091,34 @@
    "sequential": false,
    "items": [
     {
-     "type": "page",
-     "ref": "p_w5_2_02d",
+     "type": "assignment",
+     "ref": "a_w5_2_02d",
      "week": 5,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w5_2_02e",
+     "type": "assignment",
+     "ref": "a_w5_2_02e",
      "week": 5,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w5_2_03a",
+     "type": "assignment",
+     "ref": "a_w5_2_03a",
      "week": 5,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w5_2_03b",
+     "type": "assignment",
+     "ref": "a_w5_2_03b",
      "week": 5,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w5_2_03c",
+     "type": "assignment",
+     "ref": "a_w5_2_03c",
      "week": 5,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
      "type": "assignment",
@@ -2869,28 +3139,28 @@
    "sequential": false,
    "items": [
     {
-     "type": "page",
-     "ref": "p_w6_2_04a",
+     "type": "assignment",
+     "ref": "a_w6_2_04a",
      "week": 6,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w6_2_04b",
+     "type": "assignment",
+     "ref": "a_w6_2_04b",
      "week": 6,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w6_2_04c",
+     "type": "assignment",
+     "ref": "a_w6_2_04c",
      "week": 6,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w6_2_04d",
+     "type": "assignment",
+     "ref": "a_w6_2_04d",
      "week": 6,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
      "type": "assignment",
@@ -2911,22 +3181,22 @@
    "sequential": false,
    "items": [
     {
-     "type": "page",
-     "ref": "p_w7_2_05a",
+     "type": "assignment",
+     "ref": "a_w7_2_05a",
      "week": 7,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w7_2_05b",
+     "type": "assignment",
+     "ref": "a_w7_2_05b",
      "week": 7,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w7_2_05c",
+     "type": "assignment",
+     "ref": "a_w7_2_05c",
      "week": 7,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
      "type": "assignment",
@@ -2947,52 +3217,52 @@
    "sequential": false,
    "items": [
     {
-     "type": "page",
-     "ref": "p_w8_3_01a",
+     "type": "assignment",
+     "ref": "a_w8_3_01a",
      "week": 8,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w8_3_01b",
+     "type": "assignment",
+     "ref": "a_w8_3_01b",
      "week": 8,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w8_3_01c",
+     "type": "assignment",
+     "ref": "a_w8_3_01c",
      "week": 8,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w8_3_02a",
+     "type": "assignment",
+     "ref": "a_w8_3_02a",
      "week": 8,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w8_3_02b",
+     "type": "assignment",
+     "ref": "a_w8_3_02b",
      "week": 8,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w8_3_02c",
+     "type": "assignment",
+     "ref": "a_w8_3_02c",
      "week": 8,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w8_3_02d",
+     "type": "assignment",
+     "ref": "a_w8_3_02d",
      "week": 8,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w8_3_02e",
+     "type": "assignment",
+     "ref": "a_w8_3_02e",
      "week": 8,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
      "type": "assignment",
@@ -3013,28 +3283,28 @@
    "sequential": false,
    "items": [
     {
-     "type": "page",
-     "ref": "p_w9_3_03a",
+     "type": "assignment",
+     "ref": "a_w9_3_03a",
      "week": 9,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w9_3_03b",
+     "type": "assignment",
+     "ref": "a_w9_3_03b",
      "week": 9,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w9_3_03c",
+     "type": "assignment",
+     "ref": "a_w9_3_03c",
      "week": 9,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
-     "type": "page",
-     "ref": "p_w9_3_03d",
+     "type": "assignment",
+     "ref": "a_w9_3_03d",
      "week": 9,
-     "completion": "must_mark_done"
+     "completion": "must_submit"
     },
     {
      "type": "assignment",
@@ -3050,6 +3320,6 @@
   }
  ],
  "source": {
-  "note": "Built 2026-10-26 by a script from OneDrive Claude's Workshop/Electives/Semantics and Logic/HSSemanticsandLogicHonors/04_Final (authoritative): lesson titles from each page's window.LESSON.title in pages/lessons/q1, assignments + rubrics from canvas/q1/WNN Assignment stubs, quizzes from canvas/q1/WNN Quiz (quiz).md. Lessons live at https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/ (lesson repo commit c3a3d7a). No module maps exist; order follows the folder's week structure (Week = module), unit names from the lesson repo README. Week 9 Module 4 'Statements' was never built in the source course. Gradebook: two point groups, unweighted (owner's choice 2026-10-26)."
+  "note": "Built 2026-10-26 by a script from OneDrive Claude's Workshop/Electives/Semantics and Logic/HSSemanticsandLogicHonors/04_Final (authoritative): lesson titles from each page's window.LESSON.title in pages/lessons/q1, assignments + rubrics from canvas/q1/WNN Assignment stubs, quizzes from canvas/q1/WNN Quiz (quiz).md. Lessons live at https://optimaondemand.github.io/hs-humanities-logic-sem2-widgets/lessons/q1/ (lesson repo commit c3a3d7a). No module maps exist; order follows the folder's week structure (Week = module), unit names from the lesson repo README. Week 9 Module 4 'Statements' was never built in the source course. Gradebook: point groups, unweighted (owner's choice 2026-10-26). 2026-12-30: each lesson became its own 10-point assignment in a Lessons group (PDF turn-in with a completion grade printed at the top), per the course owner."
  }
 }
