@@ -1,0 +1,4283 @@
+{
+ "course": {
+  "title": "Geometry Honors Sem 1",
+  "code": "1206320",
+  "default_view": "wiki",
+  "weighted": true
+ },
+ "assignment_groups": [
+  {
+   "id": "ag_practice",
+   "title": "Practice & Checks",
+   "weight": 40
+  },
+  {
+   "id": "ag_summative",
+   "title": "Summative Assessments",
+   "weight": 40
+  },
+  {
+   "id": "ag_reviews",
+   "title": "Reviews & VR",
+   "weight": 20
+  }
+ ],
+ "rubrics": [
+  {
+   "id": "r_lesson-1-02-construction-assignment",
+   "title": "Rubric for Constructing a Copy of a Line Segment Assignment (9 pts)",
+   "criteria": [
+    {
+     "description": "Accuracy",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "The constructed line segment is exactly the same length as the given segment, with no noticeable deviation.",
+       "points": 3
+      },
+      {
+       "description": "Good",
+       "long_description": "The constructed line segment is very close to the same length as the given segment, with minimal deviation.",
+       "points": 2
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "The constructed line segment has a noticeable deviation in length compared to the given segment.",
+       "points": 1
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "The constructed line segment is significantly different in length from the given segment or is missing.",
+       "points": 0
+      }
+     ],
+     "points": 3
+    },
+    {
+     "description": "Markings",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "All required markings (ray, arc, and endpoints) are present, clear, and correctly placed.",
+       "points": 3
+      },
+      {
+       "description": "Good",
+       "long_description": "Most required markings are present and correctly placed, with minor errors or omissions.",
+       "points": 2
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Some required markings are missing, unclear, or incorrectly placed.",
+       "points": 1
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "Required markings are missing or completely incorrect.",
+       "points": 0
+      }
+     ],
+     "points": 3
+    },
+    {
+     "description": "Clarity",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "The video or image is clear, well-lit, and shows all steps of the construction process. Labels are clear and legible.",
+       "points": 3
+      },
+      {
+       "description": "Good",
+       "long_description": "The video or image is mostly clear, with minor issues in lighting or focus. Most steps and labels are visible.",
+       "points": 2
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "The video or image is partially clear, with significant issues in lighting, focus, or visibility of steps and labels.",
+       "points": 1
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "The video or image is unclear or poorly lit, making it difficult to see the steps or labels, or is missing.",
+       "points": 0
+      }
+     ],
+     "points": 3
+    }
+   ]
+  },
+  {
+   "id": "r_lesson-1-04-construction-assignment",
+   "title": "Rubric for Constructing a Perpendicular Bisector of a Line Segment Assignment (12 pts)",
+   "criteria": [
+    {
+     "description": "Accuracy",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "The constructed perpendicular bisector is exactly at the midpoint of the given segment, with no noticeable deviation.",
+       "points": 3
+      },
+      {
+       "description": "Good",
+       "long_description": "The constructed perpendicular bisector is very close to the midpoint, with minimal deviation.",
+       "points": 2
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "The constructed perpendicular bisector has a noticeable deviation from the midpoint.",
+       "points": 1
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "The perpendicular bisector is significantly off or missing.",
+       "points": 0
+      }
+     ],
+     "points": 3
+    },
+    {
+     "description": "Markings",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "All required markings (arcs from each endpoint, intersections, and perpendicular bisector line) are present, clear, and correctly placed.",
+       "points": 3
+      },
+      {
+       "description": "Good",
+       "long_description": "Most required markings are present and correctly placed, with minor errors or omissions.",
+       "points": 2
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Some required markings are missing, unclear, or incorrectly placed.",
+       "points": 1
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "Required markings are missing or completely incorrect.",
+       "points": 0
+      }
+     ],
+     "points": 3
+    },
+    {
+     "description": "Clarity",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "The video or image is clear, well-lit, and shows all steps of the construction process. Labels are clear and legible.",
+       "points": 3
+      },
+      {
+       "description": "Good",
+       "long_description": "The video or image is mostly clear, with minor issues in lighting or focus. Most steps and labels are visible.",
+       "points": 2
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "The video or image is partially clear, with significant issues in lighting, focus, or visibility of steps and labels.",
+       "points": 1
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "The video or image is unclear or poorly lit, making it difficult to see the steps or labels, or is missing.",
+       "points": 0
+      }
+     ],
+     "points": 3
+    },
+    {
+     "description": "Use of Appropriate Notations",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Congruent segments and right angles are accurately marked with appropriate geometric symbols.",
+       "points": 3
+      },
+      {
+       "description": "Good",
+       "long_description": "Most congruent segments and right angles are accurately marked, with minor notation errors or omissions.",
+       "points": 2
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Some congruent segments and right angles are marked, but there are significant notation errors or omissions.",
+       "points": 1
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "Congruent segments and right angles are not marked or are incorrectly marked.",
+       "points": 0
+      }
+     ],
+     "points": 3
+    }
+   ]
+  },
+  {
+   "id": "r_lesson-1-05-construction-assignment",
+   "title": "Rubric for Constructing a Copy of a Given Angle (12 pts)",
+   "criteria": [
+    {
+     "description": "Accuracy",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "The constructed angle is exactly congruent to the given angle, with no noticeable deviation.",
+       "points": 3
+      },
+      {
+       "description": "Good",
+       "long_description": "The constructed angle is very close to congruent, with minimal deviation.",
+       "points": 2
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "The constructed angle has a noticeable deviation from the given angle.",
+       "points": 1
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "The constructed angle is significantly different from the given angle or is missing.",
+       "points": 0
+      }
+     ],
+     "points": 3
+    },
+    {
+     "description": "Markings",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "All required markings (initial ray, arcs, and final ray) are present, clear, and correctly placed.",
+       "points": 3
+      },
+      {
+       "description": "Good",
+       "long_description": "Most required markings are present and correctly placed, with minor errors or omissions.",
+       "points": 2
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Some required markings are missing, unclear, or incorrectly placed.",
+       "points": 1
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "Required markings are missing or completely incorrect.",
+       "points": 0
+      }
+     ],
+     "points": 3
+    },
+    {
+     "description": "Clarity",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "The video or image is clear, well-lit, and shows all steps of the construction process. Labels are clear and legible.",
+       "points": 3
+      },
+      {
+       "description": "Good",
+       "long_description": "The video or image is mostly clear, with minor issues in lighting or focus. Most steps and labels are visible.",
+       "points": 2
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "The video or image is partially clear, with significant issues in lighting, focus, or visibility of steps and labels.",
+       "points": 1
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "The video or image is unclear or poorly lit, making it difficult to see the steps or labels, or is missing.",
+       "points": 0
+      }
+     ],
+     "points": 3
+    },
+    {
+     "description": "Use of Appropriate Notations",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Congruent angles are accurately marked with appropriate geometric notation (arc marks).",
+       "points": 3
+      },
+      {
+       "description": "Good",
+       "long_description": "Most congruent angles are accurately marked, with minor notation errors or omissions.",
+       "points": 2
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Some congruent angles are marked, but there are significant notation errors or omissions.",
+       "points": 1
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "Congruent angles are not marked or are incorrectly marked.",
+       "points": 0
+      }
+     ],
+     "points": 3
+    }
+   ]
+  },
+  {
+   "id": "r_lesson-1-07-construction-assignment",
+   "title": "Rubric for Constructing an Angle Bisector (12 pts)",
+   "criteria": [
+    {
+     "description": "Accuracy",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "The constructed angle bisector is exactly correct, with no noticeable deviation.",
+       "points": 3
+      },
+      {
+       "description": "Good",
+       "long_description": "The constructed angle bisector is very close to correct, with minimal deviation.",
+       "points": 2
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "The constructed angle bisector has a noticeable deviation from the correct bisector.",
+       "points": 1
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "The constructed angle bisector is significantly off or missing.",
+       "points": 0
+      }
+     ],
+     "points": 3
+    },
+    {
+     "description": "Markings",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "All required markings (arcs from each endpoint, intersections, and bisector ray) are present, clear, and correctly placed.",
+       "points": 3
+      },
+      {
+       "description": "Good",
+       "long_description": "Most required markings are present and correctly placed, with minor errors or omissions.",
+       "points": 2
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Some required markings are missing, unclear, or incorrectly placed.",
+       "points": 1
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "Required markings are missing or completely incorrect.",
+       "points": 0
+      }
+     ],
+     "points": 3
+    },
+    {
+     "description": "Clarity",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "The video or image is clear, well-lit, and shows all steps of the construction process. Labels are clear and legible.",
+       "points": 3
+      },
+      {
+       "description": "Good",
+       "long_description": "The video or image is mostly clear, with minor issues in lighting or focus. Most steps and labels are visible.",
+       "points": 2
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "The video or image is partially clear, with significant issues in lighting, focus, or visibility of steps and labels.",
+       "points": 1
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "The video or image is unclear or poorly lit, making it difficult to see the steps or labels, or is missing.",
+       "points": 0
+      }
+     ],
+     "points": 3
+    },
+    {
+     "description": "Use of Appropriate Notations",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Congruent angles and segments are accurately marked with appropriate geometric notation (arc marks, tick marks).",
+       "points": 3
+      },
+      {
+       "description": "Good",
+       "long_description": "Most congruent angles and segments are accurately marked, with minor notation errors or omissions.",
+       "points": 2
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Some congruent angles and segments are marked, but there are significant notation errors or omissions.",
+       "points": 1
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "Congruent angles and segments are not marked or are incorrectly marked.",
+       "points": 0
+      }
+     ],
+     "points": 3
+    }
+   ]
+  },
+  {
+   "id": "r_lesson-2-06-writing-a-proof-about-perpendicular-bisectors",
+   "title": "Rubric for Perpendicular Bisector Proof (30 pts)",
+   "criteria": [
+    {
+     "description": "Correct Statements and Reasons",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "All statements and reasons are accurate and correctly used.",
+       "points": 10
+      },
+      {
+       "description": "Good",
+       "long_description": "Most statements and reasons are accurate, with minor errors.",
+       "points": 8
+      },
+      {
+       "description": "Fair",
+       "long_description": "Some statements and reasons are accurate, with several errors.",
+       "points": 6
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Few statements and reasons are accurate, with many errors.",
+       "points": 4
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "None of the statements and reasons are correct or accurate.",
+       "points": 0
+      }
+     ],
+     "points": 10
+    },
+    {
+     "description": "Logical Flow of Proof",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Proof follows a clear, logical progression from given to conclusion.",
+       "points": 10
+      },
+      {
+       "description": "Good",
+       "long_description": "Proof is mostly logical, with minor lapses in progression.",
+       "points": 8
+      },
+      {
+       "description": "Fair",
+       "long_description": "Proof has several lapses in logical progression.",
+       "points": 6
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Proof lacks logical progression and is difficult to follow.",
+       "points": 4
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "Proof has no logical flow with random statements that have no connection.",
+       "points": 0
+      }
+     ],
+     "points": 10
+    },
+    {
+     "description": "Organization of Proof",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Proof is very well-organized and easy to read in the chosen format.",
+       "points": 10
+      },
+      {
+       "description": "Good",
+       "long_description": "Proof is well-organized but could be slightly clearer.",
+       "points": 8
+      },
+      {
+       "description": "Fair",
+       "long_description": "Proof is somewhat organized but has significant areas for improvement.",
+       "points": 6
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Proof is poorly organized and difficult to understand.",
+       "points": 4
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "Proof has no organization and format chosen was not followed.",
+       "points": 0
+      }
+     ],
+     "points": 10
+    }
+   ]
+  },
+  {
+   "id": "r_lesson-2-07-writing-a-proof-about-parallel-lines",
+   "title": "Rubric for Proving Parallel Lines Proof (30 pts)",
+   "criteria": [
+    {
+     "description": "Correct Statements and Reasons",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "All statements and reasons are accurate with correct geometrical notations.",
+       "points": 10
+      },
+      {
+       "description": "Good",
+       "long_description": "Most statements and reasons are accurate with minor notational errors.",
+       "points": 8
+      },
+      {
+       "description": "Fair",
+       "long_description": "Some statements and reasons are accurate with several errors.",
+       "points": 6
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Few statements and reasons are accurate with many errors.",
+       "points": 4
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "None of the statements and reasons are correct or accurate.",
+       "points": 0
+      }
+     ],
+     "points": 10
+    },
+    {
+     "description": "Logical Flow of Proof",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Proof follows a clear, logical progression from given to conclusion.",
+       "points": 10
+      },
+      {
+       "description": "Good",
+       "long_description": "Proof is mostly logical, with minor lapses in progression.",
+       "points": 8
+      },
+      {
+       "description": "Fair",
+       "long_description": "Proof has several lapses in logical progression.",
+       "points": 6
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Proof lacks logical progression and is difficult to follow.",
+       "points": 4
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "Proof has no logical flow with random statements that have no connection.",
+       "points": 0
+      }
+     ],
+     "points": 10
+    },
+    {
+     "description": "Organization of Proof",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Proof is very well-organized and easy to read in the chosen format.",
+       "points": 10
+      },
+      {
+       "description": "Good",
+       "long_description": "Proof is well-organized but could be slightly clearer.",
+       "points": 8
+      },
+      {
+       "description": "Fair",
+       "long_description": "Proof is somewhat organized but has significant areas for improvement.",
+       "points": 6
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Proof is poorly organized and difficult to understand.",
+       "points": 4
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "Proof has no organization and format chosen was not followed.",
+       "points": 0
+      }
+     ],
+     "points": 10
+    }
+   ]
+  },
+  {
+   "id": "r_lesson-2-08-writing-a-proof-by-contradiction-honors-only",
+   "title": "Rubric for Proof by Contradiction (30 pts)",
+   "criteria": [
+    {
+     "description": "Correct Statements and Reasons",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "All statements and reasons are accurate and correctly used.",
+       "points": 10
+      },
+      {
+       "description": "Good",
+       "long_description": "Most statements and reasons are accurate, with minor errors.",
+       "points": 8
+      },
+      {
+       "description": "Fair",
+       "long_description": "Some statements and reasons are accurate, with several errors.",
+       "points": 6
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Few statements and reasons are accurate, with many errors.",
+       "points": 4
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "None of the statements and reasons are correct or accurate.",
+       "points": 0
+      }
+     ],
+     "points": 10
+    },
+    {
+     "description": "Logical Flow of Proof",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Proof follows a clear, logical progression from given to the conclusion. The assumption is opposite of prove and clear contradiction is provided.",
+       "points": 10
+      },
+      {
+       "description": "Good",
+       "long_description": "Proof is mostly logical, with minor lapses in progression. The assumption is correct, but contradiction is not fully clear.",
+       "points": 8
+      },
+      {
+       "description": "Fair",
+       "long_description": "Proof has several lapses in logical progression. The assumption is not a total opposite of prove and contradiction is not clear.",
+       "points": 6
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Proof lacks logical progression and is difficult to follow. An assumption is made, but little contradiction is shown.",
+       "points": 4
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "Proof has no logical flow with random statements that have no connection. No assumption and no contradictions are proven.",
+       "points": 0
+      }
+     ],
+     "points": 10
+    },
+    {
+     "description": "Organization of Proof",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Proof is very well-organized and easy to read in the chosen format.",
+       "points": 10
+      },
+      {
+       "description": "Good",
+       "long_description": "Proof is well-organized but could be slightly clearer.",
+       "points": 8
+      },
+      {
+       "description": "Fair",
+       "long_description": "Proof is somewhat organized but has significant areas for improvement.",
+       "points": 6
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Proof is poorly organized and difficult to understand.",
+       "points": 4
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "Proof has no organization and format chosen was not followed.",
+       "points": 0
+      }
+     ],
+     "points": 10
+    }
+   ]
+  },
+  {
+   "id": "r_lesson-3-02-proving-the-third-angle",
+   "title": "Rubric for Third Angle Proof (30 pts)",
+   "criteria": [
+    {
+     "description": "Correct Statements and Reasons",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "All statements and reasons are accurate and correctly used.",
+       "points": 10
+      },
+      {
+       "description": "Good",
+       "long_description": "Most statements and reasons are accurate, with minor errors.",
+       "points": 8
+      },
+      {
+       "description": "Fair",
+       "long_description": "Some statements and reasons are accurate, with several errors.",
+       "points": 6
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Few statements and reasons are accurate, with many errors.",
+       "points": 4
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "None of the statements and reasons are correct or accurate.",
+       "points": 0
+      }
+     ],
+     "points": 10
+    },
+    {
+     "description": "Logical Flow of Proof",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Proof follows a clear, logical progression from given to conclusion.",
+       "points": 10
+      },
+      {
+       "description": "Good",
+       "long_description": "Proof is mostly logical, with minor lapses in progression.",
+       "points": 8
+      },
+      {
+       "description": "Fair",
+       "long_description": "Proof has several lapses in logical progression.",
+       "points": 6
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Proof lacks logical progression and is difficult to follow.",
+       "points": 4
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "Proof has no logical flow with random statements that have no connection.",
+       "points": 0
+      }
+     ],
+     "points": 10
+    },
+    {
+     "description": "Organization of Proof",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Proof is very well-organized and easy to read in the chosen format.",
+       "points": 10
+      },
+      {
+       "description": "Good",
+       "long_description": "Proof is well-organized but could be slightly clearer.",
+       "points": 8
+      },
+      {
+       "description": "Fair",
+       "long_description": "Proof is somewhat organized but has significant areas for improvement.",
+       "points": 6
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Proof is poorly organized and difficult to understand.",
+       "points": 4
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "Proof has no organization and format chosen was not followed.",
+       "points": 0
+      }
+     ],
+     "points": 10
+    }
+   ]
+  },
+  {
+   "id": "r_lesson-3-03-writing-a-proof-involving-the-hinge-theorem",
+   "title": "Rubric for Hinge Theorem Proof (30 pts)",
+   "criteria": [
+    {
+     "description": "Correct Statements and Reasons",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "All statements and reasons are accurate and correctly used.",
+       "points": 10
+      },
+      {
+       "description": "Good",
+       "long_description": "Most statements and reasons are accurate, with minor errors.",
+       "points": 8
+      },
+      {
+       "description": "Fair",
+       "long_description": "Some statements and reasons are accurate, with several errors.",
+       "points": 6
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Few statements and reasons are accurate, with many errors.",
+       "points": 4
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "None of the statements and reasons are correct or accurate.",
+       "points": 0
+      }
+     ],
+     "points": 10
+    },
+    {
+     "description": "Logical Flow of Proof",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Proof follows a clear, logical progression from the given to the conclusion.",
+       "points": 10
+      },
+      {
+       "description": "Good",
+       "long_description": "Proof is mostly logical, with minor lapses in progression.",
+       "points": 8
+      },
+      {
+       "description": "Fair",
+       "long_description": "Proof has several lapses in logical progression.",
+       "points": 6
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Proof lacks logical progression and is difficult to follow.",
+       "points": 4
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "Proof has no logical flow with random statements that have no connection.",
+       "points": 0
+      }
+     ],
+     "points": 10
+    },
+    {
+     "description": "Organization of Proof",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Proof is very well-organized and easy to read in the chosen format.",
+       "points": 10
+      },
+      {
+       "description": "Good",
+       "long_description": "Proof is well-organized but could be slightly clearer.",
+       "points": 8
+      },
+      {
+       "description": "Fair",
+       "long_description": "Proof is somewhat organized but has significant areas for improvement.",
+       "points": 6
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Proof is poorly organized and difficult to understand.",
+       "points": 4
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "Proof has no organization and the format chosen was not followed.",
+       "points": 0
+      }
+     ],
+     "points": 10
+    }
+   ]
+  },
+  {
+   "id": "r_lesson-4-03-proving-triangles-similar-using-aa-similarity",
+   "title": "Rubric for Proving Triangles Similar Using AA Similarity (30 pts)",
+   "criteria": [
+    {
+     "description": "Correct Statements and Reasons",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "All statements and reasons are accurate and correctly used.",
+       "points": 10
+      },
+      {
+       "description": "Good",
+       "long_description": "Most statements and reasons are accurate, with minor errors.",
+       "points": 8
+      },
+      {
+       "description": "Fair",
+       "long_description": "Some statements and reasons are accurate, with several errors.",
+       "points": 6
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Few statements and reasons are accurate, with many errors.",
+       "points": 4
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "None of the statements and reasons are correct or accurate.",
+       "points": 0
+      }
+     ],
+     "points": 10
+    },
+    {
+     "description": "Logical Flow of Proof",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Proof follows a clear, logical progression from given to conclusion.",
+       "points": 10
+      },
+      {
+       "description": "Good",
+       "long_description": "Proof is mostly logical, with minor lapses in progression.",
+       "points": 8
+      },
+      {
+       "description": "Fair",
+       "long_description": "Proof has several lapses in logical progression.",
+       "points": 6
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Proof lacks logical progression and is difficult to follow.",
+       "points": 4
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "Proof has no logical flow with random statements that have no connection.",
+       "points": 0
+      }
+     ],
+     "points": 10
+    },
+    {
+     "description": "Organization of Proof",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Proof is very well-organized and easy to read in the chosen format.",
+       "points": 10
+      },
+      {
+       "description": "Good",
+       "long_description": "Proof is well-organized but could be slightly clearer.",
+       "points": 8
+      },
+      {
+       "description": "Fair",
+       "long_description": "Proof is somewhat organized but has significant areas for improvement.",
+       "points": 6
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Proof is poorly organized and difficult to understand.",
+       "points": 4
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "Proof has no organization and format chosen was not followed.",
+       "points": 0
+      }
+     ],
+     "points": 10
+    }
+   ]
+  },
+  {
+   "id": "r_lesson-4-04-proving-triangles-similar-using-sss-or-sas-similarity",
+   "title": "Rubric for Proving Triangles Similar Using SSS or SAS (30 pts)",
+   "criteria": [
+    {
+     "description": "Correct Statements and Reasons",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "All statements and reasons are accurate and correctly used.",
+       "points": 10
+      },
+      {
+       "description": "Good",
+       "long_description": "Most statements and reasons are accurate, with minor errors.",
+       "points": 8
+      },
+      {
+       "description": "Fair",
+       "long_description": "Some statements and reasons are accurate, with several errors.",
+       "points": 6
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Few statements and reasons are accurate, with many errors.",
+       "points": 4
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "None of the statements and reasons are correct or accurate.",
+       "points": 0
+      }
+     ],
+     "points": 10
+    },
+    {
+     "description": "Logical Flow of Proof",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Proof follows a clear, logical progression from given to conclusion.",
+       "points": 10
+      },
+      {
+       "description": "Good",
+       "long_description": "Proof is mostly logical, with minor lapses in progression.",
+       "points": 8
+      },
+      {
+       "description": "Fair",
+       "long_description": "Proof has several lapses in logical progression.",
+       "points": 6
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Proof lacks logical progression and is difficult to follow.",
+       "points": 4
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "Proof has no logical flow with random statements that have no connection.",
+       "points": 0
+      }
+     ],
+     "points": 10
+    },
+    {
+     "description": "Organization of Proof",
+     "ratings": [
+      {
+       "description": "Excellent",
+       "long_description": "Proof is very well-organized and easy to read in the chosen format.",
+       "points": 10
+      },
+      {
+       "description": "Good",
+       "long_description": "Proof is well-organized but could be slightly clearer.",
+       "points": 8
+      },
+      {
+       "description": "Fair",
+       "long_description": "Proof is somewhat organized but has significant areas for improvement.",
+       "points": 6
+      },
+      {
+       "description": "Needs Improvement",
+       "long_description": "Proof is poorly organized and difficult to understand.",
+       "points": 4
+      },
+      {
+       "description": "Unsatisfactory",
+       "long_description": "Proof has no organization and format chosen was not followed.",
+       "points": 0
+      }
+     ],
+     "points": 10
+    }
+   ]
+  }
+ ],
+ "pages": [
+  {
+   "id": "p_module-1-vocabulary",
+   "title": "Module 1 Vocabulary",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/module-1-vocabulary.html\" style=\"width:100%;height:5720px;border:none;\" allowfullscreen=\"\" title=\"Module 1 Vocabulary\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_module-1-postulates-and-theorems",
+   "title": "Module 1 Postulates and Theorems",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/module-1-postulates-and-theorems.html\" style=\"width:100%;height:1960px;border:none;\" allowfullscreen=\"\" title=\"Module 1 Postulates and Theorems\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-1-01-defining-and-identifying-points-lines-planes-and-more",
+   "title": "Lesson 1.01 Defining and Identifying Points, Lines, Planes, and More",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-01-defining-and-identifying-points-lines-planes-and-more.html\" style=\"width:100%;height:7260px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.01 Defining and Identifying Points, Lines, Planes, and More\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-1-01-vr-lesson-resources",
+   "title": "Lesson 1.01 VR Lesson Resources",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-01-vr-lesson-resources.html\" style=\"width:100%;height:1760px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.01 VR Lesson Resources\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-1-02-line-segments",
+   "title": "Lesson 1.02 Line Segments",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-02-line-segments.html\" style=\"width:100%;height:8200px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.02 Line Segments\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-1-02-vr-lesson-resources",
+   "title": "Lesson 1.02 VR Lesson Resources",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-02-vr-lesson-resources.html\" style=\"width:100%;height:1920px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.02 VR Lesson Resources\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-1-03-relationships-of-lines-and-line-segments",
+   "title": "Lesson 1.03 Relationships of Lines and Line Segments",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-03-relationships-of-lines-and-line-segments.html\" style=\"width:100%;height:6640px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.03 Relationships of Lines and Line Segments\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-1-03-vr-lesson-resources",
+   "title": "Lesson 1.03 VR Lesson Resources",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-03-vr-lesson-resources.html\" style=\"width:100%;height:1980px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.03 VR Lesson Resources\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-1-04-lines-and-bisectors",
+   "title": "Lesson 1.04 Lines and Bisectors",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-04-lines-and-bisectors.html\" style=\"width:100%;height:8860px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.04 Lines and Bisectors\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-1-04-vr-lesson-resources",
+   "title": "Lesson 1.04 VR Lesson Resources",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-04-vr-lesson-resources.html\" style=\"width:100%;height:1920px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.04 VR Lesson Resources\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-1-05-angles",
+   "title": "Lesson 1.05 Angles",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-05-angles.html\" style=\"width:100%;height:8920px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.05 Angles\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-1-05-vr-lesson-resources",
+   "title": "Lesson 1.05 VR Lesson Resources",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-05-vr-lesson-resources.html\" style=\"width:100%;height:1880px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.05 VR Lesson Resources\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-1-06-angle-relationships",
+   "title": "Lesson 1.06 Angle Relationships",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-06-angle-relationships.html\" style=\"width:100%;height:10080px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.06 Angle Relationships\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-1-06-vr-lesson-resources",
+   "title": "Lesson 1.06 VR Lesson Resources",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-06-vr-lesson-resources.html\" style=\"width:100%;height:1900px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.06 VR Lesson Resources\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-1-07-angles-and-bisectors",
+   "title": "Lesson 1.07 Angles and Bisectors",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-07-angles-and-bisectors.html\" style=\"width:100%;height:9320px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.07 Angles and Bisectors\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-1-07-vr-lesson-resources",
+   "title": "Lesson 1.07 VR Lesson Resources",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-07-vr-lesson-resources.html\" style=\"width:100%;height:1880px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.07 VR Lesson Resources\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-1-08-parallel-lines-and-a-transversal",
+   "title": "Lesson 1.08 Parallel Lines and a Transversal",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-08-parallel-lines-and-a-transversal.html\" style=\"width:100%;height:7980px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.08 Parallel Lines and a Transversal\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-1-08-vr-lesson-resources",
+   "title": "Lesson 1.08 VR Lesson Resources",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-08-vr-lesson-resources.html\" style=\"width:100%;height:1880px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.08 VR Lesson Resources\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_module-2-vocabulary",
+   "title": "Module 2 Vocabulary",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/module-2-vocabulary.html\" style=\"width:100%;height:3920px;border:none;\" allowfullscreen=\"\" title=\"Module 2 Vocabulary\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_module-2-postulates-theorems-and-laws-of-logic",
+   "title": "Module 2 Postulates, Theorems, and Laws of Logic",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/module-2-postulates-theorems-and-laws-of-logic.html\" style=\"width:100%;height:2840px;border:none;\" allowfullscreen=\"\" title=\"Module 2 Postulates, Theorems, and Laws of Logic\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-2-01-statements-not-and-truth-tables",
+   "title": "Lesson 2.01 Statements, Not, and Truth Tables",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-01-statements-not-and-truth-tables.html\" style=\"width:100%;height:4400px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.01 Statements, Not, and Truth Tables\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-2-01-vr-lesson-resources",
+   "title": "Lesson 2.01 VR Lesson Resources",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-01-vr-lesson-resources.html\" style=\"width:100%;height:1720px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.01 VR Lesson Resources\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-2-02-conditional-statements-and-their-truth-tables",
+   "title": "Lesson 2.02 Conditional Statements and Their Truth Tables",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-02-conditional-statements-and-their-truth-tables.html\" style=\"width:100%;height:6260px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.02 Conditional Statements and Their Truth Tables\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-2-02-vr-lesson-resources",
+   "title": "Lesson 2.02 VR Lesson Resources",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-02-vr-lesson-resources.html\" style=\"width:100%;height:1880px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.02 VR Lesson Resources\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-2-03-validity-of-arguments-and-counterexamples",
+   "title": "Lesson 2.03 Validity of Arguments and Counterexamples",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-03-validity-of-arguments-and-counterexamples.html\" style=\"width:100%;height:6760px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.03 Validity of Arguments and Counterexamples\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-2-03-vr-lesson-resources",
+   "title": "Lesson 2.03 VR Lesson Resources",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-03-vr-lesson-resources.html\" style=\"width:100%;height:1820px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.03 VR Lesson Resources\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-2-04-converse-inverse-contrapositive-and-if-and-only-if",
+   "title": "Lesson 2.04 Converse, Inverse, Contrapositive, and If and Only If",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-04-converse-inverse-contrapositive-and-if-and-only-if.html\" style=\"width:100%;height:6880px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.04 Converse, Inverse, Contrapositive, and If and Only If\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-2-04-vr-lesson-resources",
+   "title": "Lesson 2.04 VR Lesson Resources",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-04-vr-lesson-resources.html\" style=\"width:100%;height:1860px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.04 VR Lesson Resources\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-2-05-writing-converse-inverse-contrapositive-statements-and-counterexamples",
+   "title": "Lesson 2.05 Writing Converse, Inverse, Contrapositive Statements and Counterexamples",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-05-writing-converse-inverse-contrapositive-statements-and-counterexamples.html\" style=\"width:100%;height:5660px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.05 Writing Converse, Inverse, Contrapositive Statements and Counterexamples\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-2-05-vr-lesson-resources",
+   "title": "Lesson 2.05 VR Lesson Resources",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-05-vr-lesson-resources.html\" style=\"width:100%;height:1820px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.05 VR Lesson Resources\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-2-06-proofs-about-lines-line-segments-and-perpendicular-bisectors",
+   "title": "Lesson 2.06 Proofs about Lines, Line Segments, and Perpendicular Bisectors",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-06-proofs-about-lines-line-segments-and-perpendicular-bisectors.html\" style=\"width:100%;height:6520px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.06 Proofs about Lines, Line Segments, and Perpendicular Bisectors\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-2-06-vr-lesson-resources",
+   "title": "Lesson 2.06 VR Lesson Resources",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-06-vr-lesson-resources.html\" style=\"width:100%;height:900px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.06 VR Lesson Resources\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-2-07-proofs-about-angles-and-angle-bisectors",
+   "title": "Lesson 2.07 Proofs about Angles and Angle Bisectors",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-07-proofs-about-angles-and-angle-bisectors.html\" style=\"width:100%;height:8220px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.07 Proofs about Angles and Angle Bisectors\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-2-07-vr-lesson-resources",
+   "title": "Lesson 2.07 VR Lesson Resources",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-07-vr-lesson-resources.html\" style=\"width:100%;height:900px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.07 VR Lesson Resources\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-2-08-proving-by-contradiction-honors-only",
+   "title": "Lesson 2.08 Proving by Contradiction (Honors Only)",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-08-proving-by-contradiction-honors-only.html\" style=\"width:100%;height:3820px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.08 Proving by Contradiction (Honors Only)\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-2-08-vr-lesson-resources-honors-only",
+   "title": "Lesson 2.08 VR Lesson Resources (Honors Only)",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-08-vr-lesson-resources-honors-only.html\" style=\"width:100%;height:900px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.08 VR Lesson Resources (Honors Only)\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_module-3-vocabulary",
+   "title": "Module 3 Vocabulary",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/module-3-vocabulary.html\" style=\"width:100%;height:4620px;border:none;\" allowfullscreen=\"\" title=\"Module 3 Vocabulary\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_module-3-postulates-and-theorems",
+   "title": "Module 3 Postulates and Theorems",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/module-3-postulates-and-theorems.html\" style=\"width:100%;height:2760px;border:none;\" allowfullscreen=\"\" title=\"Module 3 Postulates and Theorems\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-3-01-triangles-and-angle-relationships",
+   "title": "Lesson 3.01 Triangles and Angle Relationships",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/lesson-3-01-triangles-and-angle-relationships.html\" style=\"width:100%;height:8860px;border:none;\" allowfullscreen=\"\" title=\"Lesson 3.01 Triangles and Angle Relationships\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-3-02-congruent-triangles",
+   "title": "Lesson 3.02 Congruent Triangles",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/lesson-3-02-congruent-triangles.html\" style=\"width:100%;height:9140px;border:none;\" allowfullscreen=\"\" title=\"Lesson 3.02 Congruent Triangles\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-3-03-inequalities-in-triangles",
+   "title": "Lesson 3.03 Inequalities in Triangles",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/lesson-3-03-inequalities-in-triangles.html\" style=\"width:100%;height:8640px;border:none;\" allowfullscreen=\"\" title=\"Lesson 3.03 Inequalities in Triangles\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-3-04-altitudes-angle-bisectors-and-medians-in-triangles",
+   "title": "Lesson 3.04 Altitudes, Angle Bisectors, and Medians in Triangles",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/lesson-3-04-altitudes-angle-bisectors-and-medians-in-triangles.html\" style=\"width:100%;height:7900px;border:none;\" allowfullscreen=\"\" title=\"Lesson 3.04 Altitudes, Angle Bisectors, and Medians in Triangles\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-3-05-proving-side-side-side-and-side-angle-side-congruency",
+   "title": "Lesson 3.05 Proving Side-Side-Side and Side-Angle-Side Congruency",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/lesson-3-05-proving-side-side-side-and-side-angle-side-congruency.html\" style=\"width:100%;height:12800px;border:none;\" allowfullscreen=\"\" title=\"Lesson 3.05 Proving Side-Side-Side and Side-Angle-Side Congruency\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-3-06-proving-angle-side-angle-and-angle-angle-side-congruency",
+   "title": "Lesson 3.06 Proving Angle-Side-Angle and Angle-Angle-Side Congruency",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/lesson-3-06-proving-angle-side-angle-and-angle-angle-side-congruency.html\" style=\"width:100%;height:12300px;border:none;\" allowfullscreen=\"\" title=\"Lesson 3.06 Proving Angle-Side-Angle and Angle-Angle-Side Congruency\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-3-07-equilateral-and-isosceles-triangles-and-hypotenuse-leg-congruency",
+   "title": "Lesson 3.07 Equilateral and Isosceles Triangles and Hypotenuse-Leg Congruency",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/lesson-3-07-equilateral-and-isosceles-triangles-and-hypotenuse-leg-congruency.html\" style=\"width:100%;height:11180px;border:none;\" allowfullscreen=\"\" title=\"Lesson 3.07 Equilateral and Isosceles Triangles and Hypotenuse-Leg Congruency\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-3-08-using-triangle-congruency-in-proofs",
+   "title": "Lesson 3.08 Using Triangle Congruency in Proofs",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/lesson-3-08-using-triangle-congruency-in-proofs.html\" style=\"width:100%;height:6400px;border:none;\" allowfullscreen=\"\" title=\"Lesson 3.08 Using Triangle Congruency in Proofs\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_module-4-vocabulary",
+   "title": "Module 4 Vocabulary",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-4/module-4-vocabulary.html\" style=\"width:100%;height:2660px;border:none;\" allowfullscreen=\"\" title=\"Module 4 Vocabulary\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_module-4-properties-postulates-and-theorems",
+   "title": "Module 4 Properties, Postulates, and Theorems",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-4/module-4-properties-postulates-and-theorems.html\" style=\"width:100%;height:1880px;border:none;\" allowfullscreen=\"\" title=\"Module 4 Properties, Postulates, and Theorems\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-4-01-review-of-ratios-and-proportions",
+   "title": "Lesson 4.01 Review of Ratios and Proportions",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-4/lesson-4-01-review-of-ratios-and-proportions.html\" style=\"width:100%;height:8640px;border:none;\" allowfullscreen=\"\" title=\"Lesson 4.01 Review of Ratios and Proportions\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-4-02-geometric-mean-and-midsegments",
+   "title": "Lesson 4.02 Geometric Mean and Midsegments",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-4/lesson-4-02-geometric-mean-and-midsegments.html\" style=\"width:100%;height:7080px;border:none;\" allowfullscreen=\"\" title=\"Lesson 4.02 Geometric Mean and Midsegments\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-4-03-proportionality-statements-and-aa-similarity",
+   "title": "Lesson 4.03 Proportionality Statements and AA Similarity",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-4/lesson-4-03-proportionality-statements-and-aa-similarity.html\" style=\"width:100%;height:5840px;border:none;\" allowfullscreen=\"\" title=\"Lesson 4.03 Proportionality Statements and AA Similarity\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-4-04-proving-sss-and-sas-similarity",
+   "title": "Lesson 4.04 Proving SSS and SAS Similarity",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-4/lesson-4-04-proving-sss-and-sas-similarity.html\" style=\"width:100%;height:7340px;border:none;\" allowfullscreen=\"\" title=\"Lesson 4.04 Proving SSS and SAS Similarity\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-4-05-triangle-proportionality",
+   "title": "Lesson 4.05 Triangle Proportionality",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-4/lesson-4-05-triangle-proportionality.html\" style=\"width:100%;height:7940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 4.05 Triangle Proportionality\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_module-5-vocabulary",
+   "title": "Module 5 Vocabulary",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-5/module-5-vocabulary.html\" style=\"width:100%;height:1980px;border:none;\" allowfullscreen=\"\" title=\"Module 5 Vocabulary\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_module-5-postulates-and-theorems",
+   "title": "Module 5 Postulates and Theorems",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-5/module-5-postulates-and-theorems.html\" style=\"width:100%;height:2000px;border:none;\" allowfullscreen=\"\" title=\"Module 5 Postulates and Theorems\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-5-01-defining-and-finding-sine-cosine-and-tangent",
+   "title": "Lesson 5.01 Defining and Finding Sine, Cosine, and Tangent",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-5/lesson-5-01-defining-and-finding-sine-cosine-and-tangent.html\" style=\"width:100%;height:8160px;border:none;\" allowfullscreen=\"\" title=\"Lesson 5.01 Defining and Finding Sine, Cosine, and Tangent\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-5-02-special-right-triangles",
+   "title": "Lesson 5.02 Special Right Triangles",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-5/lesson-5-02-special-right-triangles.html\" style=\"width:100%;height:7920px;border:none;\" allowfullscreen=\"\" title=\"Lesson 5.02 Special Right Triangles\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-5-03-solving-problems-using-trig-ratios",
+   "title": "Lesson 5.03 Solving Problems Using Trig Ratios",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-5/lesson-5-03-solving-problems-using-trig-ratios.html\" style=\"width:100%;height:8620px;border:none;\" allowfullscreen=\"\" title=\"Lesson 5.03 Solving Problems Using Trig Ratios\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-5-04-pythagorean-theorem-and-problems-involving-right-triangles",
+   "title": "Lesson 5.04 Pythagorean Theorem and Problems Involving Right Triangles",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-5/lesson-5-04-pythagorean-theorem-and-problems-involving-right-triangles.html\" style=\"width:100%;height:8160px;border:none;\" allowfullscreen=\"\" title=\"Lesson 5.04 Pythagorean Theorem and Problems Involving Right Triangles\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-5-05-law-of-sines-honors-only",
+   "title": "Lesson 5.05 Law of Sines (Honors Only)",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-5/lesson-5-05-law-of-sines-honors-only.html\" style=\"width:100%;height:11740px;border:none;\" allowfullscreen=\"\" title=\"Lesson 5.05 Law of Sines (Honors Only)\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-5-06-law-of-cosines-honors-only",
+   "title": "Lesson 5.06 Law of Cosines (Honors Only)",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-5/lesson-5-06-law-of-cosines-honors-only.html\" style=\"width:100%;height:6540px;border:none;\" allowfullscreen=\"\" title=\"Lesson 5.06 Law of Cosines (Honors Only)\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_module-6-vocabulary",
+   "title": "Module 6 Vocabulary",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-6/module-6-vocabulary.html\" style=\"width:100%;height:2920px;border:none;\" allowfullscreen=\"\" title=\"Module 6 Vocabulary\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_module-6-postulates-and-theorems",
+   "title": "Module 6 Postulates and Theorems",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-6/module-6-postulates-and-theorems.html\" style=\"width:100%;height:3180px;border:none;\" allowfullscreen=\"\" title=\"Module 6 Postulates and Theorems\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-6-01-introduction-to-quadrilaterals",
+   "title": "Lesson 6.01 Introduction to Quadrilaterals",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-6/lesson-6-01-introduction-to-quadrilaterals.html\" style=\"width:100%;height:7100px;border:none;\" allowfullscreen=\"\" title=\"Lesson 6.01 Introduction to Quadrilaterals\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-6-02-parallelograms",
+   "title": "Lesson 6.02 Parallelograms",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-6/lesson-6-02-parallelograms.html\" style=\"width:100%;height:7360px;border:none;\" allowfullscreen=\"\" title=\"Lesson 6.02 Parallelograms\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-6-03-proving-parallelograms",
+   "title": "Lesson 6.03 Proving Parallelograms",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-6/lesson-6-03-proving-parallelograms.html\" style=\"width:100%;height:7620px;border:none;\" allowfullscreen=\"\" title=\"Lesson 6.03 Proving Parallelograms\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-6-04-rhombuses-rectangles-and-squares",
+   "title": "Lesson 6.04 Rhombuses, Rectangles, and Squares",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-6/lesson-6-04-rhombuses-rectangles-and-squares.html\" style=\"width:100%;height:9500px;border:none;\" allowfullscreen=\"\" title=\"Lesson 6.04 Rhombuses, Rectangles, and Squares\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-6-05-trapezoids",
+   "title": "Lesson 6.05 Trapezoids",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-6/lesson-6-05-trapezoids.html\" style=\"width:100%;height:6640px;border:none;\" allowfullscreen=\"\" title=\"Lesson 6.05 Trapezoids\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-6-06-proving-trapezoids",
+   "title": "Lesson 6.06 Proving Trapezoids",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-6/lesson-6-06-proving-trapezoids.html\" style=\"width:100%;height:4780px;border:none;\" allowfullscreen=\"\" title=\"Lesson 6.06 Proving Trapezoids\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-6-07-classifying-quadrilaterals",
+   "title": "Lesson 6.07 Classifying Quadrilaterals",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-6/lesson-6-07-classifying-quadrilaterals.html\" style=\"width:100%;height:5160px;border:none;\" allowfullscreen=\"\" title=\"Lesson 6.07 Classifying Quadrilaterals\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_lesson-6-08-similar-quadrilaterals",
+   "title": "Lesson 6.08 Similar Quadrilaterals",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-6/lesson-6-08-similar-quadrilaterals.html\" style=\"width:100%;height:6000px;border:none;\" allowfullscreen=\"\" title=\"Lesson 6.08 Similar Quadrilaterals\" loading=\"lazy\"></iframe></p>",
+   "published": true
+  },
+  {
+   "id": "p_module-1-lesson-maps",
+   "title": "Module 1 Lesson Maps",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/teacher-resources/module-1-lesson-maps.html\" style=\"width:100%;height:900px;border:none;\" allowfullscreen=\"\" title=\"Module 1 Lesson Maps\" loading=\"lazy\"></iframe></p>",
+   "published": false
+  },
+  {
+   "id": "p_module-2-lesson-maps",
+   "title": "Module 2 Lesson Maps",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/teacher-resources/module-2-lesson-maps.html\" style=\"width:100%;height:900px;border:none;\" allowfullscreen=\"\" title=\"Module 2 Lesson Maps\" loading=\"lazy\"></iframe></p>",
+   "published": false
+  },
+  {
+   "id": "p_module-3-lesson-maps",
+   "title": "Module 3 Lesson Maps",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/teacher-resources/module-3-lesson-maps.html\" style=\"width:100%;height:920px;border:none;\" allowfullscreen=\"\" title=\"Module 3 Lesson Maps\" loading=\"lazy\"></iframe></p>",
+   "published": false
+  },
+  {
+   "id": "p_module-4-lesson-maps",
+   "title": "Module 4 Lesson Maps",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/teacher-resources/module-4-lesson-maps.html\" style=\"width:100%;height:920px;border:none;\" allowfullscreen=\"\" title=\"Module 4 Lesson Maps\" loading=\"lazy\"></iframe></p>",
+   "published": false
+  },
+  {
+   "id": "p_module-5-lesson-maps",
+   "title": "Module 5 Lesson Maps",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/teacher-resources/module-5-lesson-maps.html\" style=\"width:100%;height:900px;border:none;\" allowfullscreen=\"\" title=\"Module 5 Lesson Maps\" loading=\"lazy\"></iframe></p>",
+   "published": false
+  },
+  {
+   "id": "p_module-6-lesson-maps",
+   "title": "Module 6 Lesson Maps",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/teacher-resources/module-6-lesson-maps.html\" style=\"width:100%;height:900px;border:none;\" allowfullscreen=\"\" title=\"Module 6 Lesson Maps\" loading=\"lazy\"></iframe></p>",
+   "published": false
+  }
+ ],
+ "assignments": [
+  {
+   "id": "a_lesson-1-01-independent-practice",
+   "title": "Lesson 1.01 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-01-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.01 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3031"
+   },
+   "resource_link_lookup_uuid": "81157aa4-39d4-44ea-b03d-ac3e4e793e41",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-1-02-independent-practice",
+   "title": "Lesson 1.02 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-02-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.02 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3040"
+   },
+   "resource_link_lookup_uuid": "5c85006f-bf39-4416-92ad-6c8a78908018",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-1-02-construction-assignment",
+   "title": "Lesson 1.02 Construction Assignment",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-02-construction-assignment.html\" style=\"width:100%;height:2360px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.02 Construction Assignment\" loading=\"lazy\"></iframe></p>",
+   "points": 9.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "media_recording,online_upload",
+   "rubric": "r_lesson-1-02-construction-assignment"
+  },
+  {
+   "id": "a_lesson-1-03-independent-practice",
+   "title": "Lesson 1.03 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-03-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.03 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3039"
+   },
+   "resource_link_lookup_uuid": "23905fbb-0452-4fc7-b8e1-13f98fa958f9",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-1-04-independent-practice",
+   "title": "Lesson 1.04 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-04-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.04 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3038"
+   },
+   "resource_link_lookup_uuid": "47896fa0-87c5-4dd0-ada2-08be28f22214",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-1-04-construction-assignment",
+   "title": "Lesson 1.04 Construction Assignment",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-04-construction-assignment.html\" style=\"width:100%;height:2860px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.04 Construction Assignment\" loading=\"lazy\"></iframe></p>",
+   "points": 12.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "media_recording,online_upload",
+   "rubric": "r_lesson-1-04-construction-assignment"
+  },
+  {
+   "id": "a_lessons-1-01-1-04-mid-module-check",
+   "title": "Lessons 1.01-1.04 Mid-Module Check",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lessons-1-01-1-04-mid-module-check.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lessons 1.01-1.04 Mid-Module Check\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3041"
+   },
+   "resource_link_lookup_uuid": "b374a20d-1191-465a-a454-9ea34675c62d",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-1-05-independent-practice",
+   "title": "Lesson 1.05 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-05-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.05 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3037"
+   },
+   "resource_link_lookup_uuid": "173b6dba-46e5-4437-9b4b-05dc30c4eda8",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-1-05-construction-assignment",
+   "title": "Lesson 1.05 Construction Assignment",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-05-construction-assignment.html\" style=\"width:100%;height:2680px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.05 Construction Assignment\" loading=\"lazy\"></iframe></p>",
+   "points": 12.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "media_recording,online_upload",
+   "rubric": "r_lesson-1-05-construction-assignment"
+  },
+  {
+   "id": "a_lesson-1-06-independent-practice",
+   "title": "Lesson 1.06 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-06-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.06 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3036"
+   },
+   "resource_link_lookup_uuid": "083b315e-8eac-4bbb-843e-31dca3ed8b2f",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-1-07-independent-practice",
+   "title": "Lesson 1.07 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-07-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.07 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3035"
+   },
+   "resource_link_lookup_uuid": "12654e8d-1978-45e7-957a-7e7849e6bfa4",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-1-07-construction-assignment",
+   "title": "Lesson 1.07 Construction Assignment",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-07-construction-assignment.html\" style=\"width:100%;height:2880px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.07 Construction Assignment\" loading=\"lazy\"></iframe></p>",
+   "points": 12.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "media_recording,online_upload",
+   "rubric": "r_lesson-1-07-construction-assignment"
+  },
+  {
+   "id": "a_lesson-1-08-independent-practice",
+   "title": "Lesson 1.08 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/lesson-1-08-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 1.08 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3034"
+   },
+   "resource_link_lookup_uuid": "be4806d8-bebb-4fe8-ad85-0b859ba4097f",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_module-1-summative-review",
+   "title": "Module 1 Summative Review",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/module-1-summative-review.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Module 1 Summative Review\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_reviews",
+   "grading_type": "pass_fail",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3033"
+   },
+   "resource_link_lookup_uuid": "14d59d9c-1ad2-4687-aae2-9326bd2406d4",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_module-1-summative-assessment",
+   "title": "Module 1 Summative Assessment",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-1/module-1-summative-assessment.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Module 1 Summative Assessment\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_summative",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3032"
+   },
+   "resource_link_lookup_uuid": "839a0286-3a79-4b6d-86e8-0483ccb88a49",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-2-01-independent-practice",
+   "title": "Lesson 2.01 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-01-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.01 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3066"
+   },
+   "resource_link_lookup_uuid": "220b0687-c4df-409d-ad00-8776265a305b",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-2-02-independent-practice",
+   "title": "Lesson 2.02 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-02-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.02 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3078"
+   },
+   "resource_link_lookup_uuid": "b216aee3-b6d1-4acb-8bca-7abb2da8f6cc",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-2-03-independent-practice",
+   "title": "Lesson 2.03 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-03-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.03 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3077"
+   },
+   "resource_link_lookup_uuid": "2205831e-aa61-47e0-814a-257e71591cd3",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lessons-2-01-2-03-mid-module-check",
+   "title": "Lessons 2.01-2.03 Mid-Module Check",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lessons-2-01-2-03-mid-module-check.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lessons 2.01-2.03 Mid-Module Check\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3076"
+   },
+   "resource_link_lookup_uuid": "f34eee81-6093-468e-ae5a-235357b22ea3",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-2-04-independent-practice",
+   "title": "Lesson 2.04 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-04-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.04 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3075"
+   },
+   "resource_link_lookup_uuid": "f18236cd-34a5-4b6d-8899-ce72436c467a",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-2-05-independent-practice",
+   "title": "Lesson 2.05 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-05-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.05 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3074"
+   },
+   "resource_link_lookup_uuid": "6dbb6c05-55c3-403b-935e-f8059a395e4a",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lessons-2-04-2-05-mid-module-check",
+   "title": "Lessons 2.04-2.05 Mid-Module Check",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lessons-2-04-2-05-mid-module-check.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lessons 2.04-2.05 Mid-Module Check\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3072"
+   },
+   "resource_link_lookup_uuid": "2f4d0b13-9dce-4463-9fb2-392089299d30",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-2-06-independent-practice",
+   "title": "Lesson 2.06 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-06-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.06 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3073"
+   },
+   "resource_link_lookup_uuid": "9a284b59-2499-4169-9d42-d1fcb51d7c3a",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-2-06-writing-a-proof-about-perpendicular-bisectors",
+   "title": "Lesson 2.06 Writing a Proof about Perpendicular Bisectors",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-06-writing-a-proof-about-perpendicular-bisectors.html\" style=\"width:100%;height:2240px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.06 Writing a Proof about Perpendicular Bisectors\" loading=\"lazy\"></iframe></p>",
+   "points": 30.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "online_text_entry,online_upload",
+   "rubric": "r_lesson-2-06-writing-a-proof-about-perpendicular-bisectors"
+  },
+  {
+   "id": "a_lesson-2-07-independent-practice",
+   "title": "Lesson 2.07 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-07-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.07 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3071"
+   },
+   "resource_link_lookup_uuid": "5d93a034-6db1-4a35-a653-fda598996d48",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-2-07-writing-a-proof-about-parallel-lines",
+   "title": "Lesson 2.07 Writing a Proof about Parallel Lines",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-07-writing-a-proof-about-parallel-lines.html\" style=\"width:100%;height:2260px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.07 Writing a Proof about Parallel Lines\" loading=\"lazy\"></iframe></p>",
+   "points": 30.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "online_text_entry,online_upload",
+   "rubric": "r_lesson-2-07-writing-a-proof-about-parallel-lines"
+  },
+  {
+   "id": "a_lesson-2-08-writing-a-proof-by-contradiction-honors-only",
+   "title": "Lesson 2.08 Writing a Proof by Contradiction (Honors Only)",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/lesson-2-08-writing-a-proof-by-contradiction-honors-only.html\" style=\"width:100%;height:2100px;border:none;\" allowfullscreen=\"\" title=\"Lesson 2.08 Writing a Proof by Contradiction (Honors Only)\" loading=\"lazy\"></iframe></p>",
+   "points": 30.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "online_text_entry,online_upload",
+   "rubric": "r_lesson-2-08-writing-a-proof-by-contradiction-honors-only"
+  },
+  {
+   "id": "a_module-2-summative-review",
+   "title": "Module 2 Summative Review",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/module-2-summative-review.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Module 2 Summative Review\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_reviews",
+   "grading_type": "pass_fail",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3068"
+   },
+   "resource_link_lookup_uuid": "2d54f459-25bb-4946-8c7e-b820ebb5aaa2",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_module-2-summative-assessment",
+   "title": "Module 2 Summative Assessment",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-2/module-2-summative-assessment.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Module 2 Summative Assessment\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_summative",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3067"
+   },
+   "resource_link_lookup_uuid": "a77dbce0-77dc-49d6-9fca-9a46e6fa7e14",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-3-01-independent-practice",
+   "title": "Lesson 3.01 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/lesson-3-01-independent-practice.html\" style=\"width:100%;height:980px;border:none;\" allowfullscreen=\"\" title=\"Lesson 3.01 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3156"
+   },
+   "resource_link_lookup_uuid": "ff801a35-eadb-4695-98ea-b347fca991b7",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-3-02-independent-practice",
+   "title": "Lesson 3.02 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/lesson-3-02-independent-practice.html\" style=\"width:100%;height:980px;border:none;\" allowfullscreen=\"\" title=\"Lesson 3.02 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3159"
+   },
+   "resource_link_lookup_uuid": "b3ee0fb4-f7b8-4199-9807-526820f9b1a4",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-3-02-proving-the-third-angle",
+   "title": "Lesson 3.02 Proving the Third Angle",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/lesson-3-02-proving-the-third-angle.html\" style=\"width:100%;height:2200px;border:none;\" allowfullscreen=\"\" title=\"Lesson 3.02 Proving the Third Angle\" loading=\"lazy\"></iframe></p>",
+   "points": 30.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "online_text_entry,online_upload",
+   "rubric": "r_lesson-3-02-proving-the-third-angle"
+  },
+  {
+   "id": "a_lesson-3-03-independent-practice",
+   "title": "Lesson 3.03 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/lesson-3-03-independent-practice.html\" style=\"width:100%;height:980px;border:none;\" allowfullscreen=\"\" title=\"Lesson 3.03 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3158"
+   },
+   "resource_link_lookup_uuid": "d80e89b6-7021-4acd-96d9-68545d782b14",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-3-03-writing-a-proof-involving-the-hinge-theorem",
+   "title": "Lesson 3.03 Writing a Proof Involving the Hinge Theorem",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/lesson-3-03-writing-a-proof-involving-the-hinge-theorem.html\" style=\"width:100%;height:2140px;border:none;\" allowfullscreen=\"\" title=\"Lesson 3.03 Writing a Proof Involving the Hinge Theorem\" loading=\"lazy\"></iframe></p>",
+   "points": 30.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "online_text_entry,online_upload",
+   "rubric": "r_lesson-3-03-writing-a-proof-involving-the-hinge-theorem"
+  },
+  {
+   "id": "a_lessons-3-01-3-03-mid-module-check",
+   "title": "Lessons 3.01-3.03 Mid-Module Check",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/lessons-3-01-3-03-mid-module-check.html\" style=\"width:100%;height:980px;border:none;\" allowfullscreen=\"\" title=\"Lessons 3.01-3.03 Mid-Module Check\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "3157"
+   },
+   "resource_link_lookup_uuid": "0a5787c7-9bfa-48c6-a424-546e9278d040",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-3-04-independent-practice",
+   "title": "Lesson 3.04 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/lesson-3-04-independent-practice.html\" style=\"width:100%;height:980px;border:none;\" allowfullscreen=\"\" title=\"Lesson 3.04 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "5701"
+   },
+   "resource_link_lookup_uuid": "55dc2880-10b9-4b68-ab41-939df924e512",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-3-05-independent-practice",
+   "title": "Lesson 3.05 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/lesson-3-05-independent-practice.html\" style=\"width:100%;height:980px;border:none;\" allowfullscreen=\"\" title=\"Lesson 3.05 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "5706"
+   },
+   "resource_link_lookup_uuid": "5993b26f-c3ec-4989-9914-72e248b84699",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-3-05-proving-triangles-congruent-using-sss-and-sas",
+   "title": "Lesson 3.05 Proving Triangles Congruent Using SSS and SAS",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/lesson-3-05-proving-triangles-congruent-using-sss-and-sas.html\" style=\"width:100%;height:3020px;border:none;\" allowfullscreen=\"\" title=\"Lesson 3.05 Proving Triangles Congruent Using SSS and SAS\" loading=\"lazy\"></iframe></p>",
+   "points": 30.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "online_text_entry,online_upload"
+  },
+  {
+   "id": "a_lesson-3-06-independent-practice",
+   "title": "Lesson 3.06 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/lesson-3-06-independent-practice.html\" style=\"width:100%;height:980px;border:none;\" allowfullscreen=\"\" title=\"Lesson 3.06 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "5705"
+   },
+   "resource_link_lookup_uuid": "03ca6cd3-fbd1-4cae-85bd-6ca9be2a1292",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-3-06-proving-triangles-congruent-using-asa-and-aas",
+   "title": "Lesson 3.06 Proving Triangles Congruent Using ASA and AAS",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/lesson-3-06-proving-triangles-congruent-using-asa-and-aas.html\" style=\"width:100%;height:2940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 3.06 Proving Triangles Congruent Using ASA and AAS\" loading=\"lazy\"></iframe></p>",
+   "points": 30.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "online_text_entry,online_upload"
+  },
+  {
+   "id": "a_lesson-3-07-independent-practice",
+   "title": "Lesson 3.07 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/lesson-3-07-independent-practice.html\" style=\"width:100%;height:980px;border:none;\" allowfullscreen=\"\" title=\"Lesson 3.07 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "5704"
+   },
+   "resource_link_lookup_uuid": "837d7e10-6a23-41af-a81a-8408c5ad5450",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-3-08-proofs-using-triangle-congruency",
+   "title": "Lesson 3.08 Proofs Using Triangle Congruency",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/lesson-3-08-proofs-using-triangle-congruency.html\" style=\"width:100%;height:3260px;border:none;\" allowfullscreen=\"\" title=\"Lesson 3.08 Proofs Using Triangle Congruency\" loading=\"lazy\"></iframe></p>",
+   "points": 45.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "online_text_entry,media_recording,online_upload"
+  },
+  {
+   "id": "a_module-3-summative-review",
+   "title": "Module 3 Summative Review",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/module-3-summative-review.html\" style=\"width:100%;height:980px;border:none;\" allowfullscreen=\"\" title=\"Module 3 Summative Review\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_reviews",
+   "grading_type": "pass_fail",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "5703"
+   },
+   "resource_link_lookup_uuid": "78f3f6ea-023f-4cb9-8ae2-e2f00b56a409",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_module-3-summative-assessment",
+   "title": "Module 3 Summative Assessment",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-3/module-3-summative-assessment.html\" style=\"width:100%;height:980px;border:none;\" allowfullscreen=\"\" title=\"Module 3 Summative Assessment\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_summative",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "5702"
+   },
+   "resource_link_lookup_uuid": "bfd7f31b-9519-4807-8eb6-514bb10a8b2d",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-4-01-independent-practice",
+   "title": "Lesson 4.01 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-4/lesson-4-01-independent-practice.html\" style=\"width:100%;height:980px;border:none;\" allowfullscreen=\"\" title=\"Lesson 4.01 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6455"
+   },
+   "resource_link_lookup_uuid": "9f836800-3429-401e-8a2d-d3d592551e26",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-4-02-independent-practice",
+   "title": "Lesson 4.02 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-4/lesson-4-02-independent-practice.html\" style=\"width:100%;height:980px;border:none;\" allowfullscreen=\"\" title=\"Lesson 4.02 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6458"
+   },
+   "resource_link_lookup_uuid": "87ec46d6-896d-460c-83ab-0eec024135be",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lessons-4-01-4-02-mid-module-check",
+   "title": "Lessons 4.01-4.02 Mid-Module Check",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-4/lessons-4-01-4-02-mid-module-check.html\" style=\"width:100%;height:980px;border:none;\" allowfullscreen=\"\" title=\"Lessons 4.01-4.02 Mid-Module Check\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6457"
+   },
+   "resource_link_lookup_uuid": "f708b06f-95af-4a50-a8d6-3901f4ca54c0",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-4-03-independent-practice",
+   "title": "Lesson 4.03 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-4/lesson-4-03-independent-practice.html\" style=\"width:100%;height:980px;border:none;\" allowfullscreen=\"\" title=\"Lesson 4.03 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6456"
+   },
+   "resource_link_lookup_uuid": "5ed6e345-285f-411c-800c-2836a295a922",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-4-03-proving-triangles-similar-using-aa-similarity",
+   "title": "Lesson 4.03 Proving Triangles Similar Using AA Similarity",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-4/lesson-4-03-proving-triangles-similar-using-aa-similarity.html\" style=\"width:100%;height:2040px;border:none;\" allowfullscreen=\"\" title=\"Lesson 4.03 Proving Triangles Similar Using AA Similarity\" loading=\"lazy\"></iframe></p>",
+   "points": 30.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "online_text_entry,media_recording,online_upload",
+   "rubric": "r_lesson-4-03-proving-triangles-similar-using-aa-similarity"
+  },
+  {
+   "id": "a_lesson-4-04-independent-practice",
+   "title": "Lesson 4.04 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-4/lesson-4-04-independent-practice.html\" style=\"width:100%;height:980px;border:none;\" allowfullscreen=\"\" title=\"Lesson 4.04 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6459"
+   },
+   "resource_link_lookup_uuid": "1efa3df5-6a2c-4e52-b548-a6b6de41612a",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-4-04-proving-triangles-similar-using-sss-or-sas-similarity",
+   "title": "Lesson 4.04 Proving Triangles Similar Using SSS or SAS Similarity",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-4/lesson-4-04-proving-triangles-similar-using-sss-or-sas-similarity.html\" style=\"width:100%;height:2100px;border:none;\" allowfullscreen=\"\" title=\"Lesson 4.04 Proving Triangles Similar Using SSS or SAS Similarity\" loading=\"lazy\"></iframe></p>",
+   "points": 30.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "online_text_entry,media_recording,online_upload",
+   "rubric": "r_lesson-4-04-proving-triangles-similar-using-sss-or-sas-similarity"
+  },
+  {
+   "id": "a_lesson-4-05-independent-practice",
+   "title": "Lesson 4.05 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-4/lesson-4-05-independent-practice.html\" style=\"width:100%;height:980px;border:none;\" allowfullscreen=\"\" title=\"Lesson 4.05 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6460"
+   },
+   "resource_link_lookup_uuid": "d6af6e57-65ff-4977-8b8e-0413b6e3dda2",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_module-4-summative-review",
+   "title": "Module 4 Summative Review",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-4/module-4-summative-review.html\" style=\"width:100%;height:980px;border:none;\" allowfullscreen=\"\" title=\"Module 4 Summative Review\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_reviews",
+   "grading_type": "pass_fail",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6461"
+   },
+   "resource_link_lookup_uuid": "5be21b21-ae9d-4860-ace9-992555cb1f0a",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_module-4-summative-assessment",
+   "title": "Module 4 Summative Assessment",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-4/module-4-summative-assessment.html\" style=\"width:100%;height:980px;border:none;\" allowfullscreen=\"\" title=\"Module 4 Summative Assessment\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_summative",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6462"
+   },
+   "resource_link_lookup_uuid": "c805f068-930a-4474-a1f1-7d72fb2f940b",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-5-01-independent-practice",
+   "title": "Lesson 5.01 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-5/lesson-5-01-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 5.01 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6534"
+   },
+   "resource_link_lookup_uuid": "6962ee1c-6304-4e5f-80b3-748236ccdc06",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-5-02-independent-practice",
+   "title": "Lesson 5.02 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-5/lesson-5-02-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 5.02 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6541"
+   },
+   "resource_link_lookup_uuid": "97c448ba-8e19-4c26-8f97-6dfa140b23d1",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lessons-5-01-5-02-mid-module-check",
+   "title": "Lessons 5.01-5.02 Mid-Module Check",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-5/lessons-5-01-5-02-mid-module-check.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lessons 5.01-5.02 Mid-Module Check\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6539"
+   },
+   "resource_link_lookup_uuid": "de90bcbe-ff14-400d-bc73-f3fb1f133511",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-5-03-independent-practice",
+   "title": "Lesson 5.03 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-5/lesson-5-03-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 5.03 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6540"
+   },
+   "resource_link_lookup_uuid": "71ed0622-f373-4e88-be78-ac0f8c0f025a",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-5-04-independent-practice",
+   "title": "Lesson 5.04 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-5/lesson-5-04-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 5.04 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6538"
+   },
+   "resource_link_lookup_uuid": "325d38e7-e7b9-4e38-9631-741a53fd092d",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lessons-5-03-5-04-mid-module-check",
+   "title": "Lessons 5.03-5.04 Mid-Module Check",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-5/lessons-5-03-5-04-mid-module-check.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lessons 5.03-5.04 Mid-Module Check\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6537"
+   },
+   "resource_link_lookup_uuid": "b7b78359-b76b-4c13-b191-dfd268fa3f30",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-5-05-independent-practice-honors-only",
+   "title": "Lesson 5.05 Independent Practice (Honors Only)",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-5/lesson-5-05-independent-practice-honors-only.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 5.05 Independent Practice (Honors Only)\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6536"
+   },
+   "resource_link_lookup_uuid": "1327ff65-b0d1-4730-ba5a-857388fd13df",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-5-06-independent-practice-honors-only",
+   "title": "Lesson 5.06 Independent Practice (Honors Only)",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-5/lesson-5-06-independent-practice-honors-only.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 5.06 Independent Practice (Honors Only)\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6535"
+   },
+   "resource_link_lookup_uuid": "bf40f6e1-14ce-4d23-ac0b-458fae6ae32b",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_module-5-summative-review",
+   "title": "Module 5 Summative Review",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-5/module-5-summative-review.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Module 5 Summative Review\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_reviews",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6543"
+   },
+   "resource_link_lookup_uuid": "ed008663-3496-4fef-ab50-94c3ad91082f",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_module-5-summative-assessment",
+   "title": "Module 5 Summative Assessment",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-5/module-5-summative-assessment.html\" style=\"width:100%;height:900px;border:none;\" allowfullscreen=\"\" title=\"Module 5 Summative Assessment\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_summative",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "9233"
+   },
+   "resource_link_lookup_uuid": "7524398e-4dd9-4dc5-b485-bfc8ca78630e",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_module-5-summative-assessment-honors-only",
+   "title": "Module 5 Summative Assessment (Honors Only)",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-5/module-5-summative-assessment-honors-only.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Module 5 Summative Assessment (Honors Only)\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_summative",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6542"
+   },
+   "resource_link_lookup_uuid": "3b7f4e78-bd81-4e5e-a9dd-7c2971ebf122",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-6-01-independent-practice",
+   "title": "Lesson 6.01 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-6/lesson-6-01-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 6.01 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6751"
+   },
+   "resource_link_lookup_uuid": "161d7dd0-4aa9-47d0-b3b0-6efc27620d02",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-6-02-independent-practice",
+   "title": "Lesson 6.02 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-6/lesson-6-02-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 6.02 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6752"
+   },
+   "resource_link_lookup_uuid": "3e8a9e8c-2180-4350-8cd0-59ec13518055",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lessons-6-01-6-03-mid-module-check",
+   "title": "Lessons 6.01-6.03 Mid-Module Check",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-6/lessons-6-01-6-03-mid-module-check.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lessons 6.01-6.03 Mid-Module Check\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6753"
+   },
+   "resource_link_lookup_uuid": "b65759f7-f7c7-4e34-8806-9903512d5816",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-6-04-independent-practice",
+   "title": "Lesson 6.04 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-6/lesson-6-04-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 6.04 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6754"
+   },
+   "resource_link_lookup_uuid": "aa94cfb4-d13d-4c73-8390-069bb7837980",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-6-05-independent-practice",
+   "title": "Lesson 6.05 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-6/lesson-6-05-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 6.05 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6755"
+   },
+   "resource_link_lookup_uuid": "a1644ef8-c5f1-4ac9-b4a0-78e5ee48d7a7",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lessons-6-04-6-06-mid-module-check",
+   "title": "Lessons 6.04-6.06 Mid-Module Check",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-6/lessons-6-04-6-06-mid-module-check.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lessons 6.04-6.06 Mid-Module Check\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6756"
+   },
+   "resource_link_lookup_uuid": "0634faee-6384-4c9c-93de-4278dde4cee9",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-6-07-independent-practice",
+   "title": "Lesson 6.07 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-6/lesson-6-07-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 6.07 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6787"
+   },
+   "resource_link_lookup_uuid": "8a7831bc-9ba5-4f06-939e-416a3e8e1bdc",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_lesson-6-08-independent-practice",
+   "title": "Lesson 6.08 Independent Practice",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-6/lesson-6-08-independent-practice.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Lesson 6.08 Independent Practice\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_practice",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6789"
+   },
+   "resource_link_lookup_uuid": "056fc23b-dff5-4fa0-abac-37c926fbc28b",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_module-6-summative-review",
+   "title": "Module 6 Summative Review",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-6/module-6-summative-review.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Module 6 Summative Review\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_reviews",
+   "grading_type": "pass_fail",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6790"
+   },
+   "resource_link_lookup_uuid": "38b7cd69-d3b0-4acb-b87e-e03da1d02d3f",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  },
+  {
+   "id": "a_module-6-summative-assessment",
+   "title": "Module 6 Summative Assessment",
+   "html": "<p><iframe src=\"https://optimaondemand.github.io/hs-geometry-honors/s1/module-6/module-6-summative-assessment.html\" style=\"width:100%;height:940px;border:none;\" allowfullscreen=\"\" title=\"Module 6 Summative Assessment\" loading=\"lazy\"></iframe></p>",
+   "points": 10.0,
+   "group": "ag_summative",
+   "grading_type": "points",
+   "published": true,
+   "submission_types": "external_tool",
+   "external_tool_url": "https://www.wiris.net/client/lti/quizzes/tool",
+   "external_tool_external_identifier": "800",
+   "external_tool_new_tab": false,
+   "external_tool_custom": {
+    "id": "6791"
+   },
+   "resource_link_lookup_uuid": "87613403-f98f-411f-98d6-4674f71ee7cf",
+   "lti_title": "WirisQuizzes LTI 1.3",
+   "lti_description": "Math and science assessment platform. Include automated computer-based grading questions in your STEM courses. Student can handwrite their answer in mobile and tablet devices. Formative assessment at hand with unlimited versions of a question thanks to algorithmically generated questions."
+  }
+ ],
+ "quizzes": [
+  {
+   "id": "q_lesson-6-03-proofs-with-parallelograms",
+   "title": "Lesson 6.03 Proofs with Parallelograms",
+   "description": "",
+   "quiz_type": "assignment",
+   "points": 24.0,
+   "allowed_attempts": -1,
+   "shuffle_answers": false,
+   "show_correct_answers": false,
+   "group": "ag_practice",
+   "published": true,
+   "questions": [
+    {
+     "type": "true_false",
+     "text": "<p>Determine if the statement is true or false based on if the information shown in the image is sufficient for determining the quadrilateral is a parallelogram.</p>\n<p>\"Quadrilateral ABCD is a parallelogram given <img style=\"width: auto; height: auto;\" src=\"https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaOdroA0kQywXC0odK5dupKVc4ulkDBfJBolB9YGEjIyNTqAS6ec5w85yIMU8f5AE7AJVq5vbHAAAA\" alt=\"stack A D with bar on top parallel to stack C B with bar on top\" loading=\"lazy\"> and the image.\"</p>\n<p><img src=\"https://optimaondemand.github.io/hs-geometry-honors/media/quiz-0f566fbc.png\" alt=\"image.png\" width=\"411\" height=\"159\" loading=\"lazy\"></p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "type": "true_false",
+     "text": "<p>Determine if the statement is true or false based on if the information shown in the image is sufficient for determining the quadrilateral is a parallelogram.</p>\n<p>\"Quadrilateral ABCD is a parallelogram given&nbsp;the image.\"</p>\n<p><img src=\"https://optimaondemand.github.io/hs-geometry-honors/media/quiz-121bd89b.png\" alt=\"image.png\" width=\"468\" height=\"180\" loading=\"lazy\"></p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "type": "true_false",
+     "text": "<p>Determine if the statement is true or false based on if the information shown in the image is sufficient for determining the quadrilateral is a parallelogram.</p>\n<p>\"Quadrilateral ABCD is a parallelogram given&nbsp;the image.\"</p>\n<p><img src=\"https://optimaondemand.github.io/hs-geometry-honors/media/quiz-b229046e.png\" alt=\"image.png\" width=\"435\" height=\"170\" loading=\"lazy\"></p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "True",
+       "correct": true
+      },
+      {
+       "text": "False",
+       "correct": false
+      }
+     ]
+    },
+    {
+     "type": "true_false",
+     "text": "<p>Determine if the statement is true or false based on if the information shown in the image is sufficient for determining the quadrilateral is a parallelogram.</p>\n<p>\"Quadrilateral ABCD is a parallelogram given&nbsp;the image.\"</p>\n<p><img src=\"https://optimaondemand.github.io/hs-geometry-honors/media/quiz-207f041c.png\" alt=\"image.png\" width=\"446\" height=\"173\" loading=\"lazy\"></p>",
+     "points": 1.0,
+     "answers": [
+      {
+       "text": "True",
+       "correct": false
+      },
+      {
+       "text": "False",
+       "correct": true
+      }
+     ]
+    },
+    {
+     "type": "essay",
+     "text": "<p>Complete the proof by adding a two-column or paragraph proof in the text box.</p>\n<p>Use the math equation - MathType app tool to write the statements properly.</p>\n<p><img src=\"https://optimaondemand.github.io/hs-geometry-honors/media/quiz-4372c227.png\" alt=\"image.png\" width=\"272\" height=\"94\" loading=\"lazy\"></p>\n<p>&nbsp;</p>\n<p><img style=\"float: left;\" src=\"https://optimaondemand.github.io/hs-geometry-honors/media/quiz-4165daf8.png\" alt=\"image.png\" width=\"560\" height=\"200\" loading=\"lazy\">Given</p>\n<ul>\n<li>GFJK is a parallelogram</li>\n<li><img style=\"width: auto; height: auto;\" src=\"https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaednoA0kQywPC0odK5dupKVc4ulkDBfJBolB9YGEjI0dTqAS6eW5w89yJMU8f5AE7AKfOV1zHAAAA\" alt=\"stack J H with bar on top perpendicular stack F G with bar on top\" loading=\"lazy\"></li>\n<li><img style=\"width: auto; height: auto;\" src=\"https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaudvoA0kQywfC0odK5dupKVc4ulkDBfJBolB9YGEjI0dTqAS6ed5w87yIMU8f5AE7AD2cGaLHAAAA\" alt=\"stack G L with bar on top perpendicular stack K J with bar on top\" loading=\"lazy\"></li>\n</ul>\n<p>Prove</p>\n<ul>\n<li><img style=\"width: auto; height: auto;\" src=\"https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaedjoA0kQywvC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eT5w89yJMU8f5AE7AGs5U7vHAAAA\" alt=\"stack H J with bar on top approximately equal to stack L G with bar on top\" loading=\"lazy\"></li>\n</ul>",
+     "points": 10.0,
+     "answers": []
+    },
+    {
+     "type": "essay",
+     "text": "<p>Complete the proof by adding a two-column or paragraph proof in the text box.</p>\n<p>Use the math equation - MathType app tool to write the statements properly.</p>\n<p><img src=\"https://optimaondemand.github.io/hs-geometry-honors/media/quiz-8625702a.png\" alt=\"image.png\" width=\"272\" height=\"94\" loading=\"lazy\"></p>\n<p>&nbsp;</p>\n<p><img style=\"float: left;\" src=\"https://optimaondemand.github.io/hs-geometry-honors/media/quiz-05d751bf.png\" alt=\"image.png\" width=\"597\" height=\"195\" loading=\"lazy\">Given</p>\n<ul>\n<li>MNOP is a parallelogram</li>\n<li><img style=\"width: auto; height: auto;\" src=\"https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaBdjoA0kQKxDC0odK5dupKVc4ulkDBfJBolB9YGEjI0dTqAS6eb5w8%2FyJMU8f5AE7ADuBZL%2FHAAAA\" alt=\"stack P Q with bar on top perpendicular stack M O with bar on top\" loading=\"lazy\"></li>\n<li><img style=\"width: auto; height: auto;\" src=\"https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGba%2BdnoA0kQKwjC0odK5dupKVc4ulkDBfJBolB9YGEjI0dTqAS6eb5w8%2FyJMU8f5AE7AOpWVRjHAAAA\" alt=\"stack N R with bar on top perpendicular stack M O with bar on top\" loading=\"lazy\"></li>\n<li><img style=\"width: auto; height: auto;\" src=\"https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BWWpRUCqKL8cSGbaBdjoA0kQKxDC0odK5dupKVc4ulkDBfJBolB9YGEjIxNTqAS6eX5w84KIMU8f5AE7ADxXEpfHAAAA\" alt=\"stack P Q with bar on top approximately equal to stack N R with bar on top\" loading=\"lazy\"></li>\n</ul>\n<p>Prove</p>\n<ul>\n<li><img style=\"width: auto; height: auto;\" src=\"https://www.wiris.net/instructure.com/canvas/editor/image?mmlgz=H4sIAAAAAAAAALPJTSzJUKjIzckrtlXKKCkpsNLXLy8v1ys31ssvStc3tLS00PcFKgETvj5Kdja5%2BXZqyhVGpk7G1jb6QI5NbqZdAJCVCWYFwln%2BUBZEuZGJKUw5Fv1%2BcF1BcJYvhKUPcqAdAI71miKnAAAA\" alt=\"triangle P Q O approximately equal to triangle N R M\" loading=\"lazy\"></li>\n</ul>",
+     "points": 10.0,
+     "answers": []
+    }
+   ]
+  },
+  {
+   "id": "q_lesson-6-06-proofs-with-trapezoids",
+   "title": "Lesson 6.06 Proofs with Trapezoids",
+   "description": "",
+   "quiz_type": "assignment",
+   "points": 20.0,
+   "allowed_attempts": 1,
+   "shuffle_answers": false,
+   "show_correct_answers": false,
+   "group": "ag_practice",
+   "published": true,
+   "questions": [
+    {
+     "type": "essay",
+     "text": "<p><img src=\"https://optimaondemand.github.io/hs-geometry-honors/media/quiz-ae315d75.png\" alt=\"MAT10M06L06IMGTrapezoidProofEx1.png\" width=\"709\" height=\"205\" loading=\"lazy\"></p>\n<p>Given</p>\n<ul>\n<li>\\(\\overline{LK} \\parallel \\overline{IJ}\\)</li>\n<li>\\(\\overline{LI} \\cong \\overline{KJ}\\)</li>\n</ul>\n<p>Prove</p>\n<ul>\n<li>\\(\\overline{IK} \\cong \\overline{JL}\\)</li>\n</ul>\n<p><br>Since you are trying to prove a property of an Isosceles Trapezoid, you cannot use the definition of an isosceles trapezoid.</p>\n<p>Hint: You will want to use congruent triangles and CPCTC.</p>",
+     "points": 10.0,
+     "answers": []
+    },
+    {
+     "type": "essay",
+     "text": "<p><img src=\"https://optimaondemand.github.io/hs-geometry-honors/media/quiz-44f20444.png\" alt=\"MAT10M06L06IMGTrapezoidProofEx2.png\" width=\"661\" height=\"189\" loading=\"lazy\"></p>\n<p>Given</p>\n<ul>\n<li>\\(\\overline{US} \\cong \\overline{VT}\\)</li>\n<li>\\(\\overline{UV} \\parallel \\overline{ST}\\)</li>\n<li>\\(\\overline{WZ}\\) is a midsegment</li>\n</ul>\n<p>Prove</p>\n<ul>\n<li>UVZW is an Isosceles Trapezoid</li>\n</ul>",
+     "points": 10.0,
+     "answers": []
+    }
+   ]
+  }
+ ],
+ "modules": [
+  {
+   "id": "m_1",
+   "title": "Module 1 - Introduction to Geometry",
+   "published": true,
+   "items": [
+    {
+     "type": "header",
+     "title": "Module Resources",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_module-1-vocabulary",
+     "title": "Module 1 Vocabulary",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_module-1-postulates-and-theorems",
+     "title": "Module 1 Postulates and Theorems",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "header",
+     "title": "Geometric Terminology",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-1-01-defining-and-identifying-points-lines-planes-and-more",
+     "title": "Lesson 1.01 Defining and Identifying Points, Lines, Planes, and More",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-1-01-vr-lesson-resources",
+     "title": "Lesson 1.01 VR Lesson Resources",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-1-01-independent-practice",
+     "title": "Lesson 1.01 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Lines and Line Segments",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-1-02-line-segments",
+     "title": "Lesson 1.02 Line Segments",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-1-02-vr-lesson-resources",
+     "title": "Lesson 1.02 VR Lesson Resources",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-1-02-independent-practice",
+     "title": "Lesson 1.02 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-1-02-construction-assignment",
+     "title": "Lesson 1.02 Construction Assignment",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-1-03-relationships-of-lines-and-line-segments",
+     "title": "Lesson 1.03 Relationships of Lines and Line Segments",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-1-03-vr-lesson-resources",
+     "title": "Lesson 1.03 VR Lesson Resources",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-1-03-independent-practice",
+     "title": "Lesson 1.03 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-1-04-lines-and-bisectors",
+     "title": "Lesson 1.04 Lines and Bisectors",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-1-04-vr-lesson-resources",
+     "title": "Lesson 1.04 VR Lesson Resources",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-1-04-independent-practice",
+     "title": "Lesson 1.04 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-1-04-construction-assignment",
+     "title": "Lesson 1.04 Construction Assignment",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Mid-Module Check",
+     "indent": 0
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lessons-1-01-1-04-mid-module-check",
+     "title": "Lessons 1.01-1.04 Mid-Module Check",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Angles",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-1-05-angles",
+     "title": "Lesson 1.05 Angles",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-1-05-vr-lesson-resources",
+     "title": "Lesson 1.05 VR Lesson Resources",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-1-05-independent-practice",
+     "title": "Lesson 1.05 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-1-05-construction-assignment",
+     "title": "Lesson 1.05 Construction Assignment",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-1-06-angle-relationships",
+     "title": "Lesson 1.06 Angle Relationships",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-1-06-vr-lesson-resources",
+     "title": "Lesson 1.06 VR Lesson Resources",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-1-06-independent-practice",
+     "title": "Lesson 1.06 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-1-07-angles-and-bisectors",
+     "title": "Lesson 1.07 Angles and Bisectors",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-1-07-vr-lesson-resources",
+     "title": "Lesson 1.07 VR Lesson Resources",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-1-07-independent-practice",
+     "title": "Lesson 1.07 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-1-07-construction-assignment",
+     "title": "Lesson 1.07 Construction Assignment",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Parallel Lines",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-1-08-parallel-lines-and-a-transversal",
+     "title": "Lesson 1.08 Parallel Lines and a Transversal",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-1-08-vr-lesson-resources",
+     "title": "Lesson 1.08 VR Lesson Resources",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-1-08-independent-practice",
+     "title": "Lesson 1.08 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Module Summative",
+     "indent": 0
+    },
+    {
+     "type": "assignment",
+     "ref": "a_module-1-summative-review",
+     "title": "Module 1 Summative Review",
+     "indent": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_module-1-summative-assessment",
+     "title": "Module 1 Summative Assessment",
+     "indent": 1
+    }
+   ]
+  },
+  {
+   "id": "m_2",
+   "title": "Module 2 - Logical Reasoning",
+   "published": true,
+   "items": [
+    {
+     "type": "header",
+     "title": "Module Resources",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_module-2-vocabulary",
+     "title": "Module 2 Vocabulary",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_module-2-postulates-theorems-and-laws-of-logic",
+     "title": "Module 2 Postulates, Theorems, and Laws of Logic",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "header",
+     "title": "Logic",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-2-01-statements-not-and-truth-tables",
+     "title": "Lesson 2.01 Statements, Not, and Truth Tables",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-2-01-vr-lesson-resources",
+     "title": "Lesson 2.01 VR Lesson Resources",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-2-01-independent-practice",
+     "title": "Lesson 2.01 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-2-02-conditional-statements-and-their-truth-tables",
+     "title": "Lesson 2.02 Conditional Statements and Their Truth Tables",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-2-02-vr-lesson-resources",
+     "title": "Lesson 2.02 VR Lesson Resources",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-2-02-independent-practice",
+     "title": "Lesson 2.02 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-2-03-validity-of-arguments-and-counterexamples",
+     "title": "Lesson 2.03 Validity of Arguments and Counterexamples",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-2-03-vr-lesson-resources",
+     "title": "Lesson 2.03 VR Lesson Resources",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-2-03-independent-practice",
+     "title": "Lesson 2.03 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Mid-Module Check",
+     "indent": 0
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lessons-2-01-2-03-mid-module-check",
+     "title": "Lessons 2.01-2.03 Mid-Module Check",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Logic Statements",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-2-04-converse-inverse-contrapositive-and-if-and-only-if",
+     "title": "Lesson 2.04 Converse, Inverse, Contrapositive, and If and Only If",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-2-04-vr-lesson-resources",
+     "title": "Lesson 2.04 VR Lesson Resources",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-2-04-independent-practice",
+     "title": "Lesson 2.04 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-2-05-writing-converse-inverse-contrapositive-statements-and-counterexamples",
+     "title": "Lesson 2.05 Writing Converse, Inverse, Contrapositive Statements and Counterexamples",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-2-05-vr-lesson-resources",
+     "title": "Lesson 2.05 VR Lesson Resources",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-2-05-independent-practice",
+     "title": "Lesson 2.05 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Mid-Module Check",
+     "indent": 0
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lessons-2-04-2-05-mid-module-check",
+     "title": "Lessons 2.04-2.05 Mid-Module Check",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Proofs",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-2-06-proofs-about-lines-line-segments-and-perpendicular-bisectors",
+     "title": "Lesson 2.06 Proofs about Lines, Line Segments, and Perpendicular Bisectors",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-2-06-vr-lesson-resources",
+     "title": "Lesson 2.06 VR Lesson Resources",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-2-06-independent-practice",
+     "title": "Lesson 2.06 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-2-06-writing-a-proof-about-perpendicular-bisectors",
+     "title": "Lesson 2.06 Writing a Proof about Perpendicular Bisectors",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-2-07-proofs-about-angles-and-angle-bisectors",
+     "title": "Lesson 2.07 Proofs about Angles and Angle Bisectors",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-2-07-vr-lesson-resources",
+     "title": "Lesson 2.07 VR Lesson Resources",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-2-07-independent-practice",
+     "title": "Lesson 2.07 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-2-07-writing-a-proof-about-parallel-lines",
+     "title": "Lesson 2.07 Writing a Proof about Parallel Lines",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-2-08-proving-by-contradiction-honors-only",
+     "title": "Lesson 2.08 Proving by Contradiction (Honors Only)",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-2-08-vr-lesson-resources-honors-only",
+     "title": "Lesson 2.08 VR Lesson Resources (Honors Only)",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-2-08-writing-a-proof-by-contradiction-honors-only",
+     "title": "Lesson 2.08 Writing a Proof by Contradiction (Honors Only)",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Module Summative",
+     "indent": 0
+    },
+    {
+     "type": "assignment",
+     "ref": "a_module-2-summative-review",
+     "title": "Module 2 Summative Review",
+     "indent": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_module-2-summative-assessment",
+     "title": "Module 2 Summative Assessment",
+     "indent": 1
+    }
+   ]
+  },
+  {
+   "id": "m_3",
+   "title": "Module 3 - Triangle Relationships and Congruency",
+   "published": true,
+   "items": [
+    {
+     "type": "header",
+     "title": "Module Resources",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_module-3-vocabulary",
+     "title": "Module 3 Vocabulary",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_module-3-postulates-and-theorems",
+     "title": "Module 3 Postulates and Theorems",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "header",
+     "title": "Triangles and Triangle Relationships",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-3-01-triangles-and-angle-relationships",
+     "title": "Lesson 3.01 Triangles and Angle Relationships",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-3-01-independent-practice",
+     "title": "Lesson 3.01 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-3-02-congruent-triangles",
+     "title": "Lesson 3.02 Congruent Triangles",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-3-02-independent-practice",
+     "title": "Lesson 3.02 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-3-02-proving-the-third-angle",
+     "title": "Lesson 3.02 Proving the Third Angle",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-3-03-inequalities-in-triangles",
+     "title": "Lesson 3.03 Inequalities in Triangles",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-3-03-independent-practice",
+     "title": "Lesson 3.03 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-3-03-writing-a-proof-involving-the-hinge-theorem",
+     "title": "Lesson 3.03 Writing a Proof Involving the Hinge Theorem",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Mid-Module Check",
+     "indent": 0
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lessons-3-01-3-03-mid-module-check",
+     "title": "Lessons 3.01-3.03 Mid-Module Check",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Triangle Congruency",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-3-04-altitudes-angle-bisectors-and-medians-in-triangles",
+     "title": "Lesson 3.04 Altitudes, Angle Bisectors, and Medians in Triangles",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-3-04-independent-practice",
+     "title": "Lesson 3.04 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-3-05-proving-side-side-side-and-side-angle-side-congruency",
+     "title": "Lesson 3.05 Proving Side-Side-Side and Side-Angle-Side Congruency",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-3-05-independent-practice",
+     "title": "Lesson 3.05 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-3-05-proving-triangles-congruent-using-sss-and-sas",
+     "title": "Lesson 3.05 Proving Triangles Congruent Using SSS and SAS",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-3-06-proving-angle-side-angle-and-angle-angle-side-congruency",
+     "title": "Lesson 3.06 Proving Angle-Side-Angle and Angle-Angle-Side Congruency",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-3-06-independent-practice",
+     "title": "Lesson 3.06 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-3-06-proving-triangles-congruent-using-asa-and-aas",
+     "title": "Lesson 3.06 Proving Triangles Congruent Using ASA and AAS",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-3-07-equilateral-and-isosceles-triangles-and-hypotenuse-leg-congruency",
+     "title": "Lesson 3.07 Equilateral and Isosceles Triangles and Hypotenuse-Leg Congruency",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-3-07-independent-practice",
+     "title": "Lesson 3.07 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-3-08-using-triangle-congruency-in-proofs",
+     "title": "Lesson 3.08 Using Triangle Congruency in Proofs",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-3-08-proofs-using-triangle-congruency",
+     "title": "Lesson 3.08 Proofs Using Triangle Congruency",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Module Summative",
+     "indent": 0
+    },
+    {
+     "type": "assignment",
+     "ref": "a_module-3-summative-review",
+     "title": "Module 3 Summative Review",
+     "indent": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_module-3-summative-assessment",
+     "title": "Module 3 Summative Assessment",
+     "indent": 1
+    }
+   ]
+  },
+  {
+   "id": "m_4",
+   "title": "Module 4 - Similarity and Proportional Relationships",
+   "published": true,
+   "items": [
+    {
+     "type": "header",
+     "title": "Module Resources",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_module-4-vocabulary",
+     "title": "Module 4 Vocabulary",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_module-4-properties-postulates-and-theorems",
+     "title": "Module 4 Properties, Postulates, and Theorems",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "header",
+     "title": "Ratios, Proportions, and Midsegments",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-4-01-review-of-ratios-and-proportions",
+     "title": "Lesson 4.01 Review of Ratios and Proportions",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-4-01-independent-practice",
+     "title": "Lesson 4.01 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-4-02-geometric-mean-and-midsegments",
+     "title": "Lesson 4.02 Geometric Mean and Midsegments",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-4-02-independent-practice",
+     "title": "Lesson 4.02 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Mid-Module Check",
+     "indent": 0
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lessons-4-01-4-02-mid-module-check",
+     "title": "Lessons 4.01-4.02 Mid-Module Check",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Similar Triangles",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-4-03-proportionality-statements-and-aa-similarity",
+     "title": "Lesson 4.03 Proportionality Statements and AA Similarity",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-4-03-independent-practice",
+     "title": "Lesson 4.03 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-4-03-proving-triangles-similar-using-aa-similarity",
+     "title": "Lesson 4.03 Proving Triangles Similar Using AA Similarity",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-4-04-proving-sss-and-sas-similarity",
+     "title": "Lesson 4.04 Proving SSS and SAS Similarity",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-4-04-independent-practice",
+     "title": "Lesson 4.04 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-4-04-proving-triangles-similar-using-sss-or-sas-similarity",
+     "title": "Lesson 4.04 Proving Triangles Similar Using SSS or SAS Similarity",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Triangle Proportionality",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-4-05-triangle-proportionality",
+     "title": "Lesson 4.05 Triangle Proportionality",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-4-05-independent-practice",
+     "title": "Lesson 4.05 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Module Summative",
+     "indent": 0
+    },
+    {
+     "type": "assignment",
+     "ref": "a_module-4-summative-review",
+     "title": "Module 4 Summative Review",
+     "indent": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_module-4-summative-assessment",
+     "title": "Module 4 Summative Assessment",
+     "indent": 1
+    }
+   ]
+  },
+  {
+   "id": "m_5",
+   "title": "Module 5 - Trigonometry",
+   "published": true,
+   "items": [
+    {
+     "type": "header",
+     "title": "Module Resources",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_module-5-vocabulary",
+     "title": "Module 5 Vocabulary",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_module-5-postulates-and-theorems",
+     "title": "Module 5 Postulates and Theorems",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "header",
+     "title": "Defining Trig Ratios",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-5-01-defining-and-finding-sine-cosine-and-tangent",
+     "title": "Lesson 5.01 Defining and Finding Sine, Cosine, and Tangent",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-5-01-independent-practice",
+     "title": "Lesson 5.01 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-5-02-special-right-triangles",
+     "title": "Lesson 5.02 Special Right Triangles",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-5-02-independent-practice",
+     "title": "Lesson 5.02 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Mid-Module Check",
+     "indent": 0
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lessons-5-01-5-02-mid-module-check",
+     "title": "Lessons 5.01-5.02 Mid-Module Check",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Solving Right Triangles",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-5-03-solving-problems-using-trig-ratios",
+     "title": "Lesson 5.03 Solving Problems Using Trig Ratios",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-5-03-independent-practice",
+     "title": "Lesson 5.03 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-5-04-pythagorean-theorem-and-problems-involving-right-triangles",
+     "title": "Lesson 5.04 Pythagorean Theorem and Problems Involving Right Triangles",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-5-04-independent-practice",
+     "title": "Lesson 5.04 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Mid-Module Check",
+     "indent": 0
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lessons-5-03-5-04-mid-module-check",
+     "title": "Lessons 5.03-5.04 Mid-Module Check",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Law of Sines and Cosines",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-5-05-law-of-sines-honors-only",
+     "title": "Lesson 5.05 Law of Sines (Honors Only)",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-5-05-independent-practice-honors-only",
+     "title": "Lesson 5.05 Independent Practice (Honors Only)",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-5-06-law-of-cosines-honors-only",
+     "title": "Lesson 5.06 Law of Cosines (Honors Only)",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-5-06-independent-practice-honors-only",
+     "title": "Lesson 5.06 Independent Practice (Honors Only)",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Module Summative",
+     "indent": 0
+    },
+    {
+     "type": "assignment",
+     "ref": "a_module-5-summative-review",
+     "title": "Module 5 Summative Review",
+     "indent": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_module-5-summative-assessment",
+     "title": "Module 5 Summative Assessment",
+     "indent": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_module-5-summative-assessment-honors-only",
+     "title": "Module 5 Summative Assessment (Honors Only)",
+     "indent": 1
+    }
+   ]
+  },
+  {
+   "id": "m_6",
+   "title": "Module 6 - Quadrilaterals",
+   "published": true,
+   "items": [
+    {
+     "type": "header",
+     "title": "Module 6 Resources",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_module-6-vocabulary",
+     "title": "Module 6 Vocabulary",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "page",
+     "ref": "p_module-6-postulates-and-theorems",
+     "title": "Module 6 Postulates and Theorems",
+     "indent": 1,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "header",
+     "title": "Quadrilaterals",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-6-01-introduction-to-quadrilaterals",
+     "title": "Lesson 6.01 Introduction to Quadrilaterals",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-6-01-independent-practice",
+     "title": "Lesson 6.01 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Parallelograms",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-6-02-parallelograms",
+     "title": "Lesson 6.02 Parallelograms",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-6-02-independent-practice",
+     "title": "Lesson 6.02 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-6-03-proving-parallelograms",
+     "title": "Lesson 6.03 Proving Parallelograms",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "quiz",
+     "ref": "q_lesson-6-03-proofs-with-parallelograms",
+     "title": "Lesson 6.03 Proofs with Parallelograms",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Mid-Module Check",
+     "indent": 0
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lessons-6-01-6-03-mid-module-check",
+     "title": "Lessons 6.01-6.03 Mid-Module Check",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Other Parallelograms and Quadrilaterals",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-6-04-rhombuses-rectangles-and-squares",
+     "title": "Lesson 6.04 Rhombuses, Rectangles, and Squares",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-6-04-independent-practice",
+     "title": "Lesson 6.04 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-6-05-trapezoids",
+     "title": "Lesson 6.05 Trapezoids",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-6-05-independent-practice",
+     "title": "Lesson 6.05 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-6-06-proving-trapezoids",
+     "title": "Lesson 6.06 Proving Trapezoids",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "quiz",
+     "ref": "q_lesson-6-06-proofs-with-trapezoids",
+     "title": "Lesson 6.06 Proofs with Trapezoids",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Mid-Module Check",
+     "indent": 0
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lessons-6-04-6-06-mid-module-check",
+     "title": "Lessons 6.04-6.06 Mid-Module Check",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Working with Quadrilaterals",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-6-07-classifying-quadrilaterals",
+     "title": "Lesson 6.07 Classifying Quadrilaterals",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-6-07-independent-practice",
+     "title": "Lesson 6.07 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "page",
+     "ref": "p_lesson-6-08-similar-quadrilaterals",
+     "title": "Lesson 6.08 Similar Quadrilaterals",
+     "indent": 0,
+     "completion": "must_mark_done"
+    },
+    {
+     "type": "assignment",
+     "ref": "a_lesson-6-08-independent-practice",
+     "title": "Lesson 6.08 Independent Practice",
+     "indent": 1
+    },
+    {
+     "type": "header",
+     "title": "Module Summative",
+     "indent": 0
+    },
+    {
+     "type": "assignment",
+     "ref": "a_module-6-summative-review",
+     "title": "Module 6 Summative Review",
+     "indent": 1
+    },
+    {
+     "type": "assignment",
+     "ref": "a_module-6-summative-assessment",
+     "title": "Module 6 Summative Assessment",
+     "indent": 1
+    }
+   ]
+  },
+  {
+   "id": "m_teacher",
+   "title": "Teacher Resources",
+   "published": false,
+   "items": [
+    {
+     "type": "page",
+     "ref": "p_module-1-lesson-maps",
+     "title": "Module 1 Lesson Maps",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_module-2-lesson-maps",
+     "title": "Module 2 Lesson Maps",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_module-3-lesson-maps",
+     "title": "Module 3 Lesson Maps",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_module-4-lesson-maps",
+     "title": "Module 4 Lesson Maps",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_module-5-lesson-maps",
+     "title": "Module 5 Lesson Maps",
+     "indent": 0
+    },
+    {
+     "type": "page",
+     "ref": "p_module-6-lesson-maps",
+     "title": "Module 6 Lesson Maps",
+     "indent": 0
+    }
+   ]
+  }
+ ],
+ "files": [
+  {
+   "path": "course-materials/syllabus.pdf",
+   "src": "files/course-materials/syllabus.pdf"
+  },
+  {
+   "path": "teacher-resources/teacher-manual.pdf",
+   "src": "files/teacher-resources/teacher-manual.pdf"
+  }
+ ],
+ "source": {
+  "note": "Built 2026-12-31 by HSGeometryHonors/_kit/make_spec.py from the reformatted Geometry course (HSGeometryHonors/02_Design Q1-Q2 Module Formatted folders, Modules 1 to 6), the same route as 1206320-s2. Module and item titles, order, sub-headers, points, grading types, submission types and Wiris LTI links (tool url, quiz id, lookup uuid) were read from the product master copy export (10th-grade-geometry-product-master-copy-export.imscc), the naming authority. This is the Honors course, so the 8 items marked Honors Only are included: Lesson 2.08 Proving by Contradiction (Honors Only); Lesson 2.08 VR Lesson Resources (Honors Only); Lesson 5.05 Law of Sines (Honors Only); Lesson 5.06 Law of Cosines (Honors Only); Lesson 2.08 Writing a Proof by Contradiction (Honors Only); Lesson 5.05 Independent Practice (Honors Only); Lesson 5.06 Independent Practice (Honors Only); Module 5 Summative Assessment (Honors Only). Content is as the source has it, uncorrected. Lesson and assignment pages are on https://optimaondemand.github.io/hs-geometry-honors/s1 ; the ten lesson videos are 720p copies on https://optimaondemand.github.io/hs-geometry-honors-videos/semester-1 . Each page carries the standard Optima read-aloud player. Lesson 6.03 Proofs with Parallelograms and Lesson 6.06 Proofs with Trapezoids are native Canvas quizzes in the export and are native quizzes here, question for question; their essay questions are graded by the teacher. The construction rubrics (1.02, 1.04, 1.05, 1.07) and proof rubrics (2.06, 2.07, 2.08, 3.02, 3.03, 4.03, 4.04) are native Canvas rubrics converted word for word from the export's rubric pages. Lessons 3.05, 3.06 and 3.08 have no rubric page in the export, so those three proof assignments carry none. The export's answer key pages were never formatted or published and are not in this kit. The six Module Lesson Maps are in an unpublished Teacher Resources module. The Start Here pages are not in the kit. Constructions and proofs count in Practice & Checks, and groups and weights are 40/40/20, as in 1206320-s2. The bundled syllabus and teacher manual are the ones already in this course folder. No week pacing exists in the course files, so no item carries a week."
+ }
+}
