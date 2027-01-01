@@ -4,18 +4,18 @@
  "code": "1001070",
  "title": "M/J Language Arts 3 · Emma (Sparkle)",
  "file": "cartridges/1001070-m1-sparkle.imscc",
- "bytes": 105528,
- "version": "2026.12.17",
- "built": "2026-12-17T06:39:38",
+ "bytes": 229640,
+ "version": "2027.01.01",
+ "built": "2027-01-01T12:23:56",
  "front_page": "wiki_content/course-home.html",
- "items": 46,
+ "items": 55,
  "modules": [
   {
    "id": "em_m_w1",
    "title": "Emma: Week 1",
    "gid": "gbece0c7e82e8e03194a1f24d52d681e8",
    "published": true,
-   "items": 4,
+   "items": 5,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -23,7 +23,7 @@
    "title": "Emma: Week 2",
    "gid": "g7597e7377c3dbea32dd7df6bac84cf5a",
    "published": true,
-   "items": 4,
+   "items": 5,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -31,7 +31,7 @@
    "title": "Emma: Week 3",
    "gid": "gf2e4126a73b71e1adc0a825101c5fe1d",
    "published": true,
-   "items": 4,
+   "items": 5,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -39,7 +39,7 @@
    "title": "Emma: Week 4",
    "gid": "g279eacbbe34418a776ddf12198cc6b27",
    "published": true,
-   "items": 6,
+   "items": 7,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -47,7 +47,7 @@
    "title": "Emma: Week 5",
    "gid": "g77c222470a37587b335df1cccf44a736",
    "published": true,
-   "items": 4,
+   "items": 5,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -55,7 +55,7 @@
    "title": "Emma: Week 6",
    "gid": "geab75dd0d3a69d924914b6ed700f7aff",
    "published": true,
-   "items": 4,
+   "items": 5,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -63,7 +63,7 @@
    "title": "Emma: Week 7",
    "gid": "g1f8e35475fb91f92c7e31189cde6028b",
    "published": true,
-   "items": 5,
+   "items": 6,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -71,7 +71,7 @@
    "title": "Emma: Week 8",
    "gid": "g0338dd8ded61b8f84cd6a7cc1cde8d35",
    "published": true,
-   "items": 4,
+   "items": 5,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -79,7 +79,7 @@
    "title": "Emma: Week 9",
    "gid": "g1367f3205bfe0347bd8922a8ab7efb9c",
    "published": true,
-   "items": 6,
+   "items": 7,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -94,11 +94,11 @@
  "counts": {
   "pages": 1,
   "assignments": 45,
-  "quizzes": 0,
+  "quizzes": 9,
   "discussions": 1,
   "files": 0,
   "modules": 10,
-  "items": 46
+  "items": 55
  },
  "weights": [
   {
@@ -936,6 +936,177 @@
    "lock_at": null
   },
   {
+   "id": "em_q_w1_quiz",
+   "type": "quiz",
+   "title": "Week 1 Quiz",
+   "gid": "g26fc913af9afd90cd5200a5ffcad6a4f",
+   "xml": "g26fc913af9afd90cd5200a5ffcad6a4f/assessment_meta.xml",
+   "module": "em_m_w1",
+   "week": 1,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "ga792d7005afbc92dfc8e756c76e3b7ce",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "em_q_w2_quiz",
+   "type": "quiz",
+   "title": "Week 2 Quiz",
+   "gid": "g8467299fd13b4e1758805ca0fa04d127",
+   "xml": "g8467299fd13b4e1758805ca0fa04d127/assessment_meta.xml",
+   "module": "em_m_w2",
+   "week": 2,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "ga792d7005afbc92dfc8e756c76e3b7ce",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "em_q_w3_quiz",
+   "type": "quiz",
+   "title": "Week 3 Quiz",
+   "gid": "g9a28cbe25d64ddbe0a228051cbf49b87",
+   "xml": "g9a28cbe25d64ddbe0a228051cbf49b87/assessment_meta.xml",
+   "module": "em_m_w3",
+   "week": 3,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "ga792d7005afbc92dfc8e756c76e3b7ce",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "em_q_w4_quiz",
+   "type": "quiz",
+   "title": "Week 4 Quiz",
+   "gid": "g1ebe69417f929a271227a8a9afaabc19",
+   "xml": "g1ebe69417f929a271227a8a9afaabc19/assessment_meta.xml",
+   "module": "em_m_w4",
+   "week": 4,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "ga792d7005afbc92dfc8e756c76e3b7ce",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "em_q_w5_quiz",
+   "type": "quiz",
+   "title": "Week 5 Quiz",
+   "gid": "gac1e1a854f0785ca0fe621d4d0a8b469",
+   "xml": "gac1e1a854f0785ca0fe621d4d0a8b469/assessment_meta.xml",
+   "module": "em_m_w5",
+   "week": 5,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "ga792d7005afbc92dfc8e756c76e3b7ce",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "em_q_w6_quiz",
+   "type": "quiz",
+   "title": "Week 6 Quiz",
+   "gid": "g50586db09db29af36fcfd98799383b58",
+   "xml": "g50586db09db29af36fcfd98799383b58/assessment_meta.xml",
+   "module": "em_m_w6",
+   "week": 6,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "ga792d7005afbc92dfc8e756c76e3b7ce",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "em_q_w7_quiz",
+   "type": "quiz",
+   "title": "Week 7 Quiz",
+   "gid": "gdc206403674ef19a12dbc0adf7c06c55",
+   "xml": "gdc206403674ef19a12dbc0adf7c06c55/assessment_meta.xml",
+   "module": "em_m_w7",
+   "week": 7,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "ga792d7005afbc92dfc8e756c76e3b7ce",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "em_q_w8_quiz",
+   "type": "quiz",
+   "title": "Week 8 Quiz",
+   "gid": "g76dbe5f379c1307c1c04a15b87e13add",
+   "xml": "g76dbe5f379c1307c1c04a15b87e13add/assessment_meta.xml",
+   "module": "em_m_w8",
+   "week": 8,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "ga792d7005afbc92dfc8e756c76e3b7ce",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "em_q_w9_quiz",
+   "type": "quiz",
+   "title": "Week 9 Quiz",
+   "gid": "gc417503c7f3d24fc69f15e9a85eda2d6",
+   "xml": "gc417503c7f3d24fc69f15e9a85eda2d6/assessment_meta.xml",
+   "module": "em_m_w9",
+   "week": 9,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "ga792d7005afbc92dfc8e756c76e3b7ce",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "em_d_forum",
    "type": "discussion",
    "title": "A Guess With No Evidence",
@@ -966,32 +1137,34 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 49,
+   "resources": 67,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 47,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 56,
     "webcontent": 1,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 9,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 46,
+   "organization_items": 55,
    "modules": 10,
-   "module_items": 46,
+   "module_items": 55,
    "module_item_types": {
     "Assignment": 45,
+    "Quizzes::Quiz": 9,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 1,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 2,
-   "group_refs": 46,
-   "quizzes": 0,
+   "group_refs": 64,
+   "quizzes": 9,
    "assignments": 45,
    "discussions": 1,
    "files": 0,
-   "points_listed": 595.0
+   "points_listed": 883.0
   }
  },
  "status": "ready",
- "spec_sha": "4958a19e8d58daa07ead1a77acba7e1608a43aca3094a6fffdb7560d93a3e55b",
+ "spec_sha": "37eb7554b991013471a1c5c2ec24da381c6274967b8618d72f22670c884a589d",
  "art_pack": null
 }

@@ -4,18 +4,18 @@
  "code": "1001070",
  "title": "M/J Language Arts 3 · Lord of the Flies (Sparkle)",
  "file": "cartridges/1001070-m4-sparkle.imscc",
- "bytes": 72700,
- "version": "2026.12.04",
- "built": "2026-12-04T13:49:15",
+ "bytes": 156721,
+ "version": "2027.01.01",
+ "built": "2027-01-01T12:24:32",
  "front_page": "wiki_content/course-home.html",
- "items": 32,
+ "items": 38,
  "modules": [
   {
    "id": "lf_m_w1",
    "title": "Lord of the Flies: Week 1",
    "gid": "g782476488b6045f3bb5f1d63ae78df06",
    "published": true,
-   "items": 5,
+   "items": 6,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -23,7 +23,7 @@
    "title": "Lord of the Flies: Week 2",
    "gid": "gcd82d2dc37d59b211dbd6369e6cc5c5a",
    "published": true,
-   "items": 4,
+   "items": 5,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -31,7 +31,7 @@
    "title": "Lord of the Flies: Week 3",
    "gid": "g27de67407f499f9e7407eecb6e55044d",
    "published": true,
-   "items": 4,
+   "items": 5,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -39,7 +39,7 @@
    "title": "Lord of the Flies: Week 4",
    "gid": "ga5d7b51bcfb60eb75e4d96e59da8a3b3",
    "published": true,
-   "items": 5,
+   "items": 6,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -47,7 +47,7 @@
    "title": "Lord of the Flies: Week 5",
    "gid": "gfe3b903e04e33b23faf2de35f1b5697b",
    "published": true,
-   "items": 4,
+   "items": 5,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -55,7 +55,7 @@
    "title": "Lord of the Flies: Week 6",
    "gid": "g016a8c9e6713bc22f0cc7e5d13e1e3e8",
    "published": true,
-   "items": 4,
+   "items": 5,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -70,11 +70,11 @@
  "counts": {
   "pages": 1,
   "assignments": 30,
-  "quizzes": 0,
+  "quizzes": 6,
   "discussions": 2,
   "files": 0,
   "modules": 7,
-  "items": 32
+  "items": 38
  },
  "weights": [
   {
@@ -642,6 +642,120 @@
    "lock_at": null
   },
   {
+   "id": "lf_q_w1_quiz",
+   "type": "quiz",
+   "title": "Week 1 Quiz",
+   "gid": "gc5cbeaf6a88b8bd39ce16d62de791dae",
+   "xml": "gc5cbeaf6a88b8bd39ce16d62de791dae/assessment_meta.xml",
+   "module": "lf_m_w1",
+   "week": 1,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g25151effecc92ab48e425e7f3a2289ca",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "lf_q_w2_quiz",
+   "type": "quiz",
+   "title": "Week 2 Quiz",
+   "gid": "gdaaff305a609688b6e9ff91d239d7f25",
+   "xml": "gdaaff305a609688b6e9ff91d239d7f25/assessment_meta.xml",
+   "module": "lf_m_w2",
+   "week": 2,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g25151effecc92ab48e425e7f3a2289ca",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "lf_q_w3_quiz",
+   "type": "quiz",
+   "title": "Week 3 Quiz",
+   "gid": "g68a486399961efd27b58b59cb09dae5d",
+   "xml": "g68a486399961efd27b58b59cb09dae5d/assessment_meta.xml",
+   "module": "lf_m_w3",
+   "week": 3,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g25151effecc92ab48e425e7f3a2289ca",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "lf_q_w4_quiz",
+   "type": "quiz",
+   "title": "Week 4 Quiz",
+   "gid": "gab34fc4c2632fab5857af6524e97674e",
+   "xml": "gab34fc4c2632fab5857af6524e97674e/assessment_meta.xml",
+   "module": "lf_m_w4",
+   "week": 4,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g25151effecc92ab48e425e7f3a2289ca",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "lf_q_w5_quiz",
+   "type": "quiz",
+   "title": "Week 5 Quiz",
+   "gid": "ge2077386ae56e0e633f66f03ba1fa276",
+   "xml": "ge2077386ae56e0e633f66f03ba1fa276/assessment_meta.xml",
+   "module": "lf_m_w5",
+   "week": 5,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g25151effecc92ab48e425e7f3a2289ca",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "lf_q_w6_quiz",
+   "type": "quiz",
+   "title": "Week 6 Quiz",
+   "gid": "g6ceb5313a01572e678e117dd346595af",
+   "xml": "g6ceb5313a01572e678e117dd346595af/assessment_meta.xml",
+   "module": "lf_m_w6",
+   "week": 6,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g25151effecc92ab48e425e7f3a2289ca",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "lf_d_w1",
    "type": "discussion",
    "title": "Week 1 Discussion",
@@ -690,32 +804,34 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 36,
+   "resources": 48,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 33,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 39,
     "webcontent": 1,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 6,
     "imsdt_xmlv1p1": 2
    },
-   "organization_items": 32,
+   "organization_items": 38,
    "modules": 7,
-   "module_items": 32,
+   "module_items": 38,
    "module_item_types": {
     "Assignment": 30,
+    "Quizzes::Quiz": 6,
     "DiscussionTopic": 2
    },
    "default_view": "wiki",
    "pages": 1,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 2,
-   "group_refs": 32,
-   "quizzes": 0,
+   "group_refs": 44,
+   "quizzes": 6,
    "assignments": 30,
    "discussions": 2,
    "files": 0,
-   "points_listed": 410.0
+   "points_listed": 602.0
   }
  },
  "status": "ready",
- "spec_sha": "7938aafadbdfe1097c76dac279aba25a50ff667465c4bfca79916bb031fb2543",
+ "spec_sha": "9328d26be87c3974d5c65aa886edc8cd1d8aca41b6f6c8c8bba5ad3ace36425f",
  "art_pack": null
 }

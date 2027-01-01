@@ -4,29 +4,29 @@
  "code": "1001070",
  "title": "M/J Language Arts 3 · When I Heard the Learn’d Astronomer (Sparkle)",
  "file": "cartridges/1001070-m3-sparkle.imscc",
- "bytes": 26532,
- "version": "2026.12.17",
- "built": "2026-12-17T14:05:41",
+ "bytes": 41099,
+ "version": "2027.01.01",
+ "built": "2027-01-01T12:24:23",
  "front_page": "wiki_content/course-home.html",
- "items": 7,
+ "items": 8,
  "modules": [
   {
    "id": "wa_m_w1",
    "title": "Astronomer: Week 1",
    "gid": "g8fc034061757eecd6dd28ac3dab8c0ed",
    "published": true,
-   "items": 7,
+   "items": 8,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 1,
   "assignments": 6,
-  "quizzes": 1,
+  "quizzes": 2,
   "discussions": 0,
   "files": 0,
   "modules": 1,
-  "items": 7
+  "items": 8
  },
  "weights": [
   {
@@ -162,6 +162,25 @@
    "lock_at": null
   },
   {
+   "id": "wa_q_w1_quiz",
+   "type": "quiz",
+   "title": "Week 1 Quiz",
+   "gid": "g2f4bf75501f5bf6f9f4d2a88e40e977f",
+   "xml": "g2f4bf75501f5bf6f9f4d2a88e40e977f/assessment_meta.xml",
+   "module": "wa_m_w1",
+   "week": 17,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "ga58a0f8c76a674d1e2320f422be4602e",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "wa_q_outro",
    "type": "quiz",
    "title": "Astronomer: Outro",
@@ -193,32 +212,32 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 10,
+   "resources": 12,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 8,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 9,
     "webcontent": 1,
-    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 1
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2
    },
-   "organization_items": 7,
+   "organization_items": 8,
    "modules": 1,
-   "module_items": 7,
+   "module_items": 8,
    "module_item_types": {
     "Assignment": 6,
-    "Quizzes::Quiz": 1
+    "Quizzes::Quiz": 2
    },
    "default_view": "wiki",
    "pages": 1,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 2,
-   "group_refs": 8,
-   "quizzes": 1,
+   "group_refs": 10,
+   "quizzes": 2,
    "assignments": 6,
    "discussions": 0,
    "files": 0,
-   "points_listed": 80.0
+   "points_listed": 112.0
   }
  },
  "status": "ready",
- "spec_sha": "e7efc326d8d195b3ef61ddd89ba4b3a4b65a393e6d7cbab5b0bf6d384ef0b0d1",
+ "spec_sha": "fa2347484467f179a227f0c3bb81fb9d24cf1f2ec4104827876b45fb081cfcf1",
  "art_pack": null
 }

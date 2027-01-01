@@ -4,18 +4,18 @@
  "code": "1001070",
  "title": "M/J Language Arts 3 · The Lottery (Sparkle)",
  "file": "cartridges/1001070-m5-sparkle.imscc",
- "bytes": 27730,
- "version": "2026.12.04",
- "built": "2026-12-04T13:49:15",
+ "bytes": 56481,
+ "version": "2027.01.01",
+ "built": "2027-01-01T12:24:42",
  "front_page": "wiki_content/course-home.html",
- "items": 10,
+ "items": 12,
  "modules": [
   {
    "id": "lot_m_w1",
    "title": "The Lottery: Week 1",
    "gid": "g773956bebb0026335d6feccfa3721978",
    "published": true,
-   "items": 5,
+   "items": 6,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -23,18 +23,18 @@
    "title": "The Lottery: Week 2",
    "gid": "g644973b69beecf8e44af5df3bfe91d2c",
    "published": true,
-   "items": 5,
+   "items": 6,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 1,
   "assignments": 9,
-  "quizzes": 0,
+  "quizzes": 2,
   "discussions": 1,
   "files": 0,
   "modules": 2,
-  "items": 10
+  "items": 12
  },
  "weights": [
   {
@@ -224,6 +224,44 @@
    "lock_at": null
   },
   {
+   "id": "lot_q_w1_quiz",
+   "type": "quiz",
+   "title": "Week 1 Quiz",
+   "gid": "geafe65790d3b9141774b1764ce388f09",
+   "xml": "geafe65790d3b9141774b1764ce388f09/assessment_meta.xml",
+   "module": "lot_m_w1",
+   "week": 8,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "ga6c3c6306e3910e51807e27489150ac0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "lot_q_w2_quiz",
+   "type": "quiz",
+   "title": "Week 2 Quiz",
+   "gid": "g793b47c2e7b0d5edb1c7bef98d52d8cd",
+   "xml": "g793b47c2e7b0d5edb1c7bef98d52d8cd/assessment_meta.xml",
+   "module": "lot_m_w2",
+   "week": 9,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "ga6c3c6306e3910e51807e27489150ac0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "lot_d_w1",
    "type": "discussion",
    "title": "What She Refuses to Explain",
@@ -254,32 +292,34 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 13,
+   "resources": 17,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 11,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 13,
     "webcontent": 1,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 2,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 10,
+   "organization_items": 12,
    "modules": 2,
-   "module_items": 10,
+   "module_items": 12,
    "module_item_types": {
     "Assignment": 9,
+    "Quizzes::Quiz": 2,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 1,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 2,
-   "group_refs": 10,
-   "quizzes": 0,
+   "group_refs": 14,
+   "quizzes": 2,
    "assignments": 9,
    "discussions": 1,
    "files": 0,
-   "points_listed": 190.0
+   "points_listed": 254.0
   }
  },
  "status": "ready",
- "spec_sha": "7b5cd9239d9ae648bcdfe656fe0efd0987ce579498780d75bc79f6032fd41d28",
+ "spec_sha": "b73802029fecb3bb45f607d403f06edf40300fafb3bccc0754b6570ae99be187",
  "art_pack": null
 }

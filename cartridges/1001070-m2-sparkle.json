@@ -4,18 +4,18 @@
  "code": "1001070",
  "title": "M/J Language Arts 3 · Out of the Silent Planet (Sparkle)",
  "file": "cartridges/1001070-m2-sparkle.imscc",
- "bytes": 69953,
- "version": "2026.12.04",
- "built": "2026-12-04T13:49:14",
+ "bytes": 153591,
+ "version": "2027.01.01",
+ "built": "2027-01-01T12:24:13",
  "front_page": "wiki_content/course-home.html",
- "items": 32,
+ "items": 38,
  "modules": [
   {
    "id": "os_m_w1",
    "title": "Out of the Silent Planet · Week 1: Science Fiction and the Art of World-Building",
    "gid": "g47d48845bef404e3f80b3b5ea52f2184",
    "published": true,
-   "items": 4,
+   "items": 5,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -23,7 +23,7 @@
    "title": "Out of the Silent Planet · Week 2: Tone, Mood, and Imitating a Master",
    "gid": "g58ee0168f3bf48862a60b0b562b736c7",
    "published": true,
-   "items": 5,
+   "items": 6,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -31,7 +31,7 @@
    "title": "Out of the Silent Planet · Week 3: Word Choice, Connotation, and Point of View",
    "gid": "g17d1581d6c5516900195dbb2d7475868",
    "published": true,
-   "items": 5,
+   "items": 6,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -39,7 +39,7 @@
    "title": "Out of the Silent Planet · Week 4: Compare and Contrast; Drafting the Story",
    "gid": "g2a89de9bfa9afbc54821935594d9eefa",
    "published": true,
-   "items": 5,
+   "items": 6,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -47,7 +47,7 @@
    "title": "Out of the Silent Planet · Week 5: Sound, Judgment, and Building the Scene",
    "gid": "g9b633d60e40d7263c816cd759fc04bc3",
    "published": true,
-   "items": 4,
+   "items": 5,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -55,18 +55,18 @@
    "title": "Out of the Silent Planet · Week 6: Final Project Week: Build Your First-Contact Story",
    "gid": "geea17b44e03e4ceec709af58b1a6319f",
    "published": true,
-   "items": 9,
+   "items": 10,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 1,
   "assignments": 30,
-  "quizzes": 0,
+  "quizzes": 6,
   "discussions": 2,
   "files": 0,
   "modules": 6,
-  "items": 32
+  "items": 38
  },
  "weights": [
   {
@@ -634,6 +634,120 @@
    "lock_at": null
   },
   {
+   "id": "os_q_w1_quiz",
+   "type": "quiz",
+   "title": "Week 1 Quiz",
+   "gid": "g3c9c064de7c239021da5cfca209ef1b7",
+   "xml": "g3c9c064de7c239021da5cfca209ef1b7/assessment_meta.xml",
+   "module": "os_m_w1",
+   "week": 11,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g1164c2911adfd8dc4deb428742524709",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "os_q_w2_quiz",
+   "type": "quiz",
+   "title": "Week 2 Quiz",
+   "gid": "ge5dee590c864e49eba74aa2844eb3cdc",
+   "xml": "ge5dee590c864e49eba74aa2844eb3cdc/assessment_meta.xml",
+   "module": "os_m_w2",
+   "week": 12,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g1164c2911adfd8dc4deb428742524709",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "os_q_w3_quiz",
+   "type": "quiz",
+   "title": "Week 3 Quiz",
+   "gid": "g6ad34b093df59f0ef3816f49f14eda22",
+   "xml": "g6ad34b093df59f0ef3816f49f14eda22/assessment_meta.xml",
+   "module": "os_m_w3",
+   "week": 13,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g1164c2911adfd8dc4deb428742524709",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "os_q_w4_quiz",
+   "type": "quiz",
+   "title": "Week 4 Quiz",
+   "gid": "ga06a7f9f1f4e662e74c765892a18e7e8",
+   "xml": "ga06a7f9f1f4e662e74c765892a18e7e8/assessment_meta.xml",
+   "module": "os_m_w4",
+   "week": 14,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g1164c2911adfd8dc4deb428742524709",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "os_q_w5_quiz",
+   "type": "quiz",
+   "title": "Week 5 Quiz",
+   "gid": "g7dd2955f09030afbfd6a18ce2c243ef1",
+   "xml": "g7dd2955f09030afbfd6a18ce2c243ef1/assessment_meta.xml",
+   "module": "os_m_w5",
+   "week": 15,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g1164c2911adfd8dc4deb428742524709",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "os_q_w6_quiz",
+   "type": "quiz",
+   "title": "Week 6 Quiz",
+   "gid": "gcd570159eade3096b246536dc7fc2732",
+   "xml": "gcd570159eade3096b246536dc7fc2732/assessment_meta.xml",
+   "module": "os_m_w6",
+   "week": 16,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g1164c2911adfd8dc4deb428742524709",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "os_d_forum1",
    "type": "discussion",
    "title": "All-Class Forum 1: Who Is Responsible for Hyoi?",
@@ -682,32 +796,34 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 36,
+   "resources": 48,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 33,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 39,
     "webcontent": 1,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 6,
     "imsdt_xmlv1p1": 2
    },
-   "organization_items": 32,
+   "organization_items": 38,
    "modules": 6,
-   "module_items": 32,
+   "module_items": 38,
    "module_item_types": {
     "Assignment": 30,
+    "Quizzes::Quiz": 6,
     "DiscussionTopic": 2
    },
    "default_view": "wiki",
    "pages": 1,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 2,
-   "group_refs": 32,
-   "quizzes": 0,
+   "group_refs": 44,
+   "quizzes": 6,
    "assignments": 30,
    "discussions": 2,
    "files": 0,
-   "points_listed": 510.0
+   "points_listed": 702.0
   }
  },
  "status": "ready",
- "spec_sha": "1b77e0e2ef6c98841310e658a65becfa46d720efa744a16fee9103ea9ecf2755",
+ "spec_sha": "5265c94f98ff7308df36688a125f8b2da0ce4a6b57f7928ec244ab3520c485a1",
  "art_pack": null
 }

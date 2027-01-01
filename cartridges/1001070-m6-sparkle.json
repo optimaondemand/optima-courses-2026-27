@@ -4,18 +4,18 @@
  "code": "1001070",
  "title": "M/J Language Arts 3 · To Kill a Mockingbird (Sparkle)",
  "file": "cartridges/1001070-m6-sparkle.imscc",
- "bytes": 103338,
- "version": "2026.12.07",
- "built": "2026-12-07T17:32:36",
+ "bytes": 251865,
+ "version": "2027.01.01",
+ "built": "2027-01-01T12:24:50",
  "front_page": "wiki_content/course-home.html",
- "items": 46,
+ "items": 56,
  "modules": [
   {
    "id": "tkm_m_w0",
    "title": "To Kill a Mockingbird: Week 0",
    "gid": "g17c43a4b10f96e95aa4f1352f6444137",
    "published": true,
-   "items": 4,
+   "items": 5,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -23,7 +23,7 @@
    "title": "To Kill a Mockingbird: Week 1",
    "gid": "g9bf547ece0039fb4854a3cfe98c3e00f",
    "published": true,
-   "items": 4,
+   "items": 5,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -31,7 +31,7 @@
    "title": "To Kill a Mockingbird: Week 2",
    "gid": "ge336aee66133564ac4c3e09462ee7c7a",
    "published": true,
-   "items": 4,
+   "items": 5,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -39,7 +39,7 @@
    "title": "To Kill a Mockingbird: Week 3",
    "gid": "g4ab98f9624df896c16ddb6ecb2144835",
    "published": true,
-   "items": 4,
+   "items": 5,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -47,7 +47,7 @@
    "title": "To Kill a Mockingbird: Week 4",
    "gid": "g646a3f510621e548ad111f68d88b6aaf",
    "published": true,
-   "items": 5,
+   "items": 6,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -55,7 +55,7 @@
    "title": "To Kill a Mockingbird: Week 5",
    "gid": "gb438437b51b2841ac65398b3a9f0c1ec",
    "published": true,
-   "items": 5,
+   "items": 6,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -63,7 +63,7 @@
    "title": "To Kill a Mockingbird: Week 6",
    "gid": "gfad1a43f8d0d60c8411e4f0ddf393434",
    "published": true,
-   "items": 5,
+   "items": 6,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -71,7 +71,7 @@
    "title": "To Kill a Mockingbird: Week 7",
    "gid": "g94741c54e68bd4ec5af880ac75bb6956",
    "published": true,
-   "items": 4,
+   "items": 5,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -79,7 +79,7 @@
    "title": "To Kill a Mockingbird: Week 8",
    "gid": "g632c71d70d75ec6a9e1b4dd73710e70b",
    "published": true,
-   "items": 5,
+   "items": 6,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -87,18 +87,18 @@
    "title": "To Kill a Mockingbird: Week 9",
    "gid": "g6366562fb4a5baa07c897a520d4e794a",
    "published": true,
-   "items": 6,
+   "items": 7,
    "xml": "course_settings/module_meta.xml"
   }
  ],
  "counts": {
   "pages": 1,
   "assignments": 45,
-  "quizzes": 0,
+  "quizzes": 10,
   "discussions": 1,
   "files": 0,
   "modules": 10,
-  "items": 46
+  "items": 56
  },
  "weights": [
   {
@@ -936,6 +936,196 @@
    "lock_at": null
   },
   {
+   "id": "tkm_q_w0_quiz",
+   "type": "quiz",
+   "title": "Week 0 Quiz",
+   "gid": "gfee0a33d6edbb65af24e4685d849a429",
+   "xml": "gfee0a33d6edbb65af24e4685d849a429/assessment_meta.xml",
+   "module": "tkm_m_w0",
+   "week": 10,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g9799db2e81db197deb183deac64d38e0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "tkm_q_w1_quiz",
+   "type": "quiz",
+   "title": "Week 1 Quiz",
+   "gid": "ga77cb2d1a579c3324df55525cec4e4e3",
+   "xml": "ga77cb2d1a579c3324df55525cec4e4e3/assessment_meta.xml",
+   "module": "tkm_m_w1",
+   "week": 11,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g9799db2e81db197deb183deac64d38e0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "tkm_q_w2_quiz",
+   "type": "quiz",
+   "title": "Week 2 Quiz",
+   "gid": "g350e2e003998560bb97240563246a1e2",
+   "xml": "g350e2e003998560bb97240563246a1e2/assessment_meta.xml",
+   "module": "tkm_m_w2",
+   "week": 12,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g9799db2e81db197deb183deac64d38e0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "tkm_q_w3_quiz",
+   "type": "quiz",
+   "title": "Week 3 Quiz",
+   "gid": "g2f988a3e64732471a10f85edbc075c76",
+   "xml": "g2f988a3e64732471a10f85edbc075c76/assessment_meta.xml",
+   "module": "tkm_m_w3",
+   "week": 13,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g9799db2e81db197deb183deac64d38e0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "tkm_q_w4_quiz",
+   "type": "quiz",
+   "title": "Week 4 Quiz",
+   "gid": "g705df6baa8f28c5ee98b6ea98e7bf69c",
+   "xml": "g705df6baa8f28c5ee98b6ea98e7bf69c/assessment_meta.xml",
+   "module": "tkm_m_w4",
+   "week": 14,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g9799db2e81db197deb183deac64d38e0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "tkm_q_w5_quiz",
+   "type": "quiz",
+   "title": "Week 5 Quiz",
+   "gid": "gccb68bef86d55660f510c877ad81e8e2",
+   "xml": "gccb68bef86d55660f510c877ad81e8e2/assessment_meta.xml",
+   "module": "tkm_m_w5",
+   "week": 15,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g9799db2e81db197deb183deac64d38e0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "tkm_q_w6_quiz",
+   "type": "quiz",
+   "title": "Week 6 Quiz",
+   "gid": "g7096bb58ac31b896a97470692d7b21d9",
+   "xml": "g7096bb58ac31b896a97470692d7b21d9/assessment_meta.xml",
+   "module": "tkm_m_w6",
+   "week": 16,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g9799db2e81db197deb183deac64d38e0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "tkm_q_w7_quiz",
+   "type": "quiz",
+   "title": "Week 7 Quiz",
+   "gid": "g5a2217a5cb496d5bba352d1fe3e3b7c4",
+   "xml": "g5a2217a5cb496d5bba352d1fe3e3b7c4/assessment_meta.xml",
+   "module": "tkm_m_w7",
+   "week": 17,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g9799db2e81db197deb183deac64d38e0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "tkm_q_w8_quiz",
+   "type": "quiz",
+   "title": "Week 8 Quiz",
+   "gid": "g28f3e8c17830a06938754273bc5e84c5",
+   "xml": "g28f3e8c17830a06938754273bc5e84c5/assessment_meta.xml",
+   "module": "tkm_m_w8",
+   "week": 18,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g9799db2e81db197deb183deac64d38e0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
+   "id": "tkm_q_w9_quiz",
+   "type": "quiz",
+   "title": "Week 9 Quiz",
+   "gid": "ga8799d438721bfc7df8c1fe57b0fe91e",
+   "xml": "ga8799d438721bfc7df8c1fe57b0fe91e/assessment_meta.xml",
+   "module": "tkm_m_w9",
+   "week": 19,
+   "kind": "week-quiz",
+   "points": 16.0,
+   "points_editable": false,
+   "quiz_type": "assignment",
+   "graded": true,
+   "group": "g9799db2e81db197deb183deac64d38e0",
+   "published": true,
+   "due_at": null,
+   "unlock_at": null,
+   "lock_at": null
+  },
+  {
    "id": "tkm_d_w5",
    "type": "discussion",
    "title": "A Room That Takes a Side",
@@ -966,32 +1156,34 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 49,
+   "resources": 69,
    "resource_types": {
-    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 47,
+    "associatedcontent/imscc_xmlv1p1/learning-application-resource": 57,
     "webcontent": 1,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 10,
     "imsdt_xmlv1p1": 1
    },
-   "organization_items": 46,
+   "organization_items": 56,
    "modules": 10,
-   "module_items": 46,
+   "module_items": 56,
    "module_item_types": {
     "Assignment": 45,
+    "Quizzes::Quiz": 10,
     "DiscussionTopic": 1
    },
    "default_view": "wiki",
    "pages": 1,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 2,
-   "group_refs": 46,
-   "quizzes": 0,
+   "group_refs": 66,
+   "quizzes": 10,
    "assignments": 45,
    "discussions": 1,
    "files": 0,
-   "points_listed": 730.0
+   "points_listed": 1050.0
   }
  },
  "status": "ready",
- "spec_sha": "20acc79ff2e16b39088b24a12e4599150aa2d933f8a6399a6a352e211b06add2",
+ "spec_sha": "f28101acdb94160d3ec0e28ee67c18564bbe5608747f012a4c56382714b0b2c8",
  "art_pack": null
 }
