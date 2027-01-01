@@ -31,6 +31,11 @@ this page.
   shows `course.json`'s title in its menu. Keep them consistent.
 - `default_view` is always `wiki`: the widget swaps the teacher's home page into the
   front page. If no page carries `front_page: true`, the build inserts a placeholder.
+- `own_home: true` (optional) says the `front_page: true` page is a home page built for
+  this course. The widget then offers the teacher a third choice on the Home page step,
+  "Use the course's own home page", which leaves that page in the cartridge as built.
+  Only offered when the teacher takes the whole course. Link its module cards with
+  `{{page:ID}}` tokens and leave room for the teacher (name, announcements, office hours).
 - `weighted: true` or any group with a weight above 0 turns on percent weighting.
 - `version` and `date` are stamped by the build; do not set them.
 

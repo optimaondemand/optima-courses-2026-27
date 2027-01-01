@@ -74,6 +74,9 @@ def main():
             f['src'] = os.path.join(spec_dir, f['src'])
     spec['course']['version'] = version
     spec['course']['date'] = datetime.date.today().isoformat()
+    # own_home: the spec's own front page is a home page built for this course, which a teacher
+    # taking the whole course may keep instead of the one the widget builds (opt-in, course.own_home)
+    own_home = bool(spec['course'].get('own_home')) and any(p.get('front_page') for p in spec.get('pages', []))
     ensure_front_page(spec)
     os.makedirs(os.path.join(ROOT, 'cartridges'), exist_ok=True)
     out = os.path.join(ROOT, 'cartridges', kit + '.imscc')
@@ -113,7 +116,7 @@ def main():
         'id': kit, 'label': label, 'code': spec['course'].get('code'), 'title': spec['course']['title'],
         'file': 'cartridges/%s.imscc' % kit, 'bytes': rep['bytes'], 'version': version,
         'built': datetime.datetime.now().isoformat(timespec='seconds'),
-        'front_page': rep['front_page'], 'items': rep['items'], 'modules': mods, 'counts': counts, 'weights': weights,
+        'front_page': rep['front_page'], 'own_home': own_home, 'items': rep['items'], 'modules': mods, 'counts': counts, 'weights': weights,
         'groups': groups, 'graded_items': rep['index'], 'settings': settings,
         'weighted': any(float(w['weight'] or 0) > 0 for w in weights),
         'source': ('Canvas course %s on %s, pulled %s' % (pr.get('course_id'), pr.get('host', '').replace('https://', ''), spec['course'].get('date')))
