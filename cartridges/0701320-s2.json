@@ -4,12 +4,12 @@
  "code": "0701320",
  "title": "French 1 Sem 2",
  "file": "cartridges/0701320-s2.imscc",
- "bytes": 425688,
+ "bytes": 466805,
  "version": "2027.01.01",
- "built": "2027-01-01T18:43:02",
+ "built": "2027-01-01T19:06:30",
  "front_page": "wiki_content/course-home.html",
  "own_home": true,
- "items": 131,
+ "items": 176,
  "modules": [
   {
    "id": "mod_start",
@@ -24,7 +24,7 @@
    "title": "Module 1",
    "gid": "g98f2cb35273675cacdd9aaa00c0e9d43",
    "published": true,
-   "items": 14,
+   "items": 19,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -32,7 +32,7 @@
    "title": "Module 2",
    "gid": "g3604bf144a57b944018ad34268191526",
    "published": true,
-   "items": 14,
+   "items": 19,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -40,7 +40,7 @@
    "title": "Module 3",
    "gid": "g90358f9345d41f07d9fed9bc5b438f37",
    "published": true,
-   "items": 14,
+   "items": 19,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -48,7 +48,7 @@
    "title": "Module 4",
    "gid": "gafa245e4f316e5b2e5f1e520dbbab0cb",
    "published": true,
-   "items": 14,
+   "items": 19,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -56,7 +56,7 @@
    "title": "Module 5",
    "gid": "gbf7881db66188147254d480d3e15f88a",
    "published": true,
-   "items": 14,
+   "items": 19,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -64,7 +64,7 @@
    "title": "Module 6",
    "gid": "g5c8d1a4a492d3915b6d81415ba20efc4",
    "published": true,
-   "items": 14,
+   "items": 19,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -72,7 +72,7 @@
    "title": "Module 7",
    "gid": "g3e70fad6bc10c01138241f1182bdfb44",
    "published": true,
-   "items": 14,
+   "items": 19,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -80,7 +80,7 @@
    "title": "Module 8",
    "gid": "g3ae9a5f9cced146fc56e224d98a2a5ba",
    "published": true,
-   "items": 14,
+   "items": 19,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -88,7 +88,7 @@
    "title": "Module 9",
    "gid": "gafe37a1d890a8f8ef07c7aef28fb6def",
    "published": true,
-   "items": 14,
+   "items": 19,
    "xml": "course_settings/module_meta.xml"
   },
   {
@@ -109,13 +109,13 @@
   }
  ],
  "counts": {
-  "pages": 94,
+  "pages": 103,
   "assignments": 9,
   "quizzes": 29,
   "discussions": 0,
   "files": 0,
   "modules": 12,
-  "items": 131
+  "items": 176
  },
  "weights": [
   {
@@ -908,22 +908,25 @@
   "ok": true,
   "warnings": [],
   "stats": {
-   "resources": 162,
+   "resources": 180,
    "resource_types": {
     "associatedcontent/imscc_xmlv1p1/learning-application-resource": 39,
-    "webcontent": 94,
-    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 29
+    "webcontent": 103,
+    "imsqti_xmlv1p2/imscc_xmlv1p1/assessment": 29,
+    "imswl_xmlv1p1": 9
    },
-   "organization_items": 131,
+   "organization_items": 149,
    "modules": 12,
-   "module_items": 131,
+   "module_items": 176,
    "module_item_types": {
-    "WikiPage": 93,
+    "WikiPage": 102,
+    "ContextModuleSubHeader": 27,
+    "ExternalUrl": 9,
     "Quizzes::Quiz": 29,
     "Assignment": 9
    },
    "default_view": "wiki",
-   "pages": 94,
+   "pages": 103,
    "front_page": "wiki_content/course-home.html",
    "assignment_groups": 6,
    "group_refs": 67,
@@ -935,6 +938,6 @@
   }
  },
  "status": "ready",
- "spec_sha": "5e75b9a603fc9c160b946d85534450d62b72eba99a0f5c02e846f795371e31d0",
+ "spec_sha": "32dad13f87b594b8333164069a937e2c3bb00af81e56deb4ce2eea8abad95a97",
  "art_pack": null
 }
